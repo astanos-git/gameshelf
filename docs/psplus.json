@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-23",
+ "checked": "2026-11-30",
  "games": [
   {
    "first_seen": "2026-11-09",
@@ -202,6 +202,16 @@
     "PS1"
    ],
    "tier": "Premium",
+   "until": null
+  },
+  {
+   "first_seen": "2026-11-30",
+   "from": "2026-12-01",
+   "name": "Amnesia: The Bunker",
+   "systems": [
+    "PS4"
+   ],
+   "tier": "Essential",
    "until": null
   },
   {
@@ -1611,7 +1621,7 @@
   },
   {
    "first_seen": "2026-11-16",
-   "from": "2026-11-24",
+   "from": null,
    "name": "Cricket 26: The Official Game of the Ashes",
    "systems": [
     "PS5"
@@ -2335,6 +2345,17 @@
     "PS3"
    ],
    "tier": "Premium",
+   "until": null
+  },
+  {
+   "first_seen": "2026-11-30",
+   "from": "2026-12-01",
+   "name": "Dragon Ball XenoVerse 2",
+   "systems": [
+    "PS4",
+    "PS5"
+   ],
+   "tier": "Essential",
    "until": null
   },
   {
@@ -3821,7 +3842,7 @@
    "from": null,
    "name": "Hollow Knight: Voidheart Edition",
    "systems": [
-    "PS4"
+    "PS5"
    ],
    "tier": "Extra",
    "until": null
@@ -4732,7 +4753,7 @@
   },
   {
    "first_seen": "2026-11-16",
-   "from": "2026-11-24",
+   "from": null,
    "name": "Like a Dragon: Pirate Yakuza in Hawaii",
    "systems": [
     "PS4",
@@ -5330,7 +5351,7 @@
   },
   {
    "first_seen": "2026-11-16",
-   "from": "2026-11-24",
+   "from": null,
    "name": "MotoGP 26",
    "systems": [
     "PS5"
@@ -9138,6 +9159,17 @@
    "until": null
   },
   {
+   "first_seen": "2026-11-30",
+   "from": "2026-12-01",
+   "name": "Tony Hawk's Pro Skater 3 + 4",
+   "systems": [
+    "PS4",
+    "PS5"
+   ],
+   "tier": "Essential",
+   "until": null
+  },
+  {
    "first_seen": "2026-11-09",
    "from": null,
    "name": "TopSpin 2K25",
@@ -9241,7 +9273,7 @@
   },
   {
    "first_seen": "2026-11-16",
-   "from": "2026-11-24",
+   "from": null,
    "name": "Trepang2",
    "systems": [
     "PS5"
@@ -9506,7 +9538,7 @@
    "from": null,
    "name": "UNO",
    "systems": [
-    "PS4"
+    "PS5"
    ],
    "tier": "Extra",
    "until": null

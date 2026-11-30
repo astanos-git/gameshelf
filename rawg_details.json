@@ -65,6 +65,27 @@
   "tba": false,
   "website": "http://anno-m.com"
  },
+ "batora-lost-haven": {
+  "description": "Batora: Lost Haven combina os recursos de um hack & slash e de tiro com dois manípulos em um RPG interplanetário de ação não linear baseado em narrativa. Quais limites você cruzaria para salvar a sua casa? Avril costumava ser uma garota normal de 16 anos, não exatamente o que se poderia chamar de uma heroína nata. Até que um evento misterioso devastou a Terra, e ela perdeu tudo que mais amava.",
+  "developer_ids": [
+   [
+    14327,
+    "Stormind Games"
+   ]
+  ],
+  "developers": [
+   "Stormind Games"
+  ],
+  "esrb": null,
+  "metacritic": 72,
+  "name": "Batora: Lost Haven",
+  "publishers": [
+   "Team17 Digital"
+  ],
+  "released": "2022-10-19",
+  "tba": false,
+  "website": "https://www.batora.game/"
+ },
  "bayonetta": {
   "description": "Bayonetta is a slasher game developed by Platinum Games. The game is set in a fictional European city of Vigrid. The main character is a witch named Bayonetta who fights angels with pistols and magic wishing only one thing: to recall everything happened to her.",
   "developer_ids": [
@@ -263,6 +284,29 @@
   "released": "2027-02-23",
   "tba": false,
   "website": null
+ },
+ "fez": {
+  "description": "FEZ is a 2D and 3D game at the same time. Even though it is a platformer game in which you solve puzzles in the dimension your looking at, you can manipulate with the world itself by rotating it all around. Because of that very interesting mechanic that is not so popular in the industry, the game is actually is a 2D in a 3D world.",
+  "developer_ids": [
+   [
+    35504,
+    "POLYTRON"
+   ]
+  ],
+  "developers": [
+   "POLYTRON"
+  ],
+  "esrb": "Everyone",
+  "metacritic": 91,
+  "name": "FEZ",
+  "publishers": [
+   "Microsoft Studios",
+   "Trapdoor",
+   "Corporation Polytron"
+  ],
+  "released": "2012-04-13",
+  "tba": false,
+  "website": "http://www.fezgame.com/"
  },
  "final-fantasy-xvi": {
   "description": "An epic dark fantasy world where the fate of the land is decided by the mighty Eikons and the Dominants who wield them.",
@@ -1033,6 +1077,27 @@
   "released": "2027-02-12",
   "tba": false,
   "website": null
+ },
+ "uncharted-4-a-thiefs-end": {
+  "description": "Uncharted 4 is the final installment in the Uncharted series. The story follows Nathan Drake for the last time as he now searches for Captain Henry Avery's treasure.",
+  "developer_ids": [
+   [
+    13071,
+    "Naughty Dog"
+   ]
+  ],
+  "developers": [
+   "Naughty Dog"
+  ],
+  "esrb": "Teen",
+  "metacritic": 93,
+  "name": "Uncharted 4: A Thief’s End",
+  "publishers": [
+   "Sony Computer Entertainment"
+  ],
+  "released": "2016-05-10",
+  "tba": false,
+  "website": "https://www.unchartedthegame.com/en-us/games/uncharted-4/"
  },
  "yakuza-kiwami-2": {
   "description": "Kazuma Kiryu thought his Tojo Clan days were behind him. He and the young girl in his care, Haruka Sawamura, have built a peaceful life from the ashes of conflict. All it took was a single gunshot to shatter that peace. Yukio Terada, the Fifth Chairman of the Tojo Clan, has been assassinated. With war on the horizon, the legendary Dragon of Dojima is pulled back into the world he wanted to leave behind.",

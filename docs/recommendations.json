@@ -1,181 +1,155 @@
 {
- "week": "2026-W48",
- "generated_at": "2026-11-23T14:31:29+00:00",
+ "week": "2026-W49",
+ "generated_at": "2026-11-30T15:14:41+00:00",
  "picks": [
   {
-   "slug": "grand-theft-auto-san-andreas",
-   "name": "Grand Theft Auto: San Andreas",
-   "image": "https://media.rawg.io/media/games/960/960b601d9541cec776c5fa42a00bf6c4.jpg",
+   "slug": "uncharted-4-a-thiefs-end",
+   "name": "Uncharted 4: A Thief’s End",
+   "image": "https://media.rawg.io/media/games/709/709bf81f874ce5d25d625b37b014cb63.jpg",
    "metacritic": 93,
-   "released": "2004-10-26",
+   "released": "2016-05-10",
    "genres": [
-    "Action"
-   ],
-   "platforms": [
-    "PS4"
-   ],
-   "length": 44,
-   "why": "Close to The Witcher 3: Wild Hunt — Remastered, which you enjoyed; matches your taste for atmospheric, story rich, open world; about 44 h.",
-   "url": "https://rawg.io/games/grand-theft-auto-san-andreas",
-   "tags": [
-    [
-     "atmospheric",
-     "Atmospheric"
-    ],
-    [
-     "story-rich",
-     "Story Rich"
-    ],
-    [
-     "open-world",
-     "Open World"
-    ],
-    [
-     "funny",
-     "Funny"
-    ],
-    [
-     "sandbox",
-     "Sandbox"
-    ],
-    [
-     "comedy",
-     "Comedy"
-    ],
-    [
-     "moddable",
-     "Moddable"
-    ],
-    [
-     "mature",
-     "Mature"
-    ],
-    [
-     "crime",
-     "Crime"
-    ],
-    [
-     "driving",
-     "Driving"
-    ]
-   ]
-  },
-  {
-   "slug": "tchia",
-   "name": "Tchia",
-   "image": "https://media.rawg.io/media/games/859/859bf45f635a04fa16eab64b9d02da03.jpg",
-   "metacritic": 77,
-   "released": "2023-03-21",
-   "genres": [
-    "Adventure",
+    "Shooter",
     "Action"
    ],
    "platforms": [
     "PS5",
     "PS4"
    ],
-   "length": 14,
-   "why": "Close to Indiana Jones and the Great Circle, which you enjoyed; matches your taste for story rich, exploration, open world; about 14 h, close to your usual 17 h.",
-   "url": "https://rawg.io/games/tchia",
-   "tags": [
-    [
-     "story-rich",
-     "Story Rich"
-    ],
-    [
-     "open-world",
-     "Open World"
-    ],
-    [
-     "funny",
-     "Funny"
-    ],
-    [
-     "exploration",
-     "Exploration"
-    ],
-    [
-     "sandbox",
-     "Sandbox"
-    ],
-    [
-     "stealth",
-     "Stealth"
-    ],
-    [
-     "character-customization",
-     "Character Customization"
-    ],
-    [
-     "cute",
-     "Cute"
-    ],
-    [
-     "colorful",
-     "Colorful"
-    ],
-    [
-     "physics",
-     "Physics"
-    ]
-   ]
-  },
-  {
-   "slug": "modern-warfare",
-   "name": "Call of Duty 4: Modern Warfare",
-   "image": "https://media.rawg.io/media/games/9fb/9fbaea2168caea1f806546dfdaaeb1da.jpg",
-   "metacritic": 92,
-   "released": "2007-11-05",
-   "genres": [
-    "Shooter",
-    "Action"
-   ],
-   "platforms": [
-    "PS4"
-   ],
-   "length": 9,
-   "why": "Close to Assassin's Creed® Unity, which you enjoyed; matches your taste for atmospheric, story rich, cooperative; about 9 h.",
-   "url": "https://rawg.io/games/modern-warfare",
+   "length": 18,
+   "why": "Close to Ghost of Tsushima, which you enjoyed; matches your taste for atmospheric, action-adventure, 3rd-person perspective; about 18 h, close to your usual 17 h.",
+   "url": "https://rawg.io/games/uncharted-4-a-thiefs-end",
    "tags": [
     [
      "atmospheric",
      "Atmospheric"
     ],
     [
+     "action-adventure",
+     "Action-Adventure"
+    ],
+    [
+     "3rd-person-perspective",
+     "3rd-Person Perspective"
+    ]
+   ]
+  },
+  {
+   "slug": "batora-lost-haven",
+   "name": "Batora: Lost Haven",
+   "image": "https://media.rawg.io/media/games/731/7319cf8861b876c6e3784a484ddfaae1.jpg",
+   "metacritic": 72,
+   "released": "2022-10-19",
+   "genres": [
+    "Action",
+    "RPG"
+   ],
+   "platforms": [
+    "PS4"
+   ],
+   "length": 9,
+   "why": "Close to FINAL FANTASY VII REBIRTH, which you enjoyed; matches your taste for atmospheric, story rich, action-adventure; about 9 h.",
+   "url": "https://rawg.io/games/batora-lost-haven",
+   "tags": [
+    [
+     "atmospheric",
+     "Atmospheric"
+    ],
+    [
+     "rpg",
+     "RPG"
+    ],
+    [
      "story-rich",
      "Story Rich"
     ],
     [
-     "cooperative",
-     "cooperative"
+     "sci-fi",
+     "Sci-fi"
     ],
     [
-     "fps",
-     "FPS"
+     "fantasy",
+     "Fantasy"
     ],
     [
-     "zombies",
-     "Zombies"
+     "female-protagonist",
+     "Female Protagonist"
     ],
     [
-     "moddable",
-     "Moddable"
+     "action-adventure",
+     "Action-Adventure"
     ],
     [
-     "war",
-     "War"
+     "action-rpg",
+     "Action RPG"
     ],
     [
-     "military",
-     "Military"
+     "hack-and-slash",
+     "Hack and Slash"
     ],
     [
-     "competitive",
-     "Competitive"
+     "choices-matter",
+     "Choices Matter"
+    ]
+   ]
+  },
+  {
+   "slug": "fez",
+   "name": "FEZ",
+   "image": "https://media.rawg.io/media/games/4cb/4cb855e8ef1578415a928e53c9f51867.png",
+   "metacritic": 91,
+   "released": "2012-04-13",
+   "genres": [
+    "Adventure",
+    "Action",
+    "Puzzle"
+   ],
+   "platforms": [
+    "PS4"
+   ],
+   "length": 8,
+   "why": "Close to Night in the Woods, which you enjoyed; matches your taste for atmospheric, exploration, metroidvania; about 8 h.",
+   "url": "https://rawg.io/games/fez",
+   "tags": [
+    [
+     "atmospheric",
+     "Atmospheric"
     ],
     [
-     "linear",
-     "Linear"
+     "exploration",
+     "Exploration"
+    ],
+    [
+     "pixel-graphics",
+     "Pixel Graphics"
+    ],
+    [
+     "retro",
+     "Retro"
+    ],
+    [
+     "cute",
+     "Cute"
+    ],
+    [
+     "controller-support",
+     "controller support"
+    ],
+    [
+     "mystery",
+     "Mystery"
+    ],
+    [
+     "metroidvania",
+     "Metroidvania"
+    ],
+    [
+     "overlay",
+     "overlay"
+    ],
+    [
+     "relaxing",
+     "Relaxing"
     ]
    ]
   }
@@ -200,6 +174,18 @@
   "usual_length": 17
  },
  "history": [
+  {
+   "slug": "uncharted-4-a-thiefs-end",
+   "week": "2026-W49"
+  },
+  {
+   "slug": "batora-lost-haven",
+   "week": "2026-W49"
+  },
+  {
+   "slug": "fez",
+   "week": "2026-W49"
+  },
   {
    "slug": "grand-theft-auto-san-andreas",
    "week": "2026-W48"
