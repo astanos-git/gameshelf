@@ -31,6 +31,23 @@
   "released": "2026-09-23",
   "url": "https://rawg.io/games/control-resonant"
  },
+ "fez": {
+  "added": "2026-12-01T07:08:49Z",
+  "genres": [
+   "Adventure",
+   "Action",
+   "Puzzle"
+  ],
+  "image": "https://media.rawg.io/media/games/4cb/4cb855e8ef1578415a928e53c9f51867.png",
+  "length": 8,
+  "metacritic": 91,
+  "name": "FEZ",
+  "platforms": [
+   "PS4"
+  ],
+  "released": "2012-04-13",
+  "url": "https://rawg.io/games/fez"
+ },
  "holstin": {
   "added": "2026-11-12T22:19:11Z",
   "found": "2026-11-16",

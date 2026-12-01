@@ -103,6 +103,57 @@
    ]
   ]
  },
+ "batora-lost-haven": {
+  "at": "2026-12-01T07:08:49Z",
+  "feedback": "down",
+  "genres": [
+   "Action",
+   "RPG"
+  ],
+  "name": "Batora: Lost Haven",
+  "tags": [
+   [
+    "atmospheric",
+    "Atmospheric"
+   ],
+   [
+    "rpg",
+    "RPG"
+   ],
+   [
+    "story-rich",
+    "Story Rich"
+   ],
+   [
+    "sci-fi",
+    "Sci-fi"
+   ],
+   [
+    "fantasy",
+    "Fantasy"
+   ],
+   [
+    "female-protagonist",
+    "Female Protagonist"
+   ],
+   [
+    "action-adventure",
+    "Action-Adventure"
+   ],
+   [
+    "action-rpg",
+    "Action RPG"
+   ],
+   [
+    "hack-and-slash",
+    "Hack and Slash"
+   ],
+   [
+    "choices-matter",
+    "Choices Matter"
+   ]
+  ]
+ },
  "bayonetta": {
   "at": "2026-10-19T14:46:59Z",
   "feedback": "up",
@@ -511,6 +562,58 @@
    [
     "nudity",
     "Nudity"
+   ]
+  ]
+ },
+ "fez": {
+  "at": "2026-12-01T07:08:49Z",
+  "feedback": "up",
+  "genres": [
+   "Adventure",
+   "Action",
+   "Puzzle"
+  ],
+  "name": "FEZ",
+  "tags": [
+   [
+    "atmospheric",
+    "Atmospheric"
+   ],
+   [
+    "exploration",
+    "Exploration"
+   ],
+   [
+    "pixel-graphics",
+    "Pixel Graphics"
+   ],
+   [
+    "retro",
+    "Retro"
+   ],
+   [
+    "cute",
+    "Cute"
+   ],
+   [
+    "controller-support",
+    "controller support"
+   ],
+   [
+    "mystery",
+    "Mystery"
+   ],
+   [
+    "metroidvania",
+    "Metroidvania"
+   ],
+   [
+    "overlay",
+    "overlay"
+   ],
+   [
+    "relaxing",
+    "Relaxing"
    ]
   ]
  },
@@ -1024,6 +1127,29 @@
    [
     "metroidvania",
     "Metroidvania"
+   ]
+  ]
+ },
+ "uncharted-4-a-thiefs-end": {
+  "at": "2026-12-01T07:08:49Z",
+  "feedback": "up",
+  "genres": [
+   "Shooter",
+   "Action"
+  ],
+  "name": "Uncharted 4: A Thief’s End",
+  "tags": [
+   [
+    "atmospheric",
+    "Atmospheric"
+   ],
+   [
+    "action-adventure",
+    "Action-Adventure"
+   ],
+   [
+    "3rd-person-perspective",
+    "3rd-Person Perspective"
    ]
   ]
  },
