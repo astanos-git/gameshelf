@@ -17,6 +17,16 @@ DESCRIPTION:About 22 h left at ~1.4 h/week. Moves as you play.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:release-kena-scars-of-kosmora@gameshelf
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:⭐ Kena: Scars of Kosmora is out
+DESCRIPTION:On your wishlist.
+URL:https://rawg.io/games/kena-scars-of-kosmora
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:release-ananta@gameshelf
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270115
@@ -84,16 +94,6 @@ DTEND;VALUE=DATE:20280101
 SUMMARY:🗓 Tomb Raider: Catalyst is out
 DESCRIPTION:Your taste: adventure\, action
 URL:https://rawg.io/games/tomb-raider-catalyst
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:release-kena-scars-of-kosmora@gameshelf
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20271231
-DTEND;VALUE=DATE:20280101
-SUMMARY:🗓 Kena: Scars of Kosmora is out
-DESCRIPTION:Your taste: adventure\, action
-URL:https://rawg.io/games/kena-scars-of-kosmora
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
