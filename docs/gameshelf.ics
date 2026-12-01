@@ -10,10 +10,10 @@ X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:finish-81ddf838af78@gameshelf
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270317
-DTEND;VALUE=DATE:20270318
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
 SUMMARY:🎮 Finish Blue Prince? (forecast)
-DESCRIPTION:About 22 h left at ~1.5 h/week. Moves as you play.
+DESCRIPTION:About 22 h left at ~1.4 h/week. Moves as you play.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -124,15 +124,6 @@ DTEND;VALUE=DATE:20261216
 SUMMARY:🎁 Your 2026 Wrapped is ready
 DESCRIPTION:Your year on PlayStation as a story.
 URL:https://astanos-git.github.io/gameshelf/wrapped.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:goals-2026@gameshelf
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:🎯 One month left for your 2026 goals
-DESCRIPTION:Goals: 2026-10-02T05:16:23Z at\, 16 finished\, 300 hours\, 6 platinums\, 300 trophies. Check Review for progress.
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -1,22 +1,19 @@
 {
- "generated_at": "2026-11-23T21:31:40+00:00",
+ "generated_at": "2026-12-01T06:54:16+00:00",
  "login": {
-  "fingerprint": "bec7e4cce8af",
-  "since": "2026-09-29T09:57:38+00:00",
-  "expires_estimate": "2026-11-28T09:57:38+00:00",
-  "error": "login_expired",
-  "message": "Your npsso code has expired or is incorrect. Please generate a new code!",
-  "failed_at": "2026-11-30T15:14:40+00:00"
+  "fingerprint": "948aa65a52cc",
+  "since": "2026-12-01T06:54:16+00:00",
+  "expires_estimate": "2027-01-30T06:54:16+00:00"
  },
  "profile": {
   "online_id": "cwil79",
   "account_id": "5030476681465522602",
   "avatar": "http://static-resource.np.community.playstation.net/avatar/WWS_E/E0030.png",
   "trophy_level": 331,
-  "level_progress": 85,
+  "level_progress": 93,
   "earned": {
-   "bronze": 2783,
-   "silver": 657,
+   "bronze": 2784,
+   "silver": 659,
    "gold": 225,
    "platinum": 23
   }
@@ -31,13 +28,13 @@
    ],
    "owned": true,
    "acquired": "2026-09-09T05:34:20Z",
-   "hours": 19.3,
+   "hours": 24.7,
    "first_played": "2026-10-30T21:25:39.180000+00:00",
-   "last_played": "2026-11-23T20:48:19.750000+00:00",
-   "progress": 62,
+   "last_played": "2026-11-27T23:26:02.850000+00:00",
+   "progress": 67,
    "earned": {
-    "bronze": 34,
-    "silver": 7,
+    "bronze": 35,
+    "silver": 9,
     "gold": 2,
     "platinum": 0
    },
@@ -47,12 +44,12 @@
     "gold": 3,
     "platinum": 1
    },
-   "last_trophy": "2026-11-23T21:26:00+00:00",
+   "last_trophy": "2026-11-27T23:24:37+00:00",
    "has_trophies": true,
    "months": {
     "2026-11": [
-     31,
-     7,
+     32,
+     9,
      2,
      0
     ],
@@ -69,7 +66,7 @@
      "platforms": [
       "PS5"
      ],
-     "progress": 62,
+     "progress": 67,
      "groups": {
       "001": "The Foundation",
       "002": "Altered World Events",
@@ -78,6 +75,27 @@
     }
    ],
    "rare": [
+    {
+     "n": "Workplace Recreation",
+     "t": "silver",
+     "r": 8.4,
+     "at": "2026-11-27T16:54:52+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22157_00/43e2d4df-8bb9-457f-8d84-dee6e99c63c1.png"
+    },
+    {
+     "n": "Volatile Debris",
+     "t": "bronze",
+     "r": 9.0,
+     "at": "2026-11-27T20:47:48+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22157_00/b2b32b3e-9d60-40c7-987e-473f24300c51.png"
+    },
+    {
+     "n": "Crisis Management",
+     "t": "silver",
+     "r": 9.8,
+     "at": "2026-11-27T21:50:23+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22157_00/9b3cb60b-4c1c-4936-890c-62aa0ee51e3d.png"
+    },
     {
      "n": "Head of Communications",
      "t": "bronze",
@@ -91,39 +109,18 @@
      "r": 12.5,
      "at": "2026-11-14T16:28:25+00:00",
      "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22157_00/c3dceafe-e45a-4107-9572-e801e21f4f38.png"
-    },
-    {
-     "n": "Aggressive Growth",
-     "t": "bronze",
-     "r": 13.2,
-     "at": "2026-11-18T20:25:58+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22157_00/4a25f190-2878-4eba-b012-4e20e794e10c.png"
-    },
-    {
-     "n": "Altered Manifestations May Occur",
-     "t": "bronze",
-     "r": 14.1,
-     "at": "2026-11-14T09:57:02+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22157_00/d7296725-3547-4218-b623-c938fcf3bcdd.png"
-    },
-    {
-     "n": "War Games",
-     "t": "bronze",
-     "r": 14.2,
-     "at": "2026-11-18T21:11:34+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22157_00/3047c8c8-a0a3-43cc-b355-43d7b72b4395.png"
     }
    ],
    "aliases": [
     "Control Ultimate Edition"
    ],
-   "trophies_earned": 43,
+   "trophies_earned": 46,
    "trophies_total": 68,
    "platinum": false,
    "status": "started",
-   "last_activity": "2026-11-23T21:26:00+00:00",
+   "last_activity": "2026-11-27T23:26:02.850000+00:00",
    "hours_by_year": {
-    "2026": 19.3
+    "2026": 24.7
    },
    "metacritic": 84,
    "genres": [
@@ -196,7 +193,7 @@
     "url": "https://howlongtobeat.com/game/57507"
    },
    "plat_rate": 6.5,
-   "rare_missing": 4,
+   "rare_missing": 2,
    "first_trophy_at": "2026-10-30T21:43:11+00:00",
    "platinum_at": null,
    "dlc": [
@@ -217,15 +214,15 @@
      "platforms": [
       "PS5"
      ],
-     "earned": 1,
+     "earned": 2,
      "total": 11
     }
    ],
-   "missing_n": 4,
+   "missing_n": 2,
    "base": {
-    "earned": 42,
+    "earned": 44,
     "total": 46,
-    "pct": 91
+    "pct": 96
    },
    "easy": [
     {
@@ -236,44 +233,37 @@
      "p": null
     },
     {
-     "n": "Crisis Management",
+     "n": "Astral Tactician",
      "t": "silver",
-     "r": 9.8,
+     "r": 7.1,
      "h": null,
-     "p": "3/5"
-    },
-    {
-     "n": "Volatile Debris",
-     "t": "bronze",
-     "r": 9.0,
-     "h": null,
-     "p": "1/10"
+     "p": "16/25"
     }
    ],
    "doing": [
     {
-     "n": "Crisis Management",
-     "t": "silver",
-     "r": 9.8,
-     "h": null,
-     "p": "3/5",
-     "pct": 60
-    },
-    {
      "n": "In-depth Investigations",
      "t": "bronze",
-     "r": 9.3,
+     "r": 9.4,
      "h": null,
-     "p": "32/53",
-     "pct": 60
+     "p": "48/53",
+     "pct": 91
     },
     {
      "n": "Elevated Mind",
      "t": "bronze",
      "r": 4.5,
      "h": null,
-     "p": "13/25",
-     "pct": 52
+     "p": "21/25",
+     "pct": 84
+    },
+    {
+     "n": "Astral Tactician",
+     "t": "silver",
+     "r": 7.1,
+     "h": null,
+     "p": "16/25",
+     "pct": 64
     }
    ]
   },
@@ -16658,7 +16648,8 @@
     }
    ],
    "aliases": [
-    "Hogwarts Legacy : L'Héritage de Poudlard"
+    "Hogwarts Legacy : L'Héritage de Poudlard",
+    "Хогвартс. Наследие"
    ],
    "trophies_earned": 37,
    "trophies_total": 46,
@@ -58921,7 +58912,8 @@
    "2026-11-14": 10,
    "2026-11-15": 1,
    "2026-11-18": 2,
-   "2026-11-23": 1
+   "2026-11-23": 1,
+   "2026-11-27": 3
   },
   "weekday_hour": {
    "2011": [
@@ -59208,12 +59200,12 @@
     41,
     49,
     46,
-    60,
+    61,
     32,
     15,
     4,
-    26,
-    81,
+    27,
+    82,
     88,
     80,
     55,
@@ -61758,12 +61750,12 @@
     15,
     3,
     7,
-    22,
+    23,
     8,
     1,
     0,
-    0,
-    5,
+    1,
+    6,
     9,
     4,
     4,
@@ -62137,7 +62129,7 @@
    "all": {
     "buckets": [
      66,
-     489,
+     492,
      2141,
      992
     ],
@@ -62272,7 +62264,7 @@
    "2026": {
     "buckets": [
      9,
-     53,
+     56,
      192,
      60
     ],
