@@ -93,7 +93,7 @@ const GP = (() => {
     const names = [x.name, ...(x.aliases || [])], inQ = names.some(n => Q.includes(n));
     const pos = Math.max(...names.map(n => Q.indexOf(n))) + 1;
     const q = inQ ? link(issue(`Up next: remove ${x.name}`, ["queue: remove", `game: ${x.name}`]), `✓ Up next #${pos}`, "queue on", "Tap to remove from Up next")
-      : Q.length >= 5 ? `<span class="flagbtn" title="Up next holds 5 games. Remove one on Play next.">Up next is full</span>`
+      : Q.length >= 15 ? `<span class="flagbtn" title="Up next holds 15 games. Remove one on Play next.">Up next is full</span>`
       : link(issue(`Up next: add ${x.name}`, ["queue: add", `game: ${x.name}`]), "+ Up next", "queue");
     const fl = x.flag?.flag;
     const b = fl === "beaten" ? link(flagUrl("none", x.name), "✓ Beaten", "beaten on", "Tap to remove the flag") : link(flagUrl("beaten", x.name), "Beaten", "beaten", "Finished without the platinum");
