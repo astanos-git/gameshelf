@@ -9,6 +9,7 @@
   "Darksiders III": "2026-11-11",
   "Day of the Tentacle Remastered": "2026-11-10",
   "Destiny 2": "2026-11-11",
+  "Erica": "2026-12-03",
   "Goat Simulator": "2026-11-10",
   "Here They Lie™": "2026-11-10",
   "Iconoclasts": "2026-11-11",
@@ -23,6 +24,7 @@
   "Titan Souls": "2026-11-11",
   "Titanfall™ 2": "2026-11-24",
   "Uncharted™: The Nathan Drake Collection": "2026-11-24",
+  "Vampyr": "2026-12-03",
   "Yakuza Kiwami": "2026-11-11",
   "inFAMOUS™ Second Son": "2026-11-11"
  },
@@ -46,6 +48,11 @@
    "at": "2026-11-24",
    "dropped": 9,
    "kept": 6
+  },
+  {
+   "at": "2026-12-03",
+   "dropped": 13,
+   "kept": 2
   }
  ]
 }
