@@ -73,8 +73,12 @@
   ]
  },
  "amnesia-collection": {
-  "developers": [],
-  "publishers": [],
+  "developers": [
+   "Frictional Games"
+  ],
+  "publishers": [
+   "Frictional Games"
+  ],
   "series": []
  },
  "among-us": {
@@ -385,7 +389,9 @@
   "developers": [
    "Torn Banner Studios"
   ],
-  "publishers": [],
+  "publishers": [
+   "Tripwire Interactive"
+  ],
   "series": []
  },
  "clair-obscur-expedition-33": {
@@ -534,7 +540,8 @@
    "Double Fine"
   ],
   "publishers": [
-   "Lucasfilm Games"
+   "Lucasfilm Games",
+   "Double Fine"
   ],
   "series": []
  },
@@ -691,7 +698,9 @@
   "developers": [
    "Codemasters"
   ],
-  "publishers": [],
+  "publishers": [
+   "Codemasters"
+  ],
   "series": [
    "Colin McRae Rally and Dirt"
   ]
@@ -1154,7 +1163,9 @@
  },
  "hoa": {
   "developers": [],
-  "publishers": [],
+  "publishers": [
+   "PM Studios"
+  ],
   "series": []
  },
  "hollow-knight": {
@@ -1342,7 +1353,9 @@
  },
  "knowledge-is-power-decades": {
   "developers": [],
-  "publishers": [],
+  "publishers": [
+   "Sony Interactive Entertainment"
+  ],
   "series": []
  },
  "la-noire": {
@@ -1367,7 +1380,9 @@
   ]
  },
  "lego-dc-super-villains": {
-  "developers": [],
+  "developers": [
+   "Traveller's Tales"
+  ],
   "publishers": [],
   "series": [
    "Lego Batman"
@@ -1681,8 +1696,8 @@
  },
  "need-for-speed-hot-pursuit-remastered": {
   "developers": [
-   "Stellar Entertainment",
-   "Criterion Games"
+   "Criterion Games",
+   "Stellar Entertainment"
   ],
   "publishers": [
    "Electronic Arts"
@@ -1871,7 +1886,10 @@
   ]
  },
  "pga-tour-2k21": {
-  "developers": [],
+  "developers": [
+   "HB Studios",
+   "iLLogika"
+  ],
   "publishers": [],
   "series": [
    "PGA Tour 2K"
@@ -1899,7 +1917,9 @@
  },
  "rad-rodgers": {
   "developers": [],
-  "publishers": [],
+  "publishers": [
+   "THQ Nordic Mobile"
+  ],
   "series": []
  },
  "rayman-legends": {
@@ -2045,7 +2065,8 @@
  "shadow-of-mordor": {
   "developers": [
    "Feral Interactive",
-   "Monolith Productions"
+   "Monolith Productions",
+   "Aspyr"
   ],
   "publishers": [
    "Feral Interactive",
@@ -2392,8 +2413,12 @@
   "series": []
  },
  "the-persistence": {
-  "developers": [],
-  "publishers": [],
+  "developers": [
+   "Firesprite"
+  ],
+  "publishers": [
+   "Firesprite"
+  ],
   "series": []
  },
  "the-plucky-squire": {
@@ -2486,8 +2511,12 @@
   ]
  },
  "this-war-of-mine-the-little-ones": {
-  "developers": [],
-  "publishers": [],
+  "developers": [
+   "11 Bit Studios"
+  ],
+  "publishers": [
+   "11 Bit Studios"
+  ],
   "series": []
  },
  "thumper": {

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T06:54:16+00:00",
+ "generated_at": "2026-12-03T12:11:33+00:00",
  "login": {
   "fingerprint": "948aa65a52cc",
   "since": "2026-12-01T06:54:16+00:00",
@@ -9,13 +9,13 @@
   "online_id": "cwil79",
   "account_id": "5030476681465522602",
   "avatar": "http://static-resource.np.community.playstation.net/avatar/WWS_E/E0030.png",
-  "trophy_level": 331,
-  "level_progress": 93,
+  "trophy_level": 332,
+  "level_progress": 45,
   "earned": {
-   "bronze": 2784,
-   "silver": 659,
-   "gold": 225,
-   "platinum": 23
+   "bronze": 2785,
+   "silver": 661,
+   "gold": 226,
+   "platinum": 24
   }
  },
  "games": [
@@ -28,15 +28,15 @@
    ],
    "owned": true,
    "acquired": "2026-09-09T05:34:20Z",
-   "hours": 24.7,
+   "hours": 27.4,
    "first_played": "2026-10-30T21:25:39.180000+00:00",
-   "last_played": "2026-11-27T23:26:02.850000+00:00",
-   "progress": 67,
+   "last_played": "2026-12-03T08:35:42.340000+00:00",
+   "progress": 79,
    "earned": {
-    "bronze": 35,
-    "silver": 9,
-    "gold": 2,
-    "platinum": 0
+    "bronze": 36,
+    "silver": 11,
+    "gold": 3,
+    "platinum": 1
    },
    "defined": {
     "bronze": 50,
@@ -44,9 +44,15 @@
     "gold": 3,
     "platinum": 1
    },
-   "last_trophy": "2026-11-27T23:24:37+00:00",
+   "last_trophy": "2026-12-03T08:35:18+00:00",
    "has_trophies": true,
    "months": {
+    "2026-12": [
+     1,
+     2,
+     1,
+     1
+    ],
     "2026-11": [
      32,
      9,
@@ -66,7 +72,7 @@
      "platforms": [
       "PS5"
      ],
-     "progress": 67,
+     "progress": 79,
      "groups": {
       "001": "The Foundation",
       "002": "Altered World Events",
@@ -75,6 +81,20 @@
     }
    ],
    "rare": [
+    {
+     "n": "Director of the FBC",
+     "t": "platinum",
+     "r": 6.5,
+     "at": "2026-12-03T08:35:17+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22157_00/8263f7e0-88b5-4372-a7cb-a86787b75fb2.png"
+    },
+    {
+     "n": "Astral Tactician",
+     "t": "silver",
+     "r": 7.1,
+     "at": "2026-12-02T21:32:33+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22157_00/c1da8624-c605-4ed8-87e3-dae013fbcf38.png"
+    },
     {
      "n": "Workplace Recreation",
      "t": "silver",
@@ -90,37 +110,23 @@
      "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22157_00/b2b32b3e-9d60-40c7-987e-473f24300c51.png"
     },
     {
-     "n": "Crisis Management",
-     "t": "silver",
-     "r": 9.8,
-     "at": "2026-11-27T21:50:23+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22157_00/9b3cb60b-4c1c-4936-890c-62aa0ee51e3d.png"
-    },
-    {
-     "n": "Head of Communications",
+     "n": "In-depth Investigations",
      "t": "bronze",
-     "r": 11.0,
-     "at": "2026-11-15T08:48:01+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22157_00/9ed1646c-2c53-42f7-8f0a-a3ca38561dd5.png"
-    },
-    {
-     "n": "FBC Crisis Solution Task Force",
-     "t": "silver",
-     "r": 12.5,
-     "at": "2026-11-14T16:28:25+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22157_00/c3dceafe-e45a-4107-9572-e801e21f4f38.png"
+     "r": 9.4,
+     "at": "2026-12-02T20:11:44+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22157_00/2bec7547-da6b-45ef-be50-0c50534f61fc.png"
     }
    ],
    "aliases": [
     "Control Ultimate Edition"
    ],
-   "trophies_earned": 46,
+   "trophies_earned": 51,
    "trophies_total": 68,
-   "platinum": false,
-   "status": "started",
-   "last_activity": "2026-11-27T23:26:02.850000+00:00",
+   "platinum": true,
+   "status": "completed",
+   "last_activity": "2026-12-03T08:35:42.340000+00:00",
    "hours_by_year": {
-    "2026": 24.7
+    "2026": 27.4
    },
    "metacritic": 84,
    "genres": [
@@ -193,9 +199,9 @@
     "url": "https://howlongtobeat.com/game/57507"
    },
    "plat_rate": 6.5,
-   "rare_missing": 2,
+   "rare_missing": 14,
    "first_trophy_at": "2026-10-30T21:43:11+00:00",
-   "platinum_at": null,
+   "platinum_at": "2026-12-03T08:35:17+00:00",
    "dlc": [
     {
      "list": "NPWR22157_00",
@@ -214,41 +220,40 @@
      "platforms": [
       "PS5"
      ],
-     "earned": 2,
+     "earned": 4,
      "total": 11
     }
    ],
-   "missing_n": 2,
+   "missing_n": 17,
    "base": {
-    "earned": 44,
+    "earned": 46,
     "total": 46,
-    "pct": 96
+    "pct": 100
    },
    "easy": [
     {
-     "n": "Master Parautilitarian",
-     "t": "gold",
-     "r": 9.8,
+     "n": "< Make/Unmake >",
+     "t": "silver",
+     "r": 12.5,
      "h": null,
-     "p": null
+     "p": "0/100"
     },
     {
-     "n": "Astral Tactician",
-     "t": "silver",
-     "r": 7.1,
+     "n": "Hostile Work Environment",
+     "t": "bronze",
+     "r": 10.5,
      "h": null,
-     "p": "16/25"
+     "p": "0/50"
+    },
+    {
+     "n": "Astral Plumbing",
+     "t": "bronze",
+     "r": 10.4,
+     "h": true,
+     "p": null
     }
    ],
    "doing": [
-    {
-     "n": "In-depth Investigations",
-     "t": "bronze",
-     "r": 9.4,
-     "h": null,
-     "p": "48/53",
-     "pct": 91
-    },
     {
      "n": "Elevated Mind",
      "t": "bronze",
@@ -258,14 +263,71 @@
      "pct": 84
     },
     {
-     "n": "Astral Tactician",
-     "t": "silver",
-     "r": 7.1,
+     "n": "Chief Investigator",
+     "t": "bronze",
+     "r": 2.8,
      "h": null,
-     "p": "16/25",
-     "pct": 64
+     "p": "2/4",
+     "pct": 50
+    },
+    {
+     "n": "Surge Protector",
+     "t": "bronze",
+     "r": 4.4,
+     "h": null,
+     "p": "22/50",
+     "pct": 44
     }
    ]
+  },
+  {
+   "name": "Tenebris Somnia",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202605/0106/93cbe84e05f0cf38c15b0f59345ecb1c880c7ff930c7249c.png",
+   "platforms": [
+    "PS5"
+   ],
+   "owned": true,
+   "acquired": "2026-12-01T12:48:27Z",
+   "hours": 0.0,
+   "first_played": null,
+   "last_played": null,
+   "progress": null,
+   "earned": null,
+   "defined": null,
+   "last_trophy": null,
+   "has_trophies": false,
+   "months": {},
+   "trophy_lists": [],
+   "rare": [],
+   "aliases": [],
+   "trophies_earned": 0,
+   "trophies_total": 0,
+   "platinum": false,
+   "status": "unplayed",
+   "last_activity": null,
+   "hours_by_year": {},
+   "metacritic": 79,
+   "genres": [],
+   "released": null,
+   "rawg_slug": null,
+   "metacritic_source": "wikipedia",
+   "series": [],
+   "developers": [],
+   "publishers": [],
+   "tags": [],
+   "hltb": {
+    "main": 7.06,
+    "extra": 8.12,
+    "complete": 12.7,
+    "url": "https://howlongtobeat.com/game/139355"
+   },
+   "first_trophy_at": null,
+   "platinum_at": null,
+   "dlc": [],
+   "missing_n": 0,
+   "base": null,
+   "easy": [],
+   "doing": []
   },
   {
    "name": "Blue Prince",
@@ -14014,8 +14076,8 @@
     "Need for Speed Hot Pursuit"
    ],
    "developers": [
-    "Stellar Entertainment",
-    "Criterion Games"
+    "Criterion Games",
+    "Stellar Entertainment"
    ],
    "publishers": [
     "Electronic Arts"
@@ -15635,7 +15697,9 @@
    "metacritic_source": "rawg",
    "series": [],
    "developers": [],
-   "publishers": [],
+   "publishers": [
+    "THQ Nordic Mobile"
+   ],
    "tags": [],
    "hltb": null,
    "first_trophy_at": null,
@@ -16648,8 +16712,7 @@
     }
    ],
    "aliases": [
-    "Hogwarts Legacy : L'Héritage de Poudlard",
-    "Хогвартс. Наследие"
+    "Hogwarts Legacy : L'Héritage de Poudlard"
    ],
    "trophies_earned": 37,
    "trophies_total": 46,
@@ -22089,7 +22152,9 @@
    "developers": [
     "Torn Banner Studios"
    ],
-   "publishers": [],
+   "publishers": [
+    "Tripwire Interactive"
+   ],
    "tags": [
     [
      "atmospheric",
@@ -25246,7 +25311,9 @@
    "metacritic_source": "rawg",
    "series": [],
    "developers": [],
-   "publishers": [],
+   "publishers": [
+    "PM Studios"
+   ],
    "tags": [
     [
      "atmospheric",
@@ -28107,8 +28174,12 @@
    "rawg_slug": "the-persistence",
    "metacritic_source": "rawg",
    "series": [],
-   "developers": [],
-   "publishers": [],
+   "developers": [
+    "Firesprite"
+   ],
+   "publishers": [
+    "Firesprite"
+   ],
    "tags": [
     [
      "horror",
@@ -28288,7 +28359,9 @@
    "series": [
     "Lego Batman"
    ],
-   "developers": [],
+   "developers": [
+    "Traveller's Tales"
+   ],
    "publishers": [],
    "tags": [
     [
@@ -29348,7 +29421,10 @@
    "series": [
     "PGA Tour 2K"
    ],
-   "developers": [],
+   "developers": [
+    "HB Studios",
+    "iLLogika"
+   ],
    "publishers": [],
    "tags": [
     [
@@ -35114,7 +35190,9 @@
    "developers": [
     "Codemasters"
    ],
-   "publishers": [],
+   "publishers": [
+    "Codemasters"
+   ],
    "tags": [
     [
      "vr",
@@ -39822,7 +39900,9 @@
    "metacritic_source": null,
    "series": [],
    "developers": [],
-   "publishers": [],
+   "publishers": [
+    "Sony Interactive Entertainment"
+   ],
    "tags": [],
    "hltb": {
     "main": 1.41,
@@ -43562,8 +43642,12 @@
    "rawg_slug": "amnesia-collection",
    "metacritic_source": null,
    "series": [],
-   "developers": [],
-   "publishers": [],
+   "developers": [
+    "Frictional Games"
+   ],
+   "publishers": [
+    "Frictional Games"
+   ],
    "tags": [
     [
      "horror",
@@ -45735,8 +45819,12 @@
    "rawg_slug": "this-war-of-mine-the-little-ones",
    "metacritic_source": "rawg",
    "series": [],
-   "developers": [],
-   "publishers": [],
+   "developers": [
+    "11 Bit Studios"
+   ],
+   "publishers": [
+    "11 Bit Studios"
+   ],
    "tags": [
     [
      "survival",
@@ -46652,7 +46740,8 @@
     "Double Fine"
    ],
    "publishers": [
-    "Lucasfilm Games"
+    "Lucasfilm Games",
+    "Double Fine"
    ],
    "tags": [
     [
@@ -49916,7 +50005,8 @@
    "series": [],
    "developers": [
     "Feral Interactive",
-    "Monolith Productions"
+    "Monolith Productions",
+    "Aspyr"
    ],
    "publishers": [
     "Feral Interactive",
@@ -58913,7 +59003,9 @@
    "2026-11-15": 1,
    "2026-11-18": 2,
    "2026-11-23": 1,
-   "2026-11-27": 3
+   "2026-11-27": 3,
+   "2026-12-02": 3,
+   "2026-12-03": 2
   },
   "weekday_hour": {
    "2011": [
@@ -59156,8 +59248,8 @@
     14,
     10,
     14,
-    45,
-    49,
+    47,
+    50,
     24,
     14,
     8,
@@ -59168,7 +59260,7 @@
     0,
     0,
     0,
-    1,
+    3,
     10,
     13,
     19,
@@ -61706,8 +61798,8 @@
     1,
     3,
     0,
-    9,
     11,
+    12,
     3,
     0,
     0,
@@ -61718,7 +61810,7 @@
     0,
     0,
     0,
-    0,
+    2,
     0,
     0,
     2,
@@ -62114,6 +62206,15 @@
     "t": "platinum",
     "r": 14.4,
     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47987_00/97cde638-0c0d-4077-8837-8aa1167ebdb4.png"
+   },
+   {
+    "kind": "platinum",
+    "at": "2026-12-03T08:35:17+00:00",
+    "game": "Control",
+    "trophy": "Director of the FBC",
+    "t": "platinum",
+    "r": 6.5,
+    "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22157_00/8263f7e0-88b5-4372-a7cb-a86787b75fb2.png"
    }
   ],
   "rarity": {
@@ -62129,7 +62230,7 @@
    "all": {
     "buckets": [
      66,
-     492,
+     497,
      2141,
      992
     ],
@@ -62264,11 +62365,11 @@
    "2026": {
     "buckets": [
      9,
-     56,
+     61,
      192,
      60
     ],
-    "score": 28
+    "score": 29
    }
   }
  }
