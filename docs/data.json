@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T12:11:33+00:00",
+ "generated_at": "2026-12-04T19:14:03+00:00",
  "login": {
   "fingerprint": "948aa65a52cc",
   "since": "2026-12-01T06:54:16+00:00",
@@ -10,15 +10,210 @@
   "account_id": "5030476681465522602",
   "avatar": "http://static-resource.np.community.playstation.net/avatar/WWS_E/E0030.png",
   "trophy_level": 332,
-  "level_progress": 45,
+  "level_progress": 96,
   "earned": {
-   "bronze": 2785,
-   "silver": 661,
-   "gold": 226,
+   "bronze": 2788,
+   "silver": 663,
+   "gold": 230,
    "platinum": 24
   }
  },
  "games": [
+  {
+   "name": "Neva",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202305/2420/ad139c97227094d99531de64ce32c752105aaeba221bec26.png",
+   "platforms": [
+    "PS4",
+    "PS5"
+   ],
+   "owned": true,
+   "acquired": "2025-11-23T20:06:50Z",
+   "hours": 0.3,
+   "first_played": "2026-12-04T14:31:48.750000+00:00",
+   "last_played": "2026-12-04T15:24:57.090000+00:00",
+   "progress": 45,
+   "earned": {
+    "bronze": 3,
+    "silver": 2,
+    "gold": 4,
+    "platinum": 0
+   },
+   "defined": {
+    "bronze": 4,
+    "silver": 5,
+    "gold": 9,
+    "platinum": 1
+   },
+   "last_trophy": "2026-12-04T17:04:43+00:00",
+   "has_trophies": true,
+   "months": {
+    "2026-12": [
+     3,
+     2,
+     4,
+     0
+    ]
+   },
+   "trophy_lists": [
+    {
+     "id": "NPWR41482_00",
+     "platforms": [
+      "PS5"
+     ],
+     "progress": 45,
+     "groups": {}
+    }
+   ],
+   "rare": [
+    {
+     "n": "Empathy",
+     "t": "gold",
+     "r": 15.5,
+     "at": "2026-12-04T16:59:17+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41482_00/a71c200c-eca4-4d8a-b4e2-db7aeddc6c90.png"
+    },
+    {
+     "n": "Provide",
+     "t": "gold",
+     "r": 15.8,
+     "at": "2026-12-04T15:27:36+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41482_00/bec86278-c3b0-4fa4-a59e-8f3570b29d2a.png"
+    },
+    {
+     "n": "Mentoring",
+     "t": "gold",
+     "r": 24.4,
+     "at": "2026-12-04T16:21:26+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41482_00/4868889a-0147-4a79-a630-31f4ad5a5ad6.png"
+    },
+    {
+     "n": "Growth",
+     "t": "bronze",
+     "r": 34.8,
+     "at": "2026-12-04T17:04:42+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41482_00/eb01606b-2fa6-4048-bbb1-b139204ac70f.png"
+    },
+    {
+     "n": "Loving",
+     "t": "silver",
+     "r": 36.5,
+     "at": "2026-12-04T16:07:02+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41482_00/31aa7a5a-926f-49b2-bfd9-5c46184a973f.png"
+    }
+   ],
+   "aliases": [],
+   "trophies_earned": 9,
+   "trophies_total": 19,
+   "platinum": false,
+   "status": "started",
+   "last_activity": "2026-12-04T17:04:43+00:00",
+   "hours_by_year": {
+    "2026": 0.3
+   },
+   "metacritic": 87,
+   "genres": [
+    "Indie",
+    "Adventure",
+    "Puzzle"
+   ],
+   "released": "2024-10-14",
+   "rawg_slug": "neva-2",
+   "metacritic_source": "wikipedia",
+   "series": [],
+   "developers": [
+    "Nomada Studio"
+   ],
+   "publishers": [
+    "Devolver Digital"
+   ],
+   "tags": [
+    [
+     "atmospheric",
+     "Atmospheric"
+    ],
+    [
+     "female-protagonist",
+     "Female Protagonist"
+    ],
+    [
+     "anime",
+     "Anime"
+    ],
+    [
+     "colorful",
+     "Colorful"
+    ],
+    [
+     "walking-simulator",
+     "Walking Simulator"
+    ],
+    [
+     "steam-trading-cards-2",
+     "Steam Trading Cards"
+    ],
+    [
+     "relaxing",
+     "Relaxing"
+    ],
+    [
+     "emotional",
+     "Emotional"
+    ],
+    [
+     "family-sharing",
+     "Family Sharing"
+    ],
+    [
+     "protagonistka",
+     "Протагонистка"
+    ],
+    [
+     "beautiful",
+     "Beautiful"
+    ],
+    [
+     "nature",
+     "nature"
+    ]
+   ],
+   "hltb": {
+    "main": 4.07,
+    "extra": 4.54,
+    "complete": 6.06,
+    "url": "https://howlongtobeat.com/game/129246"
+   },
+   "plat_rate": 9.8,
+   "rare_missing": 0,
+   "first_trophy_at": "2026-12-04T15:27:36+00:00",
+   "platinum_at": null,
+   "dlc": [],
+   "missing_n": 9,
+   "base": null,
+   "easy": [
+    {
+     "n": "Dormancy",
+     "t": "silver",
+     "r": 32.5,
+     "h": null,
+     "p": null
+    },
+    {
+     "n": "Flowering",
+     "t": "bronze",
+     "r": 29.1,
+     "h": null,
+     "p": null
+    },
+    {
+     "n": "Pollination",
+     "t": "silver",
+     "r": 28.3,
+     "h": null,
+     "p": null
+    }
+   ],
+   "doing": []
+  },
   {
    "name": "Control",
    "image": "https://image.api.playstation.com/cdn/EP4040/CUSA11454_00/FSp6HKGXPLC5VrWg3GAjNEiq3ATYE5qu.png",
@@ -47,11 +242,11 @@
    "last_trophy": "2026-12-03T08:35:18+00:00",
    "has_trophies": true,
    "months": {
-    "2026-12": [
-     1,
-     2,
-     1,
-     1
+    "2026-10": [
+     3,
+     0,
+     0,
+     0
     ],
     "2026-11": [
      32,
@@ -59,11 +254,11 @@
      2,
      0
     ],
-    "2026-10": [
-     3,
-     0,
-     0,
-     0
+    "2026-12": [
+     1,
+     2,
+     1,
+     1
     ]
    },
    "trophy_lists": [
@@ -82,39 +277,39 @@
    ],
    "rare": [
     {
-     "n": "Director of the FBC",
-     "t": "platinum",
-     "r": 6.5,
      "at": "2026-12-03T08:35:17+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22157_00/8263f7e0-88b5-4372-a7cb-a86787b75fb2.png"
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22157_00/8263f7e0-88b5-4372-a7cb-a86787b75fb2.png",
+     "n": "Director of the FBC",
+     "r": 6.5,
+     "t": "platinum"
     },
     {
-     "n": "Astral Tactician",
-     "t": "silver",
-     "r": 7.1,
      "at": "2026-12-02T21:32:33+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22157_00/c1da8624-c605-4ed8-87e3-dae013fbcf38.png"
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22157_00/c1da8624-c605-4ed8-87e3-dae013fbcf38.png",
+     "n": "Astral Tactician",
+     "r": 7.1,
+     "t": "silver"
     },
     {
-     "n": "Workplace Recreation",
-     "t": "silver",
-     "r": 8.4,
      "at": "2026-11-27T16:54:52+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22157_00/43e2d4df-8bb9-457f-8d84-dee6e99c63c1.png"
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22157_00/43e2d4df-8bb9-457f-8d84-dee6e99c63c1.png",
+     "n": "Workplace Recreation",
+     "r": 8.4,
+     "t": "silver"
     },
     {
-     "n": "Volatile Debris",
-     "t": "bronze",
-     "r": 9.0,
      "at": "2026-11-27T20:47:48+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22157_00/b2b32b3e-9d60-40c7-987e-473f24300c51.png"
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22157_00/b2b32b3e-9d60-40c7-987e-473f24300c51.png",
+     "n": "Volatile Debris",
+     "r": 9.0,
+     "t": "bronze"
     },
     {
-     "n": "In-depth Investigations",
-     "t": "bronze",
-     "r": 9.4,
      "at": "2026-12-02T20:11:44+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22157_00/2bec7547-da6b-45ef-be50-0c50534f61fc.png"
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22157_00/2bec7547-da6b-45ef-be50-0c50534f61fc.png",
+     "n": "In-depth Investigations",
+     "r": 9.4,
+     "t": "bronze"
     }
    ],
    "aliases": [
@@ -8785,113 +8980,6 @@
     "extra": 12.46,
     "complete": 13.89,
     "url": "https://howlongtobeat.com/game/51108"
-   },
-   "first_trophy_at": null,
-   "platinum_at": null,
-   "dlc": [],
-   "missing_n": 0,
-   "base": null,
-   "easy": [],
-   "doing": []
-  },
-  {
-   "name": "Neva",
-   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202305/2420/ad139c97227094d99531de64ce32c752105aaeba221bec26.png",
-   "platforms": [
-    "PS4",
-    "PS5"
-   ],
-   "owned": true,
-   "acquired": "2025-11-23T20:06:50Z",
-   "hours": 0.0,
-   "first_played": null,
-   "last_played": null,
-   "progress": null,
-   "earned": null,
-   "defined": null,
-   "last_trophy": null,
-   "has_trophies": false,
-   "months": {},
-   "trophy_lists": [],
-   "rare": [],
-   "aliases": [],
-   "trophies_earned": 0,
-   "trophies_total": 0,
-   "platinum": false,
-   "status": "unplayed",
-   "last_activity": null,
-   "hours_by_year": {},
-   "metacritic": 87,
-   "genres": [
-    "Indie",
-    "Adventure",
-    "Puzzle"
-   ],
-   "released": "2024-10-14",
-   "rawg_slug": "neva-2",
-   "metacritic_source": "wikipedia",
-   "series": [],
-   "developers": [
-    "Nomada Studio"
-   ],
-   "publishers": [
-    "Devolver Digital"
-   ],
-   "tags": [
-    [
-     "atmospheric",
-     "Atmospheric"
-    ],
-    [
-     "female-protagonist",
-     "Female Protagonist"
-    ],
-    [
-     "anime",
-     "Anime"
-    ],
-    [
-     "colorful",
-     "Colorful"
-    ],
-    [
-     "walking-simulator",
-     "Walking Simulator"
-    ],
-    [
-     "steam-trading-cards-2",
-     "Steam Trading Cards"
-    ],
-    [
-     "relaxing",
-     "Relaxing"
-    ],
-    [
-     "emotional",
-     "Emotional"
-    ],
-    [
-     "family-sharing",
-     "Family Sharing"
-    ],
-    [
-     "protagonistka",
-     "Протагонистка"
-    ],
-    [
-     "beautiful",
-     "Beautiful"
-    ],
-    [
-     "nature",
-     "nature"
-    ]
-   ],
-   "hltb": {
-    "main": 4.07,
-    "extra": 4.54,
-    "complete": 6.06,
-    "url": "https://howlongtobeat.com/game/129246"
    },
    "first_trophy_at": null,
    "platinum_at": null,
@@ -59005,7 +59093,8 @@
    "2026-11-23": 1,
    "2026-11-27": 3,
    "2026-12-02": 3,
-   "2026-12-03": 2
+   "2026-12-03": 2,
+   "2026-12-04": 9
   },
   "weekday_hour": {
    "2011": [
@@ -59291,9 +59380,9 @@
     37,
     41,
     49,
-    46,
-    61,
-    32,
+    49,
+    66,
+    33,
     15,
     4,
     27,
@@ -61841,9 +61930,9 @@
     9,
     15,
     3,
-    7,
-    23,
-    8,
+    10,
+    28,
+    9,
     1,
     0,
     1,
@@ -62231,8 +62320,8 @@
     "buckets": [
      66,
      497,
-     2141,
-     992
+     2148,
+     994
     ],
     "score": 26
    },
@@ -62366,8 +62455,8 @@
     "buckets": [
      9,
      61,
-     192,
-     60
+     199,
+     62
     ],
     "score": 29
    }
