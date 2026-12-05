@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T19:14:03+00:00",
+ "generated_at": "2026-12-05T19:41:20+00:00",
  "login": {
   "fingerprint": "948aa65a52cc",
   "since": "2026-12-01T06:54:16+00:00",
@@ -9,12 +9,12 @@
   "online_id": "cwil79",
   "account_id": "5030476681465522602",
   "avatar": "http://static-resource.np.community.playstation.net/avatar/WWS_E/E0030.png",
-  "trophy_level": 332,
-  "level_progress": 96,
+  "trophy_level": 333,
+  "level_progress": 11,
   "earned": {
-   "bronze": 2788,
-   "silver": 663,
-   "gold": 230,
+   "bronze": 2789,
+   "silver": 664,
+   "gold": 231,
    "platinum": 24
   }
  },
@@ -28,14 +28,14 @@
    ],
    "owned": true,
    "acquired": "2025-11-23T20:06:50Z",
-   "hours": 0.3,
+   "hours": 3.6,
    "first_played": "2026-12-04T14:31:48.750000+00:00",
-   "last_played": "2026-12-04T15:24:57.090000+00:00",
-   "progress": 45,
+   "last_played": "2026-12-05T08:21:24.770000+00:00",
+   "progress": 58,
    "earned": {
-    "bronze": 3,
-    "silver": 2,
-    "gold": 4,
+    "bronze": 4,
+    "silver": 3,
+    "gold": 5,
     "platinum": 0
    },
    "defined": {
@@ -44,7 +44,7 @@
     "gold": 9,
     "platinum": 1
    },
-   "last_trophy": "2026-12-04T17:04:43+00:00",
+   "last_trophy": "2026-12-05T08:15:05+00:00",
    "has_trophies": true,
    "months": {
     "2026-12": [
@@ -60,55 +60,55 @@
      "platforms": [
       "PS5"
      ],
-     "progress": 45,
+     "progress": 58,
      "groups": {}
     }
    ],
    "rare": [
     {
-     "n": "Empathy",
-     "t": "gold",
-     "r": 15.5,
      "at": "2026-12-04T16:59:17+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41482_00/a71c200c-eca4-4d8a-b4e2-db7aeddc6c90.png"
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41482_00/a71c200c-eca4-4d8a-b4e2-db7aeddc6c90.png",
+     "n": "Empathy",
+     "r": 15.5,
+     "t": "gold"
     },
     {
-     "n": "Provide",
-     "t": "gold",
-     "r": 15.8,
      "at": "2026-12-04T15:27:36+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41482_00/bec86278-c3b0-4fa4-a59e-8f3570b29d2a.png"
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41482_00/bec86278-c3b0-4fa4-a59e-8f3570b29d2a.png",
+     "n": "Provide",
+     "r": 15.8,
+     "t": "gold"
     },
     {
-     "n": "Mentoring",
-     "t": "gold",
-     "r": 24.4,
      "at": "2026-12-04T16:21:26+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41482_00/4868889a-0147-4a79-a630-31f4ad5a5ad6.png"
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41482_00/4868889a-0147-4a79-a630-31f4ad5a5ad6.png",
+     "n": "Mentoring",
+     "r": 24.4,
+     "t": "gold"
     },
     {
-     "n": "Growth",
-     "t": "bronze",
-     "r": 34.8,
      "at": "2026-12-04T17:04:42+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41482_00/eb01606b-2fa6-4048-bbb1-b139204ac70f.png"
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41482_00/eb01606b-2fa6-4048-bbb1-b139204ac70f.png",
+     "n": "Growth",
+     "r": 34.8,
+     "t": "bronze"
     },
     {
-     "n": "Loving",
-     "t": "silver",
-     "r": 36.5,
      "at": "2026-12-04T16:07:02+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41482_00/31aa7a5a-926f-49b2-bfd9-5c46184a973f.png"
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41482_00/31aa7a5a-926f-49b2-bfd9-5c46184a973f.png",
+     "n": "Loving",
+     "r": 36.5,
+     "t": "silver"
     }
    ],
    "aliases": [],
-   "trophies_earned": 9,
+   "trophies_earned": 12,
    "trophies_total": 19,
    "platinum": false,
    "status": "started",
-   "last_activity": "2026-12-04T17:04:43+00:00",
+   "last_activity": "2026-12-05T08:21:24.770000+00:00",
    "hours_by_year": {
-    "2026": 0.3
+    "2026": 3.6
    },
    "metacritic": 87,
    "genres": [
@@ -33250,7 +33250,9 @@
    "released": "2020-06-19",
    "rawg_slug": "the-last-of-us-part-2",
    "metacritic_source": "rawg",
-   "series": [],
+   "series": [
+    "The Last of Us"
+   ],
    "developers": [
     "Naughty Dog"
    ],
@@ -33975,7 +33977,9 @@
    "released": "2020-06-19",
    "rawg_slug": "the-last-of-us-part-2",
    "metacritic_source": "rawg",
-   "series": [],
+   "series": [
+    "The Last of Us"
+   ],
    "developers": [
     "Naughty Dog"
    ],
@@ -54102,7 +54106,9 @@
    "released": "2020-06-19",
    "rawg_slug": "the-last-of-us-part-2",
    "metacritic_source": "rawg",
-   "series": [],
+   "series": [
+    "The Last of Us"
+   ],
    "developers": [
     "Naughty Dog"
    ],
