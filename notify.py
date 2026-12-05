@@ -180,12 +180,15 @@ def main() -> None:
         print("NTFY_TOPIC is not set: no push sent.")
         return
     test = "--test" in sys.argv
-    title, message, tags = build()
+    if "--login-alert" in sys.argv:   # sent once by a refresh that finds the login expired (the Monday push repeats it)
+        title, message, tags = "Game Shelf: PSN login expired", "Automatic refreshes are paused until you renew it. Open the dashboard for the 1-minute steps.", ["warning"]
+    else:
+        title, message, tags = build()
     repo = os.environ.get("GITHUB_REPOSITORY", "")
     click = f"https://{repo.split('/')[0]}.github.io/{repo.split('/')[1]}/play.html" if "/" in repo else None
     body = {"topic": topic, "title": ("[Test] " if test else "") + title, "message": message, "tags": tags}
     if click:
-        body["click"] = click
+        body["click"] = click.replace("play.html", "index.html") if "--login-alert" in sys.argv else click
         if "Wrapped is ready" in message:
             body["actions"] = [{"action": "view", "label": "Open Wrapped", "url": click.replace("play.html", "wrapped.html")}]
     for attempt in range(3):

@@ -1,6 +1,6 @@
 # Game Shelf
 
-A personal PlayStation dashboard you can open from your phone. It shows your games, playtime, trophies (earned and remaining), and Metacritic scores. The data refreshes only when you ask for it.
+A personal PlayStation dashboard you can open from your phone. It shows your games, playtime, trophies (earned and remaining), and Metacritic scores. The data refreshes by itself several times a day, and whenever you ask for it.
 
 - **Dashboard** (`docs/`, hosted free on GitHub Pages): Library, Play next, Stats and Review pages.
 - **Data:**
@@ -10,7 +10,7 @@ A personal PlayStation dashboard you can open from your phone. It shows your gam
   - `difficulty.py` reads trophy guides.
   - `notify.py` sends the Monday push.
   - `flag.py` saves what you change on the dashboard.
-- **Runs on GitHub Actions:** refresh on demand, the weekly job every Monday. Nothing runs on your PC.
+- **Runs on GitHub Actions:** automatic refresh 7 times a day plus on demand, the weekly job every Monday. Nothing runs on your PC.
 
 ---
 
@@ -63,7 +63,14 @@ Ratings, Beaten / Dropped flags, Up next, wishlist, 👍 / 👎 on picks, goals 
 - Only issues you open yourself are processed, so nobody else can change your data.
 
 ### Refreshing data
-Tap **Refresh data** at the top of the Library. It opens the workflow on GitHub: tap **Run workflow** and wait a few minutes. The weekly job (below) also refreshes everything every Monday.
+The data refreshes by itself at about 06, 09, 12, 15, 18, 21 and 00 h (Geneva time, an hour later in summer; GitHub can start a scheduled run a few minutes late). A refresh takes about a minute when nothing big changed. The site stays usable the whole time: it shows the last data until the new data is published, and saving a rating, flag or Up next change never waits for a refresh.
+
+To refresh right now, tap **Refresh data** at the top of the Library: it opens the workflow on GitHub, tap **Run workflow**. A scheduled run skips itself when the data is less than 2 hours old, so refreshing by hand never causes a double sign-in to PSN.
+
+When PlayStation's servers refuse a request (it happens now and then), the refresh waits and tries twice more. If it still fails, nothing changes on the dashboard and the next scheduled run tries again; the "Last refresh failed" banner only appears once your data is more than a day old. An expired PSN login shows the red banner at once, and your phone gets a push (if `NTFY_TOPIC` is set).
+
+Wikidata (Metacritic gaps, series and studios) is asked once a week, or when your library changes, instead of on every refresh.
+
 
 ### Library
 - **Each row:** status, hours played, "Beat ~N h" (HowLongToBeat Main + Extras), the platinum estimate from trophy guides (🏆 3/10 · 120 h, green/amber/red), trophy progress, your rating (outlined badge) and the Metacritic score (filled badge).
@@ -170,7 +177,7 @@ The token itself is never written to the dashboard or the repo. Only a short one
 
 ## When something goes wrong
 - **"PSN login expired" banner:** follow the renewal steps above.
-- **"Last refresh failed" banner:** Sony's servers returned an error. Try again later. If it keeps happening, see the next point.
+- **"Last refresh failed" banner:** refreshes have failed for more than a day because Sony's servers returned errors. Try again later. If it keeps happening, see the next point.
 - **Wrong HowLongToBeat time, Metacritic score, genres, trophy guide or name:** use **Wrong info?** in the game's panel (see above).
 - **The workflow fails with 403 or connection errors from Sony.** Sony sometimes blocks cloud servers. Fallback: run it once from any computer with Python installed.
   ```bash

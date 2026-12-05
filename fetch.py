@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import difflib
 import hashlib
+import html
 import math
 import json
 import os
@@ -115,7 +116,7 @@ def fetch_psn(npsso: str) -> dict:
     }
 
     trophies = []
-    for t in me.trophy_titles(limit=None):
+    for t in me.trophy_titles(limit=None, page_size=800):          # the API's maximum: 1 request for most libraries
         trophies.append({
             "np_id": t.np_communication_id,
             "name": t.title_name,
@@ -144,8 +145,15 @@ def fetch_psn(npsso: str) -> dict:
     print(f"  {len(stats)} played titles (PS4/PS5)"); lap("play time")
 
     owned = []
+    def entitlements():
+        """Everything you own, including add-ons and themes, so it's long: ask for big pages, the old size if PSN refuses."""
+        try:
+            return list(me.game_entitlements(limit=None, page_size=500))
+        except Exception as e:
+            print(f"  big pages refused for owned games ({str(e)[:80]}), using small ones")
+            return list(me.game_entitlements(limit=None))
     try:
-        for e in me.game_entitlements(limit=None):
+        for e in entitlements():
             if e.get("isBeta") or e.get("isGame") is False:
                 continue
             tm, cm, gm = e.get("titleMeta") or {}, e.get("conceptMeta") or {}, e.get("gameMeta") or {}
@@ -632,8 +640,25 @@ SELECT ?game ?score ?platform ?rawg WHERE {
 PLATFORM_PREF = {"Q63184502": 0, "Q5014725": 1}  # PlayStation 5, PlayStation 4; anything else after
 
 
+WIKIDATA_DAYS = 7     # Wikidata scores, series and studios change rarely: ask once a week, not on every refresh
+WIKIDATA_SCORES = ROOT / "wikidata_scores.json"
+
+
+def fresh(path: Path, key: str = "checked", days: int = WIKIDATA_DAYS) -> dict | None:
+    """The cached answer in `path` if it was fetched less than `days` ago."""
+    try:
+        c = json.loads(path.read_text())
+        age = datetime.now(timezone.utc) - datetime.fromisoformat(c[key])
+        return c if age < timedelta(days=days) else None
+    except Exception:
+        return None
+
+
 def fetch_wikidata_scores() -> dict:
     """Return {rawg_slug: score} for games with a Metacritic critic score and a RAWG ID (exact matches only)."""
+    hit = fresh(WIKIDATA_SCORES)
+    if hit:
+        return hit["scores"]
     r = requests.get(WIKIDATA_SPARQL, params={"query": WIKIDATA_QUERY, "format": "json"}, timeout=90,
                      headers={"User-Agent": "GameShelf/1.0 (personal PSN dashboard; github.com)",
                               "Accept": "application/sparql-results+json"})
@@ -650,7 +675,9 @@ def fetch_wikidata_scores() -> dict:
         if game not in best or rank < best[game][0]:
             best[game] = cand
     print(f"Wikidata: {len(best)} games with a Metacritic score and a RAWG ID")
-    return {rawg: score for _, score, rawg in best.values()}
+    scores = {rawg: score for _, score, rawg in best.values()}
+    WIKIDATA_SCORES.write_text(json.dumps({"checked": datetime.now(timezone.utc).isoformat(timespec="seconds"), "scores": scores}, sort_keys=True, indent=1))
+    return scores
 
 
 def fill_metacritic(games: list[dict], previous_games: list[dict]) -> None:
@@ -855,6 +882,10 @@ def fetch_about(slugs: list[str]) -> dict:
     cache = json.loads(ABOUT_CACHE.read_text()) if ABOUT_CACHE.exists() else {}
     if not slugs:
         return cache
+    key = hashlib.sha1(" ".join(sorted(set(slugs))).encode()).hexdigest()[:12]    # asked again when your library changes
+    meta = fresh(ABOUT_CACHE.with_suffix(".checked.json"))
+    if meta and meta.get("slugs") == key:
+        return cache
     values = " ".join(json.dumps(s) for s in sorted(set(slugs)))
     query = f"""SELECT ?rawg ?seriesLabel ?devLabel ?pubLabel WHERE {{
       VALUES ?rawg {{ {values} }} ?g wdt:P9968 ?rawg .
@@ -873,6 +904,7 @@ def fetch_about(slugs: list[str]) -> dict:
                 if v and not re.fullmatch(r"Q\d+", v) and v not in a[field]:   # skip items without an English label
                     a[field].append(v)
         ABOUT_CACHE.write_text(json.dumps(about, sort_keys=True, ensure_ascii=False, indent=1))
+        ABOUT_CACHE.with_suffix(".checked.json").write_text(json.dumps({"checked": datetime.now(timezone.utc).isoformat(timespec="seconds"), "slugs": key}))
         print(f"::notice::Wikidata: {sum(1 for a in about.values() if a['series'])} games with a series, "
               f"{sum(1 for a in about.values() if a['developers'])} with a developer")
         return about
@@ -1014,6 +1046,15 @@ def token_fingerprint(npsso: str) -> str:
     return hashlib.sha256(npsso.encode()).hexdigest()[:12]
 
 
+def short_error(e: Exception) -> str:
+    """One readable line: PlayStation's edge servers answer with an HTML error page."""
+    msg = str(e)
+    if "<HTML" in msg.upper():
+        ref = re.search(r"Reference&#32;&#35;([^<\s]+)", msg)
+        return "PlayStation's servers refused the request (temporary)" + (f", reference {html.unescape(ref.group(1))}" if ref else "")
+    return re.sub(r"\s+", " ", msg)[:300]
+
+
 def is_login_error(e: Exception) -> bool:
     name, msg = type(e).__name__, str(e).lower()
     return any(k in name for k in ("Authentication", "InvalidToken", "Unauthorized")) or "npsso" in msg
@@ -1037,20 +1078,33 @@ def main() -> None:
     previous = json.loads(OUT.read_text()) if OUT.exists() else {}
     npsso = os.environ.get("PSN_NPSSO", "").strip()
 
-    try:
-        if not npsso:
-            raise LookupError("PSN_NPSSO secret is not set")
-        raw = fetch_psn(npsso)
-    except Exception as e:
-        # Keep the last good data, but tell the dashboard what went wrong.
+    raw, err = None, None
+    for attempt in range(3):          # PlayStation's servers sometimes refuse a request for a minute: wait and try again
+        try:
+            if not npsso:
+                raise LookupError("PSN_NPSSO secret is not set")
+            raw = fetch_psn(npsso)
+            break
+        except Exception as e:
+            err = e
+            if is_login_error(e) or isinstance(e, LookupError) or attempt == 2:
+                break
+            print(f"  PSN error ({short_error(e)}), trying again in {45 * (attempt + 1)} s", flush=True)
+            time.sleep(45 * (attempt + 1))
+    if raw is None:
+        e = err
+        # Keep the last good data. A login problem is shown at once; a server hiccup only once the data is a day old,
+        # so a scheduled refresh that fails now and then doesn't put a warning on the dashboard.
         login = is_login_error(e) or isinstance(e, LookupError)
+        stale = (datetime.fromisoformat(now) - datetime.fromisoformat(previous.get("generated_at") or "2000-01-01T00:00:00+00:00")) > timedelta(hours=24)
         previous.setdefault("games", [])
-        previous["login"] = {**previous.get("login", {}),
-                             "error": "login_expired" if login else "fetch_failed",
-                             "message": str(e)[:300], "failed_at": now}
+        L = {k: v for k, v in previous.get("login", {}).items() if k not in ("error", "message", "failed_at")}
+        if login or stale:
+            L |= {"error": "login_expired" if login else "fetch_failed", "message": short_error(e), "failed_at": now}
+        previous["login"] = L
         OUT.parent.mkdir(exist_ok=True)
         OUT.write_text(json.dumps(previous, indent=1, ensure_ascii=False))
-        print(f"::error::{'PSN login failed: renew your NPSSO token (see README).' if login else 'PSN fetch failed'} {e}")
+        print(f"::{'error' if login or stale else 'warning'}::{'PSN login failed: renew your NPSSO token (see README).' if login else 'PSN fetch failed'} {short_error(e)}")
         return  # exit 0 so the status above gets published to the dashboard
 
     games = build_games(raw)
