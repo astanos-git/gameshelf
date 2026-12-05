@@ -3,7 +3,10 @@
  "login": {
   "fingerprint": "948aa65a52cc",
   "since": "2026-12-01T06:54:16+00:00",
-  "expires_estimate": "2027-01-30T06:54:16+00:00"
+  "expires_estimate": "2027-01-30T06:54:16+00:00",
+  "error": "fetch_failed",
+  "message": "<HTML><HEAD><TITLE>Error</TITLE></HEAD><BODY>\nAn error occurred while processing your request.<p>\nReference&#32;&#35;30&#46;b5c1c917&#46;1796499937&#46;6d04a96d\n<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;30&#46;b5c1c917&#46;1796499937&#46;6d04a96d</P>\n</BODY></HTML>\n",
+  "failed_at": "2026-12-05T19:45:19+00:00"
  },
  "profile": {
   "online_id": "cwil79",
