@@ -29,7 +29,7 @@ jobs:
         env:
           PSN_NPSSO: ${{ secrets.PSN_NPSSO }}
           RAWG_API_KEY: ${{ secrets.RAWG_API_KEY }}
-        run: python fetch.py
+        run: python -u fetch.py
       - name: Sessions, On this day, calendar feed
         continue-on-error: true
         run: python extras.py

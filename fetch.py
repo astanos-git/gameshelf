@@ -80,12 +80,20 @@ def start_fresh_if_new_account(account_id: str, online_id: str) -> bool:
 
 # ---------------------------------------------------------------- PSN
 
+_T0 = time.time()
+
+
+def lap(label: str) -> None:
+    """Print how long the refresh has been running, to see which step is slow."""
+    print(f"  [{time.time() - _T0:5.0f}s] {label}", flush=True)
+
+
 def fetch_psn(npsso: str) -> dict:
     """Pull everything we need from PSN into plain dicts."""
     from psnawp_api import PSNAWP
 
     me = PSNAWP(npsso).me()
-    print(f"Signed in as {me.online_id}")
+    print(f"Signed in as {me.online_id}"); lap("signed in")
     account_id = str(getattr(me, "account_id", "") or "")
     start_fresh_if_new_account(account_id, me.online_id)
 
@@ -120,7 +128,7 @@ def fetch_psn(npsso: str) -> dict:
             "has_groups": bool(t.has_trophy_groups),
             "set_version": t.trophy_set_version,
         })
-    print(f"  {len(trophies)} trophy lists")
+    print(f"  {len(trophies)} trophy lists"); lap("trophy lists")
 
     stats = []
     for s in me.title_stats(limit=None):
@@ -133,7 +141,7 @@ def fetch_psn(npsso: str) -> dict:
             "first_played": iso(s.first_played_date_time),
             "last_played": iso(s.last_played_date_time),
         })
-    print(f"  {len(stats)} played titles (PS4/PS5)")
+    print(f"  {len(stats)} played titles (PS4/PS5)"); lap("play time")
 
     owned = []
     try:
@@ -151,14 +159,14 @@ def fetch_psn(npsso: str) -> dict:
                 # claimed through PS Plus (monthly or catalog game) rather than bought: you keep it only while subscribed
                 "plus": (e.get("rewardMeta") or {}).get("rewardMembershipType") == "PS_PLUS",
             })
-        print(f"  {len(owned)} owned titles (PS4/PS5 digital)")
+        print(f"  {len(owned)} owned titles (PS4/PS5 digital)"); lap("owned games")
     except Exception as e:
         print(f"  owned games skipped: {e}")
 
-    title_to_np = map_titles(me, stats, owned)
+    title_to_np = map_titles(me, stats, owned); lap("title matching")
 
-    fetch_trophy_dates(me, trophies)
-    fetch_group_names(me, trophies)
+    fetch_trophy_dates(me, trophies); lap("trophy details")
+    fetch_group_names(me, trophies); lap("DLC names")
 
     return {"profile": profile, "trophies": trophies, "stats": stats, "owned": owned, "title_to_np": title_to_np}
 
@@ -1046,11 +1054,11 @@ def main() -> None:
         return  # exit 0 so the status above gets published to the dashboard
 
     games = build_games(raw)
-    enrich(games, os.environ.get("RAWG_API_KEY", "").strip() or None)
-    fill_metacritic(games, previous.get("games", []))
-    add_about(games)
-    enrich_tags(games, os.environ.get("RAWG_API_KEY", "").strip() or None)
-    enrich_hltb(games)
+    enrich(games, os.environ.get("RAWG_API_KEY", "").strip() or None); lap("RAWG")
+    fill_metacritic(games, previous.get("games", [])); lap("Metacritic gaps")
+    add_about(games); lap("series and studios")
+    enrich_tags(games, os.environ.get("RAWG_API_KEY", "").strip() or None); lap("RAWG tags")
+    enrich_hltb(games); lap("HowLongToBeat")
     games.sort(key=lambda g: g["last_activity"] or g["acquired"] or "", reverse=True)
     try:
         insights = build_insights(games)
@@ -1072,7 +1080,7 @@ def main() -> None:
         "games": games,
         "insights": insights,
     }, indent=1, ensure_ascii=False))
-    print(f"Wrote {len(games)} games to {OUT.name}; token in use since {since[:10]}")
+    print(f"Wrote {len(games)} games to {OUT.name}; token in use since {since[:10]}"); lap("done")
     try:
         prune_queue(previous.get("games", []), games)
     except Exception as e:  # never block a refresh
