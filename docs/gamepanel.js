@@ -41,7 +41,9 @@ const GP = (() => {
     if (c.hours) bits.push(c.difficulty != null ? `~${c.hours} h` : `<b>Platinum ~${c.hours} h</b>`);
     if (c.playthroughs) bits.push(`${c.playthroughs} playthrough${c.playthroughs > 1 ? "s" : ""}`);
     // missables stand out in the details while there is still something to miss
-    if (c.missable != null) bits.push(!c.missable ? "no missables" : x.base_status === "completed" ? `${c.missable} missable` : `<span class="warn-miss">⚠️ ${c.missable} missable: read the guide before you start</span>`);
+    // a TrueTrophies-only count includes DLC and trophies chapter select can fix: say so, and don't sound the alarm
+    const tt = c.missable_src === "truetrophies" ? " (TrueTrophies tags: may include DLC or trophies you can get later through chapter select)" : "";
+    if (c.missable != null) bits.push(!c.missable ? "no missables" : x.base_status === "completed" || tt ? `${c.missable} missable${tt}` : `<span class="warn-miss">⚠️ ${c.missable} missable: read the guide before you start</span>`);
     if (c.online) bits.push(`${c.online} online`);
     if (c.glitched) bits.push(`${c.glitched} glitched`);
     const srcs = Object.entries(e.sources || {}).filter(([, v]) => v).map(([k, v]) => `<a href="${esc(v.url)}" target="_blank" rel="noopener">${SRC[k] || k}${v.difficulty != null ? ` ${v.difficulty}/10` : ""}${v.hours ? ` · ${v.hours_text || v.hours} h` : ""}</a>`);

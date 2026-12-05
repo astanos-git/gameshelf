@@ -252,9 +252,18 @@ def combine(src: dict) -> dict:
         out["difficulty"] = round(sum(d) / len(d), 1)
     if h:
         out["hours"] = round(sum(h) / len(h))          # average of the guides' estimates
-    for k in ("missable", "online", "glitched", "playthroughs"):        # the most cautious answer
-        if pick(k):
+    # Missable / online / glitched / playthroughs: PowerPyx's roadmap (or the guide you picked) when there is one.
+    # It answers for the platinum: base game only, and a trophy you can still get through chapter select isn't missable.
+    # TrueTrophies counts every trophy its users tagged, DLC included, even when chapter select fixes it, so its number
+    # is often higher (Neva: 0 vs 1, Rise of the Tomb Raider: 0 vs 25). It only fills the gap when PowerPyx has no guide.
+    main = next((src[k] for k in ("powerpyx",) if src.get(k)), None)
+    for k in ("missable", "online", "glitched", "playthroughs"):
+        if main and main.get(k) is not None:
+            out[k] = main[k]
+        elif pick(k):
             out[k] = max(pick(k))
+            if k == "missable":
+                out["missable_src"] = "truetrophies"
     return out
 
 
