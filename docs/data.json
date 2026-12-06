@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T01:40:41+00:00",
+ "generated_at": "2026-12-06T14:23:19+00:00",
  "login": {
   "fingerprint": "948aa65a52cc",
   "since": "2026-12-01T06:54:16+00:00",
@@ -19154,8 +19154,8 @@
    "rawg_slug": "lego-2k-drive",
    "metacritic_source": "wikipedia",
    "series": [
-    "Lego",
-    "2K Drive"
+    "2K Drive",
+    "Lego"
    ],
    "developers": [
     "Visual Concepts"
