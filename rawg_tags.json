@@ -435,6 +435,132 @@
    "children"
   ]
  ],
+ "amnesia-the-bunker": [
+  [
+   "singleplayer",
+   "Singleplayer"
+  ],
+  [
+   "steam-achievements",
+   "Steam Achievements"
+  ],
+  [
+   "full-controller-support",
+   "Full controller support"
+  ],
+  [
+   "open-world",
+   "Open World"
+  ],
+  [
+   "first-person",
+   "First-Person"
+  ],
+  [
+   "horror",
+   "Horror"
+  ],
+  [
+   "fps",
+   "FPS"
+  ],
+  [
+   "gore",
+   "Gore"
+  ],
+  [
+   "difficult",
+   "Difficult"
+  ],
+  [
+   "sandbox",
+   "Sandbox"
+  ],
+  [
+   "survival",
+   "Survival"
+  ],
+  [
+   "violent",
+   "Violent"
+  ],
+  [
+   "stealth",
+   "Stealth"
+  ],
+  [
+   "dark",
+   "Dark"
+  ],
+  [
+   "steam-workshop",
+   "Steam Workshop"
+  ],
+  [
+   "survival-horror",
+   "Survival Horror"
+  ],
+  [
+   "mystery",
+   "Mystery"
+  ],
+  [
+   "realistic",
+   "Realistic"
+  ],
+  [
+   "physics",
+   "Physics"
+  ],
+  [
+   "resource-management",
+   "Resource Management"
+  ],
+  [
+   "remote-play-together",
+   "Remote Play Together"
+  ],
+  [
+   "explore",
+   "explore"
+  ],
+  [
+   "inventory-management",
+   "Inventory Management"
+  ],
+  [
+   "nonlinear",
+   "Nonlinear"
+  ],
+  [
+   "world-war-i",
+   "World War I"
+  ],
+  [
+   "gun",
+   "gun"
+  ],
+  [
+   "sound",
+   "sound"
+  ],
+  [
+   "nightmare",
+   "nightmare"
+  ],
+  [
+   "bullet",
+   "bullet"
+  ],
+  [
+   "lights",
+   "lights"
+  ],
+  [
+   "revolver",
+   "revolver"
+  ]
+ ],
  "among-us": [
   [
    "multiplayer",

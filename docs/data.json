@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T16:56:54+00:00",
+ "generated_at": "2026-12-07T21:45:54+00:00",
  "login": {
   "fingerprint": "948aa65a52cc",
   "since": "2026-12-01T06:54:16+00:00",
@@ -10,12 +10,12 @@
   "account_id": "5030476681465522602",
   "avatar": "http://static-resource.np.community.playstation.net/avatar/WWS_E/E0030.png",
   "trophy_level": 333,
-  "level_progress": 11,
+  "level_progress": 91,
   "earned": {
    "bronze": 2789,
-   "silver": 664,
-   "gold": 231,
-   "platinum": 24
+   "silver": 666,
+   "gold": 235,
+   "platinum": 25
   }
  },
  "games": [
@@ -28,15 +28,15 @@
    ],
    "owned": true,
    "acquired": "2025-11-23T20:06:50Z",
-   "hours": 3.6,
+   "hours": 5.1,
    "first_played": "2026-12-04T14:31:48.750000+00:00",
-   "last_played": "2026-12-05T08:21:24.770000+00:00",
-   "progress": 58,
+   "last_played": "2026-12-07T21:43:05.080000+00:00",
+   "progress": 100,
    "earned": {
     "bronze": 4,
-    "silver": 3,
-    "gold": 5,
-    "platinum": 0
+    "silver": 5,
+    "gold": 9,
+    "platinum": 1
    },
    "defined": {
     "bronze": 4,
@@ -44,14 +44,14 @@
     "gold": 9,
     "platinum": 1
    },
-   "last_trophy": "2026-12-05T08:15:05+00:00",
+   "last_trophy": "2026-12-07T21:42:40+00:00",
    "has_trophies": true,
    "months": {
     "2026-12": [
      4,
-     3,
      5,
-     0
+     9,
+     1
     ]
    },
    "trophy_lists": [
@@ -60,55 +60,55 @@
      "platforms": [
       "PS5"
      ],
-     "progress": 58,
+     "progress": 100,
      "groups": {}
     }
    ],
    "rare": [
     {
-     "at": "2026-12-05T07:13:53+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41482_00/0ea9deb5-f7ce-499d-9294-8190a3fc366f.png",
+     "n": "Caretaker",
+     "t": "platinum",
+     "r": 9.8,
+     "at": "2026-12-07T21:42:39+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41482_00/84bd4095-1f32-4c48-a5c5-0514ad88b4d2.png"
+    },
+    {
      "n": "Comfort",
+     "t": "gold",
      "r": 10.5,
-     "t": "gold"
+     "at": "2026-12-05T07:13:53+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41482_00/0ea9deb5-f7ce-499d-9294-8190a3fc366f.png"
     },
     {
-     "at": "2026-12-04T16:59:17+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41482_00/a71c200c-eca4-4d8a-b4e2-db7aeddc6c90.png",
-     "n": "Empathy",
-     "r": 15.5,
-     "t": "gold"
+     "n": "Blossoming",
+     "t": "gold",
+     "r": 10.5,
+     "at": "2026-12-07T21:42:39+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41482_00/41b0ff94-ea05-466b-85aa-99dbace80e68.png"
     },
     {
-     "at": "2026-12-04T15:27:36+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41482_00/bec86278-c3b0-4fa4-a59e-8f3570b29d2a.png",
-     "n": "Provide",
-     "r": 15.8,
-     "t": "gold"
+     "n": "Memories",
+     "t": "gold",
+     "r": 10.6,
+     "at": "2026-12-07T20:56:12+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41482_00/f8983792-10ee-4ff0-b912-1f1b5c22de27.png"
     },
     {
-     "at": "2026-12-04T16:21:26+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41482_00/4868889a-0147-4a79-a630-31f4ad5a5ad6.png",
-     "n": "Mentoring",
-     "r": 24.4,
-     "t": "gold"
-    },
-    {
-     "at": "2026-12-05T08:15:05+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41482_00/3be34048-225b-4ea8-9283-882b400cb554.png",
-     "n": "Flowering",
-     "r": 29.1,
-     "t": "bronze"
+     "n": "Curiosity",
+     "t": "gold",
+     "r": 13.6,
+     "at": "2026-12-07T21:33:47+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41482_00/a7e6a80d-26bc-4b37-a01b-cd63c6524843.png"
     }
    ],
    "aliases": [],
-   "trophies_earned": 12,
+   "trophies_earned": 19,
    "trophies_total": 19,
-   "platinum": false,
-   "status": "started",
-   "last_activity": "2026-12-05T08:21:24.770000+00:00",
+   "platinum": true,
+   "status": "completed",
+   "last_activity": "2026-12-07T21:43:05.080000+00:00",
    "hours_by_year": {
-    "2026": 3.6
+    "2026": 5.1
    },
    "metacritic": 87,
    "genres": [
@@ -185,33 +185,120 @@
    "plat_rate": 9.8,
    "rare_missing": 0,
    "first_trophy_at": "2026-12-04T15:27:36+00:00",
+   "platinum_at": "2026-12-07T21:42:39+00:00",
+   "dlc": [],
+   "missing_n": 0,
+   "base": null,
+   "easy": [],
+   "doing": []
+  },
+  {
+   "name": "Amnesia: The Bunker",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202305/1613/9777cf3a37b8f0c06587f69d4385944e9169ec1d433e4c27.png",
+   "platforms": [
+    "PS4"
+   ],
+   "owned": true,
+   "acquired": "2026-12-07T20:15:20Z",
+   "hours": 0.0,
+   "first_played": null,
+   "last_played": null,
+   "progress": null,
+   "earned": null,
+   "defined": null,
+   "last_trophy": null,
+   "has_trophies": false,
+   "months": {},
+   "trophy_lists": [],
+   "rare": [],
+   "via_plus": true,
+   "aliases": [],
+   "trophies_earned": 0,
+   "trophies_total": 0,
+   "platinum": false,
+   "status": "unplayed",
+   "last_activity": null,
+   "hours_by_year": {},
+   "metacritic": 73,
+   "genres": [
+    "Indie",
+    "Adventure",
+    "Action"
+   ],
+   "released": "2023-06-06",
+   "rawg_slug": "amnesia-the-bunker",
+   "metacritic_source": "wikipedia",
+   "series": [
+    "Amnesia"
+   ],
+   "developers": [
+    "Frictional Games"
+   ],
+   "publishers": [
+    "Frictional Games"
+   ],
+   "tags": [
+    [
+     "open-world",
+     "Open World"
+    ],
+    [
+     "horror",
+     "Horror"
+    ],
+    [
+     "fps",
+     "FPS"
+    ],
+    [
+     "gore",
+     "Gore"
+    ],
+    [
+     "difficult",
+     "Difficult"
+    ],
+    [
+     "sandbox",
+     "Sandbox"
+    ],
+    [
+     "survival",
+     "Survival"
+    ],
+    [
+     "violent",
+     "Violent"
+    ],
+    [
+     "stealth",
+     "Stealth"
+    ],
+    [
+     "dark",
+     "Dark"
+    ],
+    [
+     "survival-horror",
+     "Survival Horror"
+    ],
+    [
+     "mystery",
+     "Mystery"
+    ]
+   ],
+   "hltb": {
+    "main": 5.56,
+    "extra": 7.42,
+    "complete": 14.61,
+    "url": "https://howlongtobeat.com/game/117559"
+   },
+   "first_trophy_at": null,
    "platinum_at": null,
    "dlc": [],
-   "missing_n": 6,
+   "missing_n": 0,
    "base": null,
-   "easy": [
-    {
-     "n": "Pollination",
-     "t": "silver",
-     "r": 28.3,
-     "h": null,
-     "p": null
-    },
-    {
-     "n": "Seed",
-     "t": "silver",
-     "r": 28.1,
-     "h": null,
-     "p": null
-    },
-    {
-     "n": "Longing",
-     "t": "gold",
-     "r": 18.2,
-     "h": true,
-     "p": null
-    }
-   ],
+   "easy": [],
    "doing": []
   },
   {
@@ -59101,7 +59188,8 @@
    "2026-12-02": 3,
    "2026-12-03": 2,
    "2026-12-04": 9,
-   "2026-12-05": 3
+   "2026-12-05": 3,
+   "2026-12-07": 7
   },
   "weekday_hour": {
    "2011": [
@@ -59296,8 +59384,8 @@
     17,
     20,
     41,
-    85,
-    97,
+    89,
+    100,
     23,
     14,
     5,
@@ -61846,8 +61934,8 @@
     1,
     0,
     0,
-    6,
-    17,
+    10,
+    20,
     1,
     0,
     0,
@@ -62311,6 +62399,15 @@
     "t": "platinum",
     "r": 6.5,
     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR22157_00/8263f7e0-88b5-4372-a7cb-a86787b75fb2.png"
+   },
+   {
+    "kind": "platinum",
+    "at": "2026-12-07T21:42:39+00:00",
+    "game": "Neva",
+    "trophy": "Caretaker",
+    "t": "platinum",
+    "r": 9.8,
+    "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR41482_00/84bd4095-1f32-4c48-a5c5-0514ad88b4d2.png"
    }
   ],
   "rarity": {
@@ -62326,8 +62423,8 @@
    "all": {
     "buckets": [
      66,
-     498,
-     2150,
+     502,
+     2153,
      994
     ],
     "score": 26
@@ -62461,8 +62558,8 @@
    "2026": {
     "buckets": [
      9,
-     62,
-     201,
+     66,
+     204,
      62
     ],
     "score": 29

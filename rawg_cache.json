@@ -139,6 +139,16 @@
   "released": "2016-11-22",
   "slug": "amnesia-collection"
  },
+ "Amnesia: The Bunker": {
+  "genres": [
+   "Indie",
+   "Adventure",
+   "Action"
+  ],
+  "metacritic": null,
+  "released": "2023-06-06",
+  "slug": "amnesia-the-bunker"
+ },
  "Among Us": {
   "genres": [
    "Casual",
