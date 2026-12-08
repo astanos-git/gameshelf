@@ -9,8 +9,9 @@ Needs RAWG_API_KEY. Writes docs/upcoming.json:
     big     – most-awaited big releases (PS5, not indie)
     soon    – anything above out in the next 60 days (computed on the page, not stored)
   "Most-awaited" = how many RAWG users added the game. Games you own, dismissed (👎) or adult-only are left out.
-- "details": a short description, studios and release date for this week's picks, your wishlist and the
-  upcoming games, shown when you tap them on Play next → Discover.
+- "details": everything shown when you tap a game on Play next → Discover (this week's picks, your wishlist,
+  upcoming games): description, studios, release date, screenshots, trailers (when RAWG has them), what
+  RAWG players think, how many added it, and for released games the critics' reception from Wikipedia.
 Details of released games are cached in rawg_details.json; unreleased ones are refreshed every week
 (release dates move).
 """
@@ -22,6 +23,7 @@ import re
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
+import fetch
 from fetch import norm
 import math
 
@@ -56,9 +58,50 @@ def unreleased(x: dict, today: str) -> bool:
     return bool(x.get("tba")) or (x.get("released") or "") > today
 
 
+def media(slug: str, key: str) -> dict:
+    """Screenshots and trailers. RAWG's images are full size: ask for 1280 px wide ones (its resize path)."""
+    out = {}
+    try:
+        shots = get(f"games/{slug}/screenshots", key, page_size=10).get("results") or []
+        out["shots"] = [s["image"].replace("/media/", "/media/resize/1280/-/", 1) for s in shots if s.get("image") and not s.get("is_deleted")][:8]
+    except Exception as e:
+        print(f"  screenshots skipped for {slug}: {e}")
+    try:
+        mv = get(f"games/{slug}/movies", key).get("results") or []
+        out["movies"] = [{"name": m.get("name"), "preview": m.get("preview"), "mp4": (m.get("data") or {}).get("480"), "hd": (m.get("data") or {}).get("max")}
+                         for m in mv if (m.get("data") or {}).get("480")][:2]
+    except Exception as e:
+        print(f"  trailers skipped for {slug}: {e}")
+    return out
+
+
+def reception(name: str, year: str | None) -> dict | None:
+    """The first lines of the Wikipedia article's "Reception" section: what critics said, in a few sentences."""
+    try:
+        hit = fetch.wikipedia_lookup(name, year)
+        if not hit.get("title"):
+            return None
+        title = hit["title"]
+        secs = fetch.wiki_get({"action": "parse", "page": title, "prop": "sections", "redirects": 1, "formatversion": 2}).get("parse", {}).get("sections", [])
+        sec = next((x for x in secs if x.get("line", "").strip().lower() in ("reception", "critical reception", "reception and sales") and x.get("toclevel") in (1, 2)), None)
+        if not sec:
+            return None
+        page = fetch.wiki_get({"action": "parse", "page": title, "section": sec["index"], "prop": "text", "redirects": 1, "formatversion": 2, "disabletoc": 1}).get("parse", {}).get("text", "")
+        page = re.sub(r"<table.*?</table>", " ", page, flags=re.S)                     # the review score box
+        paras = [re.sub(r"\[\d+\]|\[[a-z]\]|\[citation needed\]", "", re.sub(r"<[^>]+>", "", p)).strip() for p in re.findall(r"<p>(.*?)</p>", page, re.S)]
+        paras = [re.sub(r"\s+", " ", __import__("html").unescape(p)) for p in paras if len(p) > 60]
+        if not paras:
+            return None
+        text = short_description("\n".join(paras[:2]), 480)
+        return {"text": text, "url": f"https://en.wikipedia.org/wiki/{title.replace(' ', '_')}"}
+    except Exception as e:
+        print(f"  reception skipped for {name}: {e}")
+        return None
+
+
 def details(slug: str, key: str, cache: dict, today: str) -> dict | None:
     hit = cache.get(slug)
-    if hit and not unreleased(hit, today):
+    if hit and not unreleased(hit, today) and "shots" in hit:      # released and complete: kept for good
         return hit
     try:
         x = get(f"games/{slug}", key)
@@ -73,7 +116,19 @@ def details(slug: str, key: str, cache: dict, today: str) -> dict | None:
         "publishers": [p["name"] for p in x.get("publishers") or []][:3],
         "website": x.get("website") or None, "metacritic": x.get("metacritic"),
         "esrb": (x.get("esrb_rating") or {}).get("name"),
+        "hook": short_description(x.get("description_raw") or "", 160),
+        "art": x.get("background_image_additional") or x.get("background_image"),
+        "added": x.get("added") or 0, "playtime": x.get("playtime") or None,
+        # RAWG players: share who rated it "exceptional" or "recommended", and how many rated
+        "loved": round(sum(r.get("percent") or 0 for r in x.get("ratings") or [] if r.get("title") in ("exceptional", "recommended"))) or None,
+        "rating": x.get("rating") or None, "ratings_count": x.get("ratings_count") or 0,
+        **media(slug, key),
     }
+    released = cache[slug]["released"]
+    if released and not cache[slug]["tba"] and released <= today:
+        r = reception(cache[slug]["name"], released[:4])
+        if r:
+            cache[slug]["reception"] = r
     return cache[slug]
 
 
