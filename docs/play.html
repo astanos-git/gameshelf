@@ -108,7 +108,7 @@ a.act.primary { background: var(--accent); color: var(--on-accent); border-color
 .tn-win > span:last-child { display: grid; gap: 2px; }
 /* This week: the Monday summary, opened from the push */
 .digest { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 14px 12px; display: grid; gap: 14px; overflow: hidden; }
-.digest::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 3px; background: linear-gradient(90deg, var(--accent), var(--plat), var(--gold)); }
+.digest::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 3px; background: linear-gradient(90deg, var(--accent), var(--plat), #dfe6f0); }
 .digest .top { display: grid; gap: 1px; padding-right: 36px; }
 .digest h2 { margin: 0; font: 600 22px/1.1 var(--display); letter-spacing: .01em; }
 .digest .when { color: var(--muted); font-size: 13px; }
@@ -118,21 +118,22 @@ a.act.primary { background: var(--accent); color: var(--on-accent); border-color
 .dg-stat { background: var(--bg); border-radius: 10px; padding: 9px 10px 8px; display: grid; gap: 1px; }
 .dg-stat b { font: 600 28px/1 var(--display); font-variant-numeric: tabular-nums; }
 .dg-stat span { font-size: 12.5px; color: var(--muted); }
-.dg-stat.plat b { color: var(--gold); }
+.dg-stat.plat { background: color-mix(in srgb, var(--plat) 14%, var(--bg)); }
+.dg-stat.plat b { color: var(--plat); display: flex; align-items: center; gap: 4px; }
 .dg-sec { display: grid; gap: 8px; }
 .dg-sec > .eyebrow { margin: 0; }
 .dg-played { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
 .dg-played li { display: grid; grid-template-columns: 38px 1fr auto; align-items: center; gap: 10px; }
 .dg-played .cv { width: 38px; height: 38px; border-radius: 8px; overflow: hidden; background: var(--grid); display: grid; place-items: center; font: 600 13px var(--display); color: var(--muted); }
 .dg-played .cv img { width: 100%; height: 100%; object-fit: cover; }
-.dg-played .cv.plat { box-shadow: 0 0 0 2px var(--surface), 0 0 0 4px var(--gold); }
+.dg-played .cv.plat { box-shadow: 0 0 0 2px var(--surface), 0 0 0 4px var(--plat); }
 .dg-played .nm { display: grid; gap: 5px; min-width: 0; font-size: 14.5px; }
 .dg-played .nm > span:first-child { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .dg-played .bar { height: 5px; border-radius: 3px; background: var(--grid); overflow: hidden; }
 .dg-played .bar i { display: block; height: 100%; background: var(--bar); border-radius: 3px; }
 .dg-played .h { font-size: 14px; font-variant-numeric: tabular-nums; color: var(--muted); }
 .dg-played li > .detail { grid-column: 1 / -1; }
-.dg-badge { display: inline-block; margin-left: 6px; padding: 1px 7px; border-radius: 999px; font-size: 11.5px; font-weight: 600; background: var(--warn-bg); color: var(--gold); vertical-align: 1px; }
+.dg-badge { display: inline-flex; align-items: center; gap: 3px; margin-left: 6px; padding: 1px 7px 1px 5px; border-radius: 999px; font-size: 11.5px; font-weight: 600; background: color-mix(in srgb, var(--plat) 16%, transparent); color: var(--plat); vertical-align: 1px; }
 .dg-picks { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
 .dg-pick { display: grid; gap: 6px; text-decoration: none; color: inherit; min-width: 0; }
 .dg-pick .art { position: relative; aspect-ratio: 4 / 3; border-radius: 9px; overflow: hidden; background: var(--grid); display: grid; place-items: center; font: 600 18px var(--display); color: var(--muted); }
@@ -289,6 +290,7 @@ tr.tap.open td { background: var(--accent-soft); }
   </div>
 </main>
 
+<script src="trophy.js"></script>
 <script src="app.js"></script>
 <script src="gamepanel.js"></script>
 <script>
@@ -494,7 +496,7 @@ function tnDraw() {
 }
 const tnCard = (x, side, crown) => `<button class="tn-card${crown ? " champ" : ""}" data-tn="${side}"><span class="cover">${pic(x.image, x.name)}</span>
   ${crown ? `<span class="tn-tag">👑 ${crown} win${crown > 1 ? "s" : ""} in a row</span>` : ""}<span class="tn-name">${esc(x.name)}</span><span class="meta">${x.metacritic != null ? `<span>MC ${x.metacritic}</span>` : ""}${beatTime(x) ? `<span>~${fmtH(beatTime(x))}</span>` : ""}</span>
-  <span class="meta"><span>${esc((x.genres || []).slice(0, 2).join(", "))}</span></span>${GP.diffOf(x)?.combined?.difficulty != null ? `<span class="meta"><span>🏆 ${GP.diffOf(x).combined.difficulty}/10</span></span>` : ""}</button>`;
+  <span class="meta"><span>${esc((x.genres || []).slice(0, 2).join(", "))}</span></span>${GP.diffOf(x)?.combined?.difficulty != null ? `<span class="meta"><span>${platIcon("1.05em", "")} ${GP.diffOf(x).combined.difficulty}/10</span></span>` : ""}</button>`;
 let tnStreak = 0;
 function tourney() {
   const ranked = rankedBacklog();
@@ -562,17 +564,17 @@ function thisWeek(D) {
   const stats = D.stats ? `<div class="dg-stats">
       <div class="dg-stat"><b>${st.hours != null ? hrs(st.hours) : "–"}</b><span>played</span></div>
       <div class="dg-stat"><b>${st.trophies ?? 0}</b><span>troph${st.trophies === 1 ? "y" : "ies"}</span></div>
-      <div class="dg-stat ${plats.length ? "plat" : ""}"><b>${plats.length ? "🏆 " + plats.length : "0"}</b><span>platinum${plats.length === 1 ? "" : "s"}</span></div></div>` : "";
+      <div class="dg-stat ${plats.length ? "plat" : ""}"><b>${plats.length ? platIcon("1.1em") + " " + plats.length : "0"}</b><span>platinum${plats.length === 1 ? "" : "s"}</span></div></div>` : "";
   const played = (st.top || []).length ? `<div class="dg-sec"><p class="eyebrow">Most played</p><ul class="dg-played">${st.top.map(t => { const g = byName.get(t.name), p = plats.includes(t.name);
       return `<li class="tap" ${g ? `data-g="${esc(g.name)}"` : ""}><span class="cv ${p ? "plat" : ""}">${pic(g?.image, t.name)}</span>
-        <span class="nm"><span>${esc(t.name)}${p ? `<span class="dg-badge">Platinum</span>` : ""}</span><span class="bar"><i style="width:${Math.max(4, t.h / maxH * 100)}%"></i></span></span>
+        <span class="nm"><span>${esc(t.name)}${p ? `<span class="dg-badge">${platIcon("12px", "")}Platinum</span>` : ""}</span><span class="bar"><i style="width:${Math.max(4, t.h / maxH * 100)}%"></i></span></span>
         <span class="h">${hrs(t.h)}</span></li>`; }).join("")}</ul></div>` : "";
   const otherPlats = plats.filter(n => !(st.top || []).some(t => t.name === n));
-  const platRow = otherPlats.length ? [{ icon: "🏆", label: "Platinum", text: otherPlats.join(", "), tone: "good" }] : [];
+  const platRow = otherPlats.length ? [{ icon: platIcon("20px"), label: "Platinum", text: otherPlats.join(", "), tone: "good" }] : [];
   const picks = (D.picks || []).length ? `<div class="dg-sec"><p class="eyebrow">New picks for you</p><div class="dg-picks">${D.picks.map(p =>
       `<a class="dg-pick" href="#picks" data-pick="${esc(p.slug)}" title="${esc(p.why || "")}"><span class="art">${pic(p.image, p.name)}${p.metacritic ? `<span class="mc ${mcClass(p.metacritic)}">${p.metacritic}</span>` : ""}</span><span class="nm">${esc(p.name)}</span></a>`).join("")}</div></div>` : "";
   const rowsData = [...platRow, ...(D.rows || [])];
-  const rows = rowsData.length ? `<ul class="dg-rows">${rowsData.map(r => { const inner = `<span class="ic" aria-hidden="true">${r.icon}</span><span class="tx"><small>${esc(r.label)}</small><span>${esc(r.text)}</span></span>${r.href ? `<span class="go" aria-hidden="true">›</span>` : "<span></span>"}`;
+  const rows = rowsData.length ? `<ul class="dg-rows">${rowsData.map(r => { const inner = `<span class="ic" aria-hidden="true">${r.icon.startsWith("<svg") ? r.icon : esc(r.icon)}</span><span class="tx"><small>${esc(r.label)}</small><span>${esc(r.text)}</span></span>${r.href ? `<span class="go" aria-hidden="true">›</span>` : "<span></span>"}`;
       return `<li>${r.href ? `<a class="dg-row ${r.tone || ""}" href="${esc(r.href)}">${inner}</a>` : `<div class="dg-row ${r.tone || ""}">${inner}</div>`}</li>`; }).join("")}</ul>` : "";
   // an older summary (text only) still shows
   const legacy = !D.stats && D.lines?.length ? `<ul class="dg-rows">${D.lines.map(l => `<li><div class="dg-row"><span></span><span class="tx"><span>${esc(l)}</span></span><span></span></div></li>`).join("")}</ul>` : "";
@@ -594,7 +596,7 @@ function onThisDay() {
   }
   items = items.filter(x => x.y < now.getFullYear()).slice(0, 3);
   $("memories").hidden = !items.length;
-  const what = x => x.kind === "platinum" ? `🏆 Platinum in <b>${esc(x.game)}</b>${x.r != null ? ` <span class="note">${x.r}%</span>` : ""}`
+  const what = x => x.kind === "platinum" ? `${platIcon("1.1em", "")} Platinum in <b>${esc(x.game)}</b>${x.r != null ? ` <span class="note">${x.r}%</span>` : ""}`
     : x.kind === "complete" ? `💯 100% in <b>${esc(x.game)}</b>`
     : x.kind === "rare" ? `💎 <b>${esc(x.trophy)}</b> in ${esc(x.game)} <span class="note">${x.r}%</span>` : `▶ Started <b>${esc(x.game)}</b>`;
   $("memories").innerHTML = `<span class="eyebrow">${label}</span><ul>${items.map(x => `<li><span class="yr">${now.getFullYear() - x.y} yr${now.getFullYear() - x.y > 1 ? "s" : ""} ago${x.d ? ` · ${x.d.toLocaleDateString(undefined, { weekday: "short" })}` : ""}</span>${what(x)}</li>`).join("")}</ul>`;

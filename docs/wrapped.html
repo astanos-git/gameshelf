@@ -89,6 +89,7 @@ html, body { margin: 0; height: 100%; background: #0b1230; color: var(--ink); fo
   <button class="zone next" id="next" aria-label="Next card">Next</button>
 </main>
 
+<script src="trophy.js"></script>
 <script src="yearstats.js"></script>
 <script>
 const $ = id => document.getElementById(id);
@@ -130,7 +131,7 @@ function build() {
   // 5. trophies and platinums
   const platGames = s.platList.map(m => DATA.games.find(g => g.name === m.game || (g.aliases || []).includes(m.game))).filter(Boolean);
   out.push({ bg: "linear-gradient(160deg,#6a5310,#0b1230 75%)", html: `<p class="eyebrow">Trophies</p><p class="huge">${fmt(s.trophies)}</p>
-    <p class="mid">${s.plats ? `and ${s.plats} platinum${s.plats > 1 ? "s" : ""} 🏆` : "trophies earned"}</p>
+    <p class="mid">${s.plats ? `and ${s.plats} platinum${s.plats > 1 ? "s" : ""} ${platIcon("1em")}` : "trophies earned"}</p>
     ${platGames.length ? `<div class="covers${platGames.length > 12 ? " many" : ""}">${platGames.map(g => `<span title="${esc(g.name)}">${img(g.image, g.name)}</span>`).join("")}</div>` : ""}
     ${cmp(s.trophies, prev.trophies) ? `<p class="lead"><b>${cmp(s.trophies, prev.trophies)}</b>.</p>` : ""}` });
   // 6. rarest trophy
@@ -173,7 +174,7 @@ function build() {
       <ul class="bars2">${ks.map(k => `<li><span class="l"><span>${L[k]}</span><span>${fmt(now[k])} / ${fmt(G[k])}${now[k] >= G[k] ? " ✓" : ""}</span></span><span class="t"><i style="width:${Math.min(100, 100 * now[k] / G[k])}%"></i></span></li>`).join("")}</ul>` });
   }
   // 13. outro + share
-  out.push({ bg: "linear-gradient(160deg,#2a1b6e,#0b1230 70%)", end: true, html: `<p class="eyebrow">That was ${Y}</p><p class="big">${fmt(s.hours)} hours · ${fmt(s.trophies)} trophies${s.plats ? ` · ${s.plats} 🏆` : ""}</p>
+  out.push({ bg: "linear-gradient(160deg,#2a1b6e,#0b1230 70%)", end: true, html: `<p class="eyebrow">That was ${Y}</p><p class="big">${fmt(s.hours)} hours · ${fmt(s.trophies)} trophies${s.plats ? ` · ${s.plats} ${platIcon("0.9em", "platinums")}` : ""}</p>
     <p class="lead">${goty ? `Led by <b>${esc(goty.name)}</b>. ` : ""}Share it as an image, or play it again.</p>`, stats: s, goty });
   return out;
 }

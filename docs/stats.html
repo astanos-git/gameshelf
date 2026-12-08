@@ -244,6 +244,7 @@ details.fold[open] > summary { margin-bottom: 8px; }
   </div>
 </main>
 
+<script src="trophy.js"></script>
 <script src="app.js"></script>
 <script>
 const $ = id => document.getElementById(id);
@@ -1065,7 +1066,7 @@ function digest() {
   $("digest").hidden = false;
   $("digest").innerHTML = `<div class="dg-head"><h2>Last week</h2><span class="note">${fmtD(start)} – ${fmtD(new Date(end - 864e5))}</span></div>
     <div class="dg-figs"><div><b>${trophies}</b><span>trophies</span></div><div><b>${plats.length}</b><span>platinum${plats.length === 1 ? "" : "s"}</span></div><div><b>${hours == null ? "—" : fmtH(hours).replace(" h", "")}</b><span>hours played</span></div><div><b>${started.length}</b><span>new games</span></div></div>
-    <p>${hoursTxt}</p>${plats.length ? `<p>🏆 ${plats.map(p => `<b>${esc(p.game)}</b>`).join(", ")}</p>` : ""}${goals}`;
+    <p>${hoursTxt}</p>${plats.length ? `<p>${platIcon("1.1em")} ${plats.map(p => `<b>${esc(p.game)}</b>`).join(", ")}</p>` : ""}${goals}`;
 }
 
 let lastW = 0;
