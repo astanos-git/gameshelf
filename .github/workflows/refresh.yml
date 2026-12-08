@@ -71,10 +71,13 @@ jobs:
           done
           git diff --cached --quiet || git commit -m "Refresh game data${{ github.event_name == 'schedule' && ' (automatic)' || '' }}"
           # A flag you saved while this ran may have landed first: replay on top of it.
+          # --autostash: a file this run touched but didn't save must never block publishing (it did on 7 Dec)
+          pushed=no
           for attempt in 1 2 3; do
-            git pull -q --rebase -X theirs origin main && git push -q origin HEAD:main && break
+            git pull -q --rebase --autostash -X theirs origin main && git push -q origin HEAD:main && { pushed=yes; break; }
             sleep 5
           done
+          if [ "$pushed" != yes ]; then echo "::error::Could not publish: see the git errors above"; exit 1; fi
 
       - name: Tell your phone if the PSN login just expired
         if: steps.need.outputs.go == 'yes' && steps.need.outputs.login_before != 'login_expired'
