@@ -17,6 +17,7 @@ Details of released games are cached in rawg_details.json; unreleased ones are r
 """
 from __future__ import annotations
 
+import html
 import json
 import os
 import re
@@ -88,11 +89,15 @@ def reception(name: str, year: str | None) -> dict | None:
             return None
         page = fetch.wiki_get({"action": "parse", "page": title, "section": sec["index"], "prop": "text", "redirects": 1, "formatversion": 2, "disabletoc": 1}).get("parse", {}).get("text", "")
         page = re.sub(r"<table.*?</table>", " ", page, flags=re.S)                     # the review score box
-        paras = [re.sub(r"\[\d+\]|\[[a-z]\]|\[citation needed\]", "", re.sub(r"<[^>]+>", "", p)).strip() for p in re.findall(r"<p>(.*?)</p>", page, re.S)]
-        paras = [re.sub(r"\s+", " ", __import__("html").unescape(p)) for p in paras if len(p) > 60]
+        paras = [html.unescape(re.sub(r"<[^>]+>", "", p)) for p in re.findall(r"<p>(.*?)</p>", page, re.S)]
+        paras = [re.sub(r"\s+", " ", re.sub(r"\[(\d+|[a-z]|note \d+|citation needed)\]", "", p)).strip() for p in paras]
+        paras = [p for p in paras if len(p) > 60]
+        # skip the "received generally favorable reviews, according to Metacritic" opener when critics' views follow
+        views = [p for p in paras if not (re.search(r"aggregat|Metacritic|OpenCritic", p) and len(p) < 320)]
+        paras = views or paras
         if not paras:
             return None
-        text = short_description("\n".join(paras[:2]), 480)
+        text = short_description(paras[0], 480)
         return {"text": text, "url": f"https://en.wikipedia.org/wiki/{title.replace(' ', '_')}"}
     except Exception as e:
         print(f"  reception skipped for {name}: {e}")
@@ -101,7 +106,7 @@ def reception(name: str, year: str | None) -> dict | None:
 
 def details(slug: str, key: str, cache: dict, today: str) -> dict | None:
     hit = cache.get(slug)
-    if hit and not unreleased(hit, today) and "shots" in hit:      # released and complete: kept for good
+    if hit and not unreleased(hit, today) and hit.get("v") == 2:     # released and complete: kept for good
         return hit
     try:
         x = get(f"games/{slug}", key)
@@ -122,7 +127,7 @@ def details(slug: str, key: str, cache: dict, today: str) -> dict | None:
         # RAWG players: share who rated it "exceptional" or "recommended", and how many rated
         "loved": round(sum(r.get("percent") or 0 for r in x.get("ratings") or [] if r.get("title") in ("exceptional", "recommended"))) or None,
         "rating": x.get("rating") or None, "ratings_count": x.get("ratings_count") or 0,
-        **media(slug, key),
+        **media(slug, key), "v": 2,
     }
     released = cache[slug]["released"]
     if released and not cache[slug]["tba"] and released <= today:

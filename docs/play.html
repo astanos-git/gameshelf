@@ -106,6 +106,56 @@ a.act.primary { background: var(--accent); color: var(--on-accent); border-color
 .tn-win { display: grid; grid-template-columns: 64px 1fr; gap: 12px; align-items: center; background: var(--surface); border: 2px solid var(--gold); border-radius: var(--radius); padding: 10px; margin-bottom: 10px; }
 .tn-win .cover { width: 64px; height: 64px; border-radius: 8px; }
 .tn-win > span:last-child { display: grid; gap: 2px; }
+/* Showcase: the panel of a game you don't own (weekly picks, wishlist, coming soon) */
+.item > .detail.show { padding: 0 0 12px; gap: 14px; border-top: 0; overflow: hidden; border-radius: 0 0 10px 10px; }
+.sc-hero { position: relative; aspect-ratio: 16 / 9; background: #0b0f18 center / cover no-repeat; color: #fff; overflow: hidden; }
+.sc-hero video, .sc-hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.sc-hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,8,15,.05) 35%, rgba(5,8,15,.88)); pointer-events: none; }
+.sc-over { position: absolute; left: 12px; right: 12px; bottom: 10px; z-index: 1; display: grid; gap: 6px; }
+.sc-over .ttl { font: 600 26px/1.05 var(--display); letter-spacing: .01em; text-shadow: 0 1px 12px rgba(0,0,0,.5); }
+.sc-chips { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.sc-chip { display: inline-flex; align-items: center; gap: 5px; padding: 3px 9px; border-radius: 999px; background: rgba(255,255,255,.16); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); font-size: 12.5px; font-weight: 600; white-space: nowrap; }
+.sc-chip.mcg { background: var(--mc-good); color: #fff; } .sc-chip.mcm { background: var(--mc-mid); color: #fff; } .sc-chip.mcb { background: var(--mc-bad); color: #fff; }
+.sc-chip.cd { background: #fff; color: #0b1220; }
+.sc-play, .sc-play:visited { position: absolute; top: 10px; right: 10px; z-index: 2; display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px 7px 10px; min-height: 36px; border-radius: 999px; border: 0; background: rgba(5,8,15,.62); color: #fff; font: 600 13px var(--body, inherit); text-decoration: none; cursor: pointer; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+.sc-play:hover { background: rgba(5,8,15,.8); }
+.sc-shots { display: flex; gap: 8px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 0 12px; scrollbar-width: none; }
+.sc-shots::-webkit-scrollbar { display: none; }
+.sc-shots button { flex: 0 0 auto; width: 46%; max-width: 220px; aspect-ratio: 16 / 9; padding: 0; border: 0; border-radius: 8px; overflow: hidden; background: var(--grid); scroll-snap-align: start; cursor: zoom-in; }
+.sc-shots img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.sc-body { padding: 0 12px; display: grid; gap: 12px; }
+.sc-why { background: var(--accent-soft); border-radius: 10px; padding: 10px 12px; display: grid; gap: 3px; }
+.sc-why b { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--accent); }
+.sc-why span { font-size: 14.5px; line-height: 1.45; }
+.sc-hook { font-size: 15px; line-height: 1.55; margin: 0; }
+.sc-hook button { border: 0; background: none; color: var(--accent); font: inherit; padding: 0 2px; cursor: pointer; }
+.sc-crit { margin: 0; border-left: 3px solid var(--plat); padding: 2px 0 2px 12px; display: grid; gap: 4px; }
+.sc-crit p { margin: 0; font-size: 14.5px; line-height: 1.5; font-style: italic; }
+.sc-crit cite { font-style: normal; font-size: 12.5px; color: var(--muted); }
+.sc-crit cite a { color: inherit; }
+.sc-love { display: grid; grid-template-columns: auto 1fr; gap: 4px 10px; align-items: center; font-size: 13px; color: var(--muted); }
+.sc-love .bar { height: 6px; border-radius: 3px; background: var(--grid); overflow: hidden; }
+.sc-love .bar i { display: block; height: 100%; background: linear-gradient(90deg, var(--mc-good), #8fd19a); }
+.sc-body .facts { margin: 0; }
+.sc-body .links { font-size: 13px; }
+/* spotlight: the next big releases, as large cards above the Coming soon list */
+.spot { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; margin: 0 -14px; padding: 2px 14px 6px; scrollbar-width: none; }
+.spot::-webkit-scrollbar { display: none; }
+.spot button { position: relative; flex: 0 0 78%; max-width: 340px; aspect-ratio: 16 / 10; border: 0; padding: 0; border-radius: 12px; overflow: hidden; background: #0b0f18 center / cover; color: #fff; text-align: left; scroll-snap-align: start; cursor: pointer; }
+.spot button::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 40%, rgba(5,8,15,.9)); }
+.spot .in { position: absolute; left: 12px; right: 12px; bottom: 10px; z-index: 1; display: grid; gap: 5px; }
+.spot .in b { font: 600 21px/1.05 var(--display); }
+.spot .cdn { position: absolute; top: 10px; left: 10px; z-index: 1; background: #fff; color: #0b1220; border-radius: 9px; padding: 4px 9px; font: 600 12px/1.15 var(--body, inherit); text-align: center; }
+.spot .cdn big { display: block; font: 600 22px/1 var(--display); }
+.soon-in { font-variant-numeric: tabular-nums; font-weight: 600; color: var(--accent); }
+/* full-screen screenshots */
+.lightbox { position: fixed; inset: 0; z-index: 100; background: rgba(3,5,10,.96); display: grid; grid-template-rows: auto 1fr auto; }
+.lightbox[hidden] { display: none; }
+.lightbox .lb-x { justify-self: end; margin: calc(8px + var(--safe-top, 0px)) 8px 0 0; width: 44px; height: 44px; border: 0; border-radius: 50%; background: rgba(255,255,255,.12); color: #fff; font-size: 24px; cursor: pointer; }
+.lightbox .lb-track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; align-items: center; }
+.lightbox .lb-track::-webkit-scrollbar { display: none; }
+.lightbox .lb-track img { flex: 0 0 100%; width: 100%; max-height: 100%; object-fit: contain; scroll-snap-align: center; }
+.lightbox .lb-n { color: rgba(255,255,255,.7); text-align: center; padding: 10px 0 calc(14px + env(safe-area-inset-bottom)); font-size: 13px; }
 /* This week: the Monday summary, opened from the push */
 .digest { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 14px 12px; display: grid; gap: 14px; overflow: hidden; }
 .digest::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 3px; background: linear-gradient(90deg, var(--accent), var(--plat), #dfe6f0); }
@@ -256,6 +306,7 @@ tr.tap.open td { background: var(--accent-soft); }
     </section>
     <section class="block" id="soonSec" hidden>
       <h2 class="sec">Coming soon</h2>
+      <div class="spot" id="soonSpot" aria-label="Next big releases"></div>
       <div class="chips" id="soonChips" role="group" aria-label="Category"></div>
       <ol class="list compact" id="soonList"></ol>
       <button class="more" id="soonMore" hidden></button>
@@ -290,6 +341,7 @@ tr.tap.open td { background: var(--accent-soft); }
   </div>
 </main>
 
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Screenshots"><button class="lb-x" type="button" aria-label="Close">×</button><div class="lb-track"></div><div class="lb-n"></div></div>
 <script src="trophy.js"></script>
 <script src="app.js"></script>
 <script src="gamepanel.js"></script>
@@ -392,6 +444,7 @@ function almostThere() {                             // single trophies with a c
       <span class="left num">${t.pct}%</span></li>`; }).join("");
 }
 $("doingMore").addEventListener("click", () => { doingAll = !doingAll; almostThere(); });
+document.addEventListener("click", e => { const b = e.target.closest("[data-spot]"); if (b) openShowcase("soonList", b.dataset.spot); });
 function dlcToFinish() {
   const rows = DATA.games.map(x => {
     const open = (x.dlc || []).filter(d => d.earned < d.total);
@@ -572,7 +625,7 @@ function thisWeek(D) {
   const otherPlats = plats.filter(n => !(st.top || []).some(t => t.name === n));
   const platRow = otherPlats.length ? [{ icon: platIcon("20px"), label: "Platinum", text: otherPlats.join(", "), tone: "good" }] : [];
   const picks = (D.picks || []).length ? `<div class="dg-sec"><p class="eyebrow">New picks for you</p><div class="dg-picks">${D.picks.map(p =>
-      `<a class="dg-pick" href="#picks" data-pick="${esc(p.slug)}" title="${esc(p.why || "")}"><span class="art">${pic(p.image, p.name)}${p.metacritic ? `<span class="mc ${mcClass(p.metacritic)}">${p.metacritic}</span>` : ""}</span><span class="nm">${esc(p.name)}</span></a>`).join("")}</div></div>` : "";
+      `<a class="dg-pick" href="#discover" data-pick="${esc(p.slug)}" title="${esc(p.why || "")}"><span class="art">${pic(p.image, p.name)}${p.metacritic ? `<span class="mc ${mcClass(p.metacritic)}">${p.metacritic}</span>` : ""}</span><span class="nm">${esc(p.name)}</span></a>`).join("")}</div></div>` : "";
   const rowsData = [...platRow, ...(D.rows || [])];
   const rows = rowsData.length ? `<ul class="dg-rows">${rowsData.map(r => { const inner = `<span class="ic" aria-hidden="true">${r.icon.startsWith("<svg") ? r.icon : esc(r.icon)}</span><span class="tx"><small>${esc(r.label)}</small><span>${esc(r.text)}</span></span>${r.href ? `<span class="go" aria-hidden="true">›</span>` : "<span></span>"}`;
       return `<li>${r.href ? `<a class="dg-row ${r.tone || ""}" href="${esc(r.href)}">${inner}</a>` : `<div class="dg-row ${r.tone || ""}">${inner}</div>`}</li>`; }).join("")}</ul>` : "";
@@ -580,6 +633,7 @@ function thisWeek(D) {
   const legacy = !D.stats && D.lines?.length ? `<ul class="dg-rows">${D.lines.map(l => `<li><div class="dg-row"><span></span><span class="tx"><span>${esc(l)}</span></span><span></span></div></li>`).join("")}</ul>` : "";
   el.innerHTML = head + stats + played + picks + rows + legacy;
   el.querySelector(".x").addEventListener("click", () => { try { localStorage.setItem("digest-hidden", D.week); } catch {} el.hidden = true; });
+  el.querySelectorAll("[data-pick]").forEach(a => a.addEventListener("click", e => { e.preventDefault(); openShowcase("wkList", a.dataset.pick); }));
   // links to a section of this tab scroll to it; "#discover" switches tab
   el.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener("click", e => { const t = document.getElementById(a.getAttribute("href").slice(1));
     if (t && !t.closest("[hidden]")) { e.preventDefault(); t.scrollIntoView({ behavior: "smooth", block: "start" }); } }));
@@ -705,33 +759,94 @@ function comingSoon() {
   const counts = Object.fromEntries(Object.keys(SOON_CATS).map(c => [c, list.filter(x => inCat(x, c)).length]));
   if (!counts[state.soonCat]) state.soonCat = "all";
   $("soonChips").innerHTML = Object.entries(SOON_CATS).filter(([c]) => counts[c]).map(([c, l]) => `<button class="chip" data-sc="${c}" aria-pressed="${state.soonCat === c}">${l}<small>${counts[c]}</small></button>`).join("");
+  // spotlight: the next dated releases, most awaited first among the next 6
+  const next = list.filter(x => !x.tba && x.released && daysTo(x.released) >= 0).slice(0, 6).sort((a, b) => (b.added || 0) - (a.added || 0) || a.released.localeCompare(b.released));
+  $("soonSpot").innerHTML = next.map(x => { const d = UPC.details?.[x.slug] || {}, n = daysTo(x.released);
+    return `<button type="button" data-spot="${esc(x.slug)}" style="background-image:url('${esc(rz(d.art || x.image) || "")}')">
+      <span class="cdn">${n === 0 ? "Today" : `<big>${n}</big>day${n === 1 ? "" : "s"}`}</span>
+      <span class="in"><b>${esc(x.name)}</b><span class="sc-chips"><span class="sc-chip">${fmtDay(x.released)}</span>${d.added >= 50 ? `<span class="sc-chip">${big(d.added)} waiting</span>` : ""}</span></span></button>`; }).join("");
+  $("soonSpot").hidden = !next.length;
   const rows = list.filter(x => inCat(x, state.soonCat)), shown = soonAll ? rows : rows.slice(0, 8);
   $("soonList").innerHTML = shown.length ? shown.map(x => `<li class="item nomc tap" data-d="${esc(x.slug)}"><span class="cover">${pic(x.image, x.name)}</span>
       <span class="main"><span class="name">${esc(x.name)}</span>
-        <span class="meta"><span class="out">${x.released && !x.tba ? fmtDay(x.released) : "TBA"}</span><span>${esc(x.reason)}</span></span></span>
+        <span class="meta"><span class="out">${x.released && !x.tba ? fmtDay(x.released) : "TBA"}</span>${x.released && !x.tba && daysTo(x.released) > 0 && daysTo(x.released) <= 60 ? `<span class="soon-in">in ${daysTo(x.released)} d</span>` : ""}<span>${esc(x.reason)}</span></span></span>
       ${WISH[x.slug] ? `<span class="wished" title="On your wishlist">★</span>` : repoUrl() ? `<a class="x add" href="${issueUrl(`Wishlist: add ${x.name}`, ["wish: add", `slug: ${x.slug}`, `name: ${x.name}`])}" target="_blank" rel="noopener" aria-label="Add ${esc(x.name)} to your wishlist" title="Add to wishlist">+</a>` : ""}</li>`).join("")
     : `<p class="empty">Nothing announced in this category right now.</p>`;
   $("soonMore").hidden = rows.length <= 8; $("soonMore").textContent = soonAll ? "Show fewer" : `Show all ${rows.length}`;
   reopen();
 }
 
-/* Panel for games you don't own: description, studios, release date */
+/* Showcase: the panel for games you don't own (weekly picks, wishlist, coming soon).
+   Trailer (RAWG) or key art, scores, screenshots, why it fits you, the story hook, what critics said (Wikipedia). */
+const daysTo = d => Math.ceil((new Date(d + "T00:00:00") - new Date(new Date().toDateString())) / 864e5);
+const countdown = (rel, tba) => { if (tba && !rel) return "Date TBA"; if (!rel) return ""; const n = daysTo(rel);
+  return n > 1 ? `Out in ${n} days` : n === 1 ? "Out tomorrow" : n === 0 ? "Out today" : ""; };
+const big = n => n >= 1e6 ? (n / 1e6).toFixed(1).replace(".0", "") + "M" : n >= 1e3 ? Math.round(n / 100) / 10 + "k" : String(n);
+const rz = u => u && u.includes("media.rawg.io/media/") && !u.includes("/resize/") ? u.replace("/media/", "/media/resize/1280/-/") : u;   // RAWG full-size art is huge
+const ytUrl = name => `https://www.youtube.com/results?search_query=${encodeURIComponent(name + " official trailer")}`;
 function discoverPanel(slug) {
-  const x = ITEMS[slug] || {}, d = UPC.details?.[slug] || {};
-  const rel = d.released || x.released, tba = d.tba ?? x.tba;
-  const facts = [
-    ["Release", tba && !rel ? "TBA" : rel ? fmtDay(rel) : "—"],
-    ["Platforms", (x.platforms || []).join(", ") || "—"],
-    ["Developer", (d.developers || []).join(", ") || "—"],
-    ["Publisher", (d.publishers || []).join(", ") || "—"],
-    ["Length", x.length ? `~${x.length} h (HowLongToBeat)` : "—"],
-    ["Metacritic", (d.metacritic ?? x.metacritic) ?? "—"],
-  ];
+  const x = ITEMS[slug] || {}, d = UPC.details?.[slug] || {}, name = d.name || x.name || slug;
+  const rel = d.released || x.released, tba = d.tba ?? x.tba, mc = d.metacritic ?? x.metacritic;
   const pb = WISH[slug] ? priceBox(slug, WISH[slug]) : "";
   if (x.pending) return `<div class="detail">${pb}<p class="note">Added by name only: no details found yet. It's looked up again every Monday, and fills in here (and in your Monday push) once something turns up.</p></div>`;
-  return `<div class="detail">${pb}${d.description ? `<p class="desc">${esc(d.description)}</p>` : `<p class="note">${UPC.generated_at ? "No description on RAWG." : "Descriptions appear after the next Monday update."}</p>`}
-    <dl class="facts">${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>
-    <span class="links"><a href="${esc(x.url || `https://rawg.io/games/${slug}`)}" target="_blank" rel="noopener">Game page on RAWG</a>${d.website ? ` · <a href="${esc(d.website)}" target="_blank" rel="noopener">Official site</a>` : ""}</span></div>`;
+  const art = rz(d.art || x.image), mv = (d.movies || [])[0], shots = (d.shots || []).filter(u => u !== art);
+  const cd = countdown(rel, tba), mcCls = mc >= 75 ? "mcg" : mc >= 50 ? "mcm" : "mcb";
+  const chips = [cd ? `<span class="sc-chip cd">${cd}</span>` : rel ? `<span class="sc-chip">${new Date(rel).getFullYear()}</span>` : "",
+    mc ? `<span class="sc-chip ${mcCls}">Metacritic ${mc}</span>` : "",
+    d.loved && d.ratings_count >= 20 ? `<span class="sc-chip">❤ ${d.loved}% of players</span>` : "",
+    d.added >= 50 ? `<span class="sc-chip">${big(d.added)} ${cd ? "waiting" : "players"}</span>` : ""].join("");
+  const hero = `<div class="sc-hero" style="${art ? `background-image:url('${esc(art)}')` : ""}">
+      ${mv && !calm() ? `<video muted autoplay loop playsinline preload="metadata" poster="${esc(mv.preview || art || "")}" src="${esc(mv.mp4)}"></video>` : ""}
+      ${mv ? `<button class="sc-play" type="button" data-movie="${esc(mv.hd || mv.mp4)}">▶ Trailer</button>` : `<a class="sc-play" href="${ytUrl(name)}" target="_blank" rel="noopener">▶ Trailer</a>`}
+      <div class="sc-over"><span class="ttl">${esc(name)}</span><span class="sc-chips">${chips}</span></div></div>`;
+  const strip = shots.length ? `<div class="sc-shots" data-shots='${esc(JSON.stringify(shots))}'>${shots.map((u, i) => `<button type="button" data-shot="${i}" aria-label="Screenshot ${i + 1}"><img src="${esc(u)}" alt="" loading="lazy"></button>`).join("")}</div>` : "";
+  const why = x.why || x.reason;
+  const full = d.description || "", hook = d.hook && d.hook.length < full.length - 20 ? d.hook : full;
+  const facts = [
+    [cd ? "Release" : "Released", tba && !rel ? "TBA" : rel ? fmtDay(rel) : ""],
+    ["Length", x.length ? `~${x.length} h (HowLongToBeat)` : d.playtime ? `~${d.playtime} h (RAWG players)` : ""],
+    ["Developer", (d.developers || []).join(", ")],
+    ["Publisher", (d.publishers || []).join(", ")],
+    ["Platforms", (x.platforms || []).join(", ")],
+    ["Age rating", d.esrb || ""],
+  ].filter(f => f[1]);
+  const love = d.loved && d.ratings_count >= 20 ? `<div class="sc-love"><span>Players</span><span class="bar" role="img" aria-label="${d.loved}% loved it"><i style="width:${d.loved}%"></i></span>
+      <span></span><span>${d.loved}% rated it exceptional or recommended · ${big(d.ratings_count)} ratings on RAWG</span></div>` : "";
+  return `<div class="detail show">${hero}${strip}<div class="sc-body">
+    ${why ? `<div class="sc-why"><b>${x.why ? "Why you'll love it" : "Why it's here"}</b><span>${esc(why)}</span></div>` : ""}
+    ${hook ? `<p class="sc-hook" data-full="${esc(full)}">${esc(hook)}${hook !== full ? ` <button type="button" class="sc-more">More</button>` : ""}</p>` : `<p class="note">${UPC.generated_at ? "No description on RAWG yet." : "Details appear after the next Monday update."}</p>`}
+    ${d.reception ? `<blockquote class="sc-crit"><p>${esc(d.reception.text)}</p><cite>What critics said · <a href="${esc(d.reception.url)}" target="_blank" rel="noopener">Wikipedia</a></cite></blockquote>` : ""}
+    ${love}${pb}
+    ${facts.length ? `<dl class="facts">${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>` : ""}
+    <span class="links"><a href="${ytUrl(name)}" target="_blank" rel="noopener">Trailers on YouTube</a> · <a href="${esc(x.url || `https://rawg.io/games/${slug}`)}" target="_blank" rel="noopener">RAWG</a>${d.website ? ` · <a href="${esc(d.website)}" target="_blank" rel="noopener">Official site</a>` : ""}</span>
+  </div></div>`;
+}
+const calm = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
+// showcase actions: More, full-screen trailer, screenshots
+document.addEventListener("click", e => {
+  const more = e.target.closest(".sc-more");
+  if (more) { const p = more.parentElement; p.textContent = p.dataset.full; return; }
+  const play = e.target.closest("[data-movie]");
+  if (play) { const v = play.parentElement.querySelector("video") || Object.assign(document.createElement("video"), { playsInline: true });
+    if (!v.isConnected) { v.src = play.dataset.movie; play.parentElement.prepend(v); }
+    v.src !== play.dataset.movie && (v.src = play.dataset.movie); v.muted = false; v.controls = true; v.currentTime = 0; v.play().catch(() => {});
+    (v.webkitEnterFullscreen ? v.webkitEnterFullscreen() : v.requestFullscreen?.())?.catch?.(() => {}); return; }
+  const shot = e.target.closest("[data-shot]");
+  if (shot) { const urls = JSON.parse(shot.parentElement.dataset.shots), lb = $("lightbox"), tr = lb.querySelector(".lb-track");
+    tr.innerHTML = urls.map(u => `<img src="${esc(u)}" alt="">`).join(""); lb.hidden = false; document.body.style.overflow = "hidden";
+    const n = () => lb.querySelector(".lb-n").textContent = `${Math.round(tr.scrollLeft / tr.clientWidth) + 1} / ${urls.length}`;
+    tr.onscroll = n; requestAnimationFrame(() => { tr.scrollLeft = +shot.dataset.shot * tr.clientWidth; n(); }); lb.querySelector(".lb-x").focus(); }
+});
+const closeLb = () => { $("lightbox").hidden = true; document.body.style.overflow = ""; };
+$("lightbox").addEventListener("click", e => { if (e.target.closest(".lb-x") || e.target === e.currentTarget) closeLb(); });
+addEventListener("keydown", e => { if (e.key === "Escape" && !$("lightbox").hidden) closeLb(); });
+// open a game's showcase from elsewhere (the week card, the spotlight): switch tab, show the row, open it
+function openShowcase(list, slug) {
+  if (list === "soonList" && ![...document.querySelectorAll("#soonList [data-d]")].some(e => e.dataset.d === slug)) { state.soonCat = "all"; soonAll = true; comingSoon(); }
+  if (location.hash !== "#discover") location.hash = "#discover";
+  document.querySelectorAll(".tap.open").forEach(o => { o.classList.remove("open"); o.querySelector(":scope > .detail")?.remove(); });
+  openG = { list, key: "d:" + slug }; reopen();
+  setTimeout(() => document.querySelector(`#${list} .tap.open`)?.scrollIntoView({ behavior: "smooth", block: "start" }), 80);
 }
 
 /* ---------- 10. Platinum difficulty ---------- */
