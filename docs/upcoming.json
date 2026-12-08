@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T15:15:54+00:00",
+ "generated_at": "2026-12-08T17:24:04+00:00",
  "upcoming": [
   {
    "slug": "ananta",
@@ -39,7 +39,7 @@
    "cats": [
     "big"
    ],
-   "added": 110,
+   "added": 109,
    "reason": "Big release, much awaited"
   },
   {
@@ -81,7 +81,7 @@
    "cats": [
     "big"
    ],
-   "added": 378,
+   "added": 379,
    "reason": "Big release, much awaited"
   },
   {
@@ -147,7 +147,7 @@
     "taste",
     "big"
    ],
-   "added": 83,
+   "added": 84,
    "reason": "Your taste: adventure, action"
   },
   {
@@ -212,7 +212,7 @@
    "cats": [
     "taste"
    ],
-   "added": 24,
+   "added": 25,
    "reason": "Your taste: adventure, action"
   },
   {
@@ -296,7 +296,7 @@
    "cats": [
     "series"
    ],
-   "added": 25,
+   "added": 24,
    "reason": "Series: The Witcher"
   },
   {
@@ -343,21 +343,6 @@
   }
  ],
  "details": {
-  "titan-quest-2": {
-   "name": "Titan Quest 2",
-   "released": "2027-01-19",
-   "tba": false,
-   "description": "Nemesis, Goddess of Retribution, is out of control. She is corrupting the Threads of Fate and punishing all those who oppose her. Take up your weapon, fight alongside gods, and change fate itself in Titan Quest 2, an action RPG inspired by Greek mythology.",
-   "developers": [
-    "Grimlore Games"
-   ],
-   "publishers": [
-    "THQ Nordic"
-   ],
-   "website": null,
-   "metacritic": null,
-   "esrb": null
-  },
   "fable2020": {
    "name": "Fable",
    "released": "2027-02-23",
@@ -373,99 +358,6 @@
    "metacritic": null,
    "esrb": null
   },
-  "holstin": {
-   "description": "Late November 1992. A small, isolated town in eastern Poland is struck by a foul calamity that slowly begins to consume everyone and everything it touches. This is the last known whereabouts of your friend Bartek before he stopped answering your calls. Now, you need to follow in his footsteps to uncover what brought him to this town in the first place and why he possibly couldn’t ever get out.",
-   "developers": [
-    "SONKA"
-   ],
-   "esrb": null,
-   "metacritic": null,
-   "name": "Holstin",
-   "publishers": [
-    "SONKA"
-   ],
-   "released": null,
-   "tba": false,
-   "website": null
-  },
-  "the-witcher-remake": {
-   "name": "The Witcher: Remake",
-   "released": null,
-   "tba": true,
-   "description": "The Witcher Remake is what you might know by the codename “Canis Majoris”. It’s still early and we want to ensure that the game is created with the utmost care and attention to detail, therefore, while we’re excited to share the news with you, we want to ask you for patience as it will be a while until we start talking about this project in detail.",
-   "developers": [
-    "Fool's Theory"
-   ],
-   "publishers": [
-    "CD PROJEKT RED"
-   ],
-   "website": null,
-   "metacritic": null,
-   "esrb": null
-  },
-  "marvels-venom": {
-   "name": "Marvel's Venom",
-   "released": null,
-   "tba": true,
-   "description": "Marvel’s Venom is currently in development by Insomniac Games for PlayStation 5. Created in collaboration with Marvel Games and PlayStation.",
-   "developers": [
-    "Insomniac Games"
-   ],
-   "publishers": [
-    "Sony Interactive Entertainment"
-   ],
-   "website": null,
-   "metacritic": null,
-   "esrb": "Rating Pending"
-  },
-  "ratchet-clank-rift-apart": {
-   "description": "BLAST YOUR WAY THROUGH AN INTERDIMENSIONAL ADVENTURE The intergalactic adventurers are back with a bang. Help them stop a robotic emperor intent on conquering cross-dimensional worlds, with their own universe next in the firing line. - Blast your way home with an arsenal of outrageous weaponry. - Experience the shuffle of dimensional rifts and dynamic gameplay.",
-   "developers": [
-    "Insomniac Games",
-    "Nixxes software"
-   ],
-   "esrb": "Everyone 10+",
-   "metacritic": 88,
-   "name": "Ratchet & Clank: Rift Apart",
-   "publishers": [
-    "Sony Interactive Entertainment",
-    "PlayStation PC"
-   ],
-   "released": "2021-06-11",
-   "tba": false,
-   "website": null
-  },
-  "the-witcher-4": {
-   "name": "The Witcher (A New Saga Begins)",
-   "released": null,
-   "tba": true,
-   "description": "The Witcher IV is a single-player, open-world RPG from CD PROJEKT RED. At the start of a new saga, players take on the role of Ciri, a professional monster slayer, and embark on a journey through a brutal dark-fantasy world. Powered by Unreal Engine 5, it aims to be the most immersive and ambitious open-world Witcher game to date.",
-   "developers": [
-    "CD PROJEKT RED",
-    "CD PROJEKT"
-   ],
-   "publishers": [
-    "CD PROJEKT RED"
-   ],
-   "website": "https://www.thewitcher.com/witcher4",
-   "metacritic": null,
-   "esrb": null
-  },
-  "uncharted-4-a-thiefs-end": {
-   "name": "Uncharted 4: A Thief’s End",
-   "released": "2016-05-10",
-   "tba": false,
-   "description": "Uncharted 4 is the final installment in the Uncharted series. The story follows Nathan Drake for the last time as he now searches for Captain Henry Avery's treasure.",
-   "developers": [
-    "Naughty Dog"
-   ],
-   "publishers": [
-    "Sony Computer Entertainment"
-   ],
-   "website": "https://www.unchartedthegame.com/en-us/games/uncharted-4/",
-   "metacritic": 93,
-   "esrb": "Teen"
-  },
   "ananta": {
    "name": "ananta",
    "released": "2027-01-15",
@@ -478,112 +370,6 @@
    "website": "https://www.anantagame.com/",
    "metacritic": null,
    "esrb": null
-  },
-  "resident-evil-9-requiem": {
-   "description": "Resident Evil Requiem is the ninth title in the mainline Resident Evil series. Prepare to escape death in a heart-stopping experience that will chill you to your core. Technological advancements combined with the development team's depth of experience combine in a story with rich characters and gameplay that's more immersive than ever before.",
-   "developers": [
-    "Capcom"
-   ],
-   "esrb": "Mature",
-   "metacritic": null,
-   "name": "Resident Evil 9: Requiem",
-   "publishers": [
-    "Capcom"
-   ],
-   "released": "2026-02-27",
-   "tba": false,
-   "website": null
-  },
-  "batora-lost-haven": {
-   "name": "Batora: Lost Haven",
-   "released": "2022-10-19",
-   "tba": false,
-   "description": "Batora: Lost Haven combina os recursos de um hack & slash e de tiro com dois manípulos em um RPG interplanetário de ação não linear baseado em narrativa. Quais limites você cruzaria para salvar a sua casa? Avril costumava ser uma garota normal de 16 anos, não exatamente o que se poderia chamar de uma heroína nata. Até que um evento misterioso devastou a Terra, e ela perdeu tudo que mais amava.",
-   "developers": [
-    "Stormind Games"
-   ],
-   "publishers": [
-    "Team17 Digital"
-   ],
-   "website": "https://www.batora.game/",
-   "metacritic": 72,
-   "esrb": null
-  },
-  "mariachi-legends": {
-   "name": "Mariachi Legends",
-   "released": null,
-   "tba": true,
-   "description": "You are Pablo Cruz, a Mexican detective chosen by Lady Death herself to take on the greatest case of her career: Find the powerful amulet that could undermine her power over the Kingdom of the Dead and disrupt the celebration of Muertos Day.",
-   "developers": [
-    "Halberd Studios"
-   ],
-   "publishers": [
-    "Freedom Games"
-   ],
-   "website": "https://www.halberdstudios.com/mariachi-legends",
-   "metacritic": null,
-   "esrb": null
-  },
-  "fez": {
-   "name": "FEZ",
-   "released": "2012-04-13",
-   "tba": false,
-   "description": "FEZ is a 2D and 3D game at the same time. Even though it is a platformer game in which you solve puzzles in the dimension your looking at, you can manipulate with the world itself by rotating it all around. Because of that very interesting mechanic that is not so popular in the industry, the game is actually is a 2D in a 3D world.",
-   "developers": [
-    "POLYTRON"
-   ],
-   "publishers": [
-    "Microsoft Studios",
-    "Trapdoor",
-    "Corporation Polytron"
-   ],
-   "website": "http://www.fezgame.com/",
-   "metacritic": 91,
-   "esrb": "Everyone"
-  },
-  "god-of-war-laufey": {
-   "name": "God of War Laufey",
-   "released": "2027-05-20",
-   "tba": false,
-   "description": "",
-   "developers": [
-    "Santa Monica Studio"
-   ],
-   "publishers": [
-    "Sony Interactive Entertainment"
-   ],
-   "website": null,
-   "metacritic": null,
-   "esrb": null
-  },
-  "tomb-raider-legacy-of-atlantis": {
-   "name": "Tomb Raider: Legacy of Atlantis",
-   "released": "2027-02-12",
-   "tba": false,
-   "description": "",
-   "developers": [
-    "Crystal Dynamics"
-   ],
-   "publishers": [],
-   "website": null,
-   "metacritic": null,
-   "esrb": null
-  },
-  "owlboy": {
-   "description": "Owlboy is a pixel-art platformer game about an owl-humanoid boy called Otus. When his homeland was attacked by pirates, Otus starts an adventure to protect his home and reveal the secrets of his race. He makes new friends on the way. Each of them has special powers, useful during fights.",
-   "developers": [
-    "D-Pad Studio",
-    "D-Pad Studios"
-   ],
-   "esrb": null,
-   "metacritic": 88,
-   "name": "Owlboy",
-   "publishers": [
-    "D-Pad Studio"
-   ],
-   "released": "2016-10-31",
-   "tba": false,
-   "website": "http://www.owlboygame.com"
   },
   "no-rest-for-the-wicked-2024": {
    "name": "No Rest for the Wicked",
@@ -600,75 +386,58 @@
    "metacritic": null,
    "esrb": null
   },
-  "brothers-a-tale-of-two-sons-2": {
-   "description": "Brothers - A Tale of Two Sons is a story about teamwork. Having a very curious setup, the story follows two brothers on a quest. With their mother dead and father being heavily ill, the only way to save is to bring water from the Tree of Life. But on their way, they will have to challenge the world and themselves. Villages, mountains and forests, bullies, trolls and wolves will await Naiee and Naia on their journey.",
-   "developers": [
-    "Starbreeze Studios",
-    "Parables Games"
-   ],
-   "esrb": "Teen",
-   "metacritic": 90,
-   "name": "Brothers: A Tale of Two Sons",
-   "publishers": [
-    "505 Games",
-    "Parables Games"
-   ],
-   "released": "2013-08-07",
+  "titan-quest-2": {
+   "name": "Titan Quest 2",
+   "released": "2027-01-19",
    "tba": false,
-   "website": "https://505games.com/games/brothers/"
-  },
-  "resident-evil-veronica": {
-   "name": "Resident Evil Veronica",
-   "released": "2027-12-31",
-   "tba": false,
-   "description": "Resident Evil Veronica is a remake of 2000's Resident Evil Code: Veronica. In 2027, madness and intrigue, love and hate all combine to create a chilling new entry in survival horror.",
+   "description": "Nemesis, Goddess of Retribution, is out of control. She is corrupting the Threads of Fate and punishing all those who oppose her. Take up your weapon, fight alongside gods, and change fate itself in Titan Quest 2, an action RPG inspired by Greek mythology.",
    "developers": [
-    "Capcom"
+    "Grimlore Games"
    ],
    "publishers": [
-    "Capcom"
+    "THQ Nordic"
    ],
    "website": null,
    "metacritic": null,
    "esrb": null
   },
-  "the-expanse-osiris-reborn": {
-   "name": "The Expanse: Osiris Reborn",
-   "released": "2027-12-31",
-   "tba": false,
-   "description": "The Expanse: Osiris Reborn is a third-person Action RPG set in the world of The Expanse. You are not a hero, but a simple mercenary who found himself in the wrong place at the wrong time. Assemble a team, break through the web of lies and leave your mark on the history of the solar system.",
+  "phantom-blade-zero": {
+   "description": "Be the Dark Raider exiled by \"The Order\", embark on the path of vengeance, and uncover the darkest secrets of Wulin!",
    "developers": [
-    "Owlcat Games"
+    "S-Game"
    ],
-   "publishers": [
-    "Owlcat Games"
-   ],
-   "website": null,
+   "esrb": null,
    "metacritic": null,
-   "esrb": null
+   "name": "Phantom Blade Zero",
+   "publishers": [
+    "S-Game"
+   ],
+   "released": "2026-10-29",
+   "tba": false,
+   "website": null
   },
-  "control-resonant": {
-   "description": "After years in confinement at the hands of the Federal Bureau of Control (FBC), Dylan Faden’s former captors are deploying him at the peak of a supernatural crisis. Charged with combating a mysterious cosmic entity as it alters fundamental aspects of our reality, Dylan must harness his new-found powers to take the fight to the myriad threats overwhelming Manhattan.",
+  "resident-evil-9-requiem": {
+   "description": "Resident Evil Requiem is the ninth title in the mainline Resident Evil series. Prepare to escape death in a heart-stopping experience that will chill you to your core. Technological advancements combined with the development team's depth of experience combine in a story with rich characters and gameplay that's more immersive than ever before.",
    "developers": [
-    "Remedy Entertainment"
+    "Capcom"
    ],
    "esrb": "Mature",
    "metacritic": null,
-   "name": "Control Resonant",
+   "name": "Resident Evil 9: Requiem",
    "publishers": [
-    "Remedy Entertainment"
+    "Capcom"
    ],
-   "released": "2026-09-23",
+   "released": "2026-02-27",
    "tba": false,
-   "website": "https://controlgame.com/en"
+   "website": null
   },
-  "intergalactic-the-heretic-prophet": {
-   "name": "Intergalactic: The Heretic Prophet",
-   "released": null,
-   "tba": true,
-   "description": "",
+  "kena-scars-of-kosmora": {
+   "name": "Kena: Scars of Kosmora",
+   "released": "2027-12-31",
+   "tba": false,
+   "description": "In Kena: Scars of Kosmora, Kena is older and renowned as a Spirit Guide. In hopes of finding answers to the affliction she has endured all her life, Kena travels to the mysterious island of Kosmora. Home to distinct cultures and regions, Kosmora is full of buried secrets from a tragic past.",
    "developers": [
-    "Naughty Dog"
+    "Ember Lab"
    ],
    "publishers": [],
    "website": null,
@@ -690,6 +459,161 @@
    "metacritic": null,
    "esrb": "Teen"
   },
+  "the-witcher-4": {
+   "name": "The Witcher (A New Saga Begins)",
+   "released": null,
+   "tba": true,
+   "description": "The Witcher IV is a single-player, open-world RPG from CD PROJEKT RED. At the start of a new saga, players take on the role of Ciri, a professional monster slayer, and embark on a journey through a brutal dark-fantasy world. Powered by Unreal Engine 5, it aims to be the most immersive and ambitious open-world Witcher game to date.",
+   "developers": [
+    "CD PROJEKT RED",
+    "CD PROJEKT"
+   ],
+   "publishers": [
+    "CD PROJEKT RED"
+   ],
+   "website": "https://www.thewitcher.com/witcher4",
+   "metacritic": null,
+   "esrb": null
+  },
+  "the-expanse-osiris-reborn": {
+   "name": "The Expanse: Osiris Reborn",
+   "released": "2027-12-31",
+   "tba": false,
+   "description": "The Expanse: Osiris Reborn is a third-person Action RPG set in the world of The Expanse. You are not a hero, but a simple mercenary who found himself in the wrong place at the wrong time. Assemble a team, break through the web of lies and leave your mark on the history of the solar system.",
+   "developers": [
+    "Owlcat Games"
+   ],
+   "publishers": [
+    "Owlcat Games"
+   ],
+   "website": null,
+   "metacritic": null,
+   "esrb": null
+  },
+  "mariachi-legends": {
+   "name": "Mariachi Legends",
+   "released": null,
+   "tba": true,
+   "description": "You are Pablo Cruz, a Mexican detective chosen by Lady Death herself to take on the greatest case of her career: Find the powerful amulet that could undermine her power over the Kingdom of the Dead and disrupt the celebration of Muertos Day.",
+   "developers": [
+    "Halberd Studios"
+   ],
+   "publishers": [
+    "Freedom Games"
+   ],
+   "website": "https://www.halberdstudios.com/mariachi-legends",
+   "metacritic": null,
+   "esrb": null
+  },
+  "bully": {
+   "name": "Bully",
+   "released": "2006-10-17",
+   "tba": false,
+   "description": "Bully® takes the Rockstar tradition of groundbreaking and original gameplay and humorous tongue-in-cheek storytelling to an entirely new setting the schoolyard. As a mischievous schoolboy, you’ll stand up to the bullies, get picked on by teachers, play pranks, win or lose the girl, and ultimately learn to navigate the obstacles of the worst school around, Bullworth Academy.",
+   "developers": [
+    "Rockstar Vancouver"
+   ],
+   "publishers": [
+    "Rockstar Games"
+   ],
+   "website": "https://www.rockstargames.com/bully/",
+   "metacritic": 87,
+   "esrb": "Teen"
+  },
+  "ratchet-clank-rift-apart": {
+   "description": "BLAST YOUR WAY THROUGH AN INTERDIMENSIONAL ADVENTURE The intergalactic adventurers are back with a bang. Help them stop a robotic emperor intent on conquering cross-dimensional worlds, with their own universe next in the firing line. - Blast your way home with an arsenal of outrageous weaponry. - Experience the shuffle of dimensional rifts and dynamic gameplay.",
+   "developers": [
+    "Insomniac Games",
+    "Nixxes software"
+   ],
+   "esrb": "Everyone 10+",
+   "metacritic": 88,
+   "name": "Ratchet & Clank: Rift Apart",
+   "publishers": [
+    "Sony Interactive Entertainment",
+    "PlayStation PC"
+   ],
+   "released": "2021-06-11",
+   "tba": false,
+   "website": null
+  },
+  "fez": {
+   "description": "FEZ is a 2D and 3D game at the same time. Even though it is a platformer game in which you solve puzzles in the dimension your looking at, you can manipulate with the world itself by rotating it all around. Because of that very interesting mechanic that is not so popular in the industry, the game is actually is a 2D in a 3D world.",
+   "developers": [
+    "POLYTRON"
+   ],
+   "esrb": "Everyone",
+   "metacritic": 91,
+   "name": "FEZ",
+   "publishers": [
+    "Microsoft Studios",
+    "Trapdoor",
+    "Corporation Polytron"
+   ],
+   "released": "2012-04-13",
+   "tba": false,
+   "website": "http://www.fezgame.com/"
+  },
+  "humanity": {
+   "name": "Humanity",
+   "released": "2023-05-16",
+   "tba": false,
+   "description": "A unique blend of puzzle-solving and action-platforming, HUMANITY puts the fate of all mankind in your hands. Er, paws. Did we mention you’re a dog? You are a Shiba Inu charged with commanding massive, marching crowds to jump, turn, push, float, shoot, and climb their way to salvation.",
+   "developers": [
+    "Enhance Games",
+    "tha"
+   ],
+   "publishers": [
+    "Enhance",
+    "Enhance Games"
+   ],
+   "website": "https://humanity.game",
+   "metacritic": 84,
+   "esrb": null
+  },
+  "pragmata": {
+   "description": "Capcom’s newest IP—PRAGMATA. An all-new Science Fiction action adventure with its own unique hacking twist! It is the near future, and protagonists Hugh and his android companion Diana, must work together as they make their way through the cold lunar research station.",
+   "developers": [
+    "Capcom"
+   ],
+   "esrb": null,
+   "metacritic": null,
+   "name": "Pragmata",
+   "publishers": [
+    "Capcom"
+   ],
+   "released": "2026-04-17",
+   "tba": false,
+   "website": null
+  },
+  "resident-evil-veronica": {
+   "name": "Resident Evil Veronica",
+   "released": "2027-12-31",
+   "tba": false,
+   "description": "Resident Evil Veronica is a remake of 2000's Resident Evil Code: Veronica. In 2027, madness and intrigue, love and hate all combine to create a chilling new entry in survival horror.",
+   "developers": [
+    "Capcom"
+   ],
+   "publishers": [
+    "Capcom"
+   ],
+   "website": null,
+   "metacritic": null,
+   "esrb": null
+  },
+  "tomb-raider-legacy-of-atlantis": {
+   "name": "Tomb Raider: Legacy of Atlantis",
+   "released": "2027-02-12",
+   "tba": false,
+   "description": "",
+   "developers": [
+    "Crystal Dynamics"
+   ],
+   "publishers": [],
+   "website": null,
+   "metacritic": null,
+   "esrb": null
+  },
   "marvels-spider-man-3": {
    "name": "Marvel's Spider-Man 3",
    "released": null,
@@ -705,20 +629,50 @@
    "metacritic": null,
    "esrb": null
   },
-  "phantom-blade-zero": {
-   "description": "Be the Dark Raider exiled by \"The Order\", embark on the path of vengeance, and uncover the darkest secrets of Wulin!",
+  "holstin": {
+   "description": "Late November 1992. A small, isolated town in eastern Poland is struck by a foul calamity that slowly begins to consume everyone and everything it touches. This is the last known whereabouts of your friend Bartek before he stopped answering your calls. Now, you need to follow in his footsteps to uncover what brought him to this town in the first place and why he possibly couldn’t ever get out.",
    "developers": [
-    "S-Game"
+    "SONKA"
    ],
    "esrb": null,
    "metacritic": null,
-   "name": "Phantom Blade Zero",
+   "name": "Holstin",
    "publishers": [
-    "S-Game"
+    "SONKA"
    ],
-   "released": "2026-10-29",
+   "released": null,
    "tba": false,
    "website": null
+  },
+  "control-resonant": {
+   "description": "After years in confinement at the hands of the Federal Bureau of Control (FBC), Dylan Faden’s former captors are deploying him at the peak of a supernatural crisis. Charged with combating a mysterious cosmic entity as it alters fundamental aspects of our reality, Dylan must harness his new-found powers to take the fight to the myriad threats overwhelming Manhattan.",
+   "developers": [
+    "Remedy Entertainment"
+   ],
+   "esrb": "Mature",
+   "metacritic": null,
+   "name": "Control Resonant",
+   "publishers": [
+    "Remedy Entertainment"
+   ],
+   "released": "2026-09-23",
+   "tba": false,
+   "website": "https://controlgame.com/en"
+  },
+  "marvels-venom": {
+   "name": "Marvel's Venom",
+   "released": null,
+   "tba": true,
+   "description": "Marvel’s Venom is currently in development by Insomniac Games for PlayStation 5. Created in collaboration with Marvel Games and PlayStation.",
+   "developers": [
+    "Insomniac Games"
+   ],
+   "publishers": [
+    "Sony Interactive Entertainment"
+   ],
+   "website": null,
+   "metacritic": null,
+   "esrb": "Rating Pending"
   },
   "shadows-die-twice": {
    "description": "Sekiro: Shadows Die Twice is a game about a ninja (or shinobi, as they call it), who is seeking revenge in the Sengoku era Japan. ###Plot",
@@ -750,33 +704,98 @@
    "metacritic": null,
    "esrb": "Mature"
   },
-  "kena-scars-of-kosmora": {
-   "name": "Kena: Scars of Kosmora",
-   "released": "2027-12-31",
+  "oddworld-new-n-tasty": {
+   "name": "Oddworld: New 'n' Tasty",
+   "released": "2014-07-22",
    "tba": false,
-   "description": "In Kena: Scars of Kosmora, Kena is older and renowned as a Spirit Guide. In hopes of finding answers to the affliction she has endured all her life, Kena travels to the mysterious island of Kosmora. Home to distinct cultures and regions, Kosmora is full of buried secrets from a tragic past.",
+   "description": "Oddworld: New 'n' Tasty is a platformer developed by Just Add Water. It is a complete remake of the first installment in the series, Oddworld: Abe's Odyssey.",
    "developers": [
-    "Ember Lab"
+    "Oddworld Inhabitants",
+    "Just Add Water",
+    "Nephilim Games"
+   ],
+   "publishers": [
+    "Oddworld Inhabitants"
+   ],
+   "website": "http://www.oddworld.com/",
+   "metacritic": 87,
+   "esrb": "Teen"
+  },
+  "god-of-war-laufey": {
+   "name": "God of War Laufey",
+   "released": "2027-05-20",
+   "tba": false,
+   "description": "",
+   "developers": [
+    "Santa Monica Studio"
+   ],
+   "publishers": [
+    "Sony Interactive Entertainment"
+   ],
+   "website": null,
+   "metacritic": null,
+   "esrb": null
+  },
+  "brothers-a-tale-of-two-sons-2": {
+   "description": "Brothers - A Tale of Two Sons is a story about teamwork. Having a very curious setup, the story follows two brothers on a quest. With their mother dead and father being heavily ill, the only way to save is to bring water from the Tree of Life. But on their way, they will have to challenge the world and themselves. Villages, mountains and forests, bullies, trolls and wolves will await Naiee and Naia on their journey.",
+   "developers": [
+    "Starbreeze Studios",
+    "Parables Games"
+   ],
+   "esrb": "Teen",
+   "metacritic": 90,
+   "name": "Brothers: A Tale of Two Sons",
+   "publishers": [
+    "505 Games",
+    "Parables Games"
+   ],
+   "released": "2013-08-07",
+   "tba": false,
+   "website": "https://505games.com/games/brothers/"
+  },
+  "intergalactic-the-heretic-prophet": {
+   "name": "Intergalactic: The Heretic Prophet",
+   "released": null,
+   "tba": true,
+   "description": "",
+   "developers": [
+    "Naughty Dog"
    ],
    "publishers": [],
    "website": null,
    "metacritic": null,
    "esrb": null
   },
-  "pragmata": {
-   "description": "Capcom’s newest IP—PRAGMATA. An all-new Science Fiction action adventure with its own unique hacking twist! It is the near future, and protagonists Hugh and his android companion Diana, must work together as they make their way through the cold lunar research station.",
+  "owlboy": {
+   "description": "Owlboy is a pixel-art platformer game about an owl-humanoid boy called Otus. When his homeland was attacked by pirates, Otus starts an adventure to protect his home and reveal the secrets of his race. He makes new friends on the way. Each of them has special powers, useful during fights.",
    "developers": [
-    "Capcom"
+    "D-Pad Studio",
+    "D-Pad Studios"
    ],
    "esrb": null,
-   "metacritic": null,
-   "name": "Pragmata",
+   "metacritic": 88,
+   "name": "Owlboy",
    "publishers": [
-    "Capcom"
+    "D-Pad Studio"
    ],
-   "released": "2026-04-17",
+   "released": "2016-10-31",
    "tba": false,
-   "website": null
+   "website": "http://www.owlboygame.com"
+  },
+  "the-witcher-remake": {
+   "name": "The Witcher: Remake",
+   "released": null,
+   "tba": true,
+   "description": "The Witcher Remake is what you might know by the codename “Canis Majoris”. It’s still early and we want to ensure that the game is created with the utmost care and attention to detail, therefore, while we’re excited to share the news with you, we want to ask you for patience as it will be a while until we start talking about this project in detail.",
+   "developers": [
+    "Fool's Theory"
+   ],
+   "publishers": [
+    "CD PROJEKT RED"
+   ],
+   "website": null,
+   "metacritic": null,
+   "esrb": null
   }
  }
 }

@@ -1,24 +1,85 @@
 {
- "week": "2026-W49",
- "generated_at": "2026-11-30T15:14:41+00:00",
+ "week": "2026-W50",
+ "generated_at": "2026-12-08T17:22:36+00:00",
  "picks": [
   {
-   "slug": "uncharted-4-a-thiefs-end",
-   "name": "Uncharted 4: A Thief’s End",
-   "image": "https://media.rawg.io/media/games/709/709bf81f874ce5d25d625b37b014cb63.jpg",
-   "metacritic": 93,
-   "released": "2016-05-10",
+   "slug": "humanity",
+   "name": "Humanity",
+   "image": "https://media.rawg.io/media/games/0eb/0ebd25306a59a3ec8a2cd429298ec572.jpg",
+   "metacritic": 84,
+   "released": "2023-05-16",
    "genres": [
-    "Shooter",
-    "Action"
+    "Action",
+    "Puzzle",
+    "Casual"
    ],
    "platforms": [
     "PS5",
     "PS4"
    ],
-   "length": 18,
-   "why": "Close to Ghost of Tsushima, which you enjoyed; matches your taste for atmospheric, action-adventure, 3rd-person perspective; about 18 h, close to your usual 17 h.",
-   "url": "https://rawg.io/games/uncharted-4-a-thiefs-end",
+   "length": 16,
+   "why": "Close to God of War, which you enjoyed; matches your taste for atmospheric, story rich, exploration; about 16 h, close to your usual 17 h.",
+   "url": "https://rawg.io/games/humanity",
+   "tags": [
+    [
+     "atmospheric",
+     "Atmospheric"
+    ],
+    [
+     "story-rich",
+     "Story Rich"
+    ],
+    [
+     "fantasy",
+     "Fantasy"
+    ],
+    [
+     "gore",
+     "Gore"
+    ],
+    [
+     "exploration",
+     "Exploration"
+    ],
+    [
+     "difficult",
+     "Difficult"
+    ],
+    [
+     "violent",
+     "Violent"
+    ],
+    [
+     "nudity",
+     "Nudity"
+    ],
+    [
+     "vr",
+     "VR"
+    ],
+    [
+     "sexual-content",
+     "Sexual Content"
+    ]
+   ]
+  },
+  {
+   "slug": "bully",
+   "name": "Bully",
+   "image": "https://media.rawg.io/media/games/682/682973f711e9ea6fcf11f71cbb39cdd5.jpeg",
+   "metacritic": 87,
+   "released": "2006-10-17",
+   "genres": [
+    "Adventure",
+    "Action",
+    "Simulation"
+   ],
+   "platforms": [
+    "PS4"
+   ],
+   "length": 20,
+   "why": "Close to The Last of Us™ Part II, which you enjoyed; matches your taste for atmospheric, action-adventure, 3rd-person perspective; about 20 h, close to your usual 17 h.",
+   "url": "https://rawg.io/games/bully",
    "tags": [
     [
      "atmospheric",
@@ -31,125 +92,70 @@
     [
      "3rd-person-perspective",
      "3rd-Person Perspective"
+    ],
+    [
+     "america",
+     "America"
     ]
    ]
   },
   {
-   "slug": "batora-lost-haven",
-   "name": "Batora: Lost Haven",
-   "image": "https://media.rawg.io/media/games/731/7319cf8861b876c6e3784a484ddfaae1.jpg",
-   "metacritic": 72,
-   "released": "2022-10-19",
+   "slug": "oddworld-new-n-tasty",
+   "name": "Oddworld: New 'n' Tasty",
+   "image": "https://media.rawg.io/media/games/ba0/ba006ef12175ad4773e5964c320099c4.jpg",
+   "metacritic": 87,
+   "released": "2014-07-22",
    "genres": [
-    "Action",
-    "RPG"
+    "Indie",
+    "Platformer",
+    "Adventure"
    ],
    "platforms": [
     "PS4"
    ],
-   "length": 9,
-   "why": "Close to FINAL FANTASY VII REBIRTH, which you enjoyed; matches your taste for atmospheric, story rich, action-adventure; about 9 h.",
-   "url": "https://rawg.io/games/batora-lost-haven",
+   "length": 10,
+   "why": "Close to Hollow Knight, which you enjoyed; matches your taste for atmospheric, stealth, sci-fi; about 10 h.",
+   "url": "https://rawg.io/games/oddworld-new-n-tasty",
    "tags": [
     [
      "atmospheric",
      "Atmospheric"
-    ],
-    [
-     "rpg",
-     "RPG"
-    ],
-    [
-     "story-rich",
-     "Story Rich"
     ],
     [
      "sci-fi",
      "Sci-fi"
     ],
     [
-     "fantasy",
-     "Fantasy"
+     "funny",
+     "Funny"
     ],
     [
-     "female-protagonist",
-     "Female Protagonist"
+     "difficult",
+     "Difficult"
     ],
     [
-     "action-adventure",
-     "Action-Adventure"
+     "comedy",
+     "Comedy"
     ],
     [
-     "action-rpg",
-     "Action RPG"
-    ],
-    [
-     "hack-and-slash",
-     "Hack and Slash"
-    ],
-    [
-     "choices-matter",
-     "Choices Matter"
-    ]
-   ]
-  },
-  {
-   "slug": "fez",
-   "name": "FEZ",
-   "image": "https://media.rawg.io/media/games/4cb/4cb855e8ef1578415a928e53c9f51867.png",
-   "metacritic": 91,
-   "released": "2012-04-13",
-   "genres": [
-    "Adventure",
-    "Action",
-    "Puzzle"
-   ],
-   "platforms": [
-    "PS4"
-   ],
-   "length": 8,
-   "why": "Close to Night in the Woods, which you enjoyed; matches your taste for atmospheric, exploration, metroidvania; about 8 h.",
-   "url": "https://rawg.io/games/fez",
-   "tags": [
-    [
-     "atmospheric",
-     "Atmospheric"
-    ],
-    [
-     "exploration",
-     "Exploration"
-    ],
-    [
-     "pixel-graphics",
-     "Pixel Graphics"
-    ],
-    [
-     "retro",
-     "Retro"
-    ],
-    [
-     "cute",
-     "Cute"
+     "stealth",
+     "Stealth"
     ],
     [
      "controller-support",
      "controller support"
     ],
     [
-     "mystery",
-     "Mystery"
+     "side-scroller",
+     "Side Scroller"
     ],
     [
-     "metroidvania",
-     "Metroidvania"
+     "3d-vision",
+     "3D Vision"
     ],
     [
-     "overlay",
-     "overlay"
-    ],
-    [
-     "relaxing",
-     "Relaxing"
+     "puzzle-platformer",
+     "Puzzle-Platformer"
     ]
    ]
   }
@@ -168,12 +174,24 @@
    "Exploration",
    "Open World",
    "RPG",
-   "Action RPG",
-   "Female Protagonist"
+   "Female Protagonist",
+   "Action RPG"
   ],
   "usual_length": 17
  },
  "history": [
+  {
+   "slug": "humanity",
+   "week": "2026-W50"
+  },
+  {
+   "slug": "bully",
+   "week": "2026-W50"
+  },
+  {
+   "slug": "oddworld-new-n-tasty",
+   "week": "2026-W50"
+  },
   {
    "slug": "uncharted-4-a-thiefs-end",
    "week": "2026-W49"

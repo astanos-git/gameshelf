@@ -135,6 +135,27 @@
   "tba": false,
   "website": "https://505games.com/games/brothers/"
  },
+ "bully": {
+  "description": "Bully® takes the Rockstar tradition of groundbreaking and original gameplay and humorous tongue-in-cheek storytelling to an entirely new setting the schoolyard. As a mischievous schoolboy, you’ll stand up to the bullies, get picked on by teachers, play pranks, win or lose the girl, and ultimately learn to navigate the obstacles of the worst school around, Bullworth Academy.",
+  "developer_ids": [
+   [
+    19637,
+    "Rockstar Vancouver"
+   ]
+  ],
+  "developers": [
+   "Rockstar Vancouver"
+  ],
+  "esrb": "Teen",
+  "metacritic": 87,
+  "name": "Bully",
+  "publishers": [
+   "Rockstar Games"
+  ],
+  "released": "2006-10-17",
+  "tba": false,
+  "website": "https://www.rockstargames.com/bully/"
+ },
  "control-resonant": {
   "description": "After years in confinement at the hands of the Federal Bureau of Control (FBC), Dylan Faden’s former captors are deploying him at the peak of a supernatural crisis. Charged with combating a mysterious cosmic entity as it alters fundamental aspects of our reality, Dylan must harness his new-found powers to take the fight to the myriad threats overwhelming Manhattan.",
   "developer_ids": [
@@ -464,6 +485,33 @@
   "tba": false,
   "website": null
  },
+ "humanity": {
+  "description": "A unique blend of puzzle-solving and action-platforming, HUMANITY puts the fate of all mankind in your hands. Er, paws. Did we mention you’re a dog? You are a Shiba Inu charged with commanding massive, marching crowds to jump, turn, push, float, shoot, and climb their way to salvation.",
+  "developer_ids": [
+   [
+    591,
+    "Enhance Games"
+   ],
+   [
+    148303,
+    "tha"
+   ]
+  ],
+  "developers": [
+   "Enhance Games",
+   "tha"
+  ],
+  "esrb": null,
+  "metacritic": 84,
+  "name": "Humanity",
+  "publishers": [
+   "Enhance",
+   "Enhance Games"
+  ],
+  "released": "2023-05-16",
+  "tba": false,
+  "website": "https://humanity.game"
+ },
  "intergalactic-the-heretic-prophet": {
   "description": "",
   "developer_ids": [
@@ -645,6 +693,37 @@
   "released": "2027-03-31",
   "tba": false,
   "website": "https://store.privatedivision.com/en/game/no-rest-for-the-wicked"
+ },
+ "oddworld-new-n-tasty": {
+  "description": "Oddworld: New 'n' Tasty is a platformer developed by Just Add Water. It is a complete remake of the first installment in the series, Oddworld: Abe's Odyssey.",
+  "developer_ids": [
+   [
+    4529,
+    "Oddworld Inhabitants"
+   ],
+   [
+    20511,
+    "Just Add Water"
+   ],
+   [
+    28459,
+    "Nephilim Games"
+   ]
+  ],
+  "developers": [
+   "Oddworld Inhabitants",
+   "Just Add Water",
+   "Nephilim Games"
+  ],
+  "esrb": "Teen",
+  "metacritic": 87,
+  "name": "Oddworld: New 'n' Tasty",
+  "publishers": [
+   "Oddworld Inhabitants"
+  ],
+  "released": "2014-07-22",
+  "tba": false,
+  "website": "http://www.oddworld.com/"
  },
  "owlboy": {
   "description": "Owlboy is a pixel-art platformer game about an owl-humanoid boy called Otus. When his homeland was attacked by pirates, Otus starts an adventure to protect his home and reveal the secrets of his race. He makes new friends on the way. Each of them has special powers, useful during fights.",

@@ -9,13 +9,18 @@
   "concept": "10017682",
   "page": "control-resonant"
  },
+ "fez": {
+  "checked": "2026-12-08",
+  "concept": null,
+  "page": null
+ },
  "holstin": {
-  "checked": "2026-11-16",
+  "checked": "2026-12-08",
   "concept": null,
   "page": null
  },
  "hopetown": {
-  "checked": "2026-11-16",
+  "checked": "2026-12-08",
   "concept": null,
   "page": null
  },
@@ -23,6 +28,11 @@
   "checked": "2026-11-30",
   "concept": null,
   "page": null
+ },
+ "kena-scars-of-kosmora": {
+  "checked": "2026-12-08",
+  "concept": "10013167",
+  "page": "kena-scars-of-kosmora"
  },
  "mariachi-legends": {
   "checked": "2026-11-30",
@@ -55,7 +65,7 @@
   "page": "ratchet-and-clank-rift-apart"
  },
  "resident-evil-9-requiem": {
-  "checked": "2026-11-16",
+  "checked": "2026-12-08",
   "concept": null,
   "page": null
  },
@@ -64,8 +74,13 @@
   "concept": "232898",
   "page": "sekiro-shadows-die-twice"
  },
+ "sky-dust": {
+  "checked": "2026-12-08",
+  "concept": null,
+  "page": null
+ },
  "the-ashen-oz": {
-  "checked": "2026-11-23",
+  "checked": "2026-12-08",
   "concept": null,
   "page": null
  },
