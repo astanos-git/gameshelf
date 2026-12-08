@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T20:24:29+00:00",
+ "generated_at": "2026-12-08T21:52:33+00:00",
  "login": {
   "fingerprint": "948aa65a52cc",
   "since": "2026-12-01T06:54:16+00:00",
@@ -10,15 +10,233 @@
   "account_id": "5030476681465522602",
   "avatar": "http://static-resource.np.community.playstation.net/avatar/WWS_E/E0030.png",
   "trophy_level": 333,
-  "level_progress": 91,
+  "level_progress": 96,
   "earned": {
-   "bronze": 2789,
+   "bronze": 2792,
    "silver": 666,
    "gold": 235,
    "platinum": 25
   }
  },
  "games": [
+  {
+   "name": "Still Wakes the Deep",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202306/1516/e7de31353c4f10f9a9de88c2494e6ad3c366d47684ee3551.png",
+   "platforms": [
+    "PS5"
+   ],
+   "owned": true,
+   "acquired": "2026-05-27T16:28:09Z",
+   "hours": 0.0,
+   "first_played": "2026-12-08T20:58:54.600000+00:00",
+   "last_played": "2026-12-08T20:58:54.600000+00:00",
+   "progress": 3,
+   "earned": {
+    "bronze": 3,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+   },
+   "defined": {
+    "bronze": 49,
+    "silver": 5,
+    "gold": 5,
+    "platinum": 1
+   },
+   "last_trophy": "2026-12-08T21:44:41+00:00",
+   "has_trophies": true,
+   "months": {
+    "2026-12": [
+     3,
+     0,
+     0,
+     0
+    ]
+   },
+   "trophy_lists": [
+    {
+     "id": "NPWR42310_00",
+     "platforms": [
+      "PS5"
+     ],
+     "progress": 3,
+     "groups": {
+      "default": "Still Wakes The Deep",
+      "001": "Siren's Rest"
+     }
+    }
+   ],
+   "rare": [
+    {
+     "n": "Social Butterfly",
+     "t": "bronze",
+     "r": 21.9,
+     "at": "2026-12-08T21:27:43+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42310_00/442656e1-9f20-4255-8524-6dfd441101e2.png"
+    },
+    {
+     "n": "The Sickening of the Calm",
+     "t": "bronze",
+     "r": 77.3,
+     "at": "2026-12-08T21:35:42+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42310_00/d4e78cd5-1b72-4317-948d-34b29991b56c.png"
+    },
+    {
+     "n": "All Beans and Forgiveness",
+     "t": "bronze",
+     "r": 86.1,
+     "at": "2026-12-08T21:17:42+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42310_00/9944044f-1a24-48d1-876a-c1f379e9d2cb.png"
+    }
+   ],
+   "aliases": [
+    "Still Wakes The Deep"
+   ],
+   "trophies_earned": 3,
+   "trophies_total": 60,
+   "platinum": false,
+   "status": "started",
+   "last_activity": "2026-12-08T21:44:41+00:00",
+   "hours_by_year": {},
+   "metacritic": 77,
+   "genres": [
+    "Adventure",
+    "Action"
+   ],
+   "released": "2024-06-18",
+   "rawg_slug": "still-wakes-the-deep",
+   "metacritic_source": "wikipedia",
+   "series": [],
+   "developers": [],
+   "publishers": [],
+   "tags": [
+    [
+     "atmospheric",
+     "Atmospheric"
+    ],
+    [
+     "story-rich",
+     "Story Rich"
+    ],
+    [
+     "sci-fi",
+     "Sci-fi"
+    ],
+    [
+     "horror",
+     "Horror"
+    ],
+    [
+     "gore",
+     "Gore"
+    ],
+    [
+     "stealth",
+     "Stealth"
+    ],
+    [
+     "dark",
+     "Dark"
+    ],
+    [
+     "captions-available",
+     "Captions available"
+    ],
+    [
+     "dark-fantasy",
+     "Dark Fantasy"
+    ],
+    [
+     "walking-simulator",
+     "Walking Simulator"
+    ],
+    [
+     "family-sharing",
+     "Family Sharing"
+    ],
+    [
+     "lovecraftian",
+     "Lovecraftian"
+    ]
+   ],
+   "hltb": {
+    "main": 4.65,
+    "extra": 5.66,
+    "complete": 8.05,
+    "url": "https://howlongtobeat.com/game/129960"
+   },
+   "plat_rate": 2.5,
+   "rare_missing": 12,
+   "first_trophy_at": "2026-12-08T21:17:42+00:00",
+   "platinum_at": null,
+   "dlc": [
+    {
+     "list": "NPWR42310_00",
+     "id": "001",
+     "name": "Siren's Rest",
+     "platforms": [
+      "PS5"
+     ],
+     "earned": 0,
+     "total": 22
+    }
+   ],
+   "missing_n": 34,
+   "base": {
+    "earned": 3,
+    "total": 37,
+    "pct": 8
+   },
+   "easy": [
+    {
+     "n": "Breathe In, Breathe Out, Repeat",
+     "t": "bronze",
+     "r": 64.6,
+     "h": true,
+     "p": null
+    },
+    {
+     "n": "Home by Christmas",
+     "t": "bronze",
+     "r": 58.3,
+     "h": true,
+     "p": null
+    },
+    {
+     "n": "Fahrenheit 0451",
+     "t": "bronze",
+     "r": 57.6,
+     "h": true,
+     "p": null
+    }
+   ],
+   "doing": [
+    {
+     "n": "Good with the 'Leccy",
+     "t": "bronze",
+     "r": 5.4,
+     "h": true,
+     "p": "5/13",
+     "pct": 38
+    },
+    {
+     "n": "Greased Scotsman",
+     "t": "gold",
+     "r": 14.5,
+     "h": true,
+     "p": "3/11",
+     "pct": 27
+    },
+    {
+     "n": "Full Fathom Five",
+     "t": "bronze",
+     "r": 6.6,
+     "h": null,
+     "p": "1/5",
+     "pct": 20
+    }
+   ]
+  },
   {
    "name": "Neva",
    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202305/2420/ad139c97227094d99531de64ce32c752105aaeba221bec26.png",
@@ -4513,107 +4731,6 @@
      "p": null
     }
    ],
-   "doing": []
-  },
-  {
-   "name": "Still Wakes the Deep",
-   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202306/1516/e7de31353c4f10f9a9de88c2494e6ad3c366d47684ee3551.png",
-   "platforms": [
-    "PS5"
-   ],
-   "owned": true,
-   "acquired": "2026-05-27T16:28:09Z",
-   "hours": 0.0,
-   "first_played": null,
-   "last_played": null,
-   "progress": null,
-   "earned": null,
-   "defined": null,
-   "last_trophy": null,
-   "has_trophies": false,
-   "months": {},
-   "trophy_lists": [],
-   "rare": [],
-   "aliases": [],
-   "trophies_earned": 0,
-   "trophies_total": 0,
-   "platinum": false,
-   "status": "unplayed",
-   "last_activity": null,
-   "hours_by_year": {},
-   "metacritic": 77,
-   "genres": [
-    "Adventure",
-    "Action"
-   ],
-   "released": "2024-06-18",
-   "rawg_slug": "still-wakes-the-deep",
-   "metacritic_source": "wikipedia",
-   "series": [],
-   "developers": [],
-   "publishers": [],
-   "tags": [
-    [
-     "atmospheric",
-     "Atmospheric"
-    ],
-    [
-     "story-rich",
-     "Story Rich"
-    ],
-    [
-     "sci-fi",
-     "Sci-fi"
-    ],
-    [
-     "horror",
-     "Horror"
-    ],
-    [
-     "gore",
-     "Gore"
-    ],
-    [
-     "stealth",
-     "Stealth"
-    ],
-    [
-     "dark",
-     "Dark"
-    ],
-    [
-     "captions-available",
-     "Captions available"
-    ],
-    [
-     "dark-fantasy",
-     "Dark Fantasy"
-    ],
-    [
-     "walking-simulator",
-     "Walking Simulator"
-    ],
-    [
-     "family-sharing",
-     "Family Sharing"
-    ],
-    [
-     "lovecraftian",
-     "Lovecraftian"
-    ]
-   ],
-   "hltb": {
-    "main": 4.65,
-    "extra": 5.66,
-    "complete": 8.05,
-    "url": "https://howlongtobeat.com/game/129960"
-   },
-   "first_trophy_at": null,
-   "platinum_at": null,
-   "dlc": [],
-   "missing_n": 0,
-   "base": null,
-   "easy": [],
    "doing": []
   },
   {
@@ -59189,7 +59306,8 @@
    "2026-12-03": 2,
    "2026-12-04": 9,
    "2026-12-05": 3,
-   "2026-12-07": 7
+   "2026-12-07": 7,
+   "2026-12-08": 3
   },
   "weekday_hour": {
    "2011": [
@@ -59409,7 +59527,7 @@
     13,
     8,
     38,
-    67,
+    70,
     11,
     4,
     2,
@@ -61959,7 +62077,7 @@
     1,
     0,
     0,
-    4,
+    7,
     0,
     0,
     0,
@@ -62424,8 +62542,8 @@
     "buckets": [
      66,
      502,
-     2153,
-     994
+     2154,
+     996
     ],
     "score": 26
    },
@@ -62559,8 +62677,8 @@
     "buckets": [
      9,
      66,
-     204,
-     62
+     205,
+     64
     ],
     "score": 29
    }
