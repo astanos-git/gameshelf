@@ -106,6 +106,10 @@ a.act.primary { background: var(--accent); color: var(--on-accent); border-color
 .tn-win { display: grid; grid-template-columns: 64px 1fr; gap: 12px; align-items: center; background: var(--surface); border: 2px solid var(--gold); border-radius: var(--radius); padding: 10px; margin-bottom: 10px; }
 .tn-win .cover { width: 64px; height: 64px; border-radius: 8px; }
 .tn-win > span:last-child { display: grid; gap: 2px; }
+.digest { background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: var(--radius); padding: 10px 14px; display: grid; gap: 6px; }
+.digest .top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.digest ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; font-size: 14.5px; line-height: 1.4; }
+.digest .hide { background: none; border: 0; color: var(--muted); font: inherit; font-size: 13px; padding: 6px 2px; min-height: 32px; cursor: pointer; }
 .memories { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 10px 14px; display: grid; gap: 4px; }
 .memories ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; font-size: 14px; }
 .memories .yr { display: inline-block; min-width: 92px; font: 12px var(--mono); color: var(--muted); }
@@ -149,6 +153,7 @@ tr.tap.open td { background: var(--accent-soft); }
   </div></nav>
 
   <div class="part-body" data-part="now">
+    <section class="digest" id="digest" hidden aria-labelledby="digestT"></section>
     <section class="memories" id="memories" hidden></section>
 
     <section class="block">
@@ -502,6 +507,17 @@ function rankList() {
   reopen();
 }
 
+/* ---------- This week: the full text of the Monday push (digest.json, written by notify.py --digest) ---------- */
+function thisWeek(D) {
+  const el = $("digest"), age = D?.date ? (Date.now() - new Date(D.date + "T00:00:00").getTime()) / 864e5 : 99;
+  let hidden = null; try { hidden = localStorage.getItem("digest-hidden"); } catch {}
+  el.hidden = !(D?.lines?.length && age < 7 && hidden !== D.week);
+  if (el.hidden) return;
+  el.innerHTML = `<div class="top"><span class="eyebrow" id="digestT">This week</span><button class="hide" type="button">Hide</button></div>
+    <ul>${D.lines.map(l => `<li>${esc(l)}</li>`).join("")}</ul>`;
+  el.querySelector(".hide").addEventListener("click", () => { try { localStorage.setItem("digest-hidden", D.week); } catch {} el.hidden = true; });
+}
+
 /* ---------- On this day (memories.json, built by extras.py) ---------- */
 let MEM = {};
 function onThisDay() {
@@ -817,6 +833,7 @@ async function extrasStart() {
   UPC = await getJSON("upcoming.json", {});
   [PRICES, PLUS, TIDY] = await Promise.all([getJSON("prices.json", {}), getJSON("psplus.json", { games: [] }), getJSON("tidy.json", { kept: {}, reviews: [] })]);
   tidyRun = lsGet(TIDY_LIVE, null);
+  thisWeek(await getJSON("digest.json", null));
   MEM = await getJSON("memories.json", {}); onThisDay();
   TOURN = await getJSON("tournament.json", { champions: [] });
   lsSet("shelf-duels", null);                              // the old duel format

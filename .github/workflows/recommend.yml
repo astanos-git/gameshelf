@@ -108,6 +108,10 @@ jobs:
         if: env.MODE != 'push-test'
         continue-on-error: true
         run: python extras.py
+      - name: This week's summary for the app (the full text of the Monday push)
+        if: env.MODE == 'full'
+        continue-on-error: true
+        run: python notify.py --digest
       - name: Publish
         if: env.MODE != 'push-test'
         run: |
