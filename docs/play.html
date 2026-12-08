@@ -106,10 +106,50 @@ a.act.primary { background: var(--accent); color: var(--on-accent); border-color
 .tn-win { display: grid; grid-template-columns: 64px 1fr; gap: 12px; align-items: center; background: var(--surface); border: 2px solid var(--gold); border-radius: var(--radius); padding: 10px; margin-bottom: 10px; }
 .tn-win .cover { width: 64px; height: 64px; border-radius: 8px; }
 .tn-win > span:last-child { display: grid; gap: 2px; }
-.digest { background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: var(--radius); padding: 10px 14px; display: grid; gap: 6px; }
-.digest .top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
-.digest ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; font-size: 14.5px; line-height: 1.4; }
-.digest .hide { background: none; border: 0; color: var(--muted); font: inherit; font-size: 13px; padding: 6px 2px; min-height: 32px; cursor: pointer; }
+/* This week: the Monday summary, opened from the push */
+.digest { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 14px 12px; display: grid; gap: 14px; overflow: hidden; }
+.digest::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 3px; background: linear-gradient(90deg, var(--accent), var(--plat), var(--gold)); }
+.digest .top { display: grid; gap: 1px; padding-right: 36px; }
+.digest h2 { margin: 0; font: 600 22px/1.1 var(--display); letter-spacing: .01em; }
+.digest .when { color: var(--muted); font-size: 13px; }
+.digest .x { position: absolute; top: 6px; right: 4px; width: 40px; height: 40px; border: 0; background: none; color: var(--muted); font-size: 20px; line-height: 1; border-radius: 50%; cursor: pointer; }
+.digest .x:hover { background: var(--accent-soft); color: var(--fg); }
+.dg-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.dg-stat { background: var(--bg); border-radius: 10px; padding: 9px 10px 8px; display: grid; gap: 1px; }
+.dg-stat b { font: 600 28px/1 var(--display); font-variant-numeric: tabular-nums; }
+.dg-stat span { font-size: 12.5px; color: var(--muted); }
+.dg-stat.plat b { color: var(--gold); }
+.dg-sec { display: grid; gap: 8px; }
+.dg-sec > .eyebrow { margin: 0; }
+.dg-played { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.dg-played li { display: grid; grid-template-columns: 38px 1fr auto; align-items: center; gap: 10px; }
+.dg-played .cv { width: 38px; height: 38px; border-radius: 8px; overflow: hidden; background: var(--grid); display: grid; place-items: center; font: 600 13px var(--display); color: var(--muted); }
+.dg-played .cv img { width: 100%; height: 100%; object-fit: cover; }
+.dg-played .cv.plat { box-shadow: 0 0 0 2px var(--surface), 0 0 0 4px var(--gold); }
+.dg-played .nm { display: grid; gap: 5px; min-width: 0; font-size: 14.5px; }
+.dg-played .nm > span:first-child { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.dg-played .bar { height: 5px; border-radius: 3px; background: var(--grid); overflow: hidden; }
+.dg-played .bar i { display: block; height: 100%; background: var(--bar); border-radius: 3px; }
+.dg-played .h { font-size: 14px; font-variant-numeric: tabular-nums; color: var(--muted); }
+.dg-played li > .detail { grid-column: 1 / -1; }
+.dg-badge { display: inline-block; margin-left: 6px; padding: 1px 7px; border-radius: 999px; font-size: 11.5px; font-weight: 600; background: var(--warn-bg); color: var(--gold); vertical-align: 1px; }
+.dg-picks { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.dg-pick { display: grid; gap: 6px; text-decoration: none; color: inherit; min-width: 0; }
+.dg-pick .art { position: relative; aspect-ratio: 4 / 3; border-radius: 9px; overflow: hidden; background: var(--grid); display: grid; place-items: center; font: 600 18px var(--display); color: var(--muted); }
+.dg-pick .art img { width: 100%; height: 100%; object-fit: cover; }
+.dg-pick .mc { position: absolute; right: 5px; bottom: 5px; width: 30px; height: 30px; font-size: 15px; border-radius: 6px; }
+.dg-pick .nm { font-size: 13.5px; line-height: 1.25; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.dg-rows { list-style: none; margin: 0; padding: 0; display: grid; }
+.dg-rows li + li { border-top: 1px solid var(--grid); }
+.dg-row { display: grid; grid-template-columns: 34px 1fr auto; gap: 10px; align-items: center; padding: 8px 0; color: inherit; text-decoration: none; }
+.dg-row .ic { width: 34px; height: 34px; border-radius: 9px; background: var(--bg); display: grid; place-items: center; font-size: 17px; }
+.dg-row .tx { display: grid; gap: 1px; min-width: 0; }
+.dg-row .tx small { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; font-weight: 600; }
+.dg-row .tx span { font-size: 14.5px; line-height: 1.35; }
+.dg-row .go { color: var(--muted); font-size: 18px; }
+.dg-row.warn .ic { background: var(--warn-bg); } .dg-row.warn small { color: var(--warn); }
+.dg-row.bad .ic { background: var(--bad-bg); } .dg-row.bad small { color: var(--bad); }
+.dg-row.good .ic { background: color-mix(in srgb, var(--mc-good) 16%, transparent); } .dg-row.good small { color: var(--mc-good); }
 .memories { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 10px 14px; display: grid; gap: 4px; }
 .memories ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; font-size: 14px; }
 .memories .yr { display: inline-block; min-width: 92px; font: 12px var(--mono); color: var(--muted); }
@@ -511,11 +551,36 @@ function rankList() {
 function thisWeek(D) {
   const el = $("digest"), age = D?.date ? (Date.now() - new Date(D.date + "T00:00:00").getTime()) / 864e5 : 99;
   let hidden = null; try { hidden = localStorage.getItem("digest-hidden"); } catch {}
-  el.hidden = !(D?.lines?.length && age < 7 && hidden !== D.week);
+  el.hidden = !(D && (D.lines?.length || D.rows?.length) && age < 7 && hidden !== D.week);
   if (el.hidden) return;
-  el.innerHTML = `<div class="top"><span class="eyebrow" id="digestT">This week</span><button class="hide" type="button">Hide</button></div>
-    <ul>${D.lines.map(l => `<li>${esc(l)}</li>`).join("")}</ul>`;
-  el.querySelector(".hide").addEventListener("click", () => { try { localStorage.setItem("digest-hidden", D.week); } catch {} el.hidden = true; });
+  const day = d => new Date(d + "T00:00:00").toLocaleDateString(undefined, { day: "numeric", month: "short" });
+  const st = D.stats || {}, plats = st.platinums || [], byName = new Map(DATA.games.flatMap(g => [g.name, ...(g.aliases || [])].map(n => [n, g])));
+  const hrs = h => h >= 10 ? Math.round(h) + " h" : (Math.round(h * 2) / 2).toString().replace(".5", "½") + " h";
+  const maxH = Math.max(...(st.top || []).map(t => t.h), 1);
+  const head = `<div class="top"><h2 id="digestT">Your week</h2><span class="when">${D.from ? `${day(D.from)} – ${day(new Date(new Date(D.from).getTime() + 6 * 864e5).toISOString().slice(0, 10))}` : ""}</span></div>
+    <button class="x" type="button" aria-label="Hide until next Monday" title="Hide until next Monday">×</button>`;
+  const stats = D.stats ? `<div class="dg-stats">
+      <div class="dg-stat"><b>${st.hours != null ? hrs(st.hours) : "–"}</b><span>played</span></div>
+      <div class="dg-stat"><b>${st.trophies ?? 0}</b><span>troph${st.trophies === 1 ? "y" : "ies"}</span></div>
+      <div class="dg-stat ${plats.length ? "plat" : ""}"><b>${plats.length ? "🏆 " + plats.length : "0"}</b><span>platinum${plats.length === 1 ? "" : "s"}</span></div></div>` : "";
+  const played = (st.top || []).length ? `<div class="dg-sec"><p class="eyebrow">Most played</p><ul class="dg-played">${st.top.map(t => { const g = byName.get(t.name), p = plats.includes(t.name);
+      return `<li class="tap" ${g ? `data-g="${esc(g.name)}"` : ""}><span class="cv ${p ? "plat" : ""}">${pic(g?.image, t.name)}</span>
+        <span class="nm"><span>${esc(t.name)}${p ? `<span class="dg-badge">Platinum</span>` : ""}</span><span class="bar"><i style="width:${Math.max(4, t.h / maxH * 100)}%"></i></span></span>
+        <span class="h">${hrs(t.h)}</span></li>`; }).join("")}</ul></div>` : "";
+  const otherPlats = plats.filter(n => !(st.top || []).some(t => t.name === n));
+  const platRow = otherPlats.length ? [{ icon: "🏆", label: "Platinum", text: otherPlats.join(", "), tone: "good" }] : [];
+  const picks = (D.picks || []).length ? `<div class="dg-sec"><p class="eyebrow">New picks for you</p><div class="dg-picks">${D.picks.map(p =>
+      `<a class="dg-pick" href="#picks" data-pick="${esc(p.slug)}" title="${esc(p.why || "")}"><span class="art">${pic(p.image, p.name)}${p.metacritic ? `<span class="mc ${mcClass(p.metacritic)}">${p.metacritic}</span>` : ""}</span><span class="nm">${esc(p.name)}</span></a>`).join("")}</div></div>` : "";
+  const rowsData = [...platRow, ...(D.rows || [])];
+  const rows = rowsData.length ? `<ul class="dg-rows">${rowsData.map(r => { const inner = `<span class="ic" aria-hidden="true">${r.icon}</span><span class="tx"><small>${esc(r.label)}</small><span>${esc(r.text)}</span></span>${r.href ? `<span class="go" aria-hidden="true">›</span>` : "<span></span>"}`;
+      return `<li>${r.href ? `<a class="dg-row ${r.tone || ""}" href="${esc(r.href)}">${inner}</a>` : `<div class="dg-row ${r.tone || ""}">${inner}</div>`}</li>`; }).join("")}</ul>` : "";
+  // an older summary (text only) still shows
+  const legacy = !D.stats && D.lines?.length ? `<ul class="dg-rows">${D.lines.map(l => `<li><div class="dg-row"><span></span><span class="tx"><span>${esc(l)}</span></span><span></span></div></li>`).join("")}</ul>` : "";
+  el.innerHTML = head + stats + played + picks + rows + legacy;
+  el.querySelector(".x").addEventListener("click", () => { try { localStorage.setItem("digest-hidden", D.week); } catch {} el.hidden = true; });
+  // links to a section of this tab scroll to it; "#discover" switches tab
+  el.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener("click", e => { const t = document.getElementById(a.getAttribute("href").slice(1));
+    if (t && !t.closest("[hidden]")) { e.preventDefault(); t.scrollIntoView({ behavior: "smooth", block: "start" }); } }));
 }
 
 /* ---------- On this day (memories.json, built by extras.py) ---------- */

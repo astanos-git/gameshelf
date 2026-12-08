@@ -53,6 +53,10 @@ def build(today: date | None = None) -> tuple[str, str, list[str]]:
     # each item: its full text (the "This week" card in the app) and a short one for the push, which shows
     # only the most important few (lower prio first): a phone notification has room for 3-4 short lines.
     add = lambda full, short, prio: items.append({"full": full, "short": short, "prio": prio})
+    # the same news as data, for the "This week" card in the app: stats, picks and one row per other item
+    card = {"stats": {"trophies": trophies, "platinums": plats, "hours": None, "top": []}, "picks": [], "rows": []}
+    row = lambda kind, icon, label, text, tone="", href="": card["rows"].append({k: v for k, v in
+        {"kind": kind, "icon": icon, "label": label, "text": text, "tone": tone, "href": href}.items() if v})
     def few(names: list[str], room: int = 38) -> str:
         """As many names as fit in `room` characters, then "+N"."""
         out = []
@@ -79,6 +83,8 @@ def build(today: date | None = None) -> tuple[str, str, list[str]]:
         top = ", ".join(f"{n} ({fmt_h(d)})" for d, n in played[:3])
         tr = f"{trophies} troph{'y' if trophies == 1 else 'ies'}"
         week_line = (f"Last week: {fmt_h(total)} played" + (f", {top}" if top else "") + f" · {tr}", f"{fmt_h(total)} played last week · {tr}")
+        card["stats"]["hours"] = round(total, 1)
+        card["stats"]["top"] = [{"name": n, "h": round(d, 1)} for d, n in played[:4]]
     else:
         tr = f"{trophies} troph{'y' if trophies == 1 else 'ies'}"
         week_line = (f"Last week: {tr}", f"Last week: {tr}")
@@ -93,9 +99,11 @@ def build(today: date | None = None) -> tuple[str, str, list[str]]:
     picks = recs.get("picks") or [] if recs.get("week") == this_week else []
     if not picks and recs.get("week") != this_week:
         add("New picks: not ready yet (RAWG was down), they'll come with the next run", "New picks: not ready yet", 6)
+        row("picks", "✨", "New picks", "Not ready yet: they'll come with the next run", "warn")
     if picks:
         add("New picks: " + ", ".join(f"{p['name']}" + (f" ({p['metacritic']})" if p.get("metacritic") else "") for p in picks),
             "New picks: " + few([p["name"] for p in picks], 44), 3)
+        card["picks"] = [{k: p.get(k) for k in ("slug", "name", "image", "metacritic", "why")} for p in picks]
 
     # out in the next 30 days: wishlist first, then upcoming games from your series and studios
     soon_end = (today + timedelta(days=30)).isoformat()
@@ -112,11 +120,14 @@ def build(today: date | None = None) -> tuple[str, str, list[str]]:
         soon = sorted(soon)
         add("Out soon: " + ", ".join(f"{n} ({datetime.fromisoformat(r).strftime('%-d %b')})" for r, n in soon[:4]),
             "Out soon: " + few([f"{n} ({datetime.fromisoformat(r).strftime('%-d %b')})" for r, n in soon], 44), 5)
+        for r, n in soon[:4]:
+            row("soon", "📆", "Out " + datetime.fromisoformat(r).strftime("%-d %b"), n)
 
     # wishlist games added by name only that now have details (discover.py, this run)
     found = [w["name"] for w in wishlist.values() if w.get("found") and w["found"] >= (today - timedelta(days=6)).isoformat()]
     if found:
         add("🔎 News on your wishlist: " + ", ".join(found), "🔎 Wishlist news: " + few(found), 4)
+        row("wish", "🔎", "Wishlist news", ", ".join(found) + ": details found", href="#discover")
 
     # PS Plus watch: games you only have through PS Plus that leave the catalogue soon, wishlist games that joined it
     plus = load("psplus.json", {}).get("games", [])
@@ -134,6 +145,7 @@ def build(today: date | None = None) -> tuple[str, str, list[str]]:
     if leaving:
         lv = [f"{n} ({datetime.fromisoformat(d).strftime('%-d %b')})" for d, n in sorted(leaving)[:4]]
         add("⏳ Leaving PS Plus: " + ", ".join(lv), "⏳ Leaving PS Plus: " + few(lv), 1); tags.append("hourglass")
+        row("plus-out", "⏳", "Leaving PS Plus", ", ".join(lv), "warn", "#plusSec")
     pp = load("psplus.json", {})
     def new_in_plus(slug, w):
         p = prices.get(slug, {})
@@ -144,6 +156,7 @@ def build(today: date | None = None) -> tuple[str, str, list[str]]:
     joined = [w["name"] for slug, w in wishlist.items() if new_in_plus(slug, w)]
     if joined:
         add("🎮 In PS Plus now, no need to buy: " + ", ".join(joined[:4]), "🎮 Now in PS Plus: " + few(joined), 2)
+        row("plus-in", "🎮", "Now in PS Plus", ", ".join(joined[:4]) + ": no need to buy", "good", "#discover")
 
     # wishlist price alerts (Swiss PS Store, checked each Monday)
     hits = []
@@ -154,6 +167,7 @@ def build(today: date | None = None) -> tuple[str, str, list[str]]:
             hits.append(f"{w['name']} CHF {p['price']:.2f}" + (f" ({extra})" if extra else ""))
     if hits:
         add("💸 Price alert: " + ", ".join(hits), "💸 Price alert: " + few([h.split(" (")[0] for h in hits]), 1); tags.append("moneybag")
+        row("price", "💸", "Price alert", ", ".join(hits), "good", "#discover")
 
     # backlog tidy-up, every 3 months
     tidy = load("tidy.json", {})
@@ -165,10 +179,12 @@ def build(today: date | None = None) -> tuple[str, str, list[str]]:
                 and g["name"] not in kept and g["name"] not in flags)
         if n >= 5:
             add(f"🧹 Backlog tidy-up is due: {n} long-untouched games to review (Play next)", "🧹 Backlog tidy-up is due", 7)
+            row("tidy", "🧹", "Backlog tidy-up", f"{n} long-untouched games to review", href="#tidySec")
 
     # Wrapped: the Monday of 14-20 December
     if today.month == 12 and 14 <= today.day <= 20:
         add(f"🎁 Your {today.year} Wrapped is ready", f"🎁 Your {today.year} Wrapped is ready", 1)
+        row("wrapped", "🎁", f"{today.year} Wrapped", "Your year in games is ready", "good", "wrapped.html")
         tags.append("gift")
 
     # a memory from this week in past years (memories.json, built by extras.py)
@@ -185,17 +201,20 @@ def build(today: date | None = None) -> tuple[str, str, list[str]]:
                 "started": f"you started {x['game']}"}[x["kind"]]
         n = today.year - x['y']
         add(f"📅 {n} year{'s' if n > 1 else ''} ago this {d.strftime('%A')}: {what}", f"📅 {n} year{'s' if n > 1 else ''} ago: {what}"[:60], 8)
+        row("memory", "📅", f"{n} year{'s' if n > 1 else ''} ago this {d.strftime('%A')}", what[:1].upper() + what[1:])
 
     login = data.get("login") or {}
     if login.get("error") == "login_expired":
         add("⚠️ PSN login expired: renew it to keep the dashboard updated.", "⚠️ PSN login expired: renew it", 0); tags.append("warning")
+        card["rows"].insert(0, {"kind": "login", "icon": "⚠️", "label": "PSN login expired", "text": "Renew it to keep the dashboard updated", "tone": "bad", "href": "index.html"})
     elif login.get("expires_estimate"):
         days = (datetime.fromisoformat(login["expires_estimate"]).date() - today).days
         if days <= 14:
             add(f"⚠️ PSN login expires in about {max(days, 0)} days: renew it soon.", f"⚠️ PSN login expires in ~{max(days, 0)} days", 0); tags.append("warning")
+            card["rows"].insert(0, {"kind": "login", "icon": "⚠️", "label": "PSN login", "text": f"Expires in about {max(days, 0)} days: renew it soon", "tone": "warn", "href": "index.html"})
 
     title = f"Game Shelf · week of {start.strftime('%-d %b')}"
-    digest = {"week": this_week, "date": today.isoformat(), "title": title, "lines": [i["full"] for i in items]}
+    digest = {"week": this_week, "date": today.isoformat(), "from": start.isoformat(), "title": title, "lines": [i["full"] for i in items], **card}
     top = sorted((i for i in items if i["short"]), key=lambda i: i["prio"])
     shown = sorted(top[:3], key=items.index)              # the 3 most important, in their usual order
     more = len(items) - len(shown) - (1 if plats else 0)     # the platinum is inside the "last week" line
