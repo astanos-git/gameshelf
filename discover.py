@@ -28,6 +28,8 @@ import fetch
 from fetch import norm
 import math
 
+import requests
+
 from recommend import IGNORED_TAGS, build_profile, engagement, fit, get, load
 
 ROOT = Path(__file__).parent
@@ -104,15 +106,68 @@ def reception(name: str, year: str | None) -> dict | None:
         return None
 
 
+YT_KEY = os.environ.get("YOUTUBE_API_KEY", "").strip()
+YT_OFF = False          # set when YouTube refuses (quota, bad key): no more lookups this run
+TRUSTED = {"playstation", "xbox", "ign", "gamespot", "gametrailers", "game trailers", "nintendo of america", "pc gamer"}
+NOT_TRAILER = re.compile(r"react|review|explained|\bvs\b|comparison|walkthrough|let.?s play|fan.?made|concept|\bmod\b|ending|\btop \d|parody|honest|analysis|breakdown|tier list|speedrun", re.I)
+
+
+def youtube_trailer(name: str, studios: list[str], today: str) -> dict:
+    """The game's official trailer on YouTube (one search, 100 of the 10,000 free daily units).
+    Scores the first results: the game's name in the title, "trailer", "official", posted by the game's publisher or
+    developer or by PlayStation, Xbox, IGN...; reactions, reviews, walkthroughs and fan-made videos are left out."""
+    global YT_OFF
+    try:
+        r = requests.get("https://www.googleapis.com/youtube/v3/search", timeout=20, params={
+            "part": "snippet", "type": "video", "maxResults": 8, "videoEmbeddable": "true",
+            "q": f"{name} official trailer", "key": YT_KEY})
+        if r.status_code in (400, 403):
+            YT_OFF = True
+            print(f"::warning::YouTube lookup refused ({r.status_code}): {r.text[:200]}")
+            return {}
+        r.raise_for_status()
+        items = r.json().get("items") or []
+    except Exception as e:
+        print(f"  trailer skipped for {name}: {e}")
+        return {}
+    words = [w for w in norm(name).split() if len(w) > 2 and w not in ("the", "and", "of")] or norm(name).split()
+    owners = {norm(x) for x in studios if x}
+    best, top = None, 0
+    for it in items:
+        sn = it.get("snippet") or {}
+        title, channel = html.unescape(sn.get("title") or ""), sn.get("channelTitle") or ""
+        t, ch = norm(title), norm(channel)
+        score = (4 if all(w in t.split() for w in words) else 0) + (3 if "trailer" in t else 0) + (2 if "official" in t else 0)
+        score += 3 if ch in TRUSTED or any(o and (o in ch or ch in o) for o in owners) else 0
+        score -= 8 if NOT_TRAILER.search(title) else 0
+        if score > top:
+            best, top = {"id": (it.get("id") or {}).get("videoId"), "title": title, "channel": channel}, score
+    if best and best["id"] and top >= 7:
+        print(f"  trailer for {name}: {best['title']} ({best['channel']})")
+        return {**best, "checked": today}
+    return {}
+
+
+def with_trailer(e: dict | None, today: str) -> dict | None:
+    """Adds e["yt"] once a trailer is found; without one, looks again every 2 weeks (trailers come out late)."""
+    if not e or not YT_KEY or YT_OFF or (e.get("yt") or {}).get("id"):
+        return e
+    last = (e.get("yt") or {}).get("checked")
+    if last and (date.fromisoformat(today) - date.fromisoformat(last)).days < 14:
+        return e
+    e["yt"] = youtube_trailer(e.get("name") or "", (e.get("publishers") or []) + (e.get("developers") or []), today) or {"checked": today}
+    return e
+
+
 def details(slug: str, key: str, cache: dict, today: str) -> dict | None:
     hit = cache.get(slug)
     if hit and not unreleased(hit, today) and hit.get("v") == 2:     # released and complete: kept for good
-        return hit
+        return with_trailer(hit, today)
     try:
         x = get(f"games/{slug}", key)
     except Exception as e:
         print(f"  details skipped for {slug}: {e}")
-        return hit
+        return with_trailer(hit, today)
     cache[slug] = {
         "name": x.get("name"), "released": x.get("released"), "tba": bool(x.get("tba")),
         "description": short_description(x.get("description_raw") or ""),
@@ -127,14 +182,14 @@ def details(slug: str, key: str, cache: dict, today: str) -> dict | None:
         # RAWG players: share who rated it "exceptional" or "recommended", and how many rated
         "loved": round(sum(r.get("percent") or 0 for r in x.get("ratings") or [] if r.get("title") in ("exceptional", "recommended"))) or None,
         "rating": x.get("rating") or None, "ratings_count": x.get("ratings_count") or 0,
-        **media(slug, key), "v": 2,
+        **media(slug, key), "v": 2, **({"yt": hit["yt"]} if hit and hit.get("yt") else {}),
     }
     released = cache[slug]["released"]
     if released and not cache[slug]["tba"] and released <= today:
         r = reception(cache[slug]["name"], released[:4])
         if r:
             cache[slug]["reception"] = r
-    return cache[slug]
+    return with_trailer(cache[slug], today)
 
 
 def summary(x: dict) -> dict:

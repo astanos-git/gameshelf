@@ -110,6 +110,9 @@ a.act.primary { background: var(--accent); color: var(--on-accent); border-color
 .item > .detail.show { padding: 0 0 12px; gap: 14px; border-top: 0; overflow: hidden; border-radius: 0 0 10px 10px; }
 .sc-hero { position: relative; aspect-ratio: 16 / 9; background: #0b0f18 center / cover no-repeat; color: #fff; overflow: hidden; }
 .sc-hero video, .sc-hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.sc-hero iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.sc-hero.playing { background: #000 !important; }
+.sc-hero.playing::after { display: none; }
 .sc-hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,8,15,.05) 35%, rgba(5,8,15,.88)); pointer-events: none; }
 .sc-over { position: absolute; left: 12px; right: 12px; bottom: 10px; z-index: 1; display: grid; gap: 6px; }
 .sc-over .ttl { font: 600 26px/1.05 var(--display); letter-spacing: .01em; text-shadow: 0 1px 12px rgba(0,0,0,.5); }
@@ -789,7 +792,7 @@ function discoverPanel(slug) {
   const rel = d.released || x.released, tba = d.tba ?? x.tba, mc = d.metacritic ?? x.metacritic;
   const pb = WISH[slug] ? priceBox(slug, WISH[slug]) : "";
   if (x.pending) return `<div class="detail">${pb}<p class="note">Added by name only: no details found yet. It's looked up again every Monday, and fills in here (and in your Monday push) once something turns up.</p></div>`;
-  const art = rz(d.art || x.image), mv = (d.movies || [])[0], shots = (d.shots || []).filter(u => u !== art);
+  const yt = d.yt?.id, art = rz(d.art || x.image), mv = yt ? null : (d.movies || [])[0], shots = (d.shots || []).filter(u => u !== art);
   const cd = countdown(rel, tba), mcCls = mc >= 75 ? "mcg" : mc >= 50 ? "mcm" : "mcb";
   const chips = [cd ? `<span class="sc-chip cd">${cd}</span>` : rel ? `<span class="sc-chip">${new Date(rel).getFullYear()}</span>` : "",
     mc ? `<span class="sc-chip ${mcCls}">Metacritic ${mc}</span>` : "",
@@ -797,7 +800,8 @@ function discoverPanel(slug) {
     d.added >= 50 ? `<span class="sc-chip">${big(d.added)} ${cd ? "waiting" : "players"}</span>` : ""].join("");
   const hero = `<div class="sc-hero" style="${art ? `background-image:url('${esc(art)}')` : ""}">
       ${mv && !calm() ? `<video muted autoplay loop playsinline preload="metadata" poster="${esc(mv.preview || art || "")}" src="${esc(mv.mp4)}"></video>` : ""}
-      ${mv ? `<button class="sc-play" type="button" data-movie="${esc(mv.hd || mv.mp4)}">▶ Trailer</button>` : `<a class="sc-play" href="${ytUrl(name)}" target="_blank" rel="noopener">▶ Trailer</a>`}
+      ${yt ? `<button class="sc-play" type="button" data-yt="${esc(yt)}" aria-label="Play the trailer">▶ Trailer</button>`
+        : mv ? `<button class="sc-play" type="button" data-movie="${esc(mv.hd || mv.mp4)}">▶ Trailer</button>` : `<a class="sc-play" href="${ytUrl(name)}" target="_blank" rel="noopener">▶ Trailer</a>`}
       <div class="sc-over"><span class="ttl">${esc(name)}</span><span class="sc-chips">${chips}</span></div></div>`;
   const strip = shots.length ? `<div class="sc-shots" data-shots='${esc(JSON.stringify(shots))}'>${shots.map((u, i) => `<button type="button" data-shot="${i}" aria-label="Screenshot ${i + 1}"><img src="${esc(u)}" alt="" loading="lazy"></button>`).join("")}</div>` : "";
   const why = x.why || x.reason;
@@ -818,7 +822,7 @@ function discoverPanel(slug) {
     ${d.reception ? `<blockquote class="sc-crit"><p>${esc(d.reception.text)}</p><cite>What critics said · <a href="${esc(d.reception.url)}" target="_blank" rel="noopener">Wikipedia</a></cite></blockquote>` : ""}
     ${love}${pb}
     ${facts.length ? `<dl class="facts">${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>` : ""}
-    <span class="links"><a href="${ytUrl(name)}" target="_blank" rel="noopener">Trailers on YouTube</a> · <a href="${esc(x.url || `https://rawg.io/games/${slug}`)}" target="_blank" rel="noopener">RAWG</a>${d.website ? ` · <a href="${esc(d.website)}" target="_blank" rel="noopener">Official site</a>` : ""}</span>
+    <span class="links"><a href="${yt ? `https://www.youtube.com/watch?v=${encodeURIComponent(yt)}` : ytUrl(name)}" target="_blank" rel="noopener">${yt ? "Trailer on YouTube" : "Trailers on YouTube"}</a> · <a href="${esc(x.url || `https://rawg.io/games/${slug}`)}" target="_blank" rel="noopener">RAWG</a>${d.website ? ` · <a href="${esc(d.website)}" target="_blank" rel="noopener">Official site</a>` : ""}</span>
   </div></div>`;
 }
 const calm = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -826,6 +830,13 @@ const calm = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
 document.addEventListener("click", e => {
   const more = e.target.closest(".sc-more");
   if (more) { const p = more.parentElement; p.textContent = p.dataset.full; return; }
+  const ytb = e.target.closest("[data-yt]");
+  if (ytb) {   // the official trailer, playing in place of the hero (youtube-nocookie: no YouTube cookies until you press play)
+    const hero = ytb.closest(".sc-hero");
+    hero.classList.add("playing");
+    hero.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(ytb.dataset.yt)}?autoplay=1&playsinline=1&rel=0&modestbranding=1" title="Trailer" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+    return;
+  }
   const play = e.target.closest("[data-movie]");
   if (play) { const v = play.parentElement.querySelector("video") || Object.assign(document.createElement("video"), { playsInline: true });
     if (!v.isConnected) { v.src = play.dataset.movie; play.parentElement.prepend(v); }
