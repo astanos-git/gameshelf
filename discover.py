@@ -109,6 +109,7 @@ def reception(name: str, year: str | None) -> dict | None:
 YT_KEY = os.environ.get("YOUTUBE_API_KEY", "").strip()
 YT_OFF = False          # set when YouTube refuses (quota, bad key): no more lookups this run
 TRUSTED = {"playstation", "xbox", "ign", "gamespot", "gametrailers", "game trailers", "nintendo of america", "pc gamer"}
+FAKE_CHANNELS = {"screen play", "teaser play", "kh studio", "smart fox", "zeus", "concept creator", "trailer bros", "fan made trailers"}   # they make fake "concept" trailers
 NOT_TRAILER = re.compile(r"react|review|explained|\bvs\b|comparison|walkthrough|let.?s play|fan.?made|concept|\bmod\b|ending|\btop \d|parody|honest|analysis|breakdown|tier list|speedrun", re.I)
 
 
@@ -137,7 +138,9 @@ def youtube_trailer(name: str, studios: list[str], today: str) -> dict:
         sn = it.get("snippet") or {}
         title, channel = html.unescape(sn.get("title") or ""), sn.get("channelTitle") or ""
         t, ch = norm(title), norm(channel)
-        score = (4 if all(w in t.split() for w in words) else 0) + (3 if "trailer" in t else 0) + (2 if "official" in t else 0)
+        if not all(w in t.split() for w in words) or ch in FAKE_CHANNELS:      # the game's whole name, from a real channel
+            continue
+        score = 4 + (3 if "trailer" in t else 0) + (2 if "official" in t else 0)
         score += 3 if ch in TRUSTED or any(o and (o in ch or ch in o) for o in owners) else 0
         score -= 8 if NOT_TRAILER.search(title) else 0
         if score > top:
