@@ -7813,10 +7813,10 @@
 "truetrophies": "2026-10-28"
 },
 "combined": {
-"difficulty": 3.0,
+"difficulty": 2,
 "glitched": 0,
-"hours": 9,
-"missable": 3,
+"hours": 7,
+"missable": 2,
 "online": 0,
 "playthroughs": 1
 },
@@ -7830,6 +7830,16 @@
 "online": 0,
 "playthroughs": 1,
 "url": "https://www.powerpyx.com/the-plucky-squire-trophy-guide-roadmap/"
+},
+"psthc": {
+"checked": "2026-12-09",
+"difficulty": 2,
+"hours": 7,
+"hours_text": "~7",
+"missable": 2,
+"online": 0,
+"playthroughs": 1,
+"url": "https://www.psthc.fr/unjeu/the-plucky-squire-ps5/guide-trophees.htm"
 },
 "truetrophies": {
 "hours": 9,

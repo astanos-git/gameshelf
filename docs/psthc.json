@@ -1,0 +1,13 @@
+{
+ "_about": "PSTHC (psthc.fr) guide numbers, added by hand (their site blocks automated reading). They win over PowerPyx and TrueTrophies. Key = game name as in data.json.",
+ "The Plucky Squire": {
+  "difficulty": 2,
+  "hours": 7,
+  "hours_text": "~7",
+  "missable": 2,
+  "online": 0,
+  "playthroughs": 1,
+  "url": "https://www.psthc.fr/unjeu/the-plucky-squire-ps5/guide-trophees.htm",
+  "checked": "2026-12-09"
+ }
+}

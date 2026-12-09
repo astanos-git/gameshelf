@@ -9,7 +9,9 @@ const GP = (() => {
   const fmtH = h => h >= 10 ? Math.round(h) + " h" : (Math.round(h * 2) / 2) + " h";
   const mcClass = m => m == null ? "none" : m >= 75 ? "good" : m >= 50 ? "mid" : "bad";
   const api = { ratings: {}, queue: [], difficulty: {} };
-  const SRC = { powerpyx: "PowerPyx", truetrophies: "TrueTrophies" };
+  const SRC = { psthc: "PSTHC", powerpyx: "PowerPyx", truetrophies: "TrueTrophies" };
+  // PSTHC can't be read automatically (bot protection): link to its guide, found by DuckDuckGo's "first result" search
+  const psthcUrl = name => `https://duckduckgo.com/?q=${encodeURIComponent("\\ site:psthc.fr " + name + " guide trophées")}`;
   // Platinum difficulty from trophy guides (difficulty.json, weekly): "Platinum 3/10 · ~120 h · 10 missable · 2 playthroughs"
   /* Your pace on a game: hours per week over the last ~4 weeks, from the Monday snapshots (plus hours since the
      last one). Finish forecast = time left (HowLongToBeat Main + Extras minus your hours) at that pace. */
@@ -35,7 +37,8 @@ const GP = (() => {
   };
   api.diffOf = x => [x.name, ...(x.aliases || [])].map(n => api.difficulty[n]).find(e => e?.combined && Object.keys(e.combined).length) || null;
   function diffLine(x) {
-    const e = api.diffOf(x); if (!e) return "";
+    const e = api.diffOf(x);
+    if (!e) return x.defined?.platinum ? `<div class="pdiff"><span class="pdiff-src"><a href="${psthcUrl(x.name)}" target="_blank" rel="noopener">PSTHC guide</a></span></div>` : "";
     const c = e.combined, bits = [];
     if (c.difficulty != null) bits.push(`<b>Platinum ${c.difficulty}/10</b>`);
     if (c.hours) bits.push(c.difficulty != null ? `~${c.hours} h` : `<b>Platinum ~${c.hours} h</b>`);
@@ -46,7 +49,8 @@ const GP = (() => {
     if (c.missable != null) bits.push(!c.missable ? "no missables" : x.base_status === "completed" || tt ? `${c.missable} missable${tt}` : `<span class="warn-miss">⚠️ ${c.missable} missable: read the guide before you start</span>`);
     if (c.online) bits.push(`${c.online} online`);
     if (c.glitched) bits.push(`${c.glitched} glitched`);
-    const srcs = Object.entries(e.sources || {}).filter(([, v]) => v).map(([k, v]) => `<a href="${esc(v.url)}" target="_blank" rel="noopener">${SRC[k] || k}${v.difficulty != null ? ` ${v.difficulty}/10` : ""}${v.hours ? ` · ${v.hours_text || v.hours} h` : ""}</a>`);
+    const srcs = Object.entries(e.sources || {}).filter(([, v]) => v).sort(([a], [b]) => Object.keys(SRC).indexOf(a) - Object.keys(SRC).indexOf(b)).map(([k, v]) => `<a href="${esc(v.url)}" target="_blank" rel="noopener">${SRC[k] || k}${v.difficulty != null ? ` ${v.difficulty}/10` : ""}${v.hours ? ` · ${v.hours_text || v.hours} h` : ""}</a>`);
+    if (!e.sources?.psthc) srcs.unshift(`<a href="${psthcUrl(x.name)}" target="_blank" rel="noopener">PSTHC guide</a>`);
     return `<div class="pdiff"><span>${bits.join(" · ")}</span><span class="pdiff-src">${srcs.join(" · ")}</span></div>`;
   }
 

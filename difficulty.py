@@ -243,7 +243,30 @@ LABELS = {"powerpyx": "PowerPyx", "truetrophies": "TrueTrophies"}
 
 # ---------------------------------------------------------------- main
 
+PSTHC = ROOT / "docs" / "psthc.json"   # PSTHC (psthc.fr) numbers, added by hand: their site blocks automated reading
+
+
+def with_psthc(store: dict) -> None:
+    """PSTHC's guide numbers win wherever we have them (the most accurate guides for difficulty and time)."""
+    try:
+        P = json.loads(PSTHC.read_text())
+    except Exception:
+        return
+    for name, v in P.items():
+        if name.startswith("_"):
+            continue
+        e = store["games"].setdefault(name, {"sources": {}, "checked": {}})
+        e.setdefault("sources", {})["psthc"] = v
+        e["combined"] = combine(e["sources"])
+
+
 def combine(src: dict) -> dict:
+    if src.get("psthc"):          # PSTHC first; the other guides only fill what it doesn't say
+        p, rest = src["psthc"], combine({k: v for k, v in src.items() if k != "psthc"})
+        out = {**rest, **{k: p[k] for k in ("difficulty", "hours", "missable", "online", "playthroughs", "glitched") if p.get(k) is not None}}
+        if p.get("missable") is not None:
+            out.pop("missable_src", None)
+        return out
     vals = [v for v in src.values() if v]
     pick = lambda k: [v[k] for v in vals if v.get(k) is not None]
     d, h = pick("difficulty"), pick("hours")
@@ -289,6 +312,7 @@ def check_one(name: str) -> str:
             continue
         entry["checked"][key] = today
     entry["combined"] = combine(entry["sources"])
+    with_psthc(store)
     OUT.write_text(json.dumps(store, ensure_ascii=False, indent=0, sort_keys=True))
     c = entry["combined"]
     return " · ".join(x for x in [f"{c['difficulty']}/10" if c.get("difficulty") is not None else "", f"~{c['hours']} h" if c.get("hours") else "",
@@ -373,10 +397,12 @@ def main() -> None:
             entry["combined"] = combine(entry["sources"])
             done += 1
             if done % 10 == 0:
-                OUT.write_text(json.dumps(store, ensure_ascii=False, indent=0, sort_keys=True))
+                with_psthc(store)
+    OUT.write_text(json.dumps(store, ensure_ascii=False, indent=0, sort_keys=True))
 
     store["updated_at"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
     store["blocked"] = blocked
+    with_psthc(store)
     OUT.write_text(json.dumps(store, ensure_ascii=False, indent=0, sort_keys=True))
     have = sum(1 for e in store["games"].values() if e.get("combined", {}).get("difficulty") is not None)
     pending = sum(1 for g in games if any(not store["games"].get(g["name"], {}).get("checked", {}).get(k) for k in SOURCES))
