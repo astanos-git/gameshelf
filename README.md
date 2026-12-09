@@ -142,7 +142,7 @@ Around 06:00 Swiss time it:
 5. looks up platinum difficulty for new games (PowerPyx and TrueTrophies; games without a guide are retried after 30 days);
 6. checks the PS Plus catalogue and the Swiss PS Store prices of your wishlist (`store.py`);
 7. rebuilds sessions, "On this day" and the calendar feed (`extras.py`, also after every refresh and save);
-8. sends the **Monday push**: short on purpose (the 3 most important lines, then "+N more"), since a phone only shows a few lines. Tapping it opens Play next, where a **This week** card at the top has the full text for 7 days (`digest.json`; **Hide** removes it until next Monday).
+8. sends the **Monday push**: one short, generic line ("Your weekly recap and new picks are ready"), plus a warning line only if your PSN login needs renewing. Tapping it opens Play next, where a **This week** card at the top has the full text for 7 days (`digest.json`; **Hide** removes it until next Monday).
 
 To run one part by hand: **Actions → Weekly recommendations → Run workflow** and choose *What to run*:
 - `full`: everything (it also replaces this week's picks);

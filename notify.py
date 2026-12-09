@@ -213,12 +213,14 @@ def build(today: date | None = None) -> tuple[str, str, list[str]]:
             add(f"⚠️ PSN login expires in about {max(days, 0)} days: renew it soon.", f"⚠️ PSN login expires in ~{max(days, 0)} days", 0); tags.append("warning")
             card["rows"].insert(0, {"kind": "login", "icon": "⚠️", "label": "PSN login", "text": f"Expires in about {max(days, 0)} days: renew it soon", "tone": "warn", "href": "index.html"})
 
-    title = f"Game Shelf · week of {start.strftime('%-d %b')}"
+    title = "Game Shelf · Your week"
     digest = {"week": this_week, "date": today.isoformat(), "from": start.isoformat(), "title": title, "lines": [i["full"] for i in items], **card}
-    top = sorted((i for i in items if i["short"]), key=lambda i: i["prio"])
-    shown = sorted(top[:3], key=items.index)              # the 3 most important, in their usual order
-    more = len(items) - len(shown) - (1 if plats else 0)     # the platinum is inside the "last week" line
-    message = "\n".join(i["short"] for i in shown) + (f"\n+{more} more · tap to see all" if more > 0 else "")
+    # The push stays short and generic: the full summary is the "Your week" card at the top of Play next.
+    # Only a PSN login problem is spelled out, since automatic refreshes stop until it's fixed.
+    message = ("Your weekly recap and new picks are ready." if picks else "Your weekly recap is ready.") + " Tap to see your week."
+    login = next((i for i in items if i["prio"] == 0), None)
+    if login:
+        message = login["short"] + "\n" + message
     return title, message, tags, digest
 
 
