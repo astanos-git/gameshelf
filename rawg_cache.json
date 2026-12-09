@@ -209,6 +209,15 @@
   "released": "2007-11-13",
   "slug": "assassins-creed"
  },
+ "Assassin's Creed Odyssey": {
+  "genres": [
+   "Action",
+   "RPG"
+  ],
+  "metacritic": 85,
+  "released": "2018-10-05",
+  "slug": "assassins-creed-odyssey"
+ },
  "Assassin's Creed® Freedom Cry": {
   "genres": [
    "Adventure",

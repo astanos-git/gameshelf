@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T21:52:33+00:00",
+ "generated_at": "2026-12-09T07:40:14+00:00",
  "login": {
   "fingerprint": "948aa65a52cc",
   "since": "2026-12-01T06:54:16+00:00",
@@ -61,32 +61,32 @@
      ],
      "progress": 3,
      "groups": {
-      "default": "Still Wakes The Deep",
-      "001": "Siren's Rest"
+      "001": "Siren's Rest",
+      "default": "Still Wakes The Deep"
      }
     }
    ],
    "rare": [
     {
-     "n": "Social Butterfly",
-     "t": "bronze",
-     "r": 21.9,
      "at": "2026-12-08T21:27:43+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42310_00/442656e1-9f20-4255-8524-6dfd441101e2.png"
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42310_00/442656e1-9f20-4255-8524-6dfd441101e2.png",
+     "n": "Social Butterfly",
+     "r": 21.9,
+     "t": "bronze"
     },
     {
-     "n": "The Sickening of the Calm",
-     "t": "bronze",
-     "r": 77.3,
      "at": "2026-12-08T21:35:42+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42310_00/d4e78cd5-1b72-4317-948d-34b29991b56c.png"
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42310_00/d4e78cd5-1b72-4317-948d-34b29991b56c.png",
+     "n": "The Sickening of the Calm",
+     "r": 77.3,
+     "t": "bronze"
     },
     {
-     "n": "All Beans and Forgiveness",
-     "t": "bronze",
-     "r": 86.1,
      "at": "2026-12-08T21:17:42+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42310_00/9944044f-1a24-48d1-876a-c1f379e9d2cb.png"
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42310_00/9944044f-1a24-48d1-876a-c1f379e9d2cb.png",
+     "n": "All Beans and Forgiveness",
+     "r": 86.1,
+     "t": "bronze"
     }
    ],
    "aliases": [
@@ -39245,7 +39245,7 @@
    "doing": []
   },
   {
-   "name": "Assassin's Creed® Odyssey",
+   "name": "Assassin's Creed Odyssey",
    "image": "https://image.api.playstation.com/cdn/EP0001/CUSA09303_00/OcSgsWiklQFHgqN4nHNaYduth5JYENoc.png",
    "platforms": [
     "PS4"
@@ -39327,8 +39327,8 @@
    ],
    "hltb": {
     "main": 45.67,
-    "extra": 85.55,
-    "complete": 145.45,
+    "extra": 85.62,
+    "complete": 145.69,
     "url": "https://howlongtobeat.com/game/57503"
    },
    "first_trophy_at": null,
