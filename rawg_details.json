@@ -54,7 +54,13 @@
   ],
   "tba": false,
   "v": 2,
-  "website": "https://www.anantagame.com/"
+  "website": "https://www.anantagame.com/",
+  "yt": {
+   "channel": "GameSpot",
+   "checked": "2026-12-09",
+   "id": "0o2RxCYn2OQ",
+   "title": "ANANTA - Official 8 Minute Gameplay Overview Trailer"
+  }
  },
  "anno-mutationem": {
   "description": "Welcome to the neon-covered, 2D-meets-3D Cyberpunk world of ANNO: Mutationem. In this Action-Adventure game with RPG elements you become Ann: a highly-skilled combat-trained lone wolf on a personal mission in the giant Metropolis, full of sinister mega-corporations, mysterious fringe groups and creatures more bizarre than words can express.",
@@ -171,7 +177,13 @@
   ],
   "tba": false,
   "v": 2,
-  "website": "https://505games.com/games/brothers/"
+  "website": "https://505games.com/games/brothers/",
+  "yt": {
+   "channel": "PlayStation",
+   "checked": "2026-12-09",
+   "id": "AvHklBn_wPU",
+   "title": "Brothers: A Tale of Two Sons Remake - Gameplay Trailer | PS5 Games"
+  }
  },
  "bully": {
   "added": 969,
@@ -213,7 +225,13 @@
   ],
   "tba": false,
   "v": 2,
-  "website": "https://www.rockstargames.com/bully/"
+  "website": "https://www.rockstargames.com/bully/",
+  "yt": {
+   "channel": "Rockstar Games",
+   "checked": "2026-12-09",
+   "id": "yqkynwFs9Hs",
+   "title": "Bully: Scholarship Edition Official Trailer"
+  }
  },
  "control-resonant": {
   "added": 203,
@@ -253,7 +271,13 @@
   ],
   "tba": false,
   "v": 2,
-  "website": "https://controlgame.com/en"
+  "website": "https://controlgame.com/en",
+  "yt": {
+   "channel": "IGN",
+   "checked": "2026-12-09",
+   "id": "sWjavVy0D1Y",
+   "title": "Control Resonant - Official 'Previously on Control' Trailer"
+  }
  },
  "cyberpunk-2077": {
   "added": 14099,
@@ -300,7 +324,13 @@
   ],
   "tba": false,
   "v": 2,
-  "website": "https://www.cyberpunk.net/"
+  "website": "https://www.cyberpunk.net/",
+  "yt": {
+   "channel": "PlayStation",
+   "checked": "2026-12-09",
+   "id": "h2bFDPWOq5A",
+   "title": "Cyberpunk 2077 - E3 2019 Cinematic Trailer | PS4"
+  }
  },
  "dark-souls-ii": {
   "description": "Dark Souls II is the third installment in the well-known Souls series. It’s a different game from all the others because of its directors. With Dark Souls II the main director and founder of Souls-like genre Hidetaka Miyazaki took place only as a supervisor of the project, leaving a place of the director of the game for two young video game designers Tomohiro Shibuya and Yui Tanimura.",
@@ -420,7 +450,13 @@
   ],
   "tba": false,
   "v": 2,
-  "website": null
+  "website": null,
+  "yt": {
+   "channel": "GameSpot",
+   "checked": "2026-12-09",
+   "id": "w6TJTHdgmts",
+   "title": "Fable Official Trailer | Xbox Games Showcase 2024"
+  }
  },
  "fez": {
   "added": 7048,
@@ -464,7 +500,13 @@
   ],
   "tba": false,
   "v": 2,
-  "website": "http://www.fezgame.com/"
+  "website": "http://www.fezgame.com/",
+  "yt": {
+   "channel": "GameSpot",
+   "checked": "2026-12-09",
+   "id": "q55RJ41hv4c",
+   "title": "FEZ Official Trailer"
+  }
  },
  "final-fantasy-xvi": {
   "description": "An epic dark fantasy world where the fate of the land is decided by the mighty Eikons and the Dominants who wield them.",
@@ -528,7 +570,10 @@
   ],
   "tba": false,
   "v": 2,
-  "website": "https://godofwar.playstation.com/"
+  "website": "https://godofwar.playstation.com/",
+  "yt": {
+   "checked": "2026-12-09"
+  }
  },
  "god-of-war-laufey": {
   "added": 49,
@@ -561,7 +606,13 @@
   ],
   "tba": false,
   "v": 2,
-  "website": null
+  "website": null,
+  "yt": {
+   "channel": "IGN",
+   "checked": "2026-12-09",
+   "id": "Dd9tLg9Z5Rw",
+   "title": "God of War Laufey - Official Pre-Orders Open Trailer"
+  }
  },
  "god-of-war-ragnarok": {
   "added": 2686,
@@ -604,7 +655,13 @@
   ],
   "tba": false,
   "v": 2,
-  "website": "https://blog.playstation.com/2021/09/09/first-look-at-god-of-war-ragnarok/"
+  "website": "https://blog.playstation.com/2021/09/09/first-look-at-god-of-war-ragnarok/",
+  "yt": {
+   "channel": "IGN",
+   "checked": "2026-12-09",
+   "id": "Dc5xOGS1oJ0",
+   "title": "God of War Ragnarok - Story Trailer | State of Play 2022"
+  }
  },
  "grand-theft-auto-san-andreas": {
   "description": "Grand Theft Auto - San Andreas is the seventh entry in the series in the GTA franchise, but only second big title after GTA - Vice City. Setting up in fictional state San Andreas, you follow the story of CJ, a member of one of the multiple gangs in the city. CJ's family is being attacked in drive shooting which resulted in the death of CJ's mother, so he returns to home from Liberty City.",
@@ -691,7 +748,13 @@
   ],
   "tba": false,
   "v": 2,
-  "website": null
+  "website": null,
+  "yt": {
+   "channel": "IGN",
+   "checked": "2026-12-09",
+   "id": "AbwFc288e8g",
+   "title": "Holstin - Official Trailer"
+  }
  },
  "humanity": {
   "added": 211,
@@ -737,7 +800,13 @@
   ],
   "tba": false,
   "v": 2,
-  "website": "https://humanity.game"
+  "website": "https://humanity.game",
+  "yt": {
+   "channel": "GameTrailers",
+   "checked": "2026-12-09",
+   "id": "PbmaFkWsdH8",
+   "title": "Humanity - Official Console & PC Launch Trailer"
+  }
  },
  "intergalactic-the-heretic-prophet": {
   "added": 33,
@@ -771,7 +840,13 @@
   ],
   "tba": true,
   "v": 2,
-  "website": null
+  "website": null,
+  "yt": {
+   "channel": "PlayStation",
+   "checked": "2026-12-09",
+   "id": "VLGy63pt9vA",
+   "title": "Intergalactic: The Heretic Prophet - Announcement Trailer | PS5 Games"
+  }
  },
  "kena-scars-of-kosmora": {
   "added": 66,
@@ -803,7 +878,13 @@
   ],
   "tba": false,
   "v": 2,
-  "website": null
+  "website": null,
+  "yt": {
+   "channel": "PlayStation",
+   "checked": "2026-12-09",
+   "id": "12EQpTwn4lY",
+   "title": "Kena: Scars of Kosmora - Announce Trailer | PS5 Games"
+  }
  },
  "mariachi-legends": {
   "added": 17,
@@ -838,7 +919,13 @@
   ],
   "tba": true,
   "v": 2,
-  "website": "https://www.halberdstudios.com/mariachi-legends"
+  "website": "https://www.halberdstudios.com/mariachi-legends",
+  "yt": {
+   "channel": "GameTrailers",
+   "checked": "2026-12-09",
+   "id": "5K139b5y_so",
+   "title": "Mariachi Legends - Official Release Window Trailer | Latin American Games Showcase TGA Edition 2025"
+  }
  },
  "marvels-spider-man-2": {
   "added": 1595,
@@ -886,7 +973,13 @@
   ],
   "tba": false,
   "v": 2,
-  "website": "https://blog.playstation.com/2021/09/09/marvels-spider-man-2-and-marvels-wolverine-revealed/"
+  "website": "https://blog.playstation.com/2021/09/09/marvels-spider-man-2-and-marvels-wolverine-revealed/",
+  "yt": {
+   "channel": "PlayStation",
+   "checked": "2026-12-09",
+   "id": "nq1M_Wc4FIc",
+   "title": "Marvel's Spider-Man 2 - Be Greater. Together. Trailer I PS5 Games"
+  }
  },
  "marvels-spider-man-3": {
   "added": 4,
@@ -917,7 +1010,13 @@
   "shots": [],
   "tba": true,
   "v": 2,
-  "website": "https://x.com/insomniacgames?s=09"
+  "website": "https://x.com/insomniacgames?s=09",
+  "yt": {
+   "channel": "Screen Play",
+   "checked": "2026-12-09",
+   "id": "TzdLzmL9jQ0",
+   "title": "Marvel's Spider-Man 3 - First Trailer | PS5 Games (4K)"
+  }
  },
  "marvels-venom": {
   "added": 4,
@@ -948,7 +1047,10 @@
   "shots": [],
   "tba": true,
   "v": 2,
-  "website": null
+  "website": null,
+  "yt": {
+   "checked": "2026-12-09"
+  }
  },
  "modern-warfare": {
   "description": "The fourth installment of a popular series, Call of Duty 4: Modern Warfare is split into two different, gameplay-wise, parts. The single-player campaign invites players to go through the episodic story, where players control six different characters.",
@@ -1018,7 +1120,13 @@
   ],
   "tba": false,
   "v": 2,
-  "website": "https://store.privatedivision.com/en/game/no-rest-for-the-wicked"
+  "website": "https://store.privatedivision.com/en/game/no-rest-for-the-wicked",
+  "yt": {
+   "channel": "Moon Studios",
+   "checked": "2026-12-09",
+   "id": "RmTU-DbFOd4",
+   "title": "No Rest for the Wicked Together | Co-op | Official Trailer"
+  }
  },
  "oddworld-new-n-tasty": {
   "added": 3502,
@@ -1070,7 +1178,13 @@
   ],
   "tba": false,
   "v": 2,
-  "website": "http://www.oddworld.com/"
+  "website": "http://www.oddworld.com/",
+  "yt": {
+   "channel": "PlayStation",
+   "checked": "2026-12-09",
+   "id": "gZknADLA8lQ",
+   "title": "Oddworld: New 'n' Tasty -- Gameplay Trailer"
+  }
  },
  "owlboy": {
   "added": 2463,
@@ -1124,7 +1238,13 @@
   ],
   "tba": false,
   "v": 2,
-  "website": "http://www.owlboygame.com"
+  "website": "http://www.owlboygame.com",
+  "yt": {
+   "channel": "Nintendo of America",
+   "checked": "2026-12-09",
+   "id": "dutS-F6amrE",
+   "title": "Owlboy Trailer - Nintendo Switch"
+  }
  },
  "phantom-blade-zero": {
   "added": 275,
@@ -1166,7 +1286,13 @@
   ],
   "tba": false,
   "v": 2,
-  "website": null
+  "website": null,
+  "yt": {
+   "channel": "IGN",
+   "checked": "2026-12-09",
+   "id": "qrh3KVLxdV4",
+   "title": "Phantom Blade Zero - Official Launch Trailer"
+  }
  },
  "pragmata": {
   "added": 582,
@@ -1208,7 +1334,13 @@
   ],
   "tba": false,
   "v": 2,
-  "website": null
+  "website": null,
+  "yt": {
+   "channel": "IGN",
+   "checked": "2026-12-09",
+   "id": "cWBdELprqqk",
+   "title": "Pragmata - Official Gameplay Trailer | TGS 2025"
+  }
  },
  "prince-of-persia-the-sands-of-time-remake": {
   "added": 1048,
@@ -1246,7 +1378,13 @@
   ],
   "tba": true,
   "v": 2,
-  "website": null
+  "website": null,
+  "yt": {
+   "channel": "PlayStation",
+   "checked": "2026-12-09",
+   "id": "htzq7EEXQs8",
+   "title": "Prince of Persia: The Sands of Time Remake - Official Trailer | PS4"
+  }
  },
  "ratchet-clank-rift-apart": {
   "added": 2098,
@@ -1294,7 +1432,13 @@
   ],
   "tba": false,
   "v": 2,
-  "website": null
+  "website": null,
+  "yt": {
+   "channel": "IGN",
+   "checked": "2026-12-09",
+   "id": "ePMKSVcTdS0",
+   "title": "Ratchet & Clank: Rift Apart - Official Gameplay Trailer"
+  }
  },
  "resident-evil-9-requiem": {
   "added": 652,
@@ -1335,7 +1479,13 @@
   ],
   "tba": false,
   "v": 2,
-  "website": null
+  "website": null,
+  "yt": {
+   "channel": "IGN",
+   "checked": "2026-12-09",
+   "id": "YoFXs6Ifna8",
+   "title": "Resident Evil 9: Requiem - Official Trailer | State of Play 2026"
+  }
  },
  "resident-evil-veronica": {
   "added": 25,
@@ -1372,7 +1522,13 @@
   ],
   "tba": false,
   "v": 2,
-  "website": null
+  "website": null,
+  "yt": {
+   "channel": "PlayStation",
+   "checked": "2026-12-09",
+   "id": "S4msqGQxSAg",
+   "title": "Resident Evil Veronica - Announcement Trailer | PS5 Games"
+  }
  },
  "shadows-die-twice": {
   "added": 8460,
@@ -1416,7 +1572,13 @@
   ],
   "tba": false,
   "v": 2,
-  "website": "http://www.sekirothegame.com"
+  "website": "http://www.sekirothegame.com",
+  "yt": {
+   "channel": "PlayStation",
+   "checked": "2026-12-09",
+   "id": "rXMX4YJ7Lks",
+   "title": "Sekiro: Shadows Die Twice - Official Launch Trailer | PS4"
+  }
  },
  "star-wars-jedi-knight-ii-jedi-outcast": {
   "description": "The Legacy of Star Wars Dark Forces™ and Star Wars® Jedi Knight lives on in the intense first-person action of Jedi Outcast. As Kyle Katarn, agent of the New Republic, use your Lightsaber and the full power of the Force to combat a new evil plaguing the galaxy. Wield over 8 Force abilities including the Jedi Mind Trick, Force Lightning and Force Grip.",
@@ -1525,7 +1687,13 @@
   ],
   "tba": false,
   "v": 2,
-  "website": null
+  "website": null,
+  "yt": {
+   "channel": "IGN",
+   "checked": "2026-12-09",
+   "id": "GLGD9kAESb0",
+   "title": "The Expanse: Osiris Reborn - Official Becoming the Captain Gameplay Trailer"
+  }
  },
  "the-last-of-us-part-2": {
   "added": 7522,
@@ -1567,7 +1735,13 @@
   ],
   "tba": false,
   "v": 2,
-  "website": "https://www.thelastofus.playstation.com/"
+  "website": "https://www.thelastofus.playstation.com/",
+  "yt": {
+   "channel": "PlayStation",
+   "checked": "2026-12-09",
+   "id": "vhII1qlcZ4E",
+   "title": "The Last of Us Part II - Official Story Trailer | PS4"
+  }
  },
  "the-swapper": {
   "description": "The Swapper is a classical platform game with several elements of Metroidvania focused on solving puzzles. The game follows a female astronaut stranded on the abandoned space research station in a science-fictional universe. Completing the game players will be able to learn more about the fate of researches and to restore the sequence of events held aboard the station.",
@@ -1634,7 +1808,13 @@
   ],
   "tba": true,
   "v": 2,
-  "website": "https://www.thewitcher.com/witcher4"
+  "website": "https://www.thewitcher.com/witcher4",
+  "yt": {
+   "channel": "IGN",
+   "checked": "2026-12-09",
+   "id": "yWMu6JeT2g8",
+   "title": "The Witcher 4 - Official Reveal Trailer | The Game Awards 2024"
+  }
  },
  "the-witcher-remake": {
   "added": 24,
@@ -1667,7 +1847,13 @@
   ],
   "tba": true,
   "v": 2,
-  "website": null
+  "website": null,
+  "yt": {
+   "channel": "GameSpot",
+   "checked": "2026-12-09",
+   "id": "3SRlpX0HODY",
+   "title": "The Witcher 3: Wild Hunt Remastered - Official Announcement Trailer"
+  }
  },
  "titan-quest-2": {
   "added": 109,
@@ -1702,7 +1888,13 @@
   ],
   "tba": false,
   "v": 2,
-  "website": null
+  "website": null,
+  "yt": {
+   "channel": "IGN",
+   "checked": "2026-12-09",
+   "id": "-Vt81WJkGLs",
+   "title": "Titan Quest 2 - Official Trailer | THQ Nordic Digital Showcase 2024"
+  }
  },
  "tomb-raider-catalyst": {
   "added": 84,
@@ -1734,7 +1926,13 @@
   ],
   "tba": false,
   "v": 2,
-  "website": null
+  "website": null,
+  "yt": {
+   "channel": "PlayStation",
+   "checked": "2026-12-09",
+   "id": "olOTdoW6XsQ",
+   "title": "Tomb Raider: Catalyst - Teaser Trailer | PS5 Games"
+  }
  },
  "tomb-raider-legacy-of-atlantis": {
   "added": 121,
@@ -1765,7 +1963,13 @@
   ],
   "tba": false,
   "v": 2,
-  "website": null
+  "website": null,
+  "yt": {
+   "channel": "IGN",
+   "checked": "2026-12-09",
+   "id": "XjHdv_8qLLA",
+   "title": "Tomb Raider: Legacy of Atlantis - Official 30th Anniversary Teaser Trailer"
+  }
  },
  "uncharted-4-a-thiefs-end": {
   "description": "Uncharted 4 is the final installment in the Uncharted series. The story follows Nathan Drake for the last time as he now searches for Captain Henry Avery's treasure.",
