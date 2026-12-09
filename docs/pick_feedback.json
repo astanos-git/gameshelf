@@ -257,6 +257,34 @@
    ]
   ]
  },
+ "bully": {
+  "at": "2026-12-09T06:16:53Z",
+  "feedback": "up",
+  "genres": [
+   "Adventure",
+   "Action",
+   "Simulation"
+  ],
+  "name": "Bully",
+  "tags": [
+   [
+    "atmospheric",
+    "Atmospheric"
+   ],
+   [
+    "action-adventure",
+    "Action-Adventure"
+   ],
+   [
+    "3rd-person-perspective",
+    "3rd-Person Perspective"
+   ],
+   [
+    "america",
+    "America"
+   ]
+  ]
+ },
  "dark-souls-ii": {
   "at": "2026-10-26T06:11:13Z",
   "feedback": "up",
@@ -818,6 +846,110 @@
    [
     "isometric",
     "Isometric"
+   ]
+  ]
+ },
+ "humanity": {
+  "at": "2026-12-09T06:16:53Z",
+  "feedback": "down",
+  "genres": [
+   "Action",
+   "Puzzle",
+   "Casual"
+  ],
+  "name": "Humanity",
+  "tags": [
+   [
+    "atmospheric",
+    "Atmospheric"
+   ],
+   [
+    "story-rich",
+    "Story Rich"
+   ],
+   [
+    "fantasy",
+    "Fantasy"
+   ],
+   [
+    "gore",
+    "Gore"
+   ],
+   [
+    "exploration",
+    "Exploration"
+   ],
+   [
+    "difficult",
+    "Difficult"
+   ],
+   [
+    "violent",
+    "Violent"
+   ],
+   [
+    "nudity",
+    "Nudity"
+   ],
+   [
+    "vr",
+    "VR"
+   ],
+   [
+    "sexual-content",
+    "Sexual Content"
+   ]
+  ]
+ },
+ "oddworld-new-n-tasty": {
+  "at": "2026-12-09T06:16:53Z",
+  "feedback": "up",
+  "genres": [
+   "Indie",
+   "Platformer",
+   "Adventure"
+  ],
+  "name": "Oddworld: New 'n' Tasty",
+  "tags": [
+   [
+    "atmospheric",
+    "Atmospheric"
+   ],
+   [
+    "sci-fi",
+    "Sci-fi"
+   ],
+   [
+    "funny",
+    "Funny"
+   ],
+   [
+    "difficult",
+    "Difficult"
+   ],
+   [
+    "comedy",
+    "Comedy"
+   ],
+   [
+    "stealth",
+    "Stealth"
+   ],
+   [
+    "controller-support",
+    "controller support"
+   ],
+   [
+    "side-scroller",
+    "Side Scroller"
+   ],
+   [
+    "3d-vision",
+    "3D Vision"
+   ],
+   [
+    "puzzle-platformer",
+    "Puzzle-Platformer"
    ]
   ]
  },
