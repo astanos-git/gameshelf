@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T21:27:13+00:00",
+ "generated_at": "2026-12-10T20:51:05+00:00",
  "login": {
   "fingerprint": "948aa65a52cc",
   "since": "2026-12-01T06:54:16+00:00",
@@ -9,10 +9,10 @@
   "online_id": "cwil79",
   "account_id": "5030476681465522602",
   "avatar": "http://static-resource.np.community.playstation.net/avatar/WWS_E/E0030.png",
-  "trophy_level": 333,
-  "level_progress": 98,
+  "trophy_level": 334,
+  "level_progress": 5,
   "earned": {
-   "bronze": 2793,
+   "bronze": 2797,
    "silver": 666,
    "gold": 235,
    "platinum": 25
@@ -27,12 +27,12 @@
    ],
    "owned": true,
    "acquired": "2026-05-27T16:28:09Z",
-   "hours": 0.8,
+   "hours": 2.0,
    "first_played": "2026-12-08T20:58:54.600000+00:00",
-   "last_played": "2026-12-09T20:47:41.410000+00:00",
-   "progress": 4,
+   "last_played": "2026-12-10T15:06:36.210000+00:00",
+   "progress": 8,
    "earned": {
-    "bronze": 4,
+    "bronze": 8,
     "silver": 0,
     "gold": 0,
     "platinum": 0
@@ -43,11 +43,11 @@
     "gold": 5,
     "platinum": 1
    },
-   "last_trophy": "2026-12-09T21:20:30+00:00",
+   "last_trophy": "2026-12-10T15:06:25+00:00",
    "has_trophies": true,
    "months": {
     "2026-12": [
-     4,
+     8,
      0,
      0,
      0
@@ -59,7 +59,7 @@
      "platforms": [
       "PS5"
      ],
-     "progress": 4,
+     "progress": 8,
      "groups": {
       "001": "Siren's Rest",
       "default": "Still Wakes The Deep"
@@ -75,37 +75,44 @@
      "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42310_00/442656e1-9f20-4255-8524-6dfd441101e2.png"
     },
     {
-     "n": "Breathe In, Breathe Out, Repeat",
+     "n": "Everything Breaks",
      "t": "bronze",
-     "r": 64.6,
-     "at": "2026-12-09T21:11:39+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42310_00/1ceb2940-0588-4765-b421-697e4431be70.png"
+     "r": 47.8,
+     "at": "2026-12-10T15:06:25+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42310_00/e9102e7f-aca0-4227-816b-ab48b1f016fd.png"
     },
     {
-     "n": "The Sickening of the Calm",
+     "n": "Eye of the Needle",
      "t": "bronze",
-     "r": 77.4,
-     "at": "2026-12-08T21:35:42+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42310_00/d4e78cd5-1b72-4317-948d-34b29991b56c.png"
+     "r": 52.6,
+     "at": "2026-12-10T14:49:32+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42310_00/f8a06640-a1c7-4142-a421-0f6743afc0a4.png"
     },
     {
-     "n": "All Beans and Forgiveness",
+     "n": "Fahrenheit 0451",
      "t": "bronze",
-     "r": 86.1,
-     "at": "2026-12-08T21:17:42+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42310_00/9944044f-1a24-48d1-876a-c1f379e9d2cb.png"
+     "r": 57.6,
+     "at": "2026-12-10T14:35:58+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42310_00/5ff24695-8b37-486b-9292-04ef44ea0cbd.png"
+    },
+    {
+     "n": "Home by Christmas",
+     "t": "bronze",
+     "r": 58.3,
+     "at": "2026-12-10T14:33:38+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42310_00/0340b312-7420-4ce6-9637-e82eb5eb77ca.png"
     }
    ],
    "aliases": [
     "Still Wakes The Deep"
    ],
-   "trophies_earned": 4,
+   "trophies_earned": 8,
    "trophies_total": 60,
    "platinum": false,
    "status": "started",
-   "last_activity": "2026-12-09T21:20:30+00:00",
+   "last_activity": "2026-12-10T15:06:36.210000+00:00",
    "hours_by_year": {
-    "2026": 0.8
+    "2026": 2.0
    },
    "metacritic": 77,
    "genres": [
@@ -190,31 +197,31 @@
      "total": 22
     }
    ],
-   "missing_n": 33,
+   "missing_n": 29,
    "base": {
-    "earned": 4,
+    "earned": 8,
     "total": 37,
-    "pct": 11
+    "pct": 22
    },
    "easy": [
     {
-     "n": "Home by Christmas",
+     "n": "I Am The King",
      "t": "bronze",
-     "r": 58.3,
+     "r": 45.0,
      "h": true,
      "p": null
     },
     {
-     "n": "Fahrenheit 0451",
+     "n": "Compression Ignition",
      "t": "bronze",
-     "r": 57.6,
+     "r": 40.4,
      "h": true,
      "p": null
     },
     {
-     "n": "Eye of the Needle",
+     "n": "Into the Belly of the Beast",
      "t": "bronze",
-     "r": 52.6,
+     "r": 38.3,
      "h": true,
      "p": null
     }
@@ -225,8 +232,8 @@
      "t": "bronze",
      "r": 5.4,
      "h": true,
-     "p": "7/13",
-     "pct": 54
+     "p": "8/13",
+     "pct": 62
     },
     {
      "n": "Greased Scotsman",
@@ -237,12 +244,12 @@
      "pct": 27
     },
     {
-     "n": "Full Fathom Five",
-     "t": "bronze",
-     "r": 6.6,
-     "h": null,
-     "p": "1/5",
-     "pct": 20
+     "n": "Body Count",
+     "t": "gold",
+     "r": 3.1,
+     "h": true,
+     "p": "5/19",
+     "pct": 26
     }
    ]
   },
@@ -36161,7 +36168,7 @@
    "doing": []
   },
   {
-   "name": "BioShock: The Collection",
+   "name": "BioShock : Legacy Collection",
    "image": "https://image.api.playstation.com/cdn/EP1001/CUSA03985_00/sFJ7c9F4a3IwgTx1owQzxI3LaKJ5nfy9.png",
    "platforms": [
     "PS4"
@@ -36226,12 +36233,7 @@
      "infinite"
     ]
    ],
-   "hltb": {
-    "main": 35.07,
-    "extra": 49.14,
-    "complete": 67.01,
-    "url": "https://howlongtobeat.com/game/42529"
-   },
+   "hltb": null,
    "first_trophy_at": null,
    "platinum_at": null,
    "dlc": [],
@@ -36241,7 +36243,7 @@
    "doing": []
   },
   {
-   "name": "BioShock Infinite: The Complete Edition",
+   "name": "BioShock Infinite : Legacy Edition",
    "image": "https://image.api.playstation.com/cdn/EP1001/CUSA03986_00/z9qTPT4vKRqL0sXvKCi2T7848hxsni2t.png",
    "platforms": [
     "PS4"
@@ -36267,24 +36269,19 @@
    "status": "unplayed",
    "last_activity": null,
    "hours_by_year": {},
-   "metacritic": 94,
+   "metacritic": null,
    "genres": [
     "Shooter",
     "Action"
    ],
    "released": "2013-07-30",
    "rawg_slug": "bioshock-infinite-clash-in-the-clouds",
-   "metacritic_source": "wikipedia",
+   "metacritic_source": null,
    "series": [],
    "developers": [],
    "publishers": [],
    "tags": [],
-   "hltb": {
-    "main": 3.16,
-    "extra": 5.08,
-    "complete": 9.39,
-    "url": "https://howlongtobeat.com/game/12648"
-   },
+   "hltb": null,
    "first_trophy_at": null,
    "platinum_at": null,
    "dlc": [],
@@ -59317,7 +59314,8 @@
    "2026-12-05": 3,
    "2026-12-07": 7,
    "2026-12-08": 3,
-   "2026-12-09": 1
+   "2026-12-09": 1,
+   "2026-12-10": 4
   },
   "weekday_hour": {
    "2011": [
@@ -59578,8 +59576,8 @@
     19,
     27,
     44,
-    51,
-    39,
+    54,
+    40,
     33,
     21,
     17,
@@ -62128,8 +62126,8 @@
     2,
     0,
     0,
-    5,
-    3,
+    8,
+    4,
     2,
     4,
     0,
@@ -62552,8 +62550,8 @@
     "buckets": [
      66,
      502,
-     2154,
-     997
+     2155,
+     1000
     ],
     "score": 26
    },
@@ -62687,8 +62685,8 @@
     "buckets": [
      9,
      66,
-     205,
-     65
+     206,
+     68
     ],
     "score": 29
    }

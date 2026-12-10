@@ -396,6 +396,15 @@
   "released": "2018-12-14",
   "slug": "big-crown-showdown"
  },
+ "BioShock : Legacy Collection": {
+  "genres": [
+   "Shooter",
+   "Action"
+  ],
+  "metacritic": 83,
+  "released": "2016-09-13",
+  "slug": "bioshock-the-collection"
+ },
  "BioShock Infinite": {
   "genres": [
    "Shooter",
@@ -404,6 +413,15 @@
   "metacritic": 94,
   "released": "2013-03-26",
   "slug": "bioshock-infinite"
+ },
+ "BioShock Infinite : Legacy Edition": {
+  "genres": [
+   "Shooter",
+   "Action"
+  ],
+  "metacritic": null,
+  "released": "2013-07-30",
+  "slug": "bioshock-infinite-clash-in-the-clouds"
  },
  "BioShock Infinite: The Complete Edition": {
   "genres": [
