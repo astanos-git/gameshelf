@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T20:51:05+00:00",
+ "generated_at": "2026-12-10T22:08:41+00:00",
  "login": {
   "fingerprint": "948aa65a52cc",
   "since": "2026-12-01T06:54:16+00:00",
@@ -10,9 +10,9 @@
   "account_id": "5030476681465522602",
   "avatar": "http://static-resource.np.community.playstation.net/avatar/WWS_E/E0030.png",
   "trophy_level": 334,
-  "level_progress": 5,
+  "level_progress": 10,
   "earned": {
-   "bronze": 2797,
+   "bronze": 2800,
    "silver": 666,
    "gold": 235,
    "platinum": 25
@@ -29,10 +29,10 @@
    "acquired": "2026-05-27T16:28:09Z",
    "hours": 2.0,
    "first_played": "2026-12-08T20:58:54.600000+00:00",
-   "last_played": "2026-12-10T15:06:36.210000+00:00",
-   "progress": 8,
+   "last_played": "2026-12-10T21:07:02.390000+00:00",
+   "progress": 12,
    "earned": {
-    "bronze": 8,
+    "bronze": 11,
     "silver": 0,
     "gold": 0,
     "platinum": 0
@@ -43,11 +43,11 @@
     "gold": 5,
     "platinum": 1
    },
-   "last_trophy": "2026-12-10T15:06:25+00:00",
+   "last_trophy": "2026-12-10T22:01:43+00:00",
    "has_trophies": true,
    "months": {
     "2026-12": [
-     8,
+     11,
      0,
      0,
      0
@@ -59,7 +59,7 @@
      "platforms": [
       "PS5"
      ],
-     "progress": 8,
+     "progress": 12,
      "groups": {
       "001": "Siren's Rest",
       "default": "Still Wakes The Deep"
@@ -75,42 +75,42 @@
      "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42310_00/442656e1-9f20-4255-8524-6dfd441101e2.png"
     },
     {
+     "n": "Into the Belly of the Beast",
+     "t": "bronze",
+     "r": 38.3,
+     "at": "2026-12-10T22:01:43+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42310_00/8edb4901-90fb-46e5-b026-efefa1160ce8.png"
+    },
+    {
+     "n": "Compression Ignition",
+     "t": "bronze",
+     "r": 40.4,
+     "at": "2026-12-10T21:51:23+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42310_00/81ab481f-e616-4144-835b-74bf837855fa.png"
+    },
+    {
+     "n": "I Am The King",
+     "t": "bronze",
+     "r": 45.0,
+     "at": "2026-12-10T21:25:59+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42310_00/ebc8a065-db76-47ca-adc1-478a1e819769.png"
+    },
+    {
      "n": "Everything Breaks",
      "t": "bronze",
      "r": 47.8,
      "at": "2026-12-10T15:06:25+00:00",
      "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42310_00/e9102e7f-aca0-4227-816b-ab48b1f016fd.png"
-    },
-    {
-     "n": "Eye of the Needle",
-     "t": "bronze",
-     "r": 52.6,
-     "at": "2026-12-10T14:49:32+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42310_00/f8a06640-a1c7-4142-a421-0f6743afc0a4.png"
-    },
-    {
-     "n": "Fahrenheit 0451",
-     "t": "bronze",
-     "r": 57.6,
-     "at": "2026-12-10T14:35:58+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42310_00/5ff24695-8b37-486b-9292-04ef44ea0cbd.png"
-    },
-    {
-     "n": "Home by Christmas",
-     "t": "bronze",
-     "r": 58.3,
-     "at": "2026-12-10T14:33:38+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42310_00/0340b312-7420-4ce6-9637-e82eb5eb77ca.png"
     }
    ],
    "aliases": [
     "Still Wakes The Deep"
    ],
-   "trophies_earned": 8,
+   "trophies_earned": 11,
    "trophies_total": 60,
    "platinum": false,
    "status": "started",
-   "last_activity": "2026-12-10T15:06:36.210000+00:00",
+   "last_activity": "2026-12-10T22:01:43+00:00",
    "hours_by_year": {
     "2026": 2.0
    },
@@ -197,31 +197,31 @@
      "total": 22
     }
    ],
-   "missing_n": 29,
+   "missing_n": 26,
    "base": {
-    "earned": 8,
+    "earned": 11,
     "total": 37,
-    "pct": 22
+    "pct": 30
    },
    "easy": [
     {
-     "n": "I Am The King",
+     "n": "Surfacing",
      "t": "bronze",
-     "r": 45.0,
+     "r": 35.1,
      "h": true,
      "p": null
     },
     {
-     "n": "Compression Ignition",
+     "n": "Beacon in the Dark",
      "t": "bronze",
-     "r": 40.4,
+     "r": 34.4,
      "h": true,
      "p": null
     },
     {
-     "n": "Into the Belly of the Beast",
+     "n": "Treading Water",
      "t": "bronze",
-     "r": 38.3,
+     "r": 33.7,
      "h": true,
      "p": null
     }
@@ -232,24 +232,24 @@
      "t": "bronze",
      "r": 5.4,
      "h": true,
-     "p": "8/13",
-     "pct": 62
+     "p": "11/13",
+     "pct": 85
+    },
+    {
+     "n": "Clear Down",
+     "t": "silver",
+     "r": 3.8,
+     "h": null,
+     "p": "4/8",
+     "pct": 50
     },
     {
      "n": "Greased Scotsman",
      "t": "gold",
      "r": 14.5,
      "h": true,
-     "p": "3/11",
-     "pct": 27
-    },
-    {
-     "n": "Body Count",
-     "t": "gold",
-     "r": 3.1,
-     "h": true,
-     "p": "5/19",
-     "pct": 26
+     "p": "5/11",
+     "pct": 45
     }
    ]
   },
@@ -59315,7 +59315,7 @@
    "2026-12-07": 7,
    "2026-12-08": 3,
    "2026-12-09": 1,
-   "2026-12-10": 4
+   "2026-12-10": 7
   },
   "weekday_hour": {
    "2011": [
@@ -59583,8 +59583,8 @@
     17,
     7,
     40,
-    77,
-    51,
+    79,
+    52,
     19,
     17,
     10,
@@ -62133,8 +62133,8 @@
     0,
     0,
     3,
-    9,
-    3,
+    11,
+    4,
     0,
     0,
     0,
@@ -62550,7 +62550,7 @@
     "buckets": [
      66,
      502,
-     2155,
+     2158,
      1000
     ],
     "score": 26
@@ -62685,7 +62685,7 @@
     "buckets": [
      9,
      66,
-     206,
+     209,
      68
     ],
     "score": 29
