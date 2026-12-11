@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T22:08:41+00:00",
+ "generated_at": "2026-12-11T09:59:44+00:00",
  "login": {
   "fingerprint": "948aa65a52cc",
   "since": "2026-12-01T06:54:16+00:00",
@@ -10,11 +10,11 @@
   "account_id": "5030476681465522602",
   "avatar": "http://static-resource.np.community.playstation.net/avatar/WWS_E/E0030.png",
   "trophy_level": 334,
-  "level_progress": 10,
+  "level_progress": 46,
   "earned": {
-   "bronze": 2800,
-   "silver": 666,
-   "gold": 235,
+   "bronze": 2808,
+   "silver": 667,
+   "gold": 237,
    "platinum": 25
   }
  },
@@ -27,14 +27,14 @@
    ],
    "owned": true,
    "acquired": "2026-05-27T16:28:09Z",
-   "hours": 2.0,
+   "hours": 5.0,
    "first_played": "2026-12-08T20:58:54.600000+00:00",
-   "last_played": "2026-12-10T21:07:02.390000+00:00",
-   "progress": 12,
+   "last_played": "2026-12-11T09:57:18.620000+00:00",
+   "progress": 37,
    "earned": {
-    "bronze": 11,
-    "silver": 0,
-    "gold": 0,
+    "bronze": 19,
+    "silver": 1,
+    "gold": 2,
     "platinum": 0
    },
    "defined": {
@@ -43,13 +43,13 @@
     "gold": 5,
     "platinum": 1
    },
-   "last_trophy": "2026-12-10T22:01:43+00:00",
+   "last_trophy": "2026-12-11T09:56:07+00:00",
    "has_trophies": true,
    "months": {
     "2026-12": [
-     11,
-     0,
-     0,
+     19,
+     1,
+     2,
      0
     ]
    },
@@ -59,7 +59,7 @@
      "platforms": [
       "PS5"
      ],
-     "progress": 12,
+     "progress": 37,
      "groups": {
       "001": "Siren's Rest",
       "default": "Still Wakes The Deep"
@@ -68,6 +68,13 @@
    ],
    "rare": [
     {
+     "n": "Snoop",
+     "t": "silver",
+     "r": 19.1,
+     "at": "2026-12-11T08:50:02+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42310_00/f141a622-acf3-4503-8488-49619d4305ca.png"
+    },
+    {
      "n": "Social Butterfly",
      "t": "bronze",
      "r": 21.9,
@@ -75,44 +82,37 @@
      "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42310_00/442656e1-9f20-4255-8524-6dfd441101e2.png"
     },
     {
-     "n": "Into the Belly of the Beast",
-     "t": "bronze",
-     "r": 38.3,
-     "at": "2026-12-10T22:01:43+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42310_00/8edb4901-90fb-46e5-b026-efefa1160ce8.png"
+     "n": "Walking Simulator",
+     "t": "gold",
+     "r": 23.5,
+     "at": "2026-12-11T09:56:07+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42310_00/a6859b9b-fae2-41b9-870f-9abbe3b99cdb.png"
     },
     {
-     "n": "Compression Ignition",
+     "n": "Cerebral Anoxia",
      "t": "bronze",
-     "r": 40.4,
-     "at": "2026-12-10T21:51:23+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42310_00/81ab481f-e616-4144-835b-74bf837855fa.png"
+     "r": 31.4,
+     "at": "2026-12-11T07:26:51+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42310_00/022f3eeb-a12d-4da0-bdc2-c028b8befc24.png"
     },
     {
-     "n": "I Am The King",
-     "t": "bronze",
-     "r": 45.0,
-     "at": "2026-12-10T21:25:59+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42310_00/ebc8a065-db76-47ca-adc1-478a1e819769.png"
-    },
-    {
-     "n": "Everything Breaks",
-     "t": "bronze",
-     "r": 47.8,
-     "at": "2026-12-10T15:06:25+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42310_00/e9102e7f-aca0-4227-816b-ab48b1f016fd.png"
+     "n": "Still Wakes The Deep",
+     "t": "gold",
+     "r": 32.1,
+     "at": "2026-12-11T09:56:07+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42310_00/0b1640ff-942a-4822-a810-95939b8f2b08.png"
     }
    ],
    "aliases": [
     "Still Wakes The Deep"
    ],
-   "trophies_earned": 11,
+   "trophies_earned": 22,
    "trophies_total": 60,
    "platinum": false,
    "status": "started",
-   "last_activity": "2026-12-10T22:01:43+00:00",
+   "last_activity": "2026-12-11T09:57:18.620000+00:00",
    "hours_by_year": {
-    "2026": 2.0
+    "2026": 5.0
    },
    "metacritic": 77,
    "genres": [
@@ -197,31 +197,31 @@
      "total": 22
     }
    ],
-   "missing_n": 26,
+   "missing_n": 15,
    "base": {
-    "earned": 11,
+    "earned": 22,
     "total": 37,
-    "pct": 30
+    "pct": 59
    },
    "easy": [
     {
-     "n": "Surfacing",
+     "n": "General Strike",
      "t": "bronze",
-     "r": 35.1,
+     "r": 22.4,
      "h": true,
      "p": null
     },
     {
-     "n": "Beacon in the Dark",
-     "t": "bronze",
-     "r": 34.4,
+     "n": "Greased Scotsman",
+     "t": "gold",
+     "r": 14.5,
      "h": true,
-     "p": null
+     "p": "8/11"
     },
     {
-     "n": "Treading Water",
+     "n": "Leaning Into It",
      "t": "bronze",
-     "r": 33.7,
+     "r": 11.4,
      "h": true,
      "p": null
     }
@@ -232,24 +232,24 @@
      "t": "bronze",
      "r": 5.4,
      "h": true,
-     "p": "11/13",
-     "pct": 85
+     "p": "12/13",
+     "pct": 92
     },
     {
-     "n": "Clear Down",
-     "t": "silver",
-     "r": 3.8,
-     "h": null,
-     "p": "4/8",
-     "pct": 50
+     "n": "Body Count",
+     "t": "gold",
+     "r": 3.1,
+     "h": true,
+     "p": "16/19",
+     "pct": 84
     },
     {
      "n": "Greased Scotsman",
      "t": "gold",
      "r": 14.5,
      "h": true,
-     "p": "5/11",
-     "pct": 45
+     "p": "8/11",
+     "pct": 73
     }
    ]
   },
@@ -28374,8 +28374,8 @@
    "metacritic_source": "rawg",
    "series": [
     "Persona",
-    "Dynasty Warriors",
-    "Persona 5"
+    "Persona 5",
+    "Musou"
    ],
    "developers": [
     "Omega Force"
@@ -59315,7 +59315,8 @@
    "2026-12-07": 7,
    "2026-12-08": 3,
    "2026-12-09": 1,
-   "2026-12-10": 7
+   "2026-12-10": 7,
+   "2026-12-11": 11
   },
   "weekday_hour": {
    "2011": [
@@ -59593,9 +59594,9 @@
     2,
     2,
     1,
-    5,
-    15,
-    34,
+    7,
+    19,
+    39,
     40,
     59,
     37,
@@ -62143,9 +62144,9 @@
     0,
     0,
     0,
-    2,
-    2,
     4,
+    6,
+    9,
     2,
     13,
     9,
@@ -62550,7 +62551,7 @@
     "buckets": [
      66,
      502,
-     2158,
+     2169,
      1000
     ],
     "score": 26
@@ -62685,10 +62686,10 @@
     "buckets": [
      9,
      66,
-     209,
+     220,
      68
     ],
-    "score": 29
+    "score": 28
    }
   }
  }
