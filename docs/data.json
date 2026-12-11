@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T18:50:52+00:00",
+ "generated_at": "2026-12-11T23:16:48+00:00",
  "login": {
   "fingerprint": "948aa65a52cc",
   "since": "2026-12-01T06:54:16+00:00",
@@ -10,15 +10,145 @@
   "account_id": "5030476681465522602",
   "avatar": "http://static-resource.np.community.playstation.net/avatar/WWS_E/E0030.png",
   "trophy_level": 334,
-  "level_progress": 48,
+  "level_progress": 63,
   "earned": {
-   "bronze": 2809,
+   "bronze": 2812,
    "silver": 667,
-   "gold": 237,
+   "gold": 238,
    "platinum": 25
   }
  },
  "games": [
+  {
+   "name": "Tenebris Somnia",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202605/0106/93cbe84e05f0cf38c15b0f59345ecb1c880c7ff930c7249c.png",
+   "platforms": [
+    "PS5"
+   ],
+   "owned": true,
+   "acquired": "2026-12-01T12:48:27Z",
+   "hours": 0.5,
+   "first_played": "2026-12-11T13:42:42.880000+00:00",
+   "last_played": "2026-12-11T20:45:08.970000+00:00",
+   "progress": 14,
+   "earned": {
+    "bronze": 3,
+    "silver": 0,
+    "gold": 1,
+    "platinum": 0
+   },
+   "defined": {
+    "bronze": 12,
+    "silver": 5,
+    "gold": 7,
+    "platinum": 1
+   },
+   "last_trophy": "2026-12-11T22:29:34+00:00",
+   "has_trophies": true,
+   "months": {
+    "2026-12": [
+     3,
+     0,
+     1,
+     0
+    ]
+   },
+   "trophy_lists": [
+    {
+     "id": "NPWR63398_00",
+     "platforms": [
+      "PS5"
+     ],
+     "progress": 14,
+     "groups": {}
+    }
+   ],
+   "rare": [
+    {
+     "n": "Iron and wax",
+     "t": "gold",
+     "r": 16.1,
+     "at": "2026-12-11T21:50:48+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/a8723840-4daa-48bf-84af-17738b69a629.png"
+    },
+    {
+     "n": "Thinking About Him, huh?",
+     "t": "bronze",
+     "r": 18.7,
+     "at": "2026-12-11T21:56:55+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/dd53ff9d-9262-45d4-a8a4-078f5a7d5ec9.png"
+    },
+    {
+     "n": "The Two Stooges",
+     "t": "bronze",
+     "r": 55.9,
+     "at": "2026-12-11T21:12:45+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/877686b4-74a7-4fae-80fb-b3ea59f0ca92.png"
+    },
+    {
+     "n": "Classics Never Die",
+     "t": "bronze",
+     "r": 59.0,
+     "at": "2026-12-11T22:29:34+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/251d881b-0cf4-4f3a-b03e-63c4601e4d73.png"
+    }
+   ],
+   "aliases": [],
+   "trophies_earned": 4,
+   "trophies_total": 25,
+   "platinum": false,
+   "status": "started",
+   "last_activity": "2026-12-11T22:29:34+00:00",
+   "hours_by_year": {
+    "2026": 0.5
+   },
+   "metacritic": 79,
+   "genres": [],
+   "released": null,
+   "rawg_slug": null,
+   "metacritic_source": "wikipedia",
+   "series": [],
+   "developers": [],
+   "publishers": [],
+   "tags": [],
+   "hltb": {
+    "main": 7.06,
+    "extra": 8.12,
+    "complete": 12.7,
+    "url": "https://howlongtobeat.com/game/139355"
+   },
+   "plat_rate": 4.8,
+   "rare_missing": 5,
+   "first_trophy_at": "2026-12-11T21:12:45+00:00",
+   "platinum_at": null,
+   "dlc": [],
+   "missing_n": 20,
+   "base": null,
+   "easy": [
+    {
+     "n": "Have You Chosen... Wisely?",
+     "t": "bronze",
+     "r": 50.0,
+     "h": null,
+     "p": null
+    },
+    {
+     "n": "Devora",
+     "t": "bronze",
+     "r": 46.1,
+     "h": null,
+     "p": null
+    },
+    {
+     "n": "De Relictis",
+     "t": "bronze",
+     "r": 33.2,
+     "h": null,
+     "p": null
+    }
+   ],
+   "doing": []
+  },
   {
    "name": "MIO: Memories in Orbit",
    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202409/1713/3b5f7fc00d2b9aabf35d6103f2be03e9985ebf853998aa57.png",
@@ -27,9 +157,9 @@
    ],
    "owned": true,
    "acquired": "2026-07-15T08:18:27Z",
-   "hours": 0.0,
+   "hours": 1.0,
    "first_played": "2026-12-11T17:17:22.300000+00:00",
-   "last_played": "2026-12-11T17:17:22.300000+00:00",
+   "last_played": "2026-12-11T18:15:51.120000+00:00",
    "progress": 1,
    "earned": {
     "bronze": 1,
@@ -65,11 +195,11 @@
    ],
    "rare": [
     {
-     "n": "First kill",
-     "t": "bronze",
-     "r": 75.3,
      "at": "2026-12-11T18:09:51+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47298_00/b01fe4da-5723-4ead-8f2a-d9d6b9b3902d.png"
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47298_00/b01fe4da-5723-4ead-8f2a-d9d6b9b3902d.png",
+     "n": "First kill",
+     "r": 75.3,
+     "t": "bronze"
     }
    ],
    "aliases": [],
@@ -77,8 +207,10 @@
    "trophies_total": 40,
    "platinum": false,
    "status": "started",
-   "last_activity": "2026-12-11T18:09:50+00:00",
-   "hours_by_year": {},
+   "last_activity": "2026-12-11T18:15:51.120000+00:00",
+   "hours_by_year": {
+    "2026": 1.0
+   },
    "metacritic": 81,
    "genres": [
     "Platformer"
@@ -122,100 +254,6 @@
      "n": "Getting stronger",
      "t": "bronze",
      "r": 65.6,
-     "h": null,
-     "p": null
-    }
-   ],
-   "doing": []
-  },
-  {
-   "name": "Tenebris Somnia",
-   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202605/0106/93cbe84e05f0cf38c15b0f59345ecb1c880c7ff930c7249c.png",
-   "platforms": [
-    "PS5"
-   ],
-   "owned": true,
-   "acquired": "2026-12-01T12:48:27Z",
-   "hours": 0.5,
-   "first_played": "2026-12-11T13:42:42.880000+00:00",
-   "last_played": "2026-12-11T14:48:45.480000+00:00",
-   "progress": 0,
-   "earned": {
-    "bronze": 0,
-    "silver": 0,
-    "gold": 0,
-    "platinum": 0
-   },
-   "defined": {
-    "bronze": 12,
-    "silver": 5,
-    "gold": 7,
-    "platinum": 1
-   },
-   "last_trophy": "2026-12-11T13:43:04+00:00",
-   "has_trophies": true,
-   "months": {},
-   "trophy_lists": [
-    {
-     "id": "NPWR63398_00",
-     "platforms": [
-      "PS5"
-     ],
-     "progress": 0,
-     "groups": {}
-    }
-   ],
-   "rare": [],
-   "aliases": [],
-   "trophies_earned": 0,
-   "trophies_total": 25,
-   "platinum": false,
-   "status": "started",
-   "last_activity": "2026-12-11T14:48:45.480000+00:00",
-   "hours_by_year": {
-    "2026": 0.5
-   },
-   "metacritic": 79,
-   "genres": [],
-   "released": null,
-   "rawg_slug": null,
-   "metacritic_source": "wikipedia",
-   "series": [],
-   "developers": [],
-   "publishers": [],
-   "tags": [],
-   "hltb": {
-    "main": 7.06,
-    "extra": 8.12,
-    "complete": 12.7,
-    "url": "https://howlongtobeat.com/game/139355"
-   },
-   "plat_rate": 4.8,
-   "rare_missing": 5,
-   "first_trophy_at": null,
-   "platinum_at": null,
-   "dlc": [],
-   "missing_n": 24,
-   "base": null,
-   "easy": [
-    {
-     "n": "Classics Never Die",
-     "t": "bronze",
-     "r": 59.0,
-     "h": null,
-     "p": null
-    },
-    {
-     "n": "The Two Stooges",
-     "t": "bronze",
-     "r": 55.9,
-     "h": null,
-     "p": null
-    },
-    {
-     "n": "Have You Chosen... Wisely?",
-     "t": "bronze",
-     "r": 50.0,
      "h": null,
      "p": null
     }
@@ -19477,8 +19515,8 @@
    "rawg_slug": "lego-2k-drive",
    "metacritic_source": "wikipedia",
    "series": [
-    "2K Drive",
-    "Lego"
+    "Lego",
+    "2K Drive"
    ],
    "developers": [
     "Visual Concepts"
@@ -59419,7 +59457,7 @@
    "2026-12-08": 3,
    "2026-12-09": 1,
    "2026-12-10": 7,
-   "2026-12-11": 12
+   "2026-12-11": 16
   },
   "weekday_hour": {
    "2011": [
@@ -59711,8 +59749,8 @@
     16,
     4,
     27,
-    82,
-    88,
+    85,
+    89,
     80,
     55,
     55,
@@ -62261,8 +62299,8 @@
     2,
     0,
     1,
-    6,
     9,
+    10,
     4,
     4,
     6,
@@ -62654,8 +62692,8 @@
     "buckets": [
      66,
      502,
-     2169,
-     1001
+     2171,
+     1003
     ],
     "score": 26
    },
@@ -62789,8 +62827,8 @@
     "buckets": [
      9,
      66,
-     220,
-     69
+     222,
+     71
     ],
     "score": 28
    }
