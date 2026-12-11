@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T15:12:05+00:00",
+ "generated_at": "2026-12-11T18:50:52+00:00",
  "login": {
   "fingerprint": "948aa65a52cc",
   "since": "2026-12-01T06:54:16+00:00",
@@ -10,15 +10,124 @@
   "account_id": "5030476681465522602",
   "avatar": "http://static-resource.np.community.playstation.net/avatar/WWS_E/E0030.png",
   "trophy_level": 334,
-  "level_progress": 46,
+  "level_progress": 48,
   "earned": {
-   "bronze": 2808,
+   "bronze": 2809,
    "silver": 667,
    "gold": 237,
    "platinum": 25
   }
  },
  "games": [
+  {
+   "name": "MIO: Memories in Orbit",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202409/1713/3b5f7fc00d2b9aabf35d6103f2be03e9985ebf853998aa57.png",
+   "platforms": [
+    "PS5"
+   ],
+   "owned": true,
+   "acquired": "2026-07-15T08:18:27Z",
+   "hours": 0.0,
+   "first_played": "2026-12-11T17:17:22.300000+00:00",
+   "last_played": "2026-12-11T17:17:22.300000+00:00",
+   "progress": 1,
+   "earned": {
+    "bronze": 1,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+   },
+   "defined": {
+    "bronze": 24,
+    "silver": 11,
+    "gold": 4,
+    "platinum": 1
+   },
+   "last_trophy": "2026-12-11T18:09:50+00:00",
+   "has_trophies": true,
+   "months": {
+    "2026-12": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "trophy_lists": [
+    {
+     "id": "NPWR47298_00",
+     "platforms": [
+      "PS5"
+     ],
+     "progress": 1,
+     "groups": {}
+    }
+   ],
+   "rare": [
+    {
+     "n": "First kill",
+     "t": "bronze",
+     "r": 75.3,
+     "at": "2026-12-11T18:09:51+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47298_00/b01fe4da-5723-4ead-8f2a-d9d6b9b3902d.png"
+    }
+   ],
+   "aliases": [],
+   "trophies_earned": 1,
+   "trophies_total": 40,
+   "platinum": false,
+   "status": "started",
+   "last_activity": "2026-12-11T18:09:50+00:00",
+   "hours_by_year": {},
+   "metacritic": 81,
+   "genres": [
+    "Platformer"
+   ],
+   "released": "2026-01-19",
+   "rawg_slug": "mio-memories-in-orbit",
+   "metacritic_source": "wikipedia",
+   "series": [],
+   "developers": [],
+   "publishers": [],
+   "tags": [],
+   "hltb": {
+    "main": 15.25,
+    "extra": 21.58,
+    "complete": 27.71,
+    "url": "https://howlongtobeat.com/game/152380"
+   },
+   "plat_rate": 9.9,
+   "rare_missing": 0,
+   "first_trophy_at": "2026-12-11T18:09:51+00:00",
+   "platinum_at": null,
+   "dlc": [],
+   "missing_n": 38,
+   "base": null,
+   "easy": [
+    {
+     "n": "Progress",
+     "t": "bronze",
+     "r": 75.7,
+     "h": null,
+     "p": null
+    },
+    {
+     "n": "Reach the bottom",
+     "t": "bronze",
+     "r": 70.9,
+     "h": null,
+     "p": null
+    },
+    {
+     "n": "Getting stronger",
+     "t": "bronze",
+     "r": 65.6,
+     "h": null,
+     "p": null
+    }
+   ],
+   "doing": []
+  },
   {
    "name": "Tenebris Somnia",
    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202605/0106/93cbe84e05f0cf38c15b0f59345ecb1c880c7ff930c7249c.png",
@@ -27,9 +136,9 @@
    ],
    "owned": true,
    "acquired": "2026-12-01T12:48:27Z",
-   "hours": 0.3,
+   "hours": 0.5,
    "first_played": "2026-12-11T13:42:42.880000+00:00",
-   "last_played": "2026-12-11T14:35:50.380000+00:00",
+   "last_played": "2026-12-11T14:48:45.480000+00:00",
    "progress": 0,
    "earned": {
     "bronze": 0,
@@ -62,9 +171,9 @@
    "trophies_total": 25,
    "platinum": false,
    "status": "started",
-   "last_activity": "2026-12-11T14:35:50.380000+00:00",
+   "last_activity": "2026-12-11T14:48:45.480000+00:00",
    "hours_by_year": {
-    "2026": 0.3
+    "2026": 0.5
    },
    "metacritic": 79,
    "genres": [],
@@ -3726,57 +3835,6 @@
      "p": null
     }
    ],
-   "doing": []
-  },
-  {
-   "name": "MIO: Memories in Orbit",
-   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202409/1713/3b5f7fc00d2b9aabf35d6103f2be03e9985ebf853998aa57.png",
-   "platforms": [
-    "PS5"
-   ],
-   "owned": true,
-   "acquired": "2026-07-15T08:18:27Z",
-   "hours": 0.0,
-   "first_played": null,
-   "last_played": null,
-   "progress": null,
-   "earned": null,
-   "defined": null,
-   "last_trophy": null,
-   "has_trophies": false,
-   "months": {},
-   "trophy_lists": [],
-   "rare": [],
-   "aliases": [],
-   "trophies_earned": 0,
-   "trophies_total": 0,
-   "platinum": false,
-   "status": "unplayed",
-   "last_activity": null,
-   "hours_by_year": {},
-   "metacritic": 81,
-   "genres": [
-    "Platformer"
-   ],
-   "released": "2026-01-19",
-   "rawg_slug": "mio-memories-in-orbit",
-   "metacritic_source": "wikipedia",
-   "series": [],
-   "developers": [],
-   "publishers": [],
-   "tags": [],
-   "hltb": {
-    "main": 15.25,
-    "extra": 21.58,
-    "complete": 27.71,
-    "url": "https://howlongtobeat.com/game/152380"
-   },
-   "first_trophy_at": null,
-   "platinum_at": null,
-   "dlc": [],
-   "missing_n": 0,
-   "base": null,
-   "easy": [],
    "doing": []
   },
   {
@@ -59361,7 +59419,7 @@
    "2026-12-08": 3,
    "2026-12-09": 1,
    "2026-12-10": 7,
-   "2026-12-11": 11
+   "2026-12-11": 12
   },
   "weekday_hour": {
    "2011": [
@@ -59650,7 +59708,7 @@
     49,
     66,
     33,
-    15,
+    16,
     4,
     27,
     82,
@@ -62200,7 +62258,7 @@
     10,
     28,
     9,
-    1,
+    2,
     0,
     1,
     6,
@@ -62597,7 +62655,7 @@
      66,
      502,
      2169,
-     1000
+     1001
     ],
     "score": 26
    },
@@ -62732,7 +62790,7 @@
      9,
      66,
      220,
-     68
+     69
     ],
     "score": 28
    }
