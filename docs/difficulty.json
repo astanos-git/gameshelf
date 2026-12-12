@@ -1,5 +1,7 @@
 {
-"blocked": {},
+"blocked": {
+"truetrophies": "403 at https://www.truetrophies.com/searchresults.aspx?search=Hollow+Knight"
+},
 "games": {
 "A Plague Tale: Innocence": {
 "checked": {
@@ -65,8 +67,7 @@
 },
 "ABSOLVER": {
 "checked": {
-"powerpyx": "2026-12-08",
-"truetrophies": "2026-12-08"
+"powerpyx": "2026-12-08"
 },
 "combined": {},
 "sources": {
@@ -76,8 +77,7 @@
 },
 "AC Brotherhood": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -87,8 +87,7 @@
 },
 "AC Revelations": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -98,8 +97,7 @@
 },
 "ACE COMBAT™ 7: SKIES UNKNOWN": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -321,8 +319,7 @@
 },
 "Amnesia: The Bunker": {
 "checked": {
-"powerpyx": "2026-12-08",
-"truetrophies": "2026-12-08"
+"powerpyx": "2026-12-08"
 },
 "combined": {},
 "sources": {
@@ -436,6 +433,31 @@
 }
 }
 },
+"Assassin's Creed Odyssey": {
+"checked": {
+"powerpyx": "2026-12-12"
+},
+"combined": {
+"difficulty": 3.5,
+"glitched": 7,
+"hours": 65,
+"missable": 1,
+"online": 0,
+"playthroughs": 1
+},
+"sources": {
+"powerpyx": {
+"difficulty": 3.5,
+"glitched": 7,
+"hours": 65,
+"hours_text": "60–70",
+"missable": 1,
+"online": 0,
+"playthroughs": 1,
+"url": "https://www.powerpyx.com/assassins-creed-odyssey-trophy-guide-roadmap/"
+}
+}
+},
 "Assassin's Creed® Freedom Cry": {
 "checked": {
 "powerpyx": "2026-12-08",
@@ -458,8 +480,7 @@
 },
 "Assassin's Creed® III": {
 "checked": {
-"powerpyx": "2026-10-28",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-10-28"
 },
 "combined": {
 "difficulty": 3.0,
@@ -644,8 +665,7 @@
 },
 "BATMAN™: ARKHAM KNIGHT": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -675,8 +695,7 @@
 },
 "Batman": {
 "checked": {
-"powerpyx": "2026-12-08",
-"truetrophies": "2026-12-08"
+"powerpyx": "2026-12-08"
 },
 "combined": {},
 "sources": {
@@ -891,6 +910,15 @@
 }
 }
 },
+"BioShock : Legacy Collection": {
+"checked": {
+"powerpyx": "2026-12-12"
+},
+"combined": {},
+"sources": {
+"powerpyx": null
+}
+},
 "BioShock Infinite": {
 "checked": {
 "powerpyx": "2026-11-30",
@@ -911,10 +939,18 @@
 }
 }
 },
+"BioShock Infinite : Legacy Edition": {
+"checked": {
+"powerpyx": "2026-12-12"
+},
+"combined": {},
+"sources": {
+"powerpyx": null
+}
+},
 "BioShock Infinite: The Complete Edition": {
 "checked": {
-"powerpyx": "2026-12-08",
-"truetrophies": "2026-12-08"
+"powerpyx": "2026-12-08"
 },
 "combined": {},
 "sources": {
@@ -924,8 +960,7 @@
 },
 "BioShock: The Collection": {
 "checked": {
-"powerpyx": "2026-12-08",
-"truetrophies": "2026-12-08"
+"powerpyx": "2026-12-08"
 },
 "combined": {},
 "sources": {
@@ -935,8 +970,7 @@
 },
 "Black Desert": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -1091,8 +1125,7 @@
 },
 "Bound": {
 "checked": {
-"powerpyx": "2026-12-08",
-"truetrophies": "2026-12-08"
+"powerpyx": "2026-12-08"
 },
 "combined": {},
 "sources": {
@@ -1122,8 +1155,7 @@
 },
 "Bye Sweet Carole": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -1133,8 +1165,7 @@
 },
 "Bō: Path of the Teal Lotus": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -1184,8 +1215,7 @@
 },
 "Call of Duty®: Black Ops Cold War": {
 "checked": {
-"powerpyx": "2026-10-28",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-10-28"
 },
 "combined": {
 "difficulty": 7.0,
@@ -1211,8 +1241,7 @@
 },
 "Call of Duty®: Black Ops III": {
 "checked": {
-"powerpyx": "2026-10-28",
-"truetrophies": "2026-12-08"
+"powerpyx": "2026-10-28"
 },
 "combined": {
 "difficulty": 6.0,
@@ -1278,8 +1307,7 @@
 },
 "Chivalry 2": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -1443,8 +1471,7 @@
 },
 "CrossCode": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -1559,8 +1586,7 @@
 },
 "DEATH STRANDING 2: ON THE BEACH": {
 "checked": {
-"powerpyx": "2026-10-28",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-10-28"
 },
 "combined": {
 "difficulty": 3.0,
@@ -1675,8 +1701,7 @@
 },
 "DOOM": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -1686,8 +1711,7 @@
 },
 "DRAGON BALL XENOVERSE 2": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -1793,8 +1817,7 @@
 },
 "Darksiders II": {
 "checked": {
-"powerpyx": "2026-10-28",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-10-28"
 },
 "combined": {
 "difficulty": 6.0,
@@ -1820,8 +1843,7 @@
 },
 "Darksiders III": {
 "checked": {
-"powerpyx": "2026-10-28",
-"truetrophies": "2026-12-08"
+"powerpyx": "2026-10-28"
 },
 "combined": {
 "difficulty": 6.0,
@@ -1867,8 +1889,7 @@
 },
 "DayZ": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -1973,8 +1994,7 @@
 },
 "Dead by Daylight": {
 "checked": {
-"powerpyx": "2026-12-08",
-"truetrophies": "2026-12-08"
+"powerpyx": "2026-12-08"
 },
 "combined": {},
 "sources": {
@@ -2004,8 +2024,7 @@
 },
 "Deep Rock Galactic": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -2015,8 +2034,7 @@
 },
 "Destiny 2": {
 "checked": {
-"powerpyx": "2026-10-28",
-"truetrophies": "2026-12-08"
+"powerpyx": "2026-10-28"
 },
 "combined": {
 "difficulty": 5.0,
@@ -2262,8 +2280,7 @@
 },
 "Dragon Age™: The Veilguard": {
 "checked": {
-"powerpyx": "2026-10-28",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-10-28"
 },
 "combined": {
 "difficulty": 3.0,
@@ -2455,8 +2472,7 @@
 },
 "EA SPORTS FC™ 26": {
 "checked": {
-"powerpyx": "2026-10-28",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-10-28"
 },
 "combined": {
 "difficulty": 2.0,
@@ -2534,8 +2550,7 @@
 },
 "EARTH DEFENSE FORCE:WORLD BROTHERS 2": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -2777,8 +2792,7 @@
 },
 "FIFA 12": {
 "checked": {
-"powerpyx": "2026-10-28",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-10-28"
 },
 "combined": {
 "difficulty": 3.0,
@@ -2956,8 +2970,7 @@
 },
 "Fallout 76": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -2967,8 +2980,7 @@
 },
 "Farpoint": {
 "checked": {
-"powerpyx": "2026-12-08",
-"truetrophies": "2026-12-08"
+"powerpyx": "2026-12-08"
 },
 "combined": {},
 "sources": {
@@ -3018,8 +3030,7 @@
 },
 "Fortnite": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -3029,8 +3040,7 @@
 },
 "Friday the 13th: The Game": {
 "checked": {
-"powerpyx": "2026-12-08",
-"truetrophies": "2026-12-08"
+"powerpyx": "2026-12-08"
 },
 "combined": {},
 "sources": {
@@ -3434,8 +3444,7 @@
 },
 "Grand Kingdom": {
 "checked": {
-"powerpyx": "2026-12-08",
-"truetrophies": "2026-12-08"
+"powerpyx": "2026-12-08"
 },
 "combined": {},
 "sources": {
@@ -3497,8 +3506,7 @@
 },
 "GreedFall": {
 "checked": {
-"powerpyx": "2026-12-08",
-"truetrophies": "2026-12-08"
+"powerpyx": "2026-12-08"
 },
 "combined": {},
 "sources": {
@@ -3608,8 +3616,7 @@
 },
 "HUNT: SHOWDOWN 1896": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -3671,8 +3678,7 @@
 },
 "Hellblade II: Senua’s Saga": {
 "checked": {
-"powerpyx": "2026-10-28",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-10-28"
 },
 "combined": {
 "difficulty": 7.0,
@@ -3858,8 +3864,7 @@
 },
 "Hollow Knight": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -3869,8 +3874,7 @@
 },
 "Hollow Knight: Silksong": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -3996,8 +4000,7 @@
 },
 "I Have No Mouth, and I Must Scream": {
 "checked": {
-"powerpyx": "2026-12-08",
-"truetrophies": "2026-12-08"
+"powerpyx": "2026-12-08"
 },
 "combined": {},
 "sources": {
@@ -4059,8 +4062,7 @@
 },
 "Iconoclasts": {
 "checked": {
-"powerpyx": "2026-12-08",
-"truetrophies": "2026-12-08"
+"powerpyx": "2026-12-08"
 },
 "combined": {},
 "sources": {
@@ -4176,8 +4178,7 @@
 },
 "Journey to Foundation": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -4281,8 +4282,7 @@
 },
 "KINGDOM HEARTS Ⅲ": {
 "checked": {
-"powerpyx": "2026-10-28",
-"truetrophies": "2026-12-08"
+"powerpyx": "2026-10-28"
 },
 "combined": {
 "difficulty": 3.0,
@@ -4702,8 +4702,7 @@
 },
 "Life Is Strange™": {
 "checked": {
-"powerpyx": "2026-12-08",
-"truetrophies": "2026-12-08"
+"powerpyx": "2026-12-08"
 },
 "combined": {},
 "sources": {
@@ -4745,8 +4744,7 @@
 },
 "Little Nightmares II": {
 "checked": {
-"powerpyx": "2026-10-28",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-10-28"
 },
 "combined": {
 "difficulty": 3.0,
@@ -4868,8 +4866,7 @@
 },
 "MIO: Memories in Orbit": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -4921,8 +4918,7 @@
 },
 "Mafia II": {
 "checked": {
-"powerpyx": "2026-10-28",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-10-28"
 },
 "combined": {
 "difficulty": 3.0,
@@ -5006,8 +5002,7 @@
 },
 "Mafia: Trilogy": {
 "checked": {
-"powerpyx": "2026-12-08",
-"truetrophies": "2026-12-08"
+"powerpyx": "2026-12-08"
 },
 "combined": {},
 "sources": {
@@ -5017,8 +5012,7 @@
 },
 "Marvel's Spider-Man": {
 "checked": {
-"powerpyx": "2026-10-28",
-"truetrophies": "2026-12-08"
+"powerpyx": "2026-10-28"
 },
 "combined": {
 "difficulty": 2.0,
@@ -5073,8 +5067,7 @@
 },
 "Marvel’s Spider-Man: Miles Morales": {
 "checked": {
-"powerpyx": "2026-10-28",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-10-28"
 },
 "combined": {
 "difficulty": 2.0,
@@ -5219,8 +5212,7 @@
 },
 "Mighty No. 9": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -5230,8 +5222,7 @@
 },
 "Minecraft Legends": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -5274,8 +5265,7 @@
 },
 "Monster Train 2": {
 "checked": {
-"powerpyx": "2026-11-09",
-"truetrophies": "2026-11-09"
+"powerpyx": "2026-12-12"
 },
 "combined": {},
 "sources": {
@@ -5347,8 +5337,7 @@
 },
 "Moss II VR": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -5378,8 +5367,7 @@
 },
 "NARUTO TO BORUTO: SHINOBI STRIKER": {
 "checked": {
-"powerpyx": "2026-10-28",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-10-28"
 },
 "combined": {
 "difficulty": 5.5,
@@ -5405,8 +5393,7 @@
 },
 "NBA 2K20": {
 "checked": {
-"powerpyx": "2026-12-08",
-"truetrophies": "2026-12-08"
+"powerpyx": "2026-12-08"
 },
 "combined": {},
 "sources": {
@@ -5416,8 +5403,7 @@
 },
 "NBA 2K23": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -5567,8 +5553,7 @@
 },
 "Never Alone": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -5798,8 +5783,7 @@
 },
 "OlliOlli World": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -5859,8 +5843,7 @@
 },
 "P.T.": {
 "checked": {
-"powerpyx": "2026-12-08",
-"truetrophies": "2026-12-08"
+"powerpyx": "2026-12-08"
 },
 "combined": {},
 "sources": {
@@ -5870,8 +5853,7 @@
 },
 "PAC-MAN WORLD Re-PAC": {
 "checked": {
-"powerpyx": "2026-10-28",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-10-28"
 },
 "combined": {
 "difficulty": 7.0,
@@ -6009,8 +5991,7 @@
 },
 "Powers": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -6020,8 +6001,7 @@
 },
 "Predator: Hunting Grounds": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -6072,8 +6052,7 @@
 },
 "Ratchet & Clank™": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -6241,8 +6220,7 @@
 },
 "Rez Infinite": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -6391,8 +6369,7 @@
 },
 "SHINOBI: Art of Vengeance": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -6474,8 +6451,7 @@
 },
 "SILENT HILL: The Short Message": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -6657,8 +6633,7 @@
 },
 "STAR WARS™: Squadrons": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -6878,8 +6853,7 @@
 },
 "Skul: The Hero Slayer": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -6923,8 +6897,7 @@
 },
 "Sniper Elite: Resistance": {
 "checked": {
-"powerpyx": "2026-10-28",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-10-28"
 },
 "combined": {
 "difficulty": 5.0,
@@ -7034,8 +7007,7 @@
 },
 "StarBlood Arena™": {
 "checked": {
-"powerpyx": "2026-12-08",
-"truetrophies": "2026-12-08"
+"powerpyx": "2026-12-08"
 },
 "combined": {},
 "sources": {
@@ -7085,8 +7057,7 @@
 },
 "Stranded Deep": {
 "checked": {
-"powerpyx": "2026-12-08",
-"truetrophies": "2026-12-08"
+"powerpyx": "2026-12-08"
 },
 "combined": {},
 "sources": {
@@ -7389,8 +7360,7 @@
 },
 "Tenebris Somnia": {
 "checked": {
-"powerpyx": "2026-12-08",
-"truetrophies": "2026-12-08"
+"powerpyx": "2026-12-08"
 },
 "combined": {},
 "sources": {
@@ -7400,8 +7370,7 @@
 },
 "The Alters": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -7639,8 +7608,7 @@
 },
 "The Last of Us™": {
 "checked": {
-"powerpyx": "2026-10-28",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-10-28"
 },
 "combined": {
 "difficulty": 2.0,
@@ -7782,8 +7750,7 @@
 },
 "The Persistence": {
 "checked": {
-"powerpyx": "2026-10-28",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-10-28"
 },
 "combined": {
 "difficulty": 5.0,
@@ -7851,8 +7818,7 @@
 },
 "The Room VR: A Dark Matter": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -7862,8 +7828,7 @@
 },
 "The Texas Chain Saw Massacre": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -7933,8 +7898,7 @@
 },
 "The Walking Dead: Saints & Sinners": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -8024,8 +7988,7 @@
 },
 "Thumper": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -8141,8 +8104,7 @@
 },
 "Tomb Raider I-III Remastered Starring Lara Croft": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -8152,8 +8114,7 @@
 },
 "Tomb Raider IV-VI Remastered": {
 "checked": {
-"powerpyx": "2026-11-09",
-"truetrophies": "2026-11-09"
+"powerpyx": "2026-12-12"
 },
 "combined": {},
 "sources": {
@@ -8205,8 +8166,7 @@
 },
 "Trials Fusion™": {
 "checked": {
-"powerpyx": "2026-12-08",
-"truetrophies": "2026-12-08"
+"powerpyx": "2026-12-08"
 },
 "combined": {},
 "sources": {
@@ -8248,8 +8208,7 @@
 },
 "Ultros": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -8374,8 +8333,7 @@
 },
 "Uncharted™: The Nathan Drake Collection": {
 "checked": {
-"powerpyx": "2026-12-08",
-"truetrophies": "2026-12-08"
+"powerpyx": "2026-12-08"
 },
 "combined": {},
 "sources": {
@@ -8405,8 +8363,7 @@
 },
 "Until Then": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -8416,8 +8373,7 @@
 },
 "Until You Fall": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -8459,8 +8415,7 @@
 },
 "VANQUISH": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -8540,8 +8495,7 @@
 },
 "Visage": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -8667,8 +8621,7 @@
 },
 "Wobbly Life": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -8731,8 +8684,7 @@
 },
 "Worms Rumble": {
 "checked": {
-"powerpyx": "2026-12-08",
-"truetrophies": "2026-12-08"
+"powerpyx": "2026-12-08"
 },
 "combined": {},
 "sources": {
@@ -8764,8 +8716,7 @@
 },
 "Yakuza Kiwami": {
 "checked": {
-"powerpyx": "2026-12-08",
-"truetrophies": "2026-12-08"
+"powerpyx": "2026-12-08"
 },
 "combined": {},
 "sources": {
@@ -8827,8 +8778,7 @@
 },
 "despelote": {
 "checked": {
-"powerpyx": "2026-11-30",
-"truetrophies": "2026-11-30"
+"powerpyx": "2026-11-30"
 },
 "combined": {},
 "sources": {
@@ -8897,5 +8847,5 @@
 }
 }
 },
-"updated_at": "2026-12-08T17:27:57+00:00"
+"updated_at": "2026-12-12T08:10:05+00:00"
 }
