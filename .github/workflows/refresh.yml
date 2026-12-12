@@ -55,6 +55,29 @@ jobs:
           PSN_NPSSO: ${{ secrets.PSN_NPSSO }}
           RAWG_API_KEY: ${{ secrets.RAWG_API_KEY }}
         run: python -u fetch.py
+      # A game that just moved from backlog to started, and has no platinum guide info yet: look it up now
+      # (normally only the Monday job does, and a miss waits 30 days). Skipped in a second when there's none.
+      - name: Guide info for games you just started
+        if: steps.need.outputs.go == 'yes'
+        continue-on-error: true
+        timeout-minutes: 4
+        run: |
+          names=$(python - <<'PY'
+          import json, subprocess
+          try:
+              old = {g["name"]: g for g in json.loads(subprocess.run(["git", "show", "HEAD:docs/data.json"], capture_output=True, text=True).stdout)["games"]}
+          except Exception:
+              old = {}
+          new = json.load(open("docs/data.json"))["games"]
+          dif = json.load(open("docs/difficulty.json"))["games"]
+          started = [g["name"] for g in new
+                     if g.get("status") != "unplayed" and (old.get(g["name"]) or {}).get("status", "unplayed") == "unplayed"
+                     and (g.get("defined") or {}).get("platinum")
+                     and (dif.get(g["name"]) or {}).get("combined", {}).get("difficulty") is None]
+          print("||".join(started))
+          PY
+          )
+          if [ -n "$names" ]; then echo "Just started, no guide info yet: $names"; python difficulty.py --only "$names" --minutes 3; fi
       - name: Sessions, On this day, calendar feed
         if: steps.need.outputs.go == 'yes'
         continue-on-error: true

@@ -325,6 +325,7 @@ def main() -> None:
     ap.add_argument("--probe")
     ap.add_argument("--reparse", default="", help="source(s) whose saved guide pages to read again, e.g. powerpyx")
     ap.add_argument("--retry", default="", help="source(s) whose 'not found' results to check again now, e.g. powerpyx")
+    ap.add_argument("--only", default="", help="game names separated by ||: check just these, now, even if they were missed before")
     args = ap.parse_args()
 
     if args.probe:
@@ -362,6 +363,14 @@ def main() -> None:
         for e in store["games"].values():
             if not e.get("sources", {}).get(src):
                 e.get("checked", {}).pop(src, None)
+    if args.only:          # games you just started (refresh.yml): look them up now instead of waiting for the 30-day retry
+        want = {n.strip() for n in args.only.split("||") if n.strip()}
+        games = [g for g in games if g["name"] in want]
+        for g in games:
+            e = store["games"].get(g["name"]) or {}
+            for src in SOURCES:
+                if not (e.get("sources") or {}).get(src):
+                    (e.get("checked") or {}).pop(src, None)
     blocked: dict[str, str] = {}
     stats = {k: {"found": 0, "missing": 0} for k in SOURCES}
     done = 0

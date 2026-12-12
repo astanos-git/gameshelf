@@ -139,7 +139,7 @@ Around 06:00 Swiss time it:
 2. takes the weekly playtime snapshot (for "Last week" and the forecasts);
 3. picks 3 new games;
 4. updates Coming soon;
-5. looks up platinum difficulty for new games (PowerPyx and TrueTrophies; games without a guide are retried after 30 days). **PSTHC** (psthc.fr) guides are the most accurate for difficulty and time, but the site blocks automated reading (Cloudflare bot check), so its numbers are added by hand in `docs/psthc.json` and win over the other two; every game panel also has a **PSTHC guide** link that opens the game's PSTHC guide;
+5. looks up platinum difficulty for new games (PowerPyx and TrueTrophies; games without a guide are retried after 30 days). A game you **start** (backlog → in progress) is also looked up at once by the next data refresh if it has no guide info yet (`difficulty.py --only`). **PSTHC** (psthc.fr) guides are the most accurate for difficulty and time, but the site blocks automated reading (Cloudflare bot check), so its numbers are added by hand in `docs/psthc.json` and win over the other two; every game panel also has a **PSTHC guide** link that opens the game's PSTHC guide;
 6. checks the PS Plus catalogue and the Swiss PS Store prices of your wishlist (`store.py`);
 7. rebuilds sessions, "On this day" and the calendar feed (`extras.py`, also after every refresh and save);
 8. sends the **Monday push**: one short, generic line ("Your weekly recap and new picks are ready"), plus a warning line only if your PSN login needs renewing. Tapping it opens Play next, where a **This week** card at the top has the full text for 7 days (`digest.json`; **Hide** removes it until next Monday).
