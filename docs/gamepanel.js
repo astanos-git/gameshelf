@@ -38,7 +38,14 @@ const GP = (() => {
   api.diffOf = x => [x.name, ...(x.aliases || [])].map(n => api.difficulty[n]).find(e => e?.combined && Object.keys(e.combined).length) || null;
   function diffLine(x) {
     const e = api.diffOf(x);
-    if (!e) return x.defined?.platinum ? `<div class="pdiff"><span class="pdiff-src"><a href="${psthcUrl(x.name)}" target="_blank" rel="noopener">PSTHC guide</a></span></div>` : "";
+    if (!e?.combined?.difficulty && !e?.combined?.hours) {
+      // no trophy guide yet: estimate from data we already have, and say so
+      if (!x.defined?.platinum) return "";
+      const est = [x.hltb?.complete ? `~${Math.round(x.hltb.complete)} h for 100% (HowLongToBeat)` : "",
+        x.plat_rate != null ? `${x.plat_rate}% of players have the platinum` : ""].filter(Boolean);
+      return `<div class="pdiff"><span>${est.length ? `No trophy guide yet · estimate: ${est.join(" · ")}` : "No trophy guide yet"}</span>
+        <span class="pdiff-src"><a href="${psthcUrl(x.name)}" target="_blank" rel="noopener">PSTHC guide</a></span></div>`;
+    }
     const c = e.combined, bits = [];
     if (c.difficulty != null) bits.push(`<b>Platinum ${c.difficulty}/10</b>`);
     if (c.hours) bits.push(c.difficulty != null ? `~${c.hours} h` : `<b>Platinum ~${c.hours} h</b>`);
