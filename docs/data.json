@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T00:02:48+00:00",
+ "generated_at": "2026-12-13T15:32:12+00:00",
  "login": {
   "fingerprint": "948aa65a52cc",
   "since": "2026-12-01T06:54:16+00:00",
@@ -10,152 +10,15 @@
   "account_id": "5030476681465522602",
   "avatar": "http://static-resource.np.community.playstation.net/avatar/WWS_E/E0030.png",
   "trophy_level": 334,
-  "level_progress": 71,
+  "level_progress": 76,
   "earned": {
-   "bronze": 2817,
+   "bronze": 2820,
    "silver": 667,
    "gold": 238,
    "platinum": 25
   }
  },
  "games": [
-  {
-   "name": "Tenebris Somnia",
-   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202605/0106/93cbe84e05f0cf38c15b0f59345ecb1c880c7ff930c7249c.png",
-   "platforms": [
-    "PS5"
-   ],
-   "owned": true,
-   "acquired": "2026-12-01T12:48:27Z",
-   "hours": 2.9,
-   "first_played": "2026-12-11T13:42:42.880000+00:00",
-   "last_played": "2026-12-12T22:46:40.520000+00:00",
-   "progress": 17,
-   "earned": {
-    "bronze": 5,
-    "silver": 0,
-    "gold": 1,
-    "platinum": 0
-   },
-   "defined": {
-    "bronze": 12,
-    "silver": 5,
-    "gold": 7,
-    "platinum": 1
-   },
-   "last_trophy": "2026-12-12T23:37:56+00:00",
-   "has_trophies": true,
-   "months": {
-    "2026-12": [
-     5,
-     0,
-     1,
-     0
-    ]
-   },
-   "trophy_lists": [
-    {
-     "id": "NPWR63398_00",
-     "platforms": [
-      "PS5"
-     ],
-     "progress": 17,
-     "groups": {}
-    }
-   ],
-   "rare": [
-    {
-     "n": "Iron and wax",
-     "t": "gold",
-     "r": 16.2,
-     "at": "2026-12-11T21:50:48+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/a8723840-4daa-48bf-84af-17738b69a629.png"
-    },
-    {
-     "n": "Thinking About Him, huh?",
-     "t": "bronze",
-     "r": 18.7,
-     "at": "2026-12-11T21:56:55+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/dd53ff9d-9262-45d4-a8a4-078f5a7d5ec9.png"
-    },
-    {
-     "n": "Devora",
-     "t": "bronze",
-     "r": 46.3,
-     "at": "2026-12-12T23:37:56+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/b3796f84-5114-4c2c-878a-869a17bb6974.png"
-    },
-    {
-     "n": "Have You Chosen... Wisely?",
-     "t": "bronze",
-     "r": 50.1,
-     "at": "2026-12-12T23:29:21+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/0178219f-373a-417a-acb3-6588e84dc15e.png"
-    },
-    {
-     "n": "The Two Stooges",
-     "t": "bronze",
-     "r": 55.8,
-     "at": "2026-12-11T21:12:45+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/877686b4-74a7-4fae-80fb-b3ea59f0ca92.png"
-    }
-   ],
-   "aliases": [],
-   "trophies_earned": 6,
-   "trophies_total": 25,
-   "platinum": false,
-   "status": "started",
-   "last_activity": "2026-12-12T23:37:56+00:00",
-   "hours_by_year": {
-    "2026": 2.9
-   },
-   "metacritic": 79,
-   "genres": [],
-   "released": null,
-   "rawg_slug": null,
-   "metacritic_source": "wikipedia",
-   "series": [],
-   "developers": [],
-   "publishers": [],
-   "tags": [],
-   "hltb": {
-    "main": 7.06,
-    "extra": 8.12,
-    "complete": 12.7,
-    "url": "https://howlongtobeat.com/game/139355"
-   },
-   "plat_rate": 4.8,
-   "rare_missing": 5,
-   "first_trophy_at": "2026-12-11T21:12:45+00:00",
-   "platinum_at": null,
-   "dlc": [],
-   "missing_n": 18,
-   "base": null,
-   "easy": [
-    {
-     "n": "De Relictis",
-     "t": "bronze",
-     "r": 33.2,
-     "h": null,
-     "p": null
-    },
-    {
-     "n": "You Can Stop Now",
-     "t": "bronze",
-     "r": 32.0,
-     "h": null,
-     "p": null
-    },
-    {
-     "n": "Valiant Little Taylor",
-     "t": "bronze",
-     "r": 26.6,
-     "h": null,
-     "p": null
-    }
-   ],
-   "doing": []
-  },
   {
    "name": "MIO: Memories in Orbit",
    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202409/1713/3b5f7fc00d2b9aabf35d6103f2be03e9985ebf853998aa57.png",
@@ -166,10 +29,10 @@
    "acquired": "2026-07-15T08:18:27Z",
    "hours": 2.5,
    "first_played": "2026-12-11T17:17:22.300000+00:00",
-   "last_played": "2026-12-12T22:46:33.830000+00:00",
-   "progress": 5,
+   "last_played": "2026-12-13T13:12:57.550000+00:00",
+   "progress": 8,
    "earned": {
-    "bronze": 4,
+    "bronze": 6,
     "silver": 0,
     "gold": 0,
     "platinum": 0
@@ -180,11 +43,11 @@
     "gold": 4,
     "platinum": 1
    },
-   "last_trophy": "2026-12-12T14:59:38+00:00",
+   "last_trophy": "2026-12-13T14:00:01+00:00",
    "has_trophies": true,
    "months": {
     "2026-12": [
-     4,
+     6,
      0,
      0,
      0
@@ -196,7 +59,7 @@
      "platforms": [
       "PS5"
      ],
-     "progress": 5,
+     "progress": 8,
      "groups": {}
     }
    ],
@@ -207,6 +70,20 @@
      "r": 61.1,
      "at": "2026-12-12T14:59:38+00:00",
      "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47298_00/0a9e6627-eaf3-443f-b6bd-698059e81e6d.png"
+    },
+    {
+     "n": "Welcome to the City",
+     "t": "bronze",
+     "r": 63.2,
+     "at": "2026-12-13T13:30:41+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47298_00/78ca3931-1245-4927-9600-bf9854da40c2.png"
+    },
+    {
+     "n": "Greedy",
+     "t": "bronze",
+     "r": 65.2,
+     "at": "2026-12-13T14:00:01+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47298_00/9181d7f1-59d3-4300-92dc-e5475f39415c.png"
     },
     {
      "n": "Getting stronger",
@@ -221,21 +98,14 @@
      "r": 75.2,
      "at": "2026-12-11T18:09:51+00:00",
      "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47298_00/b01fe4da-5723-4ead-8f2a-d9d6b9b3902d.png"
-    },
-    {
-     "n": "Progress",
-     "t": "bronze",
-     "r": 75.7,
-     "at": "2026-12-12T14:14:29+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47298_00/a20cad81-e6bd-4dd8-a95c-62afd0847270.png"
     }
    ],
    "aliases": [],
-   "trophies_earned": 4,
+   "trophies_earned": 6,
    "trophies_total": 40,
    "platinum": false,
    "status": "started",
-   "last_activity": "2026-12-12T22:46:33.830000+00:00",
+   "last_activity": "2026-12-13T14:00:01+00:00",
    "hours_by_year": {
     "2026": 2.5
    },
@@ -261,7 +131,7 @@
    "first_trophy_at": "2026-12-11T18:09:51+00:00",
    "platinum_at": null,
    "dlc": [],
-   "missing_n": 35,
+   "missing_n": 33,
    "base": null,
    "easy": [
     {
@@ -272,16 +142,153 @@
      "p": null
     },
     {
-     "n": "Greedy",
+     "n": "The Eye",
      "t": "bronze",
-     "r": 65.2,
+     "r": 58.2,
      "h": null,
      "p": null
     },
     {
-     "n": "Welcome to the City",
+     "n": "Aerial skirmish",
      "t": "bronze",
-     "r": 63.2,
+     "r": 54.7,
+     "h": true,
+     "p": null
+    }
+   ],
+   "doing": []
+  },
+  {
+   "name": "Tenebris Somnia",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202605/0106/93cbe84e05f0cf38c15b0f59345ecb1c880c7ff930c7249c.png",
+   "platforms": [
+    "PS5"
+   ],
+   "owned": true,
+   "acquired": "2026-12-01T12:48:27Z",
+   "hours": 6.3,
+   "first_played": "2026-12-11T13:42:42.880000+00:00",
+   "last_played": "2026-12-13T02:10:30.110000+00:00",
+   "progress": 18,
+   "earned": {
+    "bronze": 6,
+    "silver": 0,
+    "gold": 1,
+    "platinum": 0
+   },
+   "defined": {
+    "bronze": 12,
+    "silver": 5,
+    "gold": 7,
+    "platinum": 1
+   },
+   "last_trophy": "2026-12-13T01:43:30+00:00",
+   "has_trophies": true,
+   "months": {
+    "2026-12": [
+     6,
+     0,
+     1,
+     0
+    ]
+   },
+   "trophy_lists": [
+    {
+     "id": "NPWR63398_00",
+     "platforms": [
+      "PS5"
+     ],
+     "progress": 18,
+     "groups": {}
+    }
+   ],
+   "rare": [
+    {
+     "n": "Iron and wax",
+     "t": "gold",
+     "r": 16.3,
+     "at": "2026-12-11T21:50:48+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/a8723840-4daa-48bf-84af-17738b69a629.png"
+    },
+    {
+     "n": "Thinking About Him, huh?",
+     "t": "bronze",
+     "r": 18.7,
+     "at": "2026-12-11T21:56:55+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/dd53ff9d-9262-45d4-a8a4-078f5a7d5ec9.png"
+    },
+    {
+     "n": "You Can Stop Now",
+     "t": "bronze",
+     "r": 32.0,
+     "at": "2026-12-13T01:43:31+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/dee0bf32-60ec-48c6-a00d-eae8add28ff0.png"
+    },
+    {
+     "n": "Devora",
+     "t": "bronze",
+     "r": 46.2,
+     "at": "2026-12-12T23:37:56+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/b3796f84-5114-4c2c-878a-869a17bb6974.png"
+    },
+    {
+     "n": "Have You Chosen... Wisely?",
+     "t": "bronze",
+     "r": 50.1,
+     "at": "2026-12-12T23:29:21+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/0178219f-373a-417a-acb3-6588e84dc15e.png"
+    }
+   ],
+   "aliases": [],
+   "trophies_earned": 7,
+   "trophies_total": 25,
+   "platinum": false,
+   "status": "started",
+   "last_activity": "2026-12-13T02:10:30.110000+00:00",
+   "hours_by_year": {
+    "2026": 6.3
+   },
+   "metacritic": 79,
+   "genres": [],
+   "released": null,
+   "rawg_slug": null,
+   "metacritic_source": "wikipedia",
+   "series": [],
+   "developers": [],
+   "publishers": [],
+   "tags": [],
+   "hltb": {
+    "main": 7.06,
+    "extra": 8.12,
+    "complete": 12.7,
+    "url": "https://howlongtobeat.com/game/139355"
+   },
+   "plat_rate": 4.8,
+   "rare_missing": 5,
+   "first_trophy_at": "2026-12-11T21:12:45+00:00",
+   "platinum_at": null,
+   "dlc": [],
+   "missing_n": 17,
+   "base": null,
+   "easy": [
+    {
+     "n": "De Relictis",
+     "t": "bronze",
+     "r": 33.2,
+     "h": null,
+     "p": null
+    },
+    {
+     "n": "Valiant Little Taylor",
+     "t": "bronze",
+     "r": 26.6,
+     "h": null,
+     "p": null
+    },
+    {
+     "n": "SOLVE ET COAGULA",
+     "t": "gold",
+     "r": 26.5,
      "h": null,
      "p": null
     }
@@ -19543,8 +19550,8 @@
    "rawg_slug": "lego-2k-drive",
    "metacritic_source": "wikipedia",
    "series": [
-    "Lego",
-    "2K Drive"
+    "2K Drive",
+    "Lego"
    ],
    "developers": [
     "Visual Concepts"
@@ -59487,7 +59494,7 @@
    "2026-12-10": 7,
    "2026-12-11": 16,
    "2026-12-12": 3,
-   "2026-12-13": 2
+   "2026-12-13": 5
   },
   "weekday_hour": {
    "2011": [
@@ -59807,7 +59814,7 @@
     74,
     73,
     81,
-    55,
+    56,
     33,
     5,
     2,
@@ -59819,8 +59826,8 @@
     17,
     17,
     12,
-    17,
-    19,
+    18,
+    20,
     40,
     34,
     18,
@@ -62357,7 +62364,7 @@
     4,
     6,
     5,
-    6,
+    7,
     0,
     0,
     0,
@@ -62369,8 +62376,8 @@
     1,
     5,
     1,
-    1,
-    1,
+    2,
+    2,
     0,
     7,
     6,
@@ -62722,8 +62729,8 @@
     "buckets": [
      66,
      502,
-     2172,
-     1007
+     2173,
+     1009
     ],
     "score": 26
    },
@@ -62857,8 +62864,8 @@
     "buckets": [
      9,
      66,
-     223,
-     75
+     224,
+     77
     ],
     "score": 28
    }
