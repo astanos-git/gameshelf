@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T07:04:29+00:00",
+ "generated_at": "2026-12-13T00:02:48+00:00",
  "login": {
   "fingerprint": "948aa65a52cc",
   "since": "2026-12-01T06:54:16+00:00",
@@ -10,9 +10,9 @@
   "account_id": "5030476681465522602",
   "avatar": "http://static-resource.np.community.playstation.net/avatar/WWS_E/E0030.png",
   "trophy_level": 334,
-  "level_progress": 63,
+  "level_progress": 71,
   "earned": {
-   "bronze": 2812,
+   "bronze": 2817,
    "silver": 667,
    "gold": 238,
    "platinum": 25
@@ -27,12 +27,12 @@
    ],
    "owned": true,
    "acquired": "2026-12-01T12:48:27Z",
-   "hours": 0.5,
+   "hours": 2.9,
    "first_played": "2026-12-11T13:42:42.880000+00:00",
-   "last_played": "2026-12-11T20:45:08.970000+00:00",
-   "progress": 14,
+   "last_played": "2026-12-12T22:46:40.520000+00:00",
+   "progress": 17,
    "earned": {
-    "bronze": 3,
+    "bronze": 5,
     "silver": 0,
     "gold": 1,
     "platinum": 0
@@ -43,11 +43,11 @@
     "gold": 7,
     "platinum": 1
    },
-   "last_trophy": "2026-12-11T22:29:34+00:00",
+   "last_trophy": "2026-12-12T23:37:56+00:00",
    "has_trophies": true,
    "months": {
     "2026-12": [
-     3,
+     5,
      0,
      1,
      0
@@ -59,48 +59,55 @@
      "platforms": [
       "PS5"
      ],
-     "progress": 14,
+     "progress": 17,
      "groups": {}
     }
    ],
    "rare": [
     {
-     "at": "2026-12-11T21:50:48+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/a8723840-4daa-48bf-84af-17738b69a629.png",
      "n": "Iron and wax",
-     "r": 16.1,
-     "t": "gold"
+     "t": "gold",
+     "r": 16.2,
+     "at": "2026-12-11T21:50:48+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/a8723840-4daa-48bf-84af-17738b69a629.png"
     },
     {
-     "at": "2026-12-11T21:56:55+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/dd53ff9d-9262-45d4-a8a4-078f5a7d5ec9.png",
      "n": "Thinking About Him, huh?",
+     "t": "bronze",
      "r": 18.7,
-     "t": "bronze"
+     "at": "2026-12-11T21:56:55+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/dd53ff9d-9262-45d4-a8a4-078f5a7d5ec9.png"
     },
     {
-     "at": "2026-12-11T21:12:45+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/877686b4-74a7-4fae-80fb-b3ea59f0ca92.png",
+     "n": "Devora",
+     "t": "bronze",
+     "r": 46.3,
+     "at": "2026-12-12T23:37:56+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/b3796f84-5114-4c2c-878a-869a17bb6974.png"
+    },
+    {
+     "n": "Have You Chosen... Wisely?",
+     "t": "bronze",
+     "r": 50.1,
+     "at": "2026-12-12T23:29:21+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/0178219f-373a-417a-acb3-6588e84dc15e.png"
+    },
+    {
      "n": "The Two Stooges",
-     "r": 55.9,
-     "t": "bronze"
-    },
-    {
-     "at": "2026-12-11T22:29:34+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/251d881b-0cf4-4f3a-b03e-63c4601e4d73.png",
-     "n": "Classics Never Die",
-     "r": 59.0,
-     "t": "bronze"
+     "t": "bronze",
+     "r": 55.8,
+     "at": "2026-12-11T21:12:45+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/877686b4-74a7-4fae-80fb-b3ea59f0ca92.png"
     }
    ],
    "aliases": [],
-   "trophies_earned": 4,
+   "trophies_earned": 6,
    "trophies_total": 25,
    "platinum": false,
    "status": "started",
-   "last_activity": "2026-12-11T22:29:34+00:00",
+   "last_activity": "2026-12-12T23:37:56+00:00",
    "hours_by_year": {
-    "2026": 0.5
+    "2026": 2.9
    },
    "metacritic": 79,
    "genres": [],
@@ -122,27 +129,27 @@
    "first_trophy_at": "2026-12-11T21:12:45+00:00",
    "platinum_at": null,
    "dlc": [],
-   "missing_n": 20,
+   "missing_n": 18,
    "base": null,
    "easy": [
-    {
-     "n": "Have You Chosen... Wisely?",
-     "t": "bronze",
-     "r": 50.0,
-     "h": null,
-     "p": null
-    },
-    {
-     "n": "Devora",
-     "t": "bronze",
-     "r": 46.1,
-     "h": null,
-     "p": null
-    },
     {
      "n": "De Relictis",
      "t": "bronze",
      "r": 33.2,
+     "h": null,
+     "p": null
+    },
+    {
+     "n": "You Can Stop Now",
+     "t": "bronze",
+     "r": 32.0,
+     "h": null,
+     "p": null
+    },
+    {
+     "n": "Valiant Little Taylor",
+     "t": "bronze",
+     "r": 26.6,
      "h": null,
      "p": null
     }
@@ -157,12 +164,12 @@
    ],
    "owned": true,
    "acquired": "2026-07-15T08:18:27Z",
-   "hours": 1.0,
+   "hours": 2.5,
    "first_played": "2026-12-11T17:17:22.300000+00:00",
-   "last_played": "2026-12-11T18:15:51.120000+00:00",
-   "progress": 1,
+   "last_played": "2026-12-12T22:46:33.830000+00:00",
+   "progress": 5,
    "earned": {
-    "bronze": 1,
+    "bronze": 4,
     "silver": 0,
     "gold": 0,
     "platinum": 0
@@ -173,11 +180,11 @@
     "gold": 4,
     "platinum": 1
    },
-   "last_trophy": "2026-12-11T18:09:50+00:00",
+   "last_trophy": "2026-12-12T14:59:38+00:00",
    "has_trophies": true,
    "months": {
     "2026-12": [
-     1,
+     4,
      0,
      0,
      0
@@ -189,27 +196,48 @@
      "platforms": [
       "PS5"
      ],
-     "progress": 1,
+     "progress": 5,
      "groups": {}
     }
    ],
    "rare": [
     {
-     "at": "2026-12-11T18:09:51+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47298_00/b01fe4da-5723-4ead-8f2a-d9d6b9b3902d.png",
+     "n": "Cutting the weeds",
+     "t": "bronze",
+     "r": 61.1,
+     "at": "2026-12-12T14:59:38+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47298_00/0a9e6627-eaf3-443f-b6bd-698059e81e6d.png"
+    },
+    {
+     "n": "Getting stronger",
+     "t": "bronze",
+     "r": 65.6,
+     "at": "2026-12-12T14:47:57+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47298_00/1136071d-1aec-48df-a159-b19ebcf6d174.png"
+    },
+    {
      "n": "First kill",
-     "r": 75.3,
-     "t": "bronze"
+     "t": "bronze",
+     "r": 75.2,
+     "at": "2026-12-11T18:09:51+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47298_00/b01fe4da-5723-4ead-8f2a-d9d6b9b3902d.png"
+    },
+    {
+     "n": "Progress",
+     "t": "bronze",
+     "r": 75.7,
+     "at": "2026-12-12T14:14:29+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47298_00/a20cad81-e6bd-4dd8-a95c-62afd0847270.png"
     }
    ],
    "aliases": [],
-   "trophies_earned": 1,
+   "trophies_earned": 4,
    "trophies_total": 40,
    "platinum": false,
    "status": "started",
-   "last_activity": "2026-12-11T18:15:51.120000+00:00",
+   "last_activity": "2026-12-12T22:46:33.830000+00:00",
    "hours_by_year": {
-    "2026": 1.0
+    "2026": 2.5
    },
    "metacritic": 81,
    "genres": [
@@ -233,16 +261,9 @@
    "first_trophy_at": "2026-12-11T18:09:51+00:00",
    "platinum_at": null,
    "dlc": [],
-   "missing_n": 38,
+   "missing_n": 35,
    "base": null,
    "easy": [
-    {
-     "n": "Progress",
-     "t": "bronze",
-     "r": 75.7,
-     "h": null,
-     "p": null
-    },
     {
      "n": "Reach the bottom",
      "t": "bronze",
@@ -251,9 +272,16 @@
      "p": null
     },
     {
-     "n": "Getting stronger",
+     "n": "Greedy",
      "t": "bronze",
-     "r": 65.6,
+     "r": 65.2,
+     "h": null,
+     "p": null
+    },
+    {
+     "n": "Welcome to the City",
+     "t": "bronze",
+     "r": 63.2,
      "h": null,
      "p": null
     }
@@ -19515,8 +19543,8 @@
    "rawg_slug": "lego-2k-drive",
    "metacritic_source": "wikipedia",
    "series": [
-    "2K Drive",
-    "Lego"
+    "Lego",
+    "2K Drive"
    ],
    "developers": [
     "Visual Concepts"
@@ -59457,7 +59485,9 @@
    "2026-12-08": 3,
    "2026-12-09": 1,
    "2026-12-10": 7,
-   "2026-12-11": 16
+   "2026-12-11": 16,
+   "2026-12-12": 3,
+   "2026-12-13": 2
   },
   "weekday_hour": {
    "2011": [
@@ -59766,7 +59796,7 @@
     17,
     14,
     26,
-    40,
+    43,
     61,
     47,
     32,
@@ -59775,7 +59805,7 @@
     21,
     46,
     74,
-    71,
+    73,
     81,
     55,
     33,
@@ -62316,7 +62346,7 @@
     2,
     0,
     1,
-    2,
+    5,
     2,
     2,
     1,
@@ -62325,7 +62355,7 @@
     0,
     1,
     4,
-    4,
+    6,
     5,
     6,
     0,
@@ -62692,8 +62722,8 @@
     "buckets": [
      66,
      502,
-     2171,
-     1003
+     2172,
+     1007
     ],
     "score": 26
    },
@@ -62827,8 +62857,8 @@
     "buckets": [
      9,
      66,
-     222,
-     71
+     223,
+     75
     ],
     "score": 28
    }
