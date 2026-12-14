@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08",
+ "checked": "2026-12-14",
  "games": [
   {
    "first_seen": "2026-11-09",
@@ -576,6 +576,16 @@
    "name": "Assetto Corsa Competizione",
    "systems": [
     "PS4",
+    "PS5"
+   ],
+   "tier": "Extra",
+   "until": null
+  },
+  {
+   "first_seen": "2026-12-14",
+   "from": "2026-12-15",
+   "name": "Astro Bot",
+   "systems": [
     "PS5"
    ],
    "tier": "Extra",
@@ -1838,9 +1848,9 @@
    "from": null,
    "name": "Dead or Alive 5: Last Round",
    "systems": [
-    "PS4"
+    "PS3"
    ],
-   "tier": "Extra",
+   "tier": "Premium",
    "until": null
   },
   {
@@ -1968,7 +1978,7 @@
    "from": null,
    "name": "Deliver Us the Moon",
    "systems": [
-    "PS5"
+    "PS4"
    ],
    "tier": "Extra",
    "until": null
@@ -2565,6 +2575,16 @@
    "name": "Dynasty Warriors 9",
    "systems": [
     "PS4"
+   ],
+   "tier": "Extra",
+   "until": null
+  },
+  {
+   "first_seen": "2026-12-14",
+   "from": "2026-12-15",
+   "name": "Dynasty Warriors: Origins",
+   "systems": [
+    "PS5"
    ],
    "tier": "Extra",
    "until": null
@@ -3831,7 +3851,7 @@
    "from": null,
    "name": "Hollow Knight: Voidheart Edition",
    "systems": [
-    "PS5"
+    "PS4"
    ],
    "tier": "Extra",
    "until": null
@@ -4660,6 +4680,16 @@
    "until": null
   },
   {
+   "first_seen": "2026-12-14",
+   "from": "2026-12-22",
+   "name": "LEGO Party",
+   "systems": [
+    "PS5"
+   ],
+   "tier": "Extra",
+   "until": null
+  },
+  {
    "first_seen": "2026-11-09",
    "from": null,
    "name": "LEGO Star Wars II: The Original Trilogy",
@@ -5003,6 +5033,16 @@
    "until": null
   },
   {
+   "first_seen": "2026-12-14",
+   "from": "2026-12-22",
+   "name": "Marvel Cosmic Invasion",
+   "systems": [
+    "PS5"
+   ],
+   "tier": "Extra",
+   "until": null
+  },
+  {
    "first_seen": "2026-11-09",
    "from": null,
    "name": "Marvel's Guardians of the Galaxy",
@@ -5050,6 +5090,16 @@
    "systems": [
     "PS4",
     "PS5"
+   ],
+   "tier": "Extra",
+   "until": null
+  },
+  {
+   "first_seen": "2026-12-14",
+   "from": "2026-12-15",
+   "name": "Mass Effect Legendary Edition",
+   "systems": [
+    "PS4"
    ],
    "tier": "Extra",
    "until": null
@@ -6544,6 +6594,16 @@
    "name": "Ratatouille",
    "systems": [
     "PS3"
+   ],
+   "tier": "Premium",
+   "until": null
+  },
+  {
+   "first_seen": "2026-12-14",
+   "from": "2026-12-15",
+   "name": "Ratchet & Clank",
+   "systems": [
+    "PS2"
    ],
    "tier": "Premium",
    "until": null
@@ -8318,6 +8378,16 @@
    "until": null
   },
   {
+   "first_seen": "2026-12-14",
+   "from": "2026-12-22",
+   "name": "Tales of the Shire: A Lord of the Rings Game",
+   "systems": [
+    "PS5"
+   ],
+   "tier": "Extra",
+   "until": null
+  },
+  {
    "first_seen": "2026-11-09",
    "from": null,
    "name": "Tearaway Unfolded",
@@ -8438,11 +8508,31 @@
    "until": null
   },
   {
+   "first_seen": "2026-12-14",
+   "from": "2026-12-15",
+   "name": "Tetris Forever",
+   "systems": [
+    "PS5"
+   ],
+   "tier": "Premium",
+   "until": null
+  },
+  {
    "first_seen": "2026-11-09",
    "from": null,
    "name": "Thank Goodness You're Here!",
    "systems": [
     "PS4",
+    "PS5"
+   ],
+   "tier": "Extra",
+   "until": null
+  },
+  {
+   "first_seen": "2026-12-14",
+   "from": null,
+   "name": "The Alters",
+   "systems": [
     "PS5"
    ],
    "tier": "Extra",
@@ -9506,7 +9596,7 @@
    "from": null,
    "name": "UNO",
    "systems": [
-    "PS5"
+    "PS4"
    ],
    "tier": "Extra",
    "until": null

@@ -1,6 +1,6 @@
 {
  "brothers-a-tale-of-two-sons-2": {
-  "checked": "2026-12-08",
+  "checked": "2026-12-14",
   "concept": "200617",
   "first_checked": "2026-11-09",
   "low": 21.9,
@@ -19,38 +19,45 @@
   "price": 59.9
  },
  "phantom-blade-zero": {
-  "checked": "2026-12-08",
+  "checked": "2026-12-14",
   "concept": "10017620",
   "first_checked": "2026-11-09",
   "low": 59.9,
   "low_at": "2026-11-09",
+  "plus": true,
+  "plus_since": "2026-12-14",
   "price": 59.9
  },
  "pragmata": {
-  "checked": "2026-12-08",
+  "base": 59.9,
+  "checked": "2026-12-14",
   "concept": "10002075",
   "first_checked": "2026-11-16",
-  "low": 59.9,
-  "low_at": "2026-11-16",
-  "price": 59.9
+  "low": 39.53,
+  "low_at": "2026-12-14",
+  "prev": 59.9,
+  "price": 39.53,
+  "until": "2027-01-08"
  },
  "ratchet-clank-rift-apart": {
-  "checked": "2026-12-08",
+  "base": 79.9,
+  "checked": "2026-12-14",
   "concept": "10000669",
   "first_checked": "2026-11-09",
-  "low": 79.9,
-  "low_at": "2026-11-09",
+  "low": 39.95,
+  "low_at": "2026-12-14",
   "plus": true,
   "plus_since": "2026-11-09",
-  "price": 79.9
+  "prev": 79.9,
+  "price": 39.95,
+  "until": "2026-12-14"
  },
  "shadows-die-twice": {
-  "checked": "2026-12-08",
+  "checked": "2026-12-14",
   "concept": "232898",
   "first_checked": "2026-11-09",
   "low": 32.45,
   "low_at": "2026-11-16",
-  "prev": 32.45,
   "price": 64.9
  }
 }

@@ -61,7 +61,7 @@ DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:🗓 Tomb Raider: Legacy of Atlantis is out
-DESCRIPTION:Your taste: action
+DESCRIPTION:Big release\, much awaited
 URL:https://rawg.io/games/tomb-raider-legacy-of-atlantis
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -73,6 +73,16 @@ DTEND;VALUE=DATE:20270224
 SUMMARY:🗓 Fable is out
 DESCRIPTION:Big release\, much awaited
 URL:https://rawg.io/games/fable2020
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:release-the-expanse-osiris-reborn@gameshelf
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:🗓 The Expanse: Osiris Reborn is out
+DESCRIPTION:Big release\, much awaited
+URL:https://rawg.io/games/the-expanse-osiris-reborn
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -96,6 +106,16 @@ URL:https://rawg.io/games/god-of-war-laufey
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:release-judas-2@gameshelf
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:🗓 Judas is out
+DESCRIPTION:Your taste: atmospheric\, story rich
+URL:https://rawg.io/games/judas-2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:release-tomb-raider-catalyst@gameshelf
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20271231
@@ -103,16 +123,6 @@ DTEND;VALUE=DATE:20280101
 SUMMARY:🗓 Tomb Raider: Catalyst is out
 DESCRIPTION:Your taste: adventure\, action
 URL:https://rawg.io/games/tomb-raider-catalyst
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:release-the-expanse-osiris-reborn@gameshelf
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20271231
-DTEND;VALUE=DATE:20280101
-SUMMARY:🗓 The Expanse: Osiris Reborn is out
-DESCRIPTION:Big release\, much awaited
-URL:https://rawg.io/games/the-expanse-osiris-reborn
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

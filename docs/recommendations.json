@@ -1,161 +1,184 @@
 {
- "week": "2026-W50",
- "generated_at": "2026-12-08T17:22:36+00:00",
+ "week": "2026-W51",
+ "generated_at": "2026-12-14T20:43:27+00:00",
  "picks": [
   {
-   "slug": "humanity",
-   "name": "Humanity",
-   "image": "https://media.rawg.io/media/games/0eb/0ebd25306a59a3ec8a2cd429298ec572.jpg",
-   "metacritic": 84,
-   "released": "2023-05-16",
+   "slug": "limbo",
+   "name": "Limbo",
+   "image": "https://media.rawg.io/media/games/942/9424d6bb763dc38d9378b488603c87fa.jpg",
+   "metacritic": 88,
+   "released": "2010-07-21",
    "genres": [
+    "Adventure",
     "Action",
-    "Puzzle",
-    "Casual"
+    "Puzzle"
    ],
    "platforms": [
-    "PS5",
     "PS4"
    ],
-   "length": 16,
-   "why": "Close to God of War, which you enjoyed; matches your taste for atmospheric, story rich, exploration; about 16 h, close to your usual 17 h.",
-   "url": "https://rawg.io/games/humanity",
+   "length": null,
+   "why": "Close to Hollow Knight, which you enjoyed; matches your taste for atmospheric, action-adventure, cinematic.",
+   "url": "https://rawg.io/games/limbo",
    "tags": [
     [
      "atmospheric",
      "Atmospheric"
     ],
     [
-     "story-rich",
-     "Story Rich"
-    ],
-    [
-     "fantasy",
-     "Fantasy"
-    ],
-    [
-     "gore",
-     "Gore"
-    ],
-    [
-     "exploration",
-     "Exploration"
+     "horror",
+     "Horror"
     ],
     [
      "difficult",
      "Difficult"
-    ],
-    [
-     "violent",
-     "Violent"
-    ],
-    [
-     "nudity",
-     "Nudity"
-    ],
-    [
-     "vr",
-     "VR"
-    ],
-    [
-     "sexual-content",
-     "Sexual Content"
-    ]
-   ]
-  },
-  {
-   "slug": "bully",
-   "name": "Bully",
-   "image": "https://media.rawg.io/media/games/682/682973f711e9ea6fcf11f71cbb39cdd5.jpeg",
-   "metacritic": 87,
-   "released": "2006-10-17",
-   "genres": [
-    "Adventure",
-    "Action",
-    "Simulation"
-   ],
-   "platforms": [
-    "PS4"
-   ],
-   "length": 20,
-   "why": "Close to The Last of Us™ Part II, which you enjoyed; matches your taste for atmospheric, action-adventure, 3rd-person perspective; about 20 h, close to your usual 17 h.",
-   "url": "https://rawg.io/games/bully",
-   "tags": [
-    [
-     "atmospheric",
-     "Atmospheric"
     ],
     [
      "action-adventure",
      "Action-Adventure"
     ],
     [
-     "3rd-person-perspective",
-     "3rd-Person Perspective"
+     "pixel-graphics",
+     "Pixel Graphics"
     ],
     [
-     "america",
-     "America"
-    ]
-   ]
-  },
-  {
-   "slug": "oddworld-new-n-tasty",
-   "name": "Oddworld: New 'n' Tasty",
-   "image": "https://media.rawg.io/media/games/ba0/ba006ef12175ad4773e5964c320099c4.jpg",
-   "metacritic": 87,
-   "released": "2014-07-22",
-   "genres": [
-    "Indie",
-    "Platformer",
-    "Adventure"
-   ],
-   "platforms": [
-    "PS4"
-   ],
-   "length": 10,
-   "why": "Close to Hollow Knight, which you enjoyed; matches your taste for atmospheric, stealth, sci-fi; about 10 h.",
-   "url": "https://rawg.io/games/oddworld-new-n-tasty",
-   "tags": [
-    [
-     "atmospheric",
-     "Atmospheric"
-    ],
-    [
-     "sci-fi",
-     "Sci-fi"
-    ],
-    [
-     "funny",
-     "Funny"
-    ],
-    [
-     "difficult",
-     "Difficult"
-    ],
-    [
-     "comedy",
-     "Comedy"
-    ],
-    [
-     "stealth",
-     "Stealth"
+     "dark",
+     "Dark"
     ],
     [
      "controller-support",
      "controller support"
     ],
     [
-     "side-scroller",
-     "Side Scroller"
+     "short",
+     "Short"
     ],
     [
-     "3d-vision",
-     "3D Vision"
+     "dark-fantasy",
+     "Dark Fantasy"
     ],
     [
-     "puzzle-platformer",
-     "Puzzle-Platformer"
+     "cinematic",
+     "Cinematic"
+    ]
+   ]
+  },
+  {
+   "slug": "divinity-original-sin-2",
+   "name": "Divinity: Original Sin 2",
+   "image": "https://media.rawg.io/media/games/424/424facd40f4eb1f2794fe4b4bb28a277.jpg",
+   "metacritic": 95,
+   "released": "2017-09-14",
+   "genres": [
+    "Strategy",
+    "RPG"
+   ],
+   "platforms": [
+    "PS4"
+   ],
+   "length": null,
+   "why": "Close to Clair Obscur: Expedition 33, which you enjoyed; matches your taste for atmospheric, story rich, open world.",
+   "url": "https://rawg.io/games/divinity-original-sin-2",
+   "tags": [
+    [
+     "atmospheric",
+     "Atmospheric"
+    ],
+    [
+     "rpg",
+     "RPG"
+    ],
+    [
+     "story-rich",
+     "Story Rich"
+    ],
+    [
+     "open-world",
+     "Open World"
+    ],
+    [
+     "cooperative",
+     "cooperative"
+    ],
+    [
+     "fantasy",
+     "Fantasy"
+    ],
+    [
+     "female-protagonist",
+     "Female Protagonist"
+    ],
+    [
+     "role-playing",
+     "role-playing"
+    ],
+    [
+     "character-customization",
+     "Character Customization"
+    ],
+    [
+     "turn-based",
+     "Turn-Based"
+    ]
+   ]
+  },
+  {
+   "slug": "metal-hellsinger",
+   "name": "Metal: Hellsinger",
+   "image": "https://media.rawg.io/media/games/34e/34eb79862b32835924d999d575e08202.jpg",
+   "metacritic": 79,
+   "released": "2022-09-14",
+   "genres": [
+    "Shooter",
+    "Adventure",
+    "Action"
+   ],
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "length": null,
+   "why": "Close to Clair Obscur: Expedition 33, which you enjoyed; matches your taste for atmospheric, female protagonist, fantasy.",
+   "url": "https://rawg.io/games/metal-hellsinger",
+   "tags": [
+    [
+     "atmospheric",
+     "Atmospheric"
+    ],
+    [
+     "fps",
+     "FPS"
+    ],
+    [
+     "fantasy",
+     "Fantasy"
+    ],
+    [
+     "female-protagonist",
+     "Female Protagonist"
+    ],
+    [
+     "dark",
+     "Dark"
+    ],
+    [
+     "dark-fantasy",
+     "Dark Fantasy"
+    ],
+    [
+     "cinematic",
+     "Cinematic"
+    ],
+    [
+     "combat",
+     "combat"
+    ],
+    [
+     "music",
+     "Music"
+    ],
+    [
+     "stylized",
+     "Stylized"
     ]
    ]
   }
@@ -177,9 +200,21 @@
    "Female Protagonist",
    "Action RPG"
   ],
-  "usual_length": 17
+  "usual_length": 16
  },
  "history": [
+  {
+   "slug": "limbo",
+   "week": "2026-W51"
+  },
+  {
+   "slug": "divinity-original-sin-2",
+   "week": "2026-W51"
+  },
+  {
+   "slug": "metal-hellsinger",
+   "week": "2026-W51"
+  },
   {
    "slug": "humanity",
    "week": "2026-W50"
