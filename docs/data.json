@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T08:38:30+00:00",
+ "generated_at": "2026-12-16T05:01:30+00:00",
  "login": {
   "fingerprint": "948aa65a52cc",
   "since": "2026-12-01T06:54:16+00:00",
@@ -27,9 +27,9 @@
    ],
    "owned": true,
    "acquired": "2026-07-15T08:18:27Z",
-   "hours": 2.5,
+   "hours": 3.4,
    "first_played": "2026-12-11T17:17:22.300000+00:00",
-   "last_played": "2026-12-13T13:12:57.550000+00:00",
+   "last_played": "2026-12-15T17:19:30.150000+00:00",
    "progress": 8,
    "earned": {
     "bronze": 6,
@@ -105,9 +105,9 @@
    "trophies_total": 40,
    "platinum": false,
    "status": "started",
-   "last_activity": "2026-12-13T14:00:01+00:00",
+   "last_activity": "2026-12-15T17:19:30.150000+00:00",
    "hours_by_year": {
-    "2026": 2.5
+    "2026": 3.4
    },
    "metacritic": 81,
    "genres": [
@@ -53636,7 +53636,6 @@
     "Grand Theft Auto"
    ],
    "developers": [
-    "Rockstar New England",
     "Rockstar London"
    ],
    "publishers": [
