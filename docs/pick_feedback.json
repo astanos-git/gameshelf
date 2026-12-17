@@ -490,6 +490,57 @@
    ]
   ]
  },
+ "divinity-original-sin-2": {
+  "at": "2026-12-17T07:43:25Z",
+  "feedback": "down",
+  "genres": [
+   "Strategy",
+   "RPG"
+  ],
+  "name": "Divinity: Original Sin 2",
+  "tags": [
+   [
+    "atmospheric",
+    "Atmospheric"
+   ],
+   [
+    "rpg",
+    "RPG"
+   ],
+   [
+    "story-rich",
+    "Story Rich"
+   ],
+   [
+    "open-world",
+    "Open World"
+   ],
+   [
+    "cooperative",
+    "cooperative"
+   ],
+   [
+    "fantasy",
+    "Fantasy"
+   ],
+   [
+    "female-protagonist",
+    "Female Protagonist"
+   ],
+   [
+    "role-playing",
+    "role-playing"
+   ],
+   [
+    "character-customization",
+    "Character Customization"
+   ],
+   [
+    "turn-based",
+    "Turn-Based"
+   ]
+  ]
+ },
  "dreams": {
   "at": "2026-10-26T06:11:13Z",
   "feedback": "up",
@@ -898,6 +949,110 @@
    [
     "sexual-content",
     "Sexual Content"
+   ]
+  ]
+ },
+ "limbo": {
+  "at": "2026-12-17T07:43:25Z",
+  "feedback": "up",
+  "genres": [
+   "Adventure",
+   "Action",
+   "Puzzle"
+  ],
+  "name": "Limbo",
+  "tags": [
+   [
+    "atmospheric",
+    "Atmospheric"
+   ],
+   [
+    "horror",
+    "Horror"
+   ],
+   [
+    "difficult",
+    "Difficult"
+   ],
+   [
+    "action-adventure",
+    "Action-Adventure"
+   ],
+   [
+    "pixel-graphics",
+    "Pixel Graphics"
+   ],
+   [
+    "dark",
+    "Dark"
+   ],
+   [
+    "controller-support",
+    "controller support"
+   ],
+   [
+    "short",
+    "Short"
+   ],
+   [
+    "dark-fantasy",
+    "Dark Fantasy"
+   ],
+   [
+    "cinematic",
+    "Cinematic"
+   ]
+  ]
+ },
+ "metal-hellsinger": {
+  "at": "2026-12-17T07:43:25Z",
+  "feedback": "down",
+  "genres": [
+   "Shooter",
+   "Adventure",
+   "Action"
+  ],
+  "name": "Metal: Hellsinger",
+  "tags": [
+   [
+    "atmospheric",
+    "Atmospheric"
+   ],
+   [
+    "fps",
+    "FPS"
+   ],
+   [
+    "fantasy",
+    "Fantasy"
+   ],
+   [
+    "female-protagonist",
+    "Female Protagonist"
+   ],
+   [
+    "dark",
+    "Dark"
+   ],
+   [
+    "dark-fantasy",
+    "Dark Fantasy"
+   ],
+   [
+    "cinematic",
+    "Cinematic"
+   ],
+   [
+    "combat",
+    "combat"
+   ],
+   [
+    "music",
+    "Music"
+   ],
+   [
+    "stylized",
+    "Stylized"
    ]
   ]
  },
