@@ -43,6 +43,10 @@ class Blocked(Exception):
     pass
 
 
+class Unsure(Exception):
+    """The site answered, but not in a way we can trust as 'not found'."""
+
+
 S = requests.Session()
 S.headers.update(UA)
 
@@ -194,11 +198,13 @@ def powerpyx(names: list[str]) -> dict | None:
 
 
 def truetrophies(names: list[str], platforms: list[str]) -> dict | None:
+    answered = False
     for q in dict.fromkeys(search_name(n) for n in names):
         r = fetch(f"https://www.truetrophies.com/searchresults.aspx?search={quote_plus(q)}")
         if not r:
             continue
         games = list(dict.fromkeys(re.findall(r'href="/game/([^/"]+)/trophies"', r.text)))
+        answered = answered or bool(games)
         cands = []
         for g in games:
             base, plat = re.match(r"(.*?)(?:-(PS[345]|PS-Vita))?$", g).groups()
@@ -225,6 +231,10 @@ def truetrophies(names: list[str], platforms: list[str]) -> dict | None:
                 out["several_playthroughs"] = True
             if out.get("hours"):
                 return {**out, "url": url}
+    if not answered:
+        # Searches that list no game at all are what TrueTrophies serves while it throttles us:
+        # don't record them as "no guide", or the game wouldn't be retried for a month
+        raise Unsure("TrueTrophies search returned no games")
     return None
 
 
@@ -333,6 +343,9 @@ def main() -> None:
         for key, fn in SOURCES.items():
             try:
                 print(f"::notice::Probe {key}: {fn(g)}")
+            except Unsure:
+                stats[key]["unsure"] = stats[key].get("unsure", 0) + 1
+                continue
             except Blocked as e:
                 print(f"::notice::Probe {key}: BLOCKED {e}")
         return
@@ -391,6 +404,9 @@ def main() -> None:
                 continue
             try:
                 res = fn(info)
+            except Unsure:
+                stats[key]["unsure"] = stats[key].get("unsure", 0) + 1
+                continue
             except Blocked as e:
                 blocked[key] = str(e)
                 print(f"  {LABELS[key]} is blocking us ({e}); skipping it for this run")
@@ -416,7 +432,7 @@ def main() -> None:
     have = sum(1 for e in store["games"].values() if e.get("combined", {}).get("difficulty") is not None)
     pending = sum(1 for g in games if any(not store["games"].get(g["name"], {}).get("checked", {}).get(k) for k in SOURCES))
     print(f"::notice::Platinum difficulty: checked {done} games this run · "
-          + " · ".join(f"{LABELS[k]} {v['found']} found / {v['missing']} not found" + (" (blocked)" if k in blocked else "") for k, v in stats.items())
+          + " · ".join(f"{LABELS[k]} {v['found']} found / {v['missing']} not found" + (f" / {v['unsure']} unclear, retried next run" if v.get('unsure') else "") + (" (blocked)" if k in blocked else "") for k, v in stats.items())
           + f" · {have} games rated in total · {pending} still to check")
 
 
