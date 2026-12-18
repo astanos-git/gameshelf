@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T16:48:02+00:00",
+ "generated_at": "2026-12-18T21:08:33+00:00",
  "login": {
   "fingerprint": "948aa65a52cc",
   "since": "2026-12-01T06:54:16+00:00",
@@ -10,154 +10,15 @@
   "account_id": "5030476681465522602",
   "avatar": "http://static-resource.np.community.playstation.net/avatar/WWS_E/E0030.png",
   "trophy_level": 334,
-  "level_progress": 81,
+  "level_progress": 83,
   "earned": {
-   "bronze": 2823,
+   "bronze": 2824,
    "silver": 667,
    "gold": 238,
    "platinum": 25
   }
  },
  "games": [
-  {
-   "name": "MIO: Memories in Orbit",
-   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202409/1713/3b5f7fc00d2b9aabf35d6103f2be03e9985ebf853998aa57.png",
-   "platforms": [
-    "PS5"
-   ],
-   "owned": true,
-   "acquired": "2026-07-15T08:18:27Z",
-   "hours": 4.2,
-   "first_played": "2026-12-11T17:17:22.300000+00:00",
-   "last_played": "2026-12-18T15:55:31.520000+00:00",
-   "progress": 11,
-   "earned": {
-    "bronze": 8,
-    "silver": 0,
-    "gold": 0,
-    "platinum": 0
-   },
-   "defined": {
-    "bronze": 24,
-    "silver": 11,
-    "gold": 4,
-    "platinum": 1
-   },
-   "last_trophy": "2026-12-18T16:32:59+00:00",
-   "has_trophies": true,
-   "months": {
-    "2026-12": [
-     8,
-     0,
-     0,
-     0
-    ]
-   },
-   "trophy_lists": [
-    {
-     "id": "NPWR47298_00",
-     "platforms": [
-      "PS5"
-     ],
-     "progress": 11,
-     "groups": {}
-    }
-   ],
-   "rare": [
-    {
-     "n": "Aerial skirmish",
-     "t": "bronze",
-     "r": 54.8,
-     "at": "2026-12-18T16:32:59+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47298_00/5533360d-3070-461a-81f7-fea96e0ba418.png"
-    },
-    {
-     "n": "The Eye",
-     "t": "bronze",
-     "r": 58.2,
-     "at": "2026-12-18T16:16:12+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47298_00/e7d3e09c-7f66-4d92-b171-f8d520763b2e.png"
-    },
-    {
-     "n": "Cutting the weeds",
-     "t": "bronze",
-     "r": 61.2,
-     "at": "2026-12-12T14:59:38+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47298_00/0a9e6627-eaf3-443f-b6bd-698059e81e6d.png"
-    },
-    {
-     "n": "Welcome to the City",
-     "t": "bronze",
-     "r": 63.2,
-     "at": "2026-12-13T13:30:41+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47298_00/78ca3931-1245-4927-9600-bf9854da40c2.png"
-    },
-    {
-     "n": "Greedy",
-     "t": "bronze",
-     "r": 65.3,
-     "at": "2026-12-13T14:00:01+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47298_00/9181d7f1-59d3-4300-92dc-e5475f39415c.png"
-    }
-   ],
-   "aliases": [],
-   "trophies_earned": 8,
-   "trophies_total": 40,
-   "platinum": false,
-   "status": "started",
-   "last_activity": "2026-12-18T16:32:59+00:00",
-   "hours_by_year": {
-    "2026": 4.2
-   },
-   "metacritic": 81,
-   "genres": [
-    "Platformer"
-   ],
-   "released": "2026-01-19",
-   "rawg_slug": "mio-memories-in-orbit",
-   "metacritic_source": "wikipedia",
-   "series": [],
-   "developers": [],
-   "publishers": [],
-   "tags": [],
-   "hltb": {
-    "main": 15.25,
-    "extra": 21.58,
-    "complete": 27.71,
-    "url": "https://howlongtobeat.com/game/152380"
-   },
-   "plat_rate": 10.0,
-   "rare_missing": 0,
-   "first_trophy_at": "2026-12-11T18:09:51+00:00",
-   "platinum_at": null,
-   "dlc": [],
-   "missing_n": 31,
-   "base": null,
-   "easy": [
-    {
-     "n": "Reach the bottom",
-     "t": "bronze",
-     "r": 71.0,
-     "h": null,
-     "p": null
-    },
-    {
-     "n": "Buried",
-     "t": "bronze",
-     "r": 53.5,
-     "h": true,
-     "p": null
-    },
-    {
-     "n": "The Breath",
-     "t": "bronze",
-     "r": 51.0,
-     "h": null,
-     "p": null
-    }
-   ],
-   "doing": []
-  },
   {
    "name": "Tenebris Somnia",
    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202605/0106/93cbe84e05f0cf38c15b0f59345ecb1c880c7ff930c7249c.png",
@@ -168,7 +29,7 @@
    "acquired": "2026-12-01T12:48:27Z",
    "hours": 7.2,
    "first_played": "2026-12-11T13:42:42.880000+00:00",
-   "last_played": "2026-12-18T15:55:27.260000+00:00",
+   "last_played": "2026-12-18T20:57:59.190000+00:00",
    "progress": 20,
    "earned": {
     "bronze": 7,
@@ -204,39 +65,39 @@
    ],
    "rare": [
     {
-     "n": "Iron and wax",
-     "t": "gold",
-     "r": 16.5,
      "at": "2026-12-11T21:50:48+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/a8723840-4daa-48bf-84af-17738b69a629.png"
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/a8723840-4daa-48bf-84af-17738b69a629.png",
+     "n": "Iron and wax",
+     "r": 16.5,
+     "t": "gold"
     },
     {
-     "n": "Thinking About Him, huh?",
-     "t": "bronze",
-     "r": 18.7,
      "at": "2026-12-11T21:56:55+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/dd53ff9d-9262-45d4-a8a4-078f5a7d5ec9.png"
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/dd53ff9d-9262-45d4-a8a4-078f5a7d5ec9.png",
+     "n": "Thinking About Him, huh?",
+     "r": 18.7,
+     "t": "bronze"
     },
     {
-     "n": "You Can Stop Now",
-     "t": "bronze",
-     "r": 32.0,
      "at": "2026-12-13T01:43:31+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/dee0bf32-60ec-48c6-a00d-eae8add28ff0.png"
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/dee0bf32-60ec-48c6-a00d-eae8add28ff0.png",
+     "n": "You Can Stop Now",
+     "r": 32.0,
+     "t": "bronze"
     },
     {
-     "n": "De Relictis",
-     "t": "bronze",
-     "r": 33.4,
      "at": "2026-12-18T12:51:57+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/4dbe33d6-a887-4ec4-a144-b5b29767518c.png"
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/4dbe33d6-a887-4ec4-a144-b5b29767518c.png",
+     "n": "De Relictis",
+     "r": 33.4,
+     "t": "bronze"
     },
     {
-     "n": "Devora",
-     "t": "bronze",
-     "r": 46.4,
      "at": "2026-12-12T23:37:56+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/b3796f84-5114-4c2c-878a-869a17bb6974.png"
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/b3796f84-5114-4c2c-878a-869a17bb6974.png",
+     "n": "Devora",
+     "r": 46.4,
+     "t": "bronze"
     }
    ],
    "aliases": [],
@@ -244,7 +105,7 @@
    "trophies_total": 25,
    "platinum": false,
    "status": "started",
-   "last_activity": "2026-12-18T15:55:27.260000+00:00",
+   "last_activity": "2026-12-18T20:57:59.190000+00:00",
    "hours_by_year": {
     "2026": 7.2
    },
@@ -289,6 +150,145 @@
      "n": "Devoured",
      "t": "silver",
      "r": 25.4,
+     "h": null,
+     "p": null
+    }
+   ],
+   "doing": []
+  },
+  {
+   "name": "MIO: Memories in Orbit",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202409/1713/3b5f7fc00d2b9aabf35d6103f2be03e9985ebf853998aa57.png",
+   "platforms": [
+    "PS5"
+   ],
+   "owned": true,
+   "acquired": "2026-07-15T08:18:27Z",
+   "hours": 5.4,
+   "first_played": "2026-12-11T17:17:22.300000+00:00",
+   "last_played": "2026-12-18T17:06:02.640000+00:00",
+   "progress": 12,
+   "earned": {
+    "bronze": 9,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+   },
+   "defined": {
+    "bronze": 24,
+    "silver": 11,
+    "gold": 4,
+    "platinum": 1
+   },
+   "last_trophy": "2026-12-18T17:04:58+00:00",
+   "has_trophies": true,
+   "months": {
+    "2026-12": [
+     9,
+     0,
+     0,
+     0
+    ]
+   },
+   "trophy_lists": [
+    {
+     "id": "NPWR47298_00",
+     "platforms": [
+      "PS5"
+     ],
+     "progress": 12,
+     "groups": {}
+    }
+   ],
+   "rare": [
+    {
+     "n": "Buried",
+     "t": "bronze",
+     "r": 53.5,
+     "at": "2026-12-18T17:04:57+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47298_00/88f90c26-42a1-449b-a2ef-133c915afc25.png"
+    },
+    {
+     "n": "Aerial skirmish",
+     "t": "bronze",
+     "r": 54.8,
+     "at": "2026-12-18T16:32:59+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47298_00/5533360d-3070-461a-81f7-fea96e0ba418.png"
+    },
+    {
+     "n": "The Eye",
+     "t": "bronze",
+     "r": 58.2,
+     "at": "2026-12-18T16:16:12+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47298_00/e7d3e09c-7f66-4d92-b171-f8d520763b2e.png"
+    },
+    {
+     "n": "Cutting the weeds",
+     "t": "bronze",
+     "r": 61.2,
+     "at": "2026-12-12T14:59:38+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47298_00/0a9e6627-eaf3-443f-b6bd-698059e81e6d.png"
+    },
+    {
+     "n": "Welcome to the City",
+     "t": "bronze",
+     "r": 63.2,
+     "at": "2026-12-13T13:30:41+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47298_00/78ca3931-1245-4927-9600-bf9854da40c2.png"
+    }
+   ],
+   "aliases": [],
+   "trophies_earned": 9,
+   "trophies_total": 40,
+   "platinum": false,
+   "status": "started",
+   "last_activity": "2026-12-18T17:06:02.640000+00:00",
+   "hours_by_year": {
+    "2026": 5.4
+   },
+   "metacritic": 81,
+   "genres": [
+    "Platformer"
+   ],
+   "released": "2026-01-19",
+   "rawg_slug": "mio-memories-in-orbit",
+   "metacritic_source": "wikipedia",
+   "series": [],
+   "developers": [],
+   "publishers": [],
+   "tags": [],
+   "hltb": {
+    "main": 15.25,
+    "extra": 21.58,
+    "complete": 27.71,
+    "url": "https://howlongtobeat.com/game/152380"
+   },
+   "plat_rate": 10.0,
+   "rare_missing": 0,
+   "first_trophy_at": "2026-12-11T18:09:51+00:00",
+   "platinum_at": null,
+   "dlc": [],
+   "missing_n": 30,
+   "base": null,
+   "easy": [
+    {
+     "n": "Reach the bottom",
+     "t": "bronze",
+     "r": 71.0,
+     "h": null,
+     "p": null
+    },
+    {
+     "n": "The Breath",
+     "t": "bronze",
+     "r": 51.0,
+     "h": null,
+     "p": null
+    },
+    {
+     "n": "The Blood",
+     "t": "bronze",
+     "r": 50.1,
      "h": null,
      "p": null
     }
@@ -50729,9 +50729,9 @@
    "metacritic_source": "rawg",
    "series": [],
    "developers": [
-    "Aspyr",
     "Feral Interactive",
-    "Monolith Productions"
+    "Monolith Productions",
+    "Aspyr"
    ],
    "publishers": [
     "Feral Interactive",
@@ -59740,7 +59740,7 @@
    "2026-12-11": 16,
    "2026-12-12": 3,
    "2026-12-13": 5,
-   "2026-12-18": 3
+   "2026-12-18": 4
   },
   "weekday_hour": {
    "2011": [
@@ -60028,7 +60028,7 @@
     49,
     49,
     68,
-    33,
+    34,
     16,
     4,
     27,
@@ -62578,7 +62578,7 @@
     3,
     10,
     30,
-    9,
+    10,
     2,
     0,
     1,
@@ -62976,7 +62976,7 @@
      66,
      502,
      2174,
-     1011
+     1012
     ],
     "score": 26
    },
@@ -63111,7 +63111,7 @@
      9,
      66,
      225,
-     79
+     80
     ],
     "score": 28
    }
