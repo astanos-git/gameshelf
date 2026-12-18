@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T21:08:33+00:00",
+ "generated_at": "2026-12-18T22:16:24+00:00",
  "login": {
   "fingerprint": "948aa65a52cc",
   "since": "2026-12-01T06:54:16+00:00",
@@ -9,12 +9,12 @@
   "online_id": "cwil79",
   "account_id": "5030476681465522602",
   "avatar": "http://static-resource.np.community.playstation.net/avatar/WWS_E/E0030.png",
-  "trophy_level": 334,
-  "level_progress": 83,
+  "trophy_level": 335,
+  "level_progress": 16,
   "earned": {
    "bronze": 2824,
-   "silver": 667,
-   "gold": 238,
+   "silver": 668,
+   "gold": 241,
    "platinum": 25
   }
  },
@@ -27,14 +27,14 @@
    ],
    "owned": true,
    "acquired": "2026-12-01T12:48:27Z",
-   "hours": 7.2,
+   "hours": 8.2,
    "first_played": "2026-12-11T13:42:42.880000+00:00",
-   "last_played": "2026-12-18T20:57:59.190000+00:00",
-   "progress": 20,
+   "last_played": "2026-12-18T21:57:12.220000+00:00",
+   "progress": 51,
    "earned": {
     "bronze": 7,
-    "silver": 0,
-    "gold": 1,
+    "silver": 1,
+    "gold": 4,
     "platinum": 0
    },
    "defined": {
@@ -43,13 +43,13 @@
     "gold": 7,
     "platinum": 1
    },
-   "last_trophy": "2026-12-18T12:51:57+00:00",
+   "last_trophy": "2026-12-18T21:56:36+00:00",
    "has_trophies": true,
    "months": {
     "2026-12": [
      7,
-     0,
      1,
+     4,
      0
     ]
    },
@@ -59,55 +59,55 @@
      "platforms": [
       "PS5"
      ],
-     "progress": 20,
+     "progress": 51,
      "groups": {}
     }
    ],
    "rare": [
     {
-     "at": "2026-12-11T21:50:48+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/a8723840-4daa-48bf-84af-17738b69a629.png",
+     "n": "Acrophobia",
+     "t": "silver",
+     "r": 10.8,
+     "at": "2026-12-18T21:27:14+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/3e6680d4-55e3-4ea8-aaf0-c30047fc52f4.png"
+    },
+    {
+     "n": "RENUNTIATIO",
+     "t": "gold",
+     "r": 14.6,
+     "at": "2026-12-18T21:56:36+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/eb0bd4ae-7582-4fe3-a7da-ab3a5c9f5b16.png"
+    },
+    {
      "n": "Iron and wax",
+     "t": "gold",
      "r": 16.5,
-     "t": "gold"
+     "at": "2026-12-11T21:50:48+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/a8723840-4daa-48bf-84af-17738b69a629.png"
     },
     {
-     "at": "2026-12-11T21:56:55+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/dd53ff9d-9262-45d4-a8a4-078f5a7d5ec9.png",
      "n": "Thinking About Him, huh?",
+     "t": "bronze",
      "r": 18.7,
-     "t": "bronze"
+     "at": "2026-12-11T21:56:55+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/dd53ff9d-9262-45d4-a8a4-078f5a7d5ec9.png"
     },
     {
-     "at": "2026-12-13T01:43:31+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/dee0bf32-60ec-48c6-a00d-eae8add28ff0.png",
-     "n": "You Can Stop Now",
-     "r": 32.0,
-     "t": "bronze"
-    },
-    {
-     "at": "2026-12-18T12:51:57+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/4dbe33d6-a887-4ec4-a144-b5b29767518c.png",
-     "n": "De Relictis",
-     "r": 33.4,
-     "t": "bronze"
-    },
-    {
-     "at": "2026-12-12T23:37:56+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/b3796f84-5114-4c2c-878a-869a17bb6974.png",
-     "n": "Devora",
-     "r": 46.4,
-     "t": "bronze"
+     "n": "MAGNUM OPUS",
+     "t": "gold",
+     "r": 24.7,
+     "at": "2026-12-18T21:13:43+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/38d424a8-6cbe-45a8-be4f-21dbdbe7f350.png"
     }
    ],
    "aliases": [],
-   "trophies_earned": 8,
+   "trophies_earned": 12,
    "trophies_total": 25,
    "platinum": false,
    "status": "started",
-   "last_activity": "2026-12-18T20:57:59.190000+00:00",
+   "last_activity": "2026-12-18T21:57:12.220000+00:00",
    "hours_by_year": {
-    "2026": 7.2
+    "2026": 8.2
    },
    "metacritic": 79,
    "genres": [],
@@ -129,27 +129,27 @@
    "first_trophy_at": "2026-12-11T21:12:45+00:00",
    "platinum_at": null,
    "dlc": [],
-   "missing_n": 16,
+   "missing_n": 12,
    "base": null,
    "easy": [
     {
-     "n": "SOLVE ET COAGULA",
-     "t": "gold",
-     "r": 26.6,
-     "h": null,
-     "p": null
-    },
-    {
      "n": "Valiant Little Taylor",
      "t": "bronze",
-     "r": 26.4,
+     "r": 26.3,
      "h": null,
      "p": null
     },
     {
      "n": "Devoured",
      "t": "silver",
-     "r": 25.4,
+     "r": 25.3,
+     "h": null,
+     "p": null
+    },
+    {
+     "n": "One More For The Road",
+     "t": "bronze",
+     "r": 23.8,
      "h": null,
      "p": null
     }
@@ -202,39 +202,39 @@
    ],
    "rare": [
     {
-     "n": "Buried",
-     "t": "bronze",
-     "r": 53.5,
      "at": "2026-12-18T17:04:57+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47298_00/88f90c26-42a1-449b-a2ef-133c915afc25.png"
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47298_00/88f90c26-42a1-449b-a2ef-133c915afc25.png",
+     "n": "Buried",
+     "r": 53.5,
+     "t": "bronze"
     },
     {
-     "n": "Aerial skirmish",
-     "t": "bronze",
-     "r": 54.8,
      "at": "2026-12-18T16:32:59+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47298_00/5533360d-3070-461a-81f7-fea96e0ba418.png"
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47298_00/5533360d-3070-461a-81f7-fea96e0ba418.png",
+     "n": "Aerial skirmish",
+     "r": 54.8,
+     "t": "bronze"
     },
     {
-     "n": "The Eye",
-     "t": "bronze",
-     "r": 58.2,
      "at": "2026-12-18T16:16:12+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47298_00/e7d3e09c-7f66-4d92-b171-f8d520763b2e.png"
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47298_00/e7d3e09c-7f66-4d92-b171-f8d520763b2e.png",
+     "n": "The Eye",
+     "r": 58.2,
+     "t": "bronze"
     },
     {
-     "n": "Cutting the weeds",
-     "t": "bronze",
-     "r": 61.2,
      "at": "2026-12-12T14:59:38+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47298_00/0a9e6627-eaf3-443f-b6bd-698059e81e6d.png"
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47298_00/0a9e6627-eaf3-443f-b6bd-698059e81e6d.png",
+     "n": "Cutting the weeds",
+     "r": 61.2,
+     "t": "bronze"
     },
     {
-     "n": "Welcome to the City",
-     "t": "bronze",
-     "r": 63.2,
      "at": "2026-12-13T13:30:41+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47298_00/78ca3931-1245-4927-9600-bf9854da40c2.png"
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR47298_00/78ca3931-1245-4927-9600-bf9854da40c2.png",
+     "n": "Welcome to the City",
+     "r": 63.2,
+     "t": "bronze"
     }
    ],
    "aliases": [],
@@ -30629,8 +30629,8 @@
    "rawg_slug": "final-fantasy-vii-remake",
    "metacritic_source": "rawg",
    "series": [
-    "Compilation of Final Fantasy VII",
-    "Final Fantasy VII Remake"
+    "Final Fantasy VII Remake",
+    "Compilation of Final Fantasy VII"
    ],
    "developers": [
     "Square Enix",
@@ -59740,7 +59740,7 @@
    "2026-12-11": 16,
    "2026-12-12": 3,
    "2026-12-13": 5,
-   "2026-12-18": 4
+   "2026-12-18": 8
   },
   "weekday_hour": {
    "2011": [
@@ -60032,7 +60032,7 @@
     16,
     4,
     27,
-    85,
+    89,
     89,
     80,
     55,
@@ -62582,7 +62582,7 @@
     2,
     0,
     1,
-    9,
+    13,
     10,
     4,
     4,
@@ -62974,8 +62974,8 @@
    "all": {
     "buckets": [
      66,
-     502,
-     2174,
+     504,
+     2176,
      1012
     ],
     "score": 26
@@ -63109,8 +63109,8 @@
    "2026": {
     "buckets": [
      9,
-     66,
-     225,
+     68,
+     227,
      80
     ],
     "score": 28
