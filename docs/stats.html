@@ -221,7 +221,7 @@ details.fold[open] > summary { margin-bottom: 8px; }
   </div>
 
   <div class="part-body" data-part="taste" hidden>
-    <section class="panel"><div class="panel-head"><h2>Hall of fame</h2><span class="note">Your top 10 · swipe</span></div><div id="hof"></div></section>
+    <section class="panel"><div class="panel-head"><h2>Hall of fame</h2><span class="note" id="hofNote">Your top 10 · swipe</span></div><div id="hof"></div></section>
     <section class="panel"><div class="panel-head"><h2>You vs the critics</h2><span class="note">Your rating against Metacritic</span></div><div class="chart" id="ratingsChart"></div><div id="ratingsCmp"></div></section>
     <section class="panel"><div class="panel-head"><h2>Rating patterns</h2><span class="note">All time</span></div><div id="patterns"></div></section>
     <section class="panel"><div class="panel-head"><h2>Taste map</h2><span class="note">All time</span></div><div id="tasteMap"></div></section>
@@ -958,13 +958,15 @@ function ratingPatterns() {
 }
 
 /* ---------- 3. Hall of fame ---------- */
-function hallOfFame() {
-  const top = DATA.games.map(x => ({ x, r: ratingOf(x) })).filter(o => o.r).sort((a, b) => b.r.score - a.r.score || (b.x.hours || 0) - (a.x.hours || 0)).slice(0, 10);
+function hallOfFame(y) {
+  const pool = y === "all" ? DATA.games : period(y).map(r => r.g);
+  $("hofNote").textContent = y === "all" ? "Your top 10 of all time · swipe" : `Your top 10 among games played in ${y} · swipe`;
+  const top = pool.map(x => ({ x, r: ratingOf(x) })).filter(o => o.r).sort((a, b) => b.r.score - a.r.score || (b.x.hours || 0) - (a.x.hours || 0)).slice(0, 10);
   $("hof").innerHTML = top.length >= 3 ? `<ol class="hof" tabindex="0" aria-label="Hall of fame, scroll sideways">${top.map((o, i) => `<li><span class="hcover">${pic(o.x.image, o.x.name)}<span class="hrank">${i + 1}</span><span class="hscore">${o.r.score}</span></span><span class="hname">${esc(o.x.name)}</span></li>`).join("")}</ol>`
-    : `<p class="empty">Rate at least 3 games to build your hall of fame.</p>`;
+    : `<p class="empty">${y === "all" ? "Rate at least 3 games to build your hall of fame." : `Fewer than 3 games you played in ${y} are rated yet.`}</p>`;
 }
 
-function extras3(y) { trophyCalendar(y); tasteMap(); ratingPatterns(); hallOfFame(); }
+function extras3(y) { trophyCalendar(y); tasteMap(); ratingPatterns(); hallOfFame(y); }
 
 function extras2(y) { extras3(y); levelHistory(y); rarityProfile(y); releaseLag(y); finishRate(y); treemap(y); seriesView(); studios(y); }
 
