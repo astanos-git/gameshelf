@@ -4368,6 +4368,108 @@
    "humor"
   ]
  ],
+ "cronos-the-new-dawn": [
+  [
+   "singleplayer",
+   "Singleplayer"
+  ],
+  [
+   "steam-achievements",
+   "Steam Achievements"
+  ],
+  [
+   "full-controller-support",
+   "Full controller support"
+  ],
+  [
+   "steam-cloud",
+   "Steam Cloud"
+  ],
+  [
+   "atmospheric",
+   "Atmospheric"
+  ],
+  [
+   "story-rich",
+   "Story Rich"
+  ],
+  [
+   "third-person",
+   "Third Person"
+  ],
+  [
+   "sci-fi",
+   "Sci-fi"
+  ],
+  [
+   "horror",
+   "Horror"
+  ],
+  [
+   "gore",
+   "Gore"
+  ],
+  [
+   "difficult",
+   "Difficult"
+  ],
+  [
+   "action-adventure",
+   "Action-Adventure"
+  ],
+  [
+   "third-person-shooter",
+   "Third-Person Shooter"
+  ],
+  [
+   "dark",
+   "Dark"
+  ],
+  [
+   "survival-horror",
+   "Survival Horror"
+  ],
+  [
+   "post-apocalyptic",
+   "Post-apocalyptic"
+  ],
+  [
+   "crafting",
+   "Crafting"
+  ],
+  [
+   "combat",
+   "combat"
+  ],
+  [
+   "futuristic",
+   "Futuristic"
+  ],
+  [
+   "dystopian",
+   "Dystopian"
+  ],
+  [
+   "resource-management",
+   "Resource Management"
+  ],
+  [
+   "family-sharing",
+   "Family Sharing"
+  ],
+  [
+   "time-travel",
+   "Time Travel"
+  ],
+  [
+   "postapokalipsis",
+   "\u041f\u043e\u0441\u0442\u0430\u043f\u043e\u043a\u0430\u043b\u0438\u043f\u0441\u0438\u0441"
+  ],
+  [
+   "hdr-available",
+   "HDR available"
+  ]
+ ],
  "crosscode": [
   [
    "singleplayer",
@@ -17561,6 +17663,112 @@
    "sky"
   ]
  ],
+ "nobody-wants-to-die": [
+  [
+   "singleplayer",
+   "Singleplayer"
+  ],
+  [
+   "steam-achievements",
+   "Steam Achievements"
+  ],
+  [
+   "full-controller-support",
+   "Full controller support"
+  ],
+  [
+   "steam-cloud",
+   "Steam Cloud"
+  ],
+  [
+   "atmospheric",
+   "Atmospheric"
+  ],
+  [
+   "story-rich",
+   "Story Rich"
+  ],
+  [
+   "first-person",
+   "First-Person"
+  ],
+  [
+   "role-playing",
+   "role-playing"
+  ],
+  [
+   "choices-matter",
+   "Choices Matter"
+  ],
+  [
+   "3d",
+   "3D"
+  ],
+  [
+   "realistic",
+   "Realistic"
+  ],
+  [
+   "cyberpunk",
+   "Cyberpunk"
+  ],
+  [
+   "multiple-endings",
+   "Multiple Endings"
+  ],
+  [
+   "dystopian",
+   "Dystopian"
+  ],
+  [
+   "detective",
+   "Detective"
+  ],
+  [
+   "narration",
+   "Narration"
+  ],
+  [
+   "family-sharing",
+   "Family Sharing"
+  ],
+  [
+   "interactive-fiction",
+   "Interactive Fiction"
+  ],
+  [
+   "noir",
+   "Noir"
+  ],
+  [
+   "psychological",
+   "Psychological"
+  ],
+  [
+   "thriller",
+   "Thriller"
+  ],
+  [
+   "investigation",
+   "Investigation"
+  ],
+  [
+   "time-manipulation",
+   "Time Manipulation"
+  ],
+  [
+   "conversation",
+   "Conversation"
+  ],
+  [
+   "transhumanism",
+   "Transhumanism"
+  ],
+  [
+   "philosophical",
+   "philosophical"
+  ]
+ ],
  "not-a-hero": [
   [
    "singleplayer",
@@ -18229,6 +18437,7 @@
    "Golf"
   ]
  ],
+ "pragmata": [],
  "predator-hunting-grounds": [
   [
    "steam-achievements",

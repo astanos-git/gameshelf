@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T23:36:39+00:00",
+ "generated_at": "2026-12-18T11:16:12+00:00",
  "login": {
   "fingerprint": "948aa65a52cc",
   "since": "2026-12-01T06:54:16+00:00",
@@ -19,6 +19,253 @@
   }
  },
  "games": [
+  {
+   "name": "Cronos: The New Dawn",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202410/1511/3775082b58945a3e9659f576feb92e0102332ac42f87ec24.png",
+   "platforms": [
+    "PS5"
+   ],
+   "owned": true,
+   "acquired": "2026-12-18T09:27:01Z",
+   "hours": 0.0,
+   "first_played": null,
+   "last_played": null,
+   "progress": null,
+   "earned": null,
+   "defined": null,
+   "last_trophy": null,
+   "has_trophies": false,
+   "months": {},
+   "trophy_lists": [],
+   "rare": [],
+   "aliases": [],
+   "trophies_earned": 0,
+   "trophies_total": 0,
+   "platinum": false,
+   "status": "unplayed",
+   "last_activity": null,
+   "hours_by_year": {},
+   "metacritic": 77,
+   "genres": [
+    "Adventure",
+    "Action"
+   ],
+   "released": "2025-09-04",
+   "rawg_slug": "cronos-the-new-dawn",
+   "metacritic_source": "wikipedia",
+   "series": [],
+   "developers": [
+    "Bloober Team"
+   ],
+   "publishers": [
+    "Bloober Team"
+   ],
+   "tags": [
+    [
+     "atmospheric",
+     "Atmospheric"
+    ],
+    [
+     "story-rich",
+     "Story Rich"
+    ],
+    [
+     "sci-fi",
+     "Sci-fi"
+    ],
+    [
+     "horror",
+     "Horror"
+    ],
+    [
+     "gore",
+     "Gore"
+    ],
+    [
+     "difficult",
+     "Difficult"
+    ],
+    [
+     "action-adventure",
+     "Action-Adventure"
+    ],
+    [
+     "third-person-shooter",
+     "Third-Person Shooter"
+    ],
+    [
+     "dark",
+     "Dark"
+    ],
+    [
+     "survival-horror",
+     "Survival Horror"
+    ],
+    [
+     "post-apocalyptic",
+     "Post-apocalyptic"
+    ],
+    [
+     "crafting",
+     "Crafting"
+    ]
+   ],
+   "hltb": null,
+   "first_trophy_at": null,
+   "platinum_at": null,
+   "dlc": [],
+   "missing_n": 0,
+   "base": null,
+   "easy": [],
+   "doing": []
+  },
+  {
+   "name": "PRAGMATA",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202511/2605/3d57b6ae9b22a4982f0272ef1c716ebbfee59b7ea1fe60af.png",
+   "platforms": [
+    "PS5"
+   ],
+   "owned": true,
+   "acquired": "2026-12-18T09:25:40Z",
+   "hours": 0.0,
+   "first_played": null,
+   "last_played": null,
+   "progress": null,
+   "earned": null,
+   "defined": null,
+   "last_trophy": null,
+   "has_trophies": false,
+   "months": {},
+   "trophy_lists": [],
+   "rare": [],
+   "aliases": [],
+   "trophies_earned": 0,
+   "trophies_total": 0,
+   "platinum": false,
+   "status": "unplayed",
+   "last_activity": null,
+   "hours_by_year": {},
+   "metacritic": 89,
+   "genres": [
+    "Action"
+   ],
+   "released": "2026-04-17",
+   "rawg_slug": "pragmata",
+   "metacritic_source": "wikipedia",
+   "series": [],
+   "developers": [
+    "Capcom"
+   ],
+   "publishers": [
+    "Capcom"
+   ],
+   "tags": [],
+   "hltb": null,
+   "first_trophy_at": null,
+   "platinum_at": null,
+   "dlc": [],
+   "missing_n": 0,
+   "base": null,
+   "easy": [],
+   "doing": []
+  },
+  {
+   "name": "Nobody Wants to Die",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202403/0116/562ccb696b26fb077b2898db2a16133565aea041870447f4.png",
+   "platforms": [
+    "PS5"
+   ],
+   "owned": true,
+   "acquired": "2026-12-18T09:24:40Z",
+   "hours": 0.0,
+   "first_played": null,
+   "last_played": null,
+   "progress": null,
+   "earned": null,
+   "defined": null,
+   "last_trophy": null,
+   "has_trophies": false,
+   "months": {},
+   "trophy_lists": [],
+   "rare": [],
+   "aliases": [],
+   "trophies_earned": 0,
+   "trophies_total": 0,
+   "platinum": false,
+   "status": "unplayed",
+   "last_activity": null,
+   "hours_by_year": {},
+   "metacritic": null,
+   "genres": [
+    "Adventure"
+   ],
+   "released": "2024-07-16",
+   "rawg_slug": "nobody-wants-to-die",
+   "metacritic_source": null,
+   "series": [],
+   "developers": [],
+   "publishers": [
+    "Plaion"
+   ],
+   "tags": [
+    [
+     "atmospheric",
+     "Atmospheric"
+    ],
+    [
+     "story-rich",
+     "Story Rich"
+    ],
+    [
+     "role-playing",
+     "role-playing"
+    ],
+    [
+     "choices-matter",
+     "Choices Matter"
+    ],
+    [
+     "realistic",
+     "Realistic"
+    ],
+    [
+     "cyberpunk",
+     "Cyberpunk"
+    ],
+    [
+     "multiple-endings",
+     "Multiple Endings"
+    ],
+    [
+     "dystopian",
+     "Dystopian"
+    ],
+    [
+     "detective",
+     "Detective"
+    ],
+    [
+     "narration",
+     "Narration"
+    ],
+    [
+     "family-sharing",
+     "Family Sharing"
+    ],
+    [
+     "interactive-fiction",
+     "Interactive Fiction"
+    ]
+   ],
+   "hltb": null,
+   "first_trophy_at": null,
+   "platinum_at": null,
+   "dlc": [],
+   "missing_n": 0,
+   "base": null,
+   "easy": [],
+   "doing": []
+  },
   {
    "name": "MIO: Memories in Orbit",
    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202409/1713/3b5f7fc00d2b9aabf35d6103f2be03e9985ebf853998aa57.png",
