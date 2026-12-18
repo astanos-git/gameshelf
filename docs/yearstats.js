@@ -24,12 +24,13 @@ function statsFor(y) {
   const byDay = wh ? Array.from({ length: 7 }, (_, d) => sum(wh.slice(d * 24, d * 24 + 24))) : null;
   const byHour = wh ? Array.from({ length: 24 }, (_, h) => sum(Array.from({ length: 7 }, (_, d) => wh[d * 24 + h]))) : null;
   const rare = G.flatMap(g => (g.rare || []).filter(r => r.at?.startsWith(y)).map(r => ({ ...r, game: g.name }))).sort((a, b) => a.r - b.r)[0];
-  const rated = G.map(g => ({ g, r: pick(RATINGS, g) })).filter(o => o.r && played.includes(o.g)).sort((a, b) => b.r.score - a.r.score)[0];
+  const ranked = G.map(g => ({ g, r: pick(RATINGS, g) })).filter(o => o.r && played.includes(o.g)).sort((a, b) => b.r.score - a.r.score || (b.g.hours || 0) - (a.g.hours || 0));
+  const rated = ranked[0], top10 = ranked.slice(0, 10);
   return {
     trophies: sum(played.map(trophies)), plats: sum(played.map(plats)), hours: sum(played.map(hours)),
     played, started: started.length, finished,
     byHours: [...played].sort((a, b) => hours(b) - hours(a)), byTrophies: [...played].sort((a, b) => trophies(b) - trophies(a)),
-    hoursOf: hours, trophiesOf: trophies, months, genres, days, streak, byDay, byHour, rare, rated,
+    hoursOf: hours, trophiesOf: trophies, months, genres, days, streak, byDay, byHour, rare, rated, top10,
     platList: ((ins.milestones || []).filter(m => m.kind === "platinum" && m.at.startsWith(y))),
   };
 }

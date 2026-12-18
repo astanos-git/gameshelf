@@ -52,7 +52,15 @@ h3 { font-family: var(--display); }
 .card .lbl { font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
 .card .sub { font-size: 12.5px; color: var(--muted); }
 
-.plats h2 { font-size: 22px; }
+.plats h2, .hall h2 { font-size: 22px; }
+.hall h2 { margin-bottom: 8px; }
+.hof { list-style: none; margin: 0 -14px; padding: 0 14px 4px; display: grid; grid-auto-flow: column; grid-auto-columns: 112px; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 14px; scrollbar-width: thin; }
+.hof li { display: grid; gap: 4px; min-width: 0; align-content: start; scroll-snap-align: start; }
+.hcover { position: relative; aspect-ratio: 1; max-width: 100%; border-radius: 10px; overflow: hidden; background: var(--accent-soft); display: grid; place-items: center; font: 600 18px var(--display); color: var(--accent); }
+.hcover img { width: 100%; height: 100%; object-fit: cover; }
+.hrank { position: absolute; top: 4px; left: 4px; background: var(--fg); color: var(--bg); font: 700 13px var(--display); border-radius: 4px; padding: 0 6px; }
+.hscore { position: absolute; bottom: 4px; right: 4px; background: var(--accent); color: var(--on-accent); font: 700 15px var(--display); border-radius: 5px; padding: 1px 6px; }
+.hname { font-size: 12px; line-height: 1.25; overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .plats ol { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 6px; }
 .plats li { display: grid; grid-template-columns: 12px 1fr auto; gap: 10px; align-items: baseline; font-size: 14px; }
 .plats li::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--plat); align-self: center; }
@@ -180,7 +188,6 @@ function render() {
     s.byDay && ["Favourite day", DAYS[s.byDay.indexOf(Math.max(...s.byDay))], `peak hour ${String(s.byHour.indexOf(Math.max(...s.byHour))).padStart(2, "0")}:00`],
     who && [who[0], "", who[1]],
     ["Started · finished", `${s.started} · ${s.finished.length}`, "new games started · games finished"],
-    s.rated && ["Your top rating", s.rated.g.name, `${s.rated.r.score}/100`],
   ].filter(Boolean);
   SHARE = { year, s, goty, line, cards: cards.filter(c => c[1]).slice(0, 4) };
   $("page").innerHTML = `
@@ -200,6 +207,7 @@ function render() {
       <p class="note">~${fmt(s.hoursOf(goty))} h · ${s.trophiesOf(goty)} trophies${goty.metacritic ? ` · Metacritic ${goty.metacritic}` : ""}</p>
       ${runner.length ? `<p class="note">Runners-up: ${runner.map(g => `${esc(g.name)} (~${fmt(s.hoursOf(g))} h)`).join(", ")}</p>` : ""}</div></section>` : ""}
     <section class="cards">${cards.map(([l, b, sub]) => `<div class="card"><span class="lbl">${l}</span>${b ? `<b>${esc(b)}</b>` : ""}<span class="sub">${esc(sub)}</span></div>`).join("")}</section>
+    ${s.top10.length >= 3 ? `<section class="hall"><h2>Hall of fame ${year}</h2><ol class="hof" tabindex="0" aria-label="Hall of fame ${year}, scroll sideways">${s.top10.map((o, i) => `<li><span class="hcover">${pic(o.g.image, o.g.name)}<span class="hrank">${i + 1}</span><span class="hscore">${o.r.score}</span></span><span class="hname">${esc(o.g.name)}</span></li>`).join("")}</ol><p class="note">Your best-rated games among those you played in ${year} · swipe</p></section>` : ""}
     ${s.platList.length ? `<section class="plats"><h2>Platinums of ${year}</h2><ol>${s.platList.map(m => `<li><span>${esc(m.game)}</span><span class="d">${fmtDate(m.at)}${m.r != null ? ` · ${m.r}%` : ""}</span></li>`).join("")}</ol></section>` : ""}
     ${dnaBlock()}
     ${goalsBlock(s)}`;
