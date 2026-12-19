@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T22:16:24+00:00",
+ "generated_at": "2026-12-19T02:06:01+00:00",
  "login": {
   "fingerprint": "948aa65a52cc",
   "since": "2026-12-01T06:54:16+00:00",
@@ -65,39 +65,39 @@
    ],
    "rare": [
     {
-     "n": "Acrophobia",
-     "t": "silver",
-     "r": 10.8,
      "at": "2026-12-18T21:27:14+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/3e6680d4-55e3-4ea8-aaf0-c30047fc52f4.png"
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/3e6680d4-55e3-4ea8-aaf0-c30047fc52f4.png",
+     "n": "Acrophobia",
+     "r": 10.8,
+     "t": "silver"
     },
     {
-     "n": "RENUNTIATIO",
-     "t": "gold",
-     "r": 14.6,
      "at": "2026-12-18T21:56:36+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/eb0bd4ae-7582-4fe3-a7da-ab3a5c9f5b16.png"
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/eb0bd4ae-7582-4fe3-a7da-ab3a5c9f5b16.png",
+     "n": "RENUNTIATIO",
+     "r": 14.6,
+     "t": "gold"
     },
     {
-     "n": "Iron and wax",
-     "t": "gold",
-     "r": 16.5,
      "at": "2026-12-11T21:50:48+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/a8723840-4daa-48bf-84af-17738b69a629.png"
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/a8723840-4daa-48bf-84af-17738b69a629.png",
+     "n": "Iron and wax",
+     "r": 16.5,
+     "t": "gold"
     },
     {
-     "n": "Thinking About Him, huh?",
-     "t": "bronze",
-     "r": 18.7,
      "at": "2026-12-11T21:56:55+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/dd53ff9d-9262-45d4-a8a4-078f5a7d5ec9.png"
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/dd53ff9d-9262-45d4-a8a4-078f5a7d5ec9.png",
+     "n": "Thinking About Him, huh?",
+     "r": 18.7,
+     "t": "bronze"
     },
     {
-     "n": "MAGNUM OPUS",
-     "t": "gold",
-     "r": 24.7,
      "at": "2026-12-18T21:13:43+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/38d424a8-6cbe-45a8-be4f-21dbdbe7f350.png"
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR63398_00/38d424a8-6cbe-45a8-be4f-21dbdbe7f350.png",
+     "n": "MAGNUM OPUS",
+     "r": 24.7,
+     "t": "gold"
     }
    ],
    "aliases": [],
