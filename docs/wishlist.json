@@ -1,8 +1,17 @@
 {
  "007-first-light": {
   "added": "2026-12-20T23:00:42Z",
+  "found": "2026-12-20",
+  "genres": [
+   "Action"
+  ],
+  "image": "https://media.rawg.io/media/games/86f/86f2dc1b9671f25a13ff92e069b51786.jpg",
   "name": "007 First Light",
-  "pending": true
+  "platforms": [
+   "PS5"
+  ],
+  "released": "2026-05-27",
+  "url": "https://rawg.io/games/007-first-light"
  },
  "brothers-a-tale-of-two-sons-2": {
   "added": "2026-10-14T10:53:30Z",
@@ -38,8 +47,19 @@
  },
  "crimson-desert": {
   "added": "2026-12-20T23:00:42Z",
+  "found": "2026-12-20",
+  "genres": [
+   "Action",
+   "RPG"
+  ],
+  "image": "https://media.rawg.io/media/games/dac/dacfcdeaef957a36416f4e6d5ec76229.jpg",
   "name": "Crimson Desert",
-  "pending": true
+  "platforms": [
+   "PS5",
+   "PS4"
+  ],
+  "released": "2026-03-19",
+  "url": "https://rawg.io/games/crimson-desert"
  },
  "fez": {
   "added": "2026-12-01T07:08:49Z",
@@ -58,10 +78,19 @@
   "released": "2012-04-13",
   "url": "https://rawg.io/games/fez"
  },
- "grand-theft-auto-vi": {
+ "grand-theft-aito-vi": {
   "added": "2026-12-20T23:00:42Z",
+  "found": "2026-12-20",
+  "genres": [
+   "Action"
+  ],
+  "image": "https://media.rawg.io/media/games/734/7342a1cd82c8997ec620084ae4c2e7e4.jpg",
   "name": "Grand Theft Auto VI",
-  "pending": true
+  "platforms": [
+   "PS5"
+  ],
+  "released": "2026-11-19",
+  "url": "https://rawg.io/games/grand-theft-aito-vi"
  },
  "holstin": {
   "added": "2026-11-12T22:19:11Z",
@@ -132,11 +161,6 @@
   ],
   "tba": true,
   "url": "https://rawg.io/games/marvels-spider-man-3"
- },
- "marvels-wolverine": {
-  "added": "2026-12-20T23:00:42Z",
-  "name": "Marvel's Wolverine",
-  "pending": true
  },
  "mina-the-hollower": {
   "added": "2026-12-20T21:45:32Z",
@@ -280,5 +304,19 @@
   ],
   "tba": true,
   "url": "https://rawg.io/games/the-witcher-4"
+ },
+ "wolverine-2022": {
+  "added": "2026-12-20T23:00:42Z",
+  "found": "2026-12-20",
+  "genres": [
+   "Action"
+  ],
+  "image": "https://media.rawg.io/media/games/28d/28d61be51ec0411e24c28f71122dcaaf.jpeg",
+  "name": "Marvel's Wolverine",
+  "platforms": [
+   "PS5"
+  ],
+  "released": "2026-09-15",
+  "url": "https://rawg.io/games/wolverine-2022"
  }
 }

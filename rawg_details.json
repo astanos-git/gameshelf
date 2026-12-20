@@ -1,4 +1,51 @@
 {
+ "007-first-light": {
+  "added": 517,
+  "art": "https://media.rawg.io/media/screenshots/897/897d1301c75982af1489b193c8b08a1d.jpg",
+  "description": "007 First Light is a brand new James Bond video game developed and published by IO Interactive. Featuring a wholly original Bond origin story, players will step into the shoes of the world's favorite Secret Agent to earn their 00 status.",
+  "developer_ids": [
+   [
+    4033,
+    "IO Interactive"
+   ]
+  ],
+  "developers": [
+   "IO Interactive"
+  ],
+  "esrb": "Teen",
+  "hook": "007 First Light is a brand new James Bond video game developed and published by IO Interactive.",
+  "loved": 90,
+  "metacritic": null,
+  "movies": [],
+  "name": "007 First Light",
+  "playtime": null,
+  "publishers": [
+   "IO Interactive"
+  ],
+  "rating": 4.41,
+  "ratings_count": 110,
+  "reception": {
+   "text": "Writing for Eurogamer, Rick Lane felt that 007 First Light \"isn't the Bond game that I wanted from IO Interactive [...] ut I had a great time with it regardless\". He especially praised the game's writing, noting that \"almost every line lands with wit, soul, or both\", and describing it as the best-written AAA game since Marvel's Guardians of the Galaxy.",
+   "url": "https://en.wikipedia.org/wiki/007_First_Light"
+  },
+  "released": "2026-05-27",
+  "shots": [
+   "https://media.rawg.io/media/resize/1280/-/screenshots/09a/09a91ae875c2d3cc9b0d7aa73ea816bd.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/234/234ec23a3478d26f066a65cf9910ec1f.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/21f/21f4b318f2611d8d23dc3cbb1c3be746.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/897/897d1301c75982af1489b193c8b08a1d.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/490/490ccae2dcd56af896bda49422bdf5c0.jpg"
+  ],
+  "tba": false,
+  "v": 2,
+  "website": "https://ioi.dk/007firstlightgame",
+  "yt": {
+   "channel": "IGN",
+   "checked": "2026-12-20",
+   "id": "YvkZ7eHWm6E",
+   "title": "007 First Light - Official You Only Live Once Free DLC Trailer"
+  }
+ },
  "9-years-of-shadows": {
   "description": "9 Years of Shadows is an emotionally-driven metroidvania enhanced by healing music that tells the story of Europa, a young woman of noble birth tasked with ending the curse that plagues her people and restoring color to all lands. Immersive gameplay",
   "developer_ids": [
@@ -277,6 +324,51 @@
    "checked": "2026-12-09",
    "id": "sWjavVy0D1Y",
    "title": "Control Resonant - Official 'Previously on Control' Trailer"
+  }
+ },
+ "crimson-desert": {
+  "added": 437,
+  "art": "https://media.rawg.io/media/screenshots/a6f/a6f876b7fe5f558f942920a33d75d432.jpg",
+  "description": "Crimson Desert is an open-world action-adventure set in the beautiful yet brutal continent of Pywel. Discover adventure, uncover wonders, and experience thrilling action as you witness the saga surrounding Kliff, leader of the Greymanes, whose mission takes him on an incredible journey.",
+  "developer_ids": [
+   [
+    13107,
+    "Pearl Abyss"
+   ]
+  ],
+  "developers": [
+   "Pearl Abyss"
+  ],
+  "esrb": null,
+  "hook": "Crimson Desert is an open-world action-adventure set in the beautiful yet brutal continent of Pywel.",
+  "loved": 72,
+  "metacritic": null,
+  "movies": [],
+  "name": "Crimson Desert",
+  "playtime": null,
+  "publishers": [
+   "Pearl Abyss"
+  ],
+  "rating": 3.88,
+  "ratings_count": 48,
+  "reception": {
+   "text": "According to the review aggregator website Metacritic, Crimson Desert received \"generally favorable reviews\". Destructoid found the game addictive, albeit with some rough edges, calling it \"impossible to put down once you get going\".",
+   "url": "https://en.wikipedia.org/wiki/Crimson_Desert"
+  },
+  "released": "2026-03-19",
+  "shots": [
+   "https://media.rawg.io/media/resize/1280/-/screenshots/db1/db13b535ce6539774459f4a5890d1da5.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/a6f/a6f876b7fe5f558f942920a33d75d432.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/bd5/bd52be2b0f166bd43501e3088144d771.jpg"
+  ],
+  "tba": false,
+  "v": 2,
+  "website": null,
+  "yt": {
+   "channel": "IGN",
+   "checked": "2026-12-20",
+   "id": "oveOw84tUVU",
+   "title": "Crimson Desert - Official Reveal Trailer"
   }
  },
  "cyberpunk-2077": {
@@ -879,6 +971,54 @@
    "title": "God of War Ragnarok - Story Trailer | State of Play 2022"
   }
  },
+ "grand-theft-aito-vi": {
+  "added": 1079,
+  "art": "https://media.rawg.io/media/screenshots/ec9/ec9922dc506358d5937d181215b01fd3.jpg",
+  "description": "Grand Theft Auto VI is an upcoming action-adventure game developed and published by Rockstar Games. It is due to be the eighth main Grand Theft Auto game, following Grand Theft Auto V (2013), and the sixteenth entry overall. Set within the fictional US state of Leonida, based on Florida, the story follows the romantic criminal duo of Jason Duval and Lucia Caminos.",
+  "developer_ids": [
+   [
+    10,
+    "Rockstar Games"
+   ]
+  ],
+  "developers": [
+   "Rockstar Games"
+  ],
+  "esrb": "Mature",
+  "hook": "Grand Theft Auto VI is an upcoming action-adventure game developed and published by Rockstar Games.",
+  "loved": 77,
+  "metacritic": null,
+  "movies": [],
+  "name": "Grand Theft Auto VI",
+  "playtime": null,
+  "publishers": [
+   "Rockstar Games"
+  ],
+  "rating": 3.95,
+  "ratings_count": 136,
+  "reception": {
+   "text": "According to the review aggregator website Metacritic, Grand Theft Auto VI received \"universal acclaim\" based on 181 critic reviews, with a score of 98/100 for PlayStation 5 (based on 167 critic reviews) and a 99/100 for Xbox Series X/S (based on 14 critic reviews).",
+   "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI"
+  },
+  "released": "2026-11-19",
+  "shots": [
+   "https://media.rawg.io/media/resize/1280/-/screenshots/c5a/c5a192a8bc1b96d6388272be20af78af.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/598/5983ffe274a237b33e0f0452364fba78.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/384/384241113cb4510774289415d7d6dba1.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/4c4/4c47d5e898bda3ce131a8e73db6fe505.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/db2/db2c206e7896ddc846c60f5d315ecfc3.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/05d/05db79dc3d0b0cc9af3f10135ad78025.jpg"
+  ],
+  "tba": false,
+  "v": 2,
+  "website": "https://www.rockstargames.com/VI",
+  "yt": {
+   "channel": "Rockstar Games België/Belgique",
+   "checked": "2026-12-20",
+   "id": "FPm1Qr2Puyk",
+   "title": "Grand Theft Auto VI Launch Trailer"
+  }
+ },
  "grand-theft-auto-san-andreas": {
   "description": "Grand Theft Auto - San Andreas is the seventh entry in the series in the GTA franchise, but only second big title after GTA - Vice City. Setting up in fictional state San Andreas, you follow the story of CJ, a member of one of the multiple gangs in the city. CJ's family is being attacked in drive shooting which resulted in the death of CJ's mother, so he returns to home from Liberty City.",
   "developer_ids": [
@@ -1065,7 +1205,7 @@
   }
  },
  "judas-2": {
-  "added": 123,
+  "added": 124,
   "art": "https://media.rawg.io/media/screenshots/3ac/3acdf801848b38008fe6635c9ca873a3.jpg",
   "description": "A disintegrating starship. A desperate escape plan. You are the mysterious and troubled Judas. Your only hope for survival is to make or break alliances with your worst enemies. Will you work together to fix what you broke – or will you leave it to burn?",
   "developer_ids": [
@@ -2601,7 +2741,7 @@
   }
  },
  "tomb-raider-legacy-of-atlantis": {
-  "added": 128,
+  "added": 129,
   "art": "https://media.rawg.io/media/games/c2b/c2b8a3ef89b3edd35c1804dc0d68d7bb.jpg",
   "description": "",
   "developer_ids": [
@@ -2695,6 +2835,51 @@
    "checked": "2026-12-20",
    "id": "FxiJooWolt4",
    "title": "Until Dawn 2 - Official Release Date Trailer | State of Play 2026"
+  }
+ },
+ "wolverine-2022": {
+  "added": 321,
+  "art": "https://media.rawg.io/media/screenshots/9e4/9e4524049ee17a220c3bad096992b113.jpg",
+  "description": "Marvel's Wolverine is an upcoming action-adventure game developed by Insomniac Games and published by Sony Interactive Entertainment. Based on the Marvel Comics character Wolverine, it is inspired by the long-running comic book mythology, while also deriving from various adaptations in other media.",
+  "developer_ids": [
+   [
+    5342,
+    "Insomniac Games"
+   ]
+  ],
+  "developers": [
+   "Insomniac Games"
+  ],
+  "esrb": "Mature",
+  "hook": "Marvel's Wolverine is an upcoming action-adventure game developed by Insomniac Games and published by Sony Interactive Entertainment.",
+  "loved": 69,
+  "metacritic": null,
+  "movies": [],
+  "name": "Marvel's Wolverine",
+  "playtime": null,
+  "publishers": [
+   "Sony Interactive Entertainment"
+  ],
+  "rating": 3.56,
+  "ratings_count": 33,
+  "reception": {
+   "text": "Eurogamer's Chris Tapsell said \"Wolverine's characterisation is a bright spot in this otherwise underwhelming, old-school romp that reminds us how far action games have come.\"",
+   "url": "https://en.wikipedia.org/wiki/Marvel's_Wolverine"
+  },
+  "released": "2026-09-15",
+  "shots": [
+   "https://media.rawg.io/media/resize/1280/-/screenshots/c9e/c9eea0e69ff36cd56423d5f0a0edcbb3.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/998/998b26cc5a90b9bb2baedaadfd998f61.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/ac7/ac770c7473d019bd035485f18daf1df6.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/07c/07c02a9fa272285f3faa9f6f434639d9.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/582/582ccba046b03c296ccafbf2d080a61c.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/7b9/7b95417efeb73ab94f221aab5f7cbd23.jpg"
+  ],
+  "tba": false,
+  "v": 2,
+  "website": "https://www.youtube.com/watch?v=5iTjgmp3SnA",
+  "yt": {
+   "checked": "2026-12-20"
   }
  },
  "yakuza-kiwami-2": {
