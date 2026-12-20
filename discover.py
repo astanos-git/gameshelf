@@ -379,8 +379,12 @@ def main() -> None:
             x = event_match(g, key)
             if x:
                 plats = {p["platform"]["name"] for p in x.get("platforms") or []}
-                if mine(x) or not unreleased(x, today) or (plats and not plats & set(PS)):
-                    continue        # owned, already out, or announced for other consoles only
+                why_not = "you own it" if mine(x) else "already out" if not unreleased(x, today) else \
+                    f"only on {', '.join(sorted(plats))}" if plats and not plats & set(PS) else ""
+                if why_not:
+                    print(f"  {g['name']}: left out ({why_not}; RAWG {x['slug']}, released {x.get('released')})")
+                    log.append(f"left out {g['name']}: {why_not} (RAWG {x['slug']})")
+                    continue
                 e = found.setdefault(x["slug"], {**summary(x), "cats": [], "reasons": {}, "added": x.get("added") or 0})
                 if "event" not in e["cats"]:
                     e["cats"].append("event"); e["reasons"]["event"] = reason
