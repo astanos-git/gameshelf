@@ -47,12 +47,32 @@ URL:https://rawg.io/games/titan-quest-2
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:release-until-dawn-2-2@gameshelf
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:🗓 Until Dawn 2 is out
+DESCRIPTION:The Game Awards 2026: new trailer
+URL:https://rawg.io/games/until-dawn-2-2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:release-metro-2039@gameshelf
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:🗓 Metro 2039 is out
+DESCRIPTION:The Game Awards 2026: new trailer
+URL:https://rawg.io/games/metro-2039
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:release-tomb-raider-legacy-of-atlantis@gameshelf
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:🗓 Tomb Raider: Legacy of Atlantis is out
-DESCRIPTION:Big release\, much awaited
+DESCRIPTION:The Game Awards 2026: new trailer
 URL:https://rawg.io/games/tomb-raider-legacy-of-atlantis
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -87,12 +107,32 @@ URL:https://rawg.io/games/no-rest-for-the-wicked-2024
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:release-final-fantasy-vii-revelations@gameshelf
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:🗓 Final Fantasy VII: Revelation is out
+DESCRIPTION:The Game Awards 2026: the trilogy's finale\, after Rebirth
+URL:https://rawg.io/games/final-fantasy-vii-revelations
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:release-lords-of-the-fallen-2-2@gameshelf
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:🗓 Lords of the Fallen 2 is out
+DESCRIPTION:The Game Awards 2026: release date announced
+URL:https://rawg.io/games/lords-of-the-fallen-2-2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:release-god-of-war-laufey@gameshelf
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 SUMMARY:🗓 God of War Laufey is out
-DESCRIPTION:Your taste: adventure\, action
+DESCRIPTION:The Game Awards 2026: story trailer
 URL:https://rawg.io/games/god-of-war-laufey
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -102,7 +142,7 @@ DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20271231
 DTEND;VALUE=DATE:20280101
 SUMMARY:🗓 Judas is out
-DESCRIPTION:Your taste: atmospheric\, story rich
+DESCRIPTION:The Game Awards 2026: story trailer\, Ken Levine's next game
 URL:https://rawg.io/games/judas-2
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -122,7 +162,7 @@ DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20271231
 DTEND;VALUE=DATE:20280101
 SUMMARY:🗓 Resident Evil Veronica is out
-DESCRIPTION:Your taste: adventure\, action
+DESCRIPTION:The Game Awards 2026: Code: Veronica remake
 URL:https://rawg.io/games/resident-evil-veronica
 TRANSP:TRANSPARENT
 END:VEVENT

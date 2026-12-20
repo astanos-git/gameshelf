@@ -26,7 +26,7 @@
   "website": "http://halberdstudios.com/"
  },
  "ananta": {
-  "added": 33,
+  "added": 35,
   "art": "https://media.rawg.io/media/screenshots/237/2374991f6b265b59e3054aebaac46a7e.jpg",
   "description": "Previously known as Project Mugen, ANANTA is a free-to-play urban open-world RPG set in Nova City. Players become the new captain of a special task force, switch between different characters and roles, fight hidden threats, and freely explore a living city filled with activities, vehicles, and unexpected events. Launches globally on January 15, 2027 for PC, PlayStation 5, iOS, and Android.",
   "developer_ids": [],
@@ -469,8 +469,116 @@
   "tba": false,
   "website": "http://dreams.mediamolecule.com/"
  },
+ "event:bioshock-memento-mori": {
+  "developers": [],
+  "hook": "New BioShock, revealed.",
+  "name": "BioShock: Memento Mori",
+  "tba": true,
+  "yt": {
+   "channel": "IGN",
+   "checked": "2026-12-20",
+   "id": "VkqRvtt_RzA",
+   "title": "BioShock Memento Mori - Official Reveal Trailer | The Game Awards 2026"
+  }
+ },
+ "event:bioshock-remake": {
+  "developers": [],
+  "hook": "Remake of the 2007 original.",
+  "name": "BioShock Remake",
+  "tba": true,
+  "yt": {
+   "channel": "IGN",
+   "checked": "2026-12-20",
+   "id": "z8f_vb_C72I",
+   "title": "BioShock Remake - Official Reveal Trailer | The Game Awards 2026"
+  }
+ },
+ "event:c2135-kill-god-17": {
+  "developers": [
+   "ArkRep"
+  ],
+  "hook": "Indie, opened the show.",
+  "name": "C2135: Kill God 17",
+  "tba": true,
+  "yt": {
+   "channel": "Indie Games Hub",
+   "checked": "2026-12-20",
+   "id": "a-E31yadp24",
+   "title": "C2135: Kill God 17 - Official Announcement Trailer"
+  }
+ },
+ "event:ovates-of-the-wheel": {
+  "developers": [
+   "Sabotage Studio"
+  ],
+  "hook": "Indie, set in the Sea of Stars universe.",
+  "name": "Ovates of the Wheel",
+  "tba": true,
+  "yt": {
+   "channel": "IGN",
+   "checked": "2026-12-20",
+   "id": "pA_lpKJlVVg",
+   "title": "Ovates of the Wheel - Official Reveal Trailer | The Game Awards 2026"
+  }
+ },
+ "event:persona-6": {
+  "developers": [
+   "Atlus"
+  ],
+  "hook": "Announced, from the publisher of Metaphor.",
+  "name": "Persona 6",
+  "tba": true,
+  "yt": {
+   "channel": "Official ATLUS West",
+   "checked": "2026-12-20",
+   "id": "CL-q0HgfMOY",
+   "title": "Persona 6 — Teaser Trailer"
+  }
+ },
+ "event:the-fall-of-sil-myrrha": {
+  "developers": [
+   "Rundisc"
+  ],
+  "hook": "Indie, from the makers of Chants of Sennaar.",
+  "name": "The Fall of Sil Myrrha",
+  "tba": true,
+  "yt": {
+   "channel": "IGN",
+   "checked": "2026-12-20",
+   "id": "NiEYtsU1BQo",
+   "title": "The Fall of Sil Myrrha - Official Reveal Trailer| The Game Awards 2026"
+  }
+ },
+ "event:the-lord-of-the-rings-legolas": {
+  "developers": [
+   "Crystal Dynamics"
+  ],
+  "hook": "Revealed.",
+  "name": "The Lord of the Rings: Legolas",
+  "tba": true,
+  "yt": {
+   "channel": "IGN",
+   "checked": "2026-12-20",
+   "id": "YyH8ehquUZM",
+   "title": "The Lord of the Rings: Legolas - Official Reveal Trailer | The Game Awards 2026"
+  }
+ },
+ "event:the-witcher-iv": {
+  "developers": [
+   "CD PROJEKT RED"
+  ],
+  "hook": "New story trailer, voted Most Anticipated Game.",
+  "name": "The Witcher IV",
+  "tba": true,
+  "yt": {
+   "channel": "IGN",
+   "checked": "2026-12-20",
+   "id": "yWMu6JeT2g8",
+   "title": "The Witcher 4 - Official Reveal Trailer | The Game Awards 2024"
+  }
+ },
  "fable2020": {
-  "added": 386,
+  "added": 389,
   "art": "https://media.rawg.io/media/screenshots/7c0/7c088dd267ad42290e15ee156e3bf1a3.jpg",
   "description": "Explore a land of fantastical creatures and wondrous places. What does it mean to be a Hero? Well, in the fairytale land of Albion, that is entirely up to you. With a dark threat looming, your choices will change Albion forever.",
   "developer_ids": [
@@ -563,6 +671,36 @@
    "title": "FEZ Official Trailer"
   }
  },
+ "final-fantasy-vii-revelations": {
+  "added": 28,
+  "art": "https://media.rawg.io/media/games/75c/75c97cd1d18ab97cf21bf0bd8a4ef205.jpg",
+  "description": "",
+  "developer_ids": [],
+  "developers": [],
+  "esrb": null,
+  "hook": "",
+  "loved": 100,
+  "metacritic": null,
+  "movies": [],
+  "name": "Final Fantasy VII: Revelation",
+  "playtime": null,
+  "publishers": [],
+  "rating": null,
+  "ratings_count": 2,
+  "released": "2027-04-08",
+  "shots": [
+   "https://media.rawg.io/media/resize/1280/-/screenshots/bd6/bd6f13e500300836b12916ff162c87cb.jpg"
+  ],
+  "tba": false,
+  "v": 2,
+  "website": null,
+  "yt": {
+   "channel": "PlayStation",
+   "checked": "2026-12-20",
+   "id": "SaY4eLXfUPc",
+   "title": "Final Fantasy VII Revelation - Battle for the Planet Trailer | PS5 Games"
+  }
+ },
  "final-fantasy-xvi": {
   "description": "An epic dark fantasy world where the fate of the land is decided by the mighty Eikons and the Dominants who wield them.",
   "developer_ids": [
@@ -631,7 +769,7 @@
   }
  },
  "god-of-war-laufey": {
-  "added": 52,
+  "added": 54,
   "art": "https://media.rawg.io/media/games/d9e/d9e30f2182a8535a0ef02949dfb1ffed.jpg",
   "description": "",
   "developer_ids": [
@@ -645,7 +783,7 @@
   ],
   "esrb": null,
   "hook": "",
-  "loved": null,
+  "loved": 25,
   "metacritic": null,
   "movies": [],
   "name": "God of War Laufey",
@@ -654,7 +792,7 @@
    "Sony Interactive Entertainment"
   ],
   "rating": null,
-  "ratings_count": 3,
+  "ratings_count": 4,
   "released": "2027-05-20",
   "shots": [
    "https://media.rawg.io/media/resize/1280/-/screenshots/6dc/6dc941f6e619f59ec849d7f681e72c46.jpg"
@@ -904,7 +1042,7 @@
   }
  },
  "judas-2": {
-  "added": 119,
+  "added": 123,
   "art": "https://media.rawg.io/media/screenshots/3ac/3acdf801848b38008fe6635c9ca873a3.jpg",
   "description": "A disintegrating starship. A desperate escape plan. You are the mysterious and troubled Judas. Your only hope for survival is to make or break alliances with your worst enemies. Will you work together to fix what you broke – or will you leave it to burn?",
   "developer_ids": [
@@ -946,7 +1084,7 @@
   }
  },
  "kena-scars-of-kosmora": {
-  "added": 66,
+  "added": 67,
   "art": "https://media.rawg.io/media/screenshots/fbd/fbd47013add2bd8363dc65e989c208d9.jpg",
   "description": "In Kena: Scars of Kosmora, Kena is older and renowned as a Spirit Guide. In hopes of finding answers to the affliction she has endured all her life, Kena travels to the mysterious island of Kosmora. Home to distinct cultures and regions, Kosmora is full of buried secrets from a tragic past.",
   "developer_ids": [
@@ -981,6 +1119,50 @@
    "checked": "2026-12-09",
    "id": "12EQpTwn4lY",
    "title": "Kena: Scars of Kosmora - Announce Trailer | PS5 Games"
+  }
+ },
+ "kingdom-hearts-4": {
+  "added": 21,
+  "art": "https://media.rawg.io/media/screenshots/291/291720c6fdf83c4f93f90effcaaa38bf.jpg",
+  "description": "",
+  "developer_ids": [
+   [
+    4132,
+    "Square Enix"
+   ]
+  ],
+  "developers": [
+   "Square Enix"
+  ],
+  "esrb": null,
+  "hook": "",
+  "loved": null,
+  "metacritic": null,
+  "movies": [],
+  "name": "Kingdom Hearts IV",
+  "playtime": null,
+  "publishers": [
+   "Square Enix"
+  ],
+  "rating": null,
+  "ratings_count": 0,
+  "released": null,
+  "shots": [
+   "https://media.rawg.io/media/resize/1280/-/screenshots/62b/62b04b9312814459d825faa004ab3820.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/f62/f629e38cc8f2a37d56265e983eae230c.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/e5a/e5a1307b13483968c2d13b740abc1793.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/494/49476fd1eeb594c7eb0dc441da0b26c6_0aRXtCM.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/7c0/7c05524d81cac77d048f8cc445e21677.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/8ce/8ce4e7bb82a54f2580d85c8be56a653c.jpg"
+  ],
+  "tba": true,
+  "v": 2,
+  "website": null,
+  "yt": {
+   "channel": "PlayStation",
+   "checked": "2026-12-20",
+   "id": "8GQrxFL3PQ8",
+   "title": "Kingdom Hearts IV - TGA 2026 Trailer | PS5 Games"
   }
  },
  "limbo": {
@@ -1041,6 +1223,48 @@
    "checked": "2026-12-14",
    "id": "Y4HSyVXKYz8",
    "title": "LIMBO - Trailer"
+  }
+ },
+ "lords-of-the-fallen-2-2": {
+  "added": 50,
+  "art": "https://media.rawg.io/media/screenshots/ae6/ae624bcbe0e9a4c8037f7a5efdffb067.jpg",
+  "description": "Lords of the Fallen 2 is a dark fantasy action-RPG where brutal, soulslike combat meets a world splitting at its core. Battle against the darkness in an epic adventure across a shattered kingdom.",
+  "developer_ids": [
+   [
+    4398,
+    "CI Games"
+   ]
+  ],
+  "developers": [
+   "CI Games"
+  ],
+  "esrb": null,
+  "hook": "Lords of the Fallen 2 is a dark fantasy action-RPG where brutal, soulslike combat meets a world splitting at its core.",
+  "loved": null,
+  "metacritic": null,
+  "movies": [],
+  "name": "Lords of the Fallen 2",
+  "playtime": null,
+  "publishers": [
+   "CI Games"
+  ],
+  "rating": null,
+  "ratings_count": 0,
+  "released": "2027-04-29",
+  "shots": [
+   "https://media.rawg.io/media/resize/1280/-/screenshots/ffd/ffdf105489b4c772b162dee21dd1c790.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/986/9866f8c541ca73fbf6ccbefdc6687992.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/ae6/ae624bcbe0e9a4c8037f7a5efdffb067.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/887/887f377d7e4fc503bb345aac6e62eb2a.jpg"
+  ],
+  "tba": false,
+  "v": 2,
+  "website": null,
+  "yt": {
+   "channel": "IGN",
+   "checked": "2026-12-20",
+   "id": "UsPh4P2mYI0",
+   "title": "Lords of the Fallen 2 - Official Gameplay Teaser Trailer"
   }
  },
  "mariachi-legends": {
@@ -1253,6 +1477,36 @@
    "title": "Metal: Hellsinger - Official Gameplay Trailer | Game Awards 2021"
   }
  },
+ "metro-2039": {
+  "added": 51,
+  "art": "https://media.rawg.io/media/games/4a5/4a5865eca8376e08a8e31ce278b5248f.jpg",
+  "description": "",
+  "developer_ids": [],
+  "developers": [],
+  "esrb": null,
+  "hook": "",
+  "loved": null,
+  "metacritic": null,
+  "movies": [],
+  "name": "Metro 2039",
+  "playtime": null,
+  "publishers": [],
+  "rating": null,
+  "ratings_count": 1,
+  "released": "2027-02-04",
+  "shots": [
+   "https://media.rawg.io/media/resize/1280/-/screenshots/ab1/ab1ae298a818be904320eb347aa5b93f.jpg"
+  ],
+  "tba": false,
+  "v": 2,
+  "website": null,
+  "yt": {
+   "channel": "PlayStation",
+   "checked": "2026-12-20",
+   "id": "QAbuVZlaBqk",
+   "title": "Metro 2039 - The Game Awards Trailer | PS5 Games"
+  }
+ },
  "modern-warfare": {
   "description": "The fourth installment of a popular series, Call of Duty 4: Modern Warfare is split into two different, gameplay-wise, parts. The single-player campaign invites players to go through the episodic story, where players control six different characters.",
   "developer_ids": [
@@ -1287,7 +1541,7 @@
   "website": "https://www.activision.com/games/call-of-duty/call-of-duty-modern-warfare-remastered"
  },
  "no-rest-for-the-wicked-2024": {
-  "added": 373,
+  "added": 375,
   "art": "https://media.rawg.io/media/screenshots/28f/28f46f113ff942455173ce20e48c96fa.jpg",
   "description": "From Moon Studios, the award-winning developers of Ori and the Blind Forest and Ori and the Will of the Wisps comes No Rest for the Wicked, a visceral, precision Action RPG set to reinvent the genre. The year is 841 – King Harol is dead. As word of his death echoes throughout the kingdom, the crown passes to his arrogant, yet untested son Magnus.",
   "developer_ids": [
@@ -1301,7 +1555,7 @@
   ],
   "esrb": null,
   "hook": "From Moon Studios, the award-winning developers of Ori and the Blind Forest and Ori and the Will of the Wisps comes No Rest for the Wicked, a visceral,…",
-  "loved": 72,
+  "loved": 70,
   "metacritic": null,
   "movies": [],
   "name": "No Rest for the Wicked",
@@ -1309,8 +1563,8 @@
   "publishers": [
    "Private Division"
   ],
-  "rating": 3.95,
-  "ratings_count": 36,
+  "rating": 3.92,
+  "ratings_count": 37,
   "released": "2027-03-31",
   "shots": [
    "https://media.rawg.io/media/resize/1280/-/screenshots/c21/c21a854e58eed45d7558c6b922b83b9f.jpg",
@@ -1544,7 +1798,7 @@
   }
  },
  "prince-of-persia-the-sands-of-time-remake": {
-  "added": 1053,
+  "added": 1056,
   "art": "https://media.rawg.io/media/screenshots/997/997d1f79363dd5e440bff6a6c8d4b187.jpg",
   "description": "The Prince has returned! Experience the classic tale that redefined action-adventure gaming in this full-scale remake for a new generation. - You are the Prince of Persia. Embark on a journey to save your kingdom from the treacherous Vizier. - Master the Sands of Time and use your dagger to reverse, accelerate, freeze, and slow time itself. - Fight cursed enemies and solve puzzles along the way.",
   "developer_ids": [
@@ -1585,6 +1839,36 @@
    "checked": "2026-12-09",
    "id": "htzq7EEXQs8",
    "title": "Prince of Persia: The Sands of Time Remake - Official Trailer | PS4"
+  }
+ },
+ "project-sanguis": {
+  "added": 1,
+  "art": "https://media.rawg.io/media/screenshots/b30/b30f9433922b2f718791d499e8ab5bf8.jpg",
+  "description": "",
+  "developer_ids": [],
+  "developers": [],
+  "esrb": null,
+  "hook": "",
+  "loved": null,
+  "metacritic": null,
+  "movies": [],
+  "name": "Project Sanguis",
+  "playtime": null,
+  "publishers": [],
+  "rating": null,
+  "ratings_count": 0,
+  "released": null,
+  "shots": [
+   "https://media.rawg.io/media/resize/1280/-/screenshots/b30/b30f9433922b2f718791d499e8ab5bf8.jpg"
+  ],
+  "tba": true,
+  "v": 2,
+  "website": null,
+  "yt": {
+   "channel": "IGN",
+   "checked": "2026-12-20",
+   "id": "nrIYwjo7lvs",
+   "title": "Project Sanguis - Official Announcement Teaser Trailer | The Game Awards 2026"
   }
  },
  "ratchet-clank-rift-apart": {
@@ -1689,7 +1973,7 @@
   }
  },
  "resident-evil-veronica": {
-  "added": 27,
+  "added": 30,
   "art": "https://media.rawg.io/media/screenshots/c8d/c8d45a387127775fb1d1fdc7685cc4a2.jpg",
   "description": "Resident Evil Veronica is a remake of 2000's Resident Evil Code: Veronica. In 2027, madness and intrigue, love and hate all combine to create a chilling new entry in survival horror.",
   "developer_ids": [
@@ -1781,6 +2065,34 @@
    "title": "Sekiro: Shadows Die Twice - Official Launch Trailer | PS4"
   }
  },
+ "spyro-a-realm-beyond": {
+  "added": 1,
+  "art": null,
+  "description": "",
+  "developer_ids": [],
+  "developers": [],
+  "esrb": null,
+  "hook": "",
+  "loved": null,
+  "metacritic": null,
+  "movies": [],
+  "name": "Spyro: A Realm Beyond",
+  "playtime": null,
+  "publishers": [],
+  "rating": null,
+  "ratings_count": 0,
+  "released": null,
+  "shots": [],
+  "tba": true,
+  "v": 2,
+  "website": null,
+  "yt": {
+   "channel": "PlayStation",
+   "checked": "2026-12-20",
+   "id": "idauzFPM0fo",
+   "title": "Spyro: A Realm Beyond - Gameplay Reveal Trailer | PS5 Games"
+  }
+ },
  "star-wars-jedi-knight-ii-jedi-outcast": {
   "description": "The Legacy of Star Wars Dark Forces™ and Star Wars® Jedi Knight lives on in the intense first-person action of Jedi Outcast. As Kyle Katarn, agent of the New Republic, use your Lightsaber and the full power of the Force to combat a new evil plaguing the galaxy. Wield over 8 Force abilities including the Jedi Mind Trick, Force Lightning and Force Grip.",
   "developer_ids": [
@@ -1813,6 +2125,46 @@
   "released": "2002-03-01",
   "tba": false,
   "website": "http://www.lucasarts.com"
+ },
+ "star-wars-knights-of-the-old-republic-remake": {
+  "added": 78,
+  "art": "https://media.rawg.io/media/screenshots/a2e/a2eff242783b8f6445972b2a56e2925b.jpg",
+  "description": "A pinnacle of Star Wars Legends storytelling, Star Wars: Knights of the Old Republic is set over 4,000 years before the events of the original trilogy and introduced a new story of new heroes and villains in an epic struggle for the fate of the galaxy. The team here at Aspyr and Sony Interactive Entertainment have joined forces with Lucasfilm Games to bring you a remake of this classic Star Wars adventure.",
+  "developer_ids": [
+   [
+    5727,
+    "Saber Interactive"
+   ]
+  ],
+  "developers": [
+   "Saber Interactive"
+  ],
+  "esrb": null,
+  "hook": "A pinnacle of Star Wars Legends storytelling, Star Wars: Knights of the Old Republic is set over 4,000 years before the events of the original trilogy and…",
+  "loved": 100,
+  "metacritic": null,
+  "movies": [],
+  "name": "Star Wars: Knights of the Old Republic Remake",
+  "playtime": null,
+  "publishers": [
+   "Sony Interactive Entertainment",
+   "Lucasfilm Games"
+  ],
+  "rating": null,
+  "ratings_count": 2,
+  "released": null,
+  "shots": [
+   "https://media.rawg.io/media/resize/1280/-/screenshots/a2e/a2eff242783b8f6445972b2a56e2925b.jpg"
+  ],
+  "tba": true,
+  "v": 2,
+  "website": "https://blog.playstation.com/2021/09/09/star-wars-knights-of-the-old-republic-remake-is-the-legendary-tale-remade-on-playstation-5/",
+  "yt": {
+   "channel": "PlayStation",
+   "checked": "2026-12-20",
+   "id": "J2981jRKk0c",
+   "title": "Star Wars Knights of the Old Republic Remake - Announcement Trailer | PS5 Games"
+  }
  },
  "tchia": {
   "description": "POSSESSING MECHANIC Tchia's special gift lets you take control of any animal or object you can find. Use their unique gameplays and abilities to travel, solve puzzles and uncover secrets. Fly around as a bird, explore the ocean as a fish or dig treasures as a dog. Over 30 playable animals and hundreds of objects. EXPLORATION & TRAVERSAL",
@@ -1858,7 +2210,7 @@
   "website": "http://elderscrolls.com/"
  },
  "the-expanse-osiris-reborn": {
-  "added": 68,
+  "added": 69,
   "art": "https://media.rawg.io/media/screenshots/676/676565b4628547e14d7b4467b4bf5921.jpg",
   "description": "The Expanse: Osiris Reborn is a third-person Action RPG set in the world of The Expanse. You are not a hero, but a simple mercenary who found himself in the wrong place at the wrong time. Assemble a team, break through the web of lies and leave your mark on the history of the solar system.",
   "developer_ids": [
@@ -2095,7 +2447,7 @@
   }
  },
  "tomb-raider-catalyst": {
-  "added": 87,
+  "added": 89,
   "art": "https://media.rawg.io/media/screenshots/384/384cf40349a6a05dcdad3291582b46ef.jpg",
   "description": "Tomb Raider: Catalyst marks a bold direction for the series as Lara Croft embarks on a new adventure across Northern India. Tomb Raider: Catalyst is set in the wake of a mythical cataclysm that has unleashed ancient secrets and awakened the mysterious forces that guard them.",
   "developer_ids": [
@@ -2133,7 +2485,7 @@
   }
  },
  "tomb-raider-legacy-of-atlantis": {
-  "added": 126,
+  "added": 128,
   "art": "https://media.rawg.io/media/games/c2b/c2b8a3ef89b3edd35c1804dc0d68d7bb.jpg",
   "description": "",
   "developer_ids": [
@@ -2189,6 +2541,45 @@
   "released": "2016-05-10",
   "tba": false,
   "website": "https://www.unchartedthegame.com/en-us/games/uncharted-4/"
+ },
+ "until-dawn-2-2": {
+  "added": 28,
+  "art": "https://media.rawg.io/media/games/145/145c294309a243d11c95f176e29e62e0.jpg",
+  "description": "\"Ready to die for likes? Join a team of ambitious ghost hunters as they chase their next viral hit on a remote island haunted by a woman's chilling story of something far darker than they bargained for. When the tale begins to manifest in terrifying ways, survival will take more than a strong signal to get off the island alive. Their lives are in your hands. Make every choice count.",
+  "developer_ids": [
+   [
+    172412,
+    "Firesprite"
+   ]
+  ],
+  "developers": [
+   "Firesprite"
+  ],
+  "esrb": null,
+  "hook": "\"Ready to die for likes? Join a team of ambitious ghost hunters as they chase their next viral hit on a remote island haunted by a woman's chilling story of…",
+  "loved": null,
+  "metacritic": null,
+  "movies": [],
+  "name": "Until Dawn 2",
+  "playtime": null,
+  "publishers": [
+   "PlayStation"
+  ],
+  "rating": null,
+  "ratings_count": 0,
+  "released": "2027-01-28",
+  "shots": [
+   "https://media.rawg.io/media/resize/1280/-/screenshots/984/9844663f1c966cecc686b9cd2b4df10d.jpg"
+  ],
+  "tba": false,
+  "v": 2,
+  "website": null,
+  "yt": {
+   "channel": "IGN",
+   "checked": "2026-12-20",
+   "id": "FxiJooWolt4",
+   "title": "Until Dawn 2 - Official Release Date Trailer | State of Play 2026"
+  }
  },
  "yakuza-kiwami-2": {
   "description": "Kazuma Kiryu thought his Tojo Clan days were behind him. He and the young girl in his care, Haruka Sawamura, have built a peaceful life from the ashes of conflict. All it took was a single gunshot to shatter that peace. Yukio Terada, the Fifth Chairman of the Tojo Clan, has been assassinated. With war on the horizon, the legendary Dragon of Dojima is pulled back into the world he wanted to leave behind.",
