@@ -1,0 +1,30 @@
+{
+ "_about": "Games shown at a big showcase, picked for you by hand. discover.py adds them to Coming soon (chip below) until 'until'; released or owned games drop out by themselves.",
+ "label": "Game Awards",
+ "event": "The Game Awards 2026",
+ "until": "2027-06-30",
+ "games": [
+  {"name": "The Witcher IV", "studio": "CD PROJEKT RED", "why": "new story trailer, voted Most Anticipated Game"},
+  {"name": "God of War: Laufey", "studio": "Santa Monica Studio", "why": "story trailer"},
+  {"name": "Final Fantasy VII Revelation", "studio": "Square Enix", "why": "the trilogy's finale, after Rebirth"},
+  {"name": "Kingdom Hearts IV", "studio": "Square Enix", "why": "new trailer"},
+  {"name": "Persona 6", "studio": "Atlus", "why": "announced, from the publisher of Metaphor"},
+  {"name": "Resident Evil Veronica", "studio": "Capcom", "why": "Code: Veronica remake"},
+  {"name": "BioShock Remake", "why": "remake of the 2007 original"},
+  {"name": "BioShock: Memento Mori", "why": "new BioShock, revealed"},
+  {"name": "Judas", "studio": "Ghost Story Games", "why": "story trailer, Ken Levine's next game"},
+  {"name": "Until Dawn 2", "why": "new trailer"},
+  {"name": "Tomb Raider: Legacy of Atlantis", "studio": "Crystal Dynamics", "why": "new trailer"},
+  {"name": "The Lord of the Rings: Legolas", "studio": "Crystal Dynamics", "why": "revealed"},
+  {"name": "Star Wars: Knights of the Old Republic Remake", "why": "back with an announcement trailer"},
+  {"name": "Exodus", "studio": "Archetype Entertainment", "why": "sci-fi RPG, new trailer"},
+  {"name": "Metro 2039", "studio": "4A Games", "why": "new trailer"},
+  {"name": "Lords of the Fallen II", "why": "release date announced"},
+  {"name": "Spyro: A Realm Beyond", "why": "open-world gameplay, April 2027"},
+  {"name": "Project Sanguis", "why": "Shinji Mikami's new game"},
+  {"name": "The Fall of Sil Myrrha", "studio": "Rundisc", "why": "indie, from the makers of Chants of Sennaar"},
+  {"name": "Ovates of the Wheel", "studio": "Sabotage Studio", "why": "indie, set in the Sea of Stars universe"},
+  {"name": "Veera", "studio": "Visai Games", "why": "indie, from the team behind Venba"},
+  {"name": "C2135: Kill God 17", "studio": "ArkRep", "why": "indie, opened the show"}
+ ]
+}

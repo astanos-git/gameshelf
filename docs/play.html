@@ -753,11 +753,12 @@ function outLabel(slug, w) {   // "Out 12 Mar 2027" / "Release date TBA" for gam
   if (tba && !rel) return "Release date TBA";
   return rel && rel > new Date().toISOString().slice(0, 10) ? `Out ${fmtDay(rel)}` : "";
 }
-const SOON_CATS = { all: "All", soon: "Out soon", series: "Your series", studio: "Your studios", taste: "Your taste", big: "Big releases", indie: "Indie" };
+const SOON_CATS = { all: "All", event: "Game Awards", soon: "Out soon", series: "Your series", studio: "Your studios", taste: "Your taste", big: "Big releases", indie: "Indie" };
 function comingSoon() {
   const list = UPC.upcoming || [], today = new Date().toISOString().slice(0, 10), in60 = new Date(Date.now() + 60 * 864e5).toISOString().slice(0, 10);
   $("soonSec").hidden = !list.length && !UPC.generated_at;
   list.forEach(x => { ITEMS[x.slug] = x; x.cats ||= [x.reason?.startsWith("Studio") ? "studio" : "series"]; });
+  if (UPC.event) SOON_CATS.event = UPC.event.label;
   const inCat = (x, c) => c === "all" || (c === "soon" ? !x.tba && x.released && x.released >= today && x.released <= in60 : x.cats.includes(c));
   const counts = Object.fromEntries(Object.keys(SOON_CATS).map(c => [c, list.filter(x => inCat(x, c)).length]));
   if (!counts[state.soonCat]) state.soonCat = "all";
@@ -773,7 +774,7 @@ function comingSoon() {
   $("soonList").innerHTML = shown.length ? shown.map(x => `<li class="item nomc tap" data-d="${esc(x.slug)}"><span class="cover">${pic(x.image, x.name)}</span>
       <span class="main"><span class="name">${esc(x.name)}</span>
         <span class="meta"><span class="out">${x.released && !x.tba ? fmtDay(x.released) : "TBA"}</span>${x.released && !x.tba && daysTo(x.released) > 0 && daysTo(x.released) <= 60 ? `<span class="soon-in">in ${daysTo(x.released)} d</span>` : ""}<span>${esc(x.reason)}</span></span></span>
-      ${WISH[x.slug] ? `<span class="wished" title="On your wishlist">★</span>` : repoUrl() ? `<a class="x add" href="${issueUrl(`Wishlist: add ${x.name}`, ["wish: add", `slug: ${x.slug}`, `name: ${x.name}`])}" target="_blank" rel="noopener" aria-label="Add ${esc(x.name)} to your wishlist" title="Add to wishlist">+</a>` : ""}</li>`).join("")
+      ${WISH[x.slug] ? `<span class="wished" title="On your wishlist">★</span>` : repoUrl() ? `<a class="x add" href="${issueUrl(`Wishlist: add ${x.name}`, ["wish: add", ...(x.nameonly ? [] : [`slug: ${x.slug}`]), `name: ${x.name}`])}" target="_blank" rel="noopener" aria-label="Add ${esc(x.name)} to your wishlist" title="Add to wishlist">+</a>` : ""}</li>`).join("")
     : `<p class="empty">Nothing announced in this category right now.</p>`;
   $("soonMore").hidden = rows.length <= 8; $("soonMore").textContent = soonAll ? "Show fewer" : `Show all ${rows.length}`;
   reopen();
@@ -822,7 +823,7 @@ function discoverPanel(slug) {
     ${d.reception ? `<blockquote class="sc-crit"><p>${esc(d.reception.text)}</p><cite>What critics said · <a href="${esc(d.reception.url)}" target="_blank" rel="noopener">Wikipedia</a></cite></blockquote>` : ""}
     ${love}${pb}
     ${facts.length ? `<dl class="facts">${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>` : ""}
-    <span class="links"><a href="${yt ? `https://www.youtube.com/watch?v=${encodeURIComponent(yt)}` : ytUrl(name)}" target="_blank" rel="noopener">${yt ? "Trailer on YouTube" : "Trailers on YouTube"}</a> · <a href="${esc(x.url || `https://rawg.io/games/${slug}`)}" target="_blank" rel="noopener">RAWG</a>${d.website ? ` · <a href="${esc(d.website)}" target="_blank" rel="noopener">Official site</a>` : ""}</span>
+    <span class="links"><a href="${yt ? `https://www.youtube.com/watch?v=${encodeURIComponent(yt)}` : ytUrl(name)}" target="_blank" rel="noopener">${yt ? "Trailer on YouTube" : "Trailers on YouTube"}</a>${x.nameonly ? "" : ` · <a href="${esc(x.url || `https://rawg.io/games/${slug}`)}" target="_blank" rel="noopener">RAWG</a>`}${d.website ? ` · <a href="${esc(d.website)}" target="_blank" rel="noopener">Official site</a>` : ""}</span>
   </div></div>`;
 }
 const calm = () => matchMedia("(prefers-reduced-motion: reduce)").matches;

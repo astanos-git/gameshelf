@@ -231,6 +231,23 @@ def wish_lookups(wishlist: dict, log: list[str]) -> dict:
     return out
 
 
+def event_match(g: dict, key: str) -> dict | None:
+    """RAWG's entry for a showcase game: its slug when events.json gives one, else a search where the result must
+    carry every word of the name (Roman numerals read as numbers: "The Witcher IV" finds "The Witcher 4")."""
+    roman = {"ii": "2", "iii": "3", "iv": "4", "v": "5", "vi": "6", "vii": "7"}
+    words = lambda t: {roman.get(w, w) for w in norm(t).split() if w not in ("the", "of", "a")}
+    try:
+        if g.get("rawg"):
+            return get(f"games/{g['rawg']}", key)
+        res = get("games", key, search=g["name"], page_size=10).get("results") or []
+    except Exception as e:
+        print(f"  showcase lookup failed for {g['name']}: {e}")
+        return None
+    want = words(g["name"])
+    ok = [x for x in res if want <= words(x["name"]) and len(words(x["name"]) - want) <= 1]
+    return max(ok, key=lambda x: (words(x["name"]) == want, x.get("added") or 0)) if ok else None
+
+
 def main() -> None:
     key = os.environ.get("RAWG_API_KEY", "").strip()
     if not key:
@@ -350,10 +367,38 @@ def main() -> None:
         if n < PER_CATEGORY and "Indie" not in {g["name"] for g in x.get("genres") or []} and (x.get("added") or 0) >= 30 \
                 and add(x, "big", "Big release, much awaited"):
             n += 1
-    log.append("per category: " + ", ".join(f"{c} {sum(1 for x in found.values() if c in x['cats'])}" for c in ("series", "studio", "taste", "indie", "big")))
+    # 6. A big showcase (events.json, picked by hand): each game found on RAWG when it can be; games RAWG doesn't
+    # know yet still show, by name, with their trailer from YouTube
+    ev = load(ROOT / "events.json", {})
+    event_only: dict[str, dict] = {}
+    if ev.get("games") and today <= ev.get("until", ""):
+        hits, by_name = 0, []
+        for g in ev["games"]:
+            reason = f"{ev['event']}: {g['why']}"
+            x = event_match(g, key)
+            if x:
+                plats = {p["platform"]["name"] for p in x.get("platforms") or []}
+                if mine(x) or not unreleased(x, today) or (plats and not plats & set(PS)):
+                    continue        # owned, already out, or announced for other consoles only
+                e = found.setdefault(x["slug"], {**summary(x), "cats": [], "reasons": {}, "added": x.get("added") or 0})
+                if "event" not in e["cats"]:
+                    e["cats"].append("event"); e["reasons"]["event"] = reason
+                hits += 1
+            else:
+                slug = re.sub(r"[^a-z0-9]+", "-", g["name"].lower()).strip("-")
+                found[slug] = {"slug": slug, "name": g["name"], "image": None, "released": None, "tba": True, "metacritic": None,
+                               "genres": [], "platforms": [], "url": None, "cats": ["event"], "reasons": {"event": reason},
+                               "added": 0, "nameonly": True}
+                hint = {"name": g["name"], "hook": g["why"][0].upper() + g["why"][1:] + ".", "developers": [g["studio"]] if g.get("studio") else [], "tba": True}
+                event_only[slug] = with_trailer({**cache.get("event:" + slug, {}), **hint}, today)
+                cache["event:" + slug] = event_only[slug]
+                by_name.append(g["name"])
+        log.append(f"{ev['event']}: {hits} on RAWG, {len(by_name)} by name only" + (f" ({', '.join(by_name)})" if by_name else ""))
+
+    log.append("per category: " + ", ".join(f"{c} {sum(1 for x in found.values() if c in x['cats'])}" for c in ("event", "series", "studio", "taste", "indie", "big")))
 
     # one reason to show: the most personal category first
-    order = ["series", "studio", "taste", "big", "indie"]
+    order = ["event", "series", "studio", "taste", "big", "indie"]
     for x in found.values():
         x["cats"].sort(key=order.index)
         x["reason"] = x["reasons"][x["cats"][0]]
@@ -366,13 +411,14 @@ def main() -> None:
     # 4. Details for everything shown on Discover
     det_out = {}
     for slug in {*(p["slug"] for p in recs.get("picks", [])), *(s for s, w in wishlist.items() if not w.get("pending")), *(x["slug"] for x in upcoming)}:
-        d = details(slug, key, cache, today)
+        d = event_only.get(slug) or details(slug, key, cache, today)
         if d:
             det_out[slug] = {k: v for k, v in d.items() if k != "developer_ids"}
 
     CACHE.write_text(json.dumps(cache, indent=1, sort_keys=True, ensure_ascii=False))
     OUT.write_text(json.dumps({"generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-                               "upcoming": upcoming, "details": det_out}, indent=1, ensure_ascii=False))
+                               "upcoming": upcoming, "details": det_out,
+                               **({"event": {"label": ev["label"], "name": ev["event"]}} if event_only or any("event" in x["cats"] for x in upcoming) else {})}, indent=1, ensure_ascii=False))
     print("::notice::Coming soon details: " + " | ".join(log))
     print(f"::notice::Coming soon: {len(upcoming)} games" + (": " + ", ".join(f"{x['name']} ({x['released'] or 'TBA'})" for x in upcoming[:5]) if upcoming else ""))
 
