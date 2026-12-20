@@ -231,7 +231,7 @@ def wish_lookups(wishlist: dict, log: list[str]) -> dict:
     return out
 
 
-def event_match(g: dict, key: str) -> dict | None:
+def event_match(g: dict, key: str, today: str) -> dict | None:
     """RAWG's entry for a showcase game: its slug when events.json gives one, else a search where the result must
     carry every word of the name (Roman numerals read as numbers: "The Witcher IV" finds "The Witcher 4")."""
     roman = {"ii": "2", "iii": "3", "iv": "4", "v": "5", "vi": "6", "vii": "7"}
@@ -246,6 +246,7 @@ def event_match(g: dict, key: str) -> dict | None:
     want = words(g["name"])
     extra = 1 if len(want) > 1 else 0          # a one-word name ("Exodus") must match exactly, not "Metro Exodus"
     ok = [x for x in res if want <= words(x["name"]) and len(words(x["name"]) - want) <= extra]
+    ok = [x for x in ok if unreleased(x, today)]    # a show announces upcoming games: an older one with the same name isn't it
     return max(ok, key=lambda x: (words(x["name"]) == want, x.get("added") or 0)) if ok else None
 
 
@@ -376,7 +377,7 @@ def main() -> None:
         hits, by_name = 0, []
         for g in ev["games"]:
             reason = f"{ev['event']}: {g['why']}"
-            x = event_match(g, key)
+            x = event_match(g, key, today)
             if x:
                 plats = {p["platform"]["name"] for p in x.get("platforms") or []}
                 why_not = "you own it" if mine(x) else "already out" if not unreleased(x, today) else \
@@ -391,10 +392,10 @@ def main() -> None:
                 hits += 1
             else:
                 slug = re.sub(r"[^a-z0-9]+", "-", g["name"].lower()).strip("-")
-                found[slug] = {"slug": slug, "name": g["name"], "image": None, "released": None, "tba": True, "metacritic": None,
+                found[slug] = {"slug": slug, "name": g["name"], "image": None, "released": g.get("released"), "tba": not g.get("released"), "metacritic": None,
                                "genres": [], "platforms": [], "url": None, "cats": ["event"], "reasons": {"event": reason},
                                "added": 0, "nameonly": True}
-                hint = {"name": g["name"], "hook": g["why"][0].upper() + g["why"][1:] + ".", "developers": [g["studio"]] if g.get("studio") else [], "tba": True}
+                hint = {"name": g["name"], "hook": g["why"][0].upper() + g["why"][1:] + ".", "developers": [g["studio"]] if g.get("studio") else [], "released": g.get("released"), "tba": not g.get("released")}
                 event_only[slug] = with_trailer({**cache.get("event:" + slug, {}), **hint}, today)
                 cache["event:" + slug] = event_only[slug]
                 by_name.append(g["name"])
