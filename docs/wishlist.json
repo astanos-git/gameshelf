@@ -1,4 +1,9 @@
 {
+ "007-first-light": {
+  "added": "2026-12-20T23:00:42Z",
+  "name": "007 First Light",
+  "pending": true
+ },
  "brothers-a-tale-of-two-sons-2": {
   "added": "2026-10-14T10:53:30Z",
   "genres": [
@@ -31,6 +36,11 @@
   "released": "2026-09-23",
   "url": "https://rawg.io/games/control-resonant"
  },
+ "crimson-desert": {
+  "added": "2026-12-20T23:00:42Z",
+  "name": "Crimson Desert",
+  "pending": true
+ },
  "fez": {
   "added": "2026-12-01T07:08:49Z",
   "genres": [
@@ -47,6 +57,11 @@
   ],
   "released": "2012-04-13",
   "url": "https://rawg.io/games/fez"
+ },
+ "grand-theft-auto-vi": {
+  "added": "2026-12-20T23:00:42Z",
+  "name": "Grand Theft Auto VI",
+  "pending": true
  },
  "holstin": {
   "added": "2026-11-12T22:19:11Z",
@@ -117,6 +132,11 @@
   ],
   "tba": true,
   "url": "https://rawg.io/games/marvels-spider-man-3"
+ },
+ "marvels-wolverine": {
+  "added": "2026-12-20T23:00:42Z",
+  "name": "Marvel's Wolverine",
+  "pending": true
  },
  "mina-the-hollower": {
   "added": "2026-12-20T21:45:32Z",
