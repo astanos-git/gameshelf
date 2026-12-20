@@ -118,6 +118,11 @@
   "tba": true,
   "url": "https://rawg.io/games/marvels-spider-man-3"
  },
+ "mina-the-hollower": {
+  "added": "2026-12-20T21:45:32Z",
+  "name": "Mina the Hollower",
+  "pending": true
+ },
  "owlboy": {
   "added": "2026-10-05T05:02:35Z",
   "genres": [
@@ -218,6 +223,11 @@
  "the-ashen-oz": {
   "added": "2026-11-19T07:31:09Z",
   "name": "The Ashen Oz",
+  "pending": true
+ },
+ "the-blood-of-dawnwalker": {
+  "added": "2026-12-20T21:45:32Z",
+  "name": "The Blood of Dawnwalker",
   "pending": true
  },
  "the-witcher-4": {
