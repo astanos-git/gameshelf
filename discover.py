@@ -244,7 +244,8 @@ def event_match(g: dict, key: str) -> dict | None:
         print(f"  showcase lookup failed for {g['name']}: {e}")
         return None
     want = words(g["name"])
-    ok = [x for x in res if want <= words(x["name"]) and len(words(x["name"]) - want) <= 1]
+    extra = 1 if len(want) > 1 else 0          # a one-word name ("Exodus") must match exactly, not "Metro Exodus"
+    ok = [x for x in res if want <= words(x["name"]) and len(words(x["name"]) - want) <= extra]
     return max(ok, key=lambda x: (words(x["name"]) == want, x.get("added") or 0)) if ok else None
 
 
