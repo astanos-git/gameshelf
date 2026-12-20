@@ -120,8 +120,15 @@
  },
  "mina-the-hollower": {
   "added": "2026-12-20T21:45:32Z",
+  "found": "2026-12-20",
+  "genres": [
+   "Adventure",
+   "RPG"
+  ],
+  "image": "https://media.rawg.io/media/games/9e5/9e5914a9b6537391752af07412cd8ce3.jpg",
   "name": "Mina the Hollower",
-  "pending": true
+  "released": "2026-05-28",
+  "url": "https://rawg.io/games/mina-the-hollower"
  },
  "owlboy": {
   "added": "2026-10-05T05:02:35Z",
@@ -227,8 +234,18 @@
  },
  "the-blood-of-dawnwalker": {
   "added": "2026-12-20T21:45:32Z",
-  "name": "The Blood of Dawnwalker",
-  "pending": true
+  "found": "2026-12-20",
+  "genres": [
+   "Action",
+   "RPG"
+  ],
+  "image": "https://media.rawg.io/media/games/319/319d18680fd0233e0ff724f234c97d17.jpg",
+  "name": "The Blood Of Dawnwalker",
+  "platforms": [
+   "PS5"
+  ],
+  "released": "2026-09-03",
+  "url": "https://rawg.io/games/the-blood-of-dawnwalker"
  },
  "the-witcher-4": {
   "added": "2026-10-25T20:58:54Z",

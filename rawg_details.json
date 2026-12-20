@@ -1530,6 +1530,53 @@
    "title": "Metro 2039 - The Game Awards Trailer | PS5 Games"
   }
  },
+ "mina-the-hollower": {
+  "added": 87,
+  "art": "https://media.rawg.io/media/screenshots/569/5692157b2b55fc7631a695eb23c3c715.jpg",
+  "description": "Mina the Hollower is a bone-chilling action adventure featuring classic gameplay and an 8-bit aesthetic in the style of Game Boy Color, refined for the modern era. Smooth 60fps action combat, a world full of mystery and horror, and top-down adventuring combine in a mix that may remind you of classic titles like Castlevania, The Legend of Zelda: Link’s Awakening, or even Bloodborne.",
+  "developer_ids": [
+   [
+    1524,
+    "Yacht Club Games"
+   ]
+  ],
+  "developers": [
+   "Yacht Club Games"
+  ],
+  "esrb": null,
+  "hook": "Mina the Hollower is a bone-chilling action adventure featuring classic gameplay and an 8-bit aesthetic in the style of Game Boy Color, refined for the modern…",
+  "loved": 71,
+  "metacritic": null,
+  "movies": [],
+  "name": "Mina the Hollower",
+  "playtime": null,
+  "publishers": [
+   "Yacht Club Games"
+  ],
+  "rating": 3.86,
+  "ratings_count": 13,
+  "reception": {
+   "text": "Will Greenwald of PCMag called the game ambitious in a preview, comparing it to \"Castlevania meets Zelda\" and describing the presentation as \"charming\". Stating that he was \"very impressed\" with the game's demo, he called the mechanic of diving into the ground \"unusual\", but stated that he quickly got used to it as a natural part of gameplay.",
+   "url": "https://en.wikipedia.org/wiki/Mina_the_Hollower"
+  },
+  "released": "2026-05-28",
+  "shots": [
+   "https://media.rawg.io/media/resize/1280/-/screenshots/df9/df99c82b99e526feff6423273faece09.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/ccc/ccca7d6fe05bd03a318cc95f253177c0.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/63b/63b57500c2e5848c16d01f167f7090e1.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/569/5692157b2b55fc7631a695eb23c3c715.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/934/93417d1bfc55a8f1e5d987440871512b.jpg"
+  ],
+  "tba": false,
+  "v": 2,
+  "website": null,
+  "yt": {
+   "channel": "IGN",
+   "checked": "2026-12-20",
+   "id": "3LbWcXjomLg",
+   "title": "Mina the Hollower - Official 2024 Overview Update Trailer"
+  }
+ },
  "modern-warfare": {
   "description": "The fourth installment of a popular series, Call of Duty 4: Modern Warfare is split into two different, gameplay-wise, parts. The single-player campaign invites players to go through the episodic story, where players control six different characters.",
   "developer_ids": [
@@ -2210,6 +2257,52 @@
   "released": "2023-03-21",
   "tba": false,
   "website": "https://www.awaceb.com/tchia"
+ },
+ "the-blood-of-dawnwalker": {
+  "added": 263,
+  "art": "https://media.rawg.io/media/screenshots/7c4/7c41e6c93db5b3688af65ab65330ce2f.jpg",
+  "description": "From Rebel Wolves, comes the first chapter of a brand new role-playing saga: The Blood of Dawnwalker. Bloody conflicts sweep the lands, and the Black Death comes for the survivors. In the wake of the disasters claiming thousands of lives, the decimated human population struggles for survival. It's a moment of weakness - and that's all they needed.Face your foes - be they human, monster, or the ticking clock itself.",
+  "developer_ids": [
+   [
+    473044,
+    "Rebel Wolves"
+   ]
+  ],
+  "developers": [
+   "Rebel Wolves"
+  ],
+  "esrb": null,
+  "hook": "From Rebel Wolves, comes the first chapter of a brand new role-playing saga: The Blood of Dawnwalker.",
+  "loved": 83,
+  "metacritic": null,
+  "movies": [],
+  "name": "The Blood Of Dawnwalker",
+  "playtime": null,
+  "publishers": [
+   "Bandai Namco Entertainment"
+  ],
+  "rating": 4.11,
+  "ratings_count": 39,
+  "reception": {
+   "text": "The Blood of Dawnwalker received \"generally favorable\" reviews, according to review aggregator website Metacritic. OpenCritic determined that 94% of critics recommended the game. Several reviewers framed the game against The Witcher 3: Wild Hunt because of its shared director and style.",
+   "url": "https://en.wikipedia.org/wiki/The_Blood_of_Dawnwalker"
+  },
+  "released": "2026-09-03",
+  "shots": [
+   "https://media.rawg.io/media/resize/1280/-/screenshots/435/435796b71ac071e9691ef98ce990df5d.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/dce/dcec01b896f28a5e2e11d66cf8f0ba3a.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/7c4/7c41e6c93db5b3688af65ab65330ce2f.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/3b4/3b4e3c777bb8d0f431742bb6528968b6.jpg"
+  ],
+  "tba": false,
+  "v": 2,
+  "website": "https://dawnwalkergame.com/ua/en/home",
+  "yt": {
+   "channel": "IGN",
+   "checked": "2026-12-20",
+   "id": "DauErLT3OH0",
+   "title": "The Blood of Dawnwalker - Official Cinematic and Gameplay Teaser Trailer"
+  }
  },
  "the-elder-scrolls-v-skyrim": {
   "description": "The fifth game in the series, Skyrim takes us on a journey through the coldest region of Cyrodiil. Once again player can traverse the open world RPG armed with various medieval weapons and magic, to become a hero of Nordic legends –Dovahkiin, the Dragonborn. After mandatory character creation players will have to escape not only imprisonment but a fire-breathing dragon. Something Skyrim hasn’t seen in centuries.",
