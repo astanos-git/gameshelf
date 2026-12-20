@@ -757,7 +757,8 @@ const SOON_CATS = { all: "All", event: "Game Awards", soon: "Out soon", series: 
 function comingSoon() {
   const list = UPC.upcoming || [], today = new Date().toISOString().slice(0, 10), in60 = new Date(Date.now() + 60 * 864e5).toISOString().slice(0, 10);
   $("soonSec").hidden = !list.length && !UPC.generated_at;
-  list.forEach(x => { ITEMS[x.slug] = x; x.cats ||= [x.reason?.startsWith("Studio") ? "studio" : "series"]; });
+  list.forEach(x => { ITEMS[x.slug] = x; x.cats ||= [x.reason?.startsWith("Studio") ? "studio" : "series"];
+    const yt = UPC.details?.[x.slug]?.yt?.id; if (!x.image && yt) x.image = `https://i.ytimg.com/vi/${yt}/mqdefault.jpg`; });   // not on RAWG yet: the trailer's thumbnail
   if (UPC.event) SOON_CATS.event = UPC.event.label;
   const inCat = (x, c) => c === "all" || (c === "soon" ? !x.tba && x.released && x.released >= today && x.released <= in60 : x.cats.includes(c));
   const counts = Object.fromEntries(Object.keys(SOON_CATS).map(c => [c, list.filter(x => inCat(x, c)).length]));
@@ -793,7 +794,7 @@ function discoverPanel(slug) {
   const rel = d.released || x.released, tba = d.tba ?? x.tba, mc = d.metacritic ?? x.metacritic;
   const pb = WISH[slug] ? priceBox(slug, WISH[slug]) : "";
   if (x.pending) return `<div class="detail">${pb}<p class="note">Added by name only: no details found yet. It's looked up again every Monday, and fills in here (and in your Monday push) once something turns up.</p></div>`;
-  const yt = d.yt?.id, art = rz(d.art || x.image), mv = yt ? null : (d.movies || [])[0], shots = (d.shots || []).filter(u => u !== art);
+  const yt = d.yt?.id, art = rz(d.art || (x.nameonly && yt ? `https://i.ytimg.com/vi/${yt}/maxresdefault.jpg` : x.image)), mv = yt ? null : (d.movies || [])[0], shots = (d.shots || []).filter(u => u !== art);
   const cd = countdown(rel, tba), mcCls = mc >= 75 ? "mcg" : mc >= 50 ? "mcm" : "mcb";
   const chips = [cd ? `<span class="sc-chip cd">${cd}</span>` : rel ? `<span class="sc-chip">${new Date(rel).getFullYear()}</span>` : "",
     mc ? `<span class="sc-chip ${mcCls}">Metacritic ${mc}</span>` : "",
