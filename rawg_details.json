@@ -473,6 +473,7 @@
   "developers": [],
   "hook": "New BioShock, revealed.",
   "name": "BioShock: Memento Mori",
+  "released": null,
   "tba": true,
   "yt": {
    "channel": "IGN",
@@ -485,6 +486,7 @@
   "developers": [],
   "hook": "Remake of the 2007 original.",
   "name": "BioShock Remake",
+  "released": null,
   "tba": true,
   "yt": {
    "channel": "IGN",
@@ -499,6 +501,7 @@
   ],
   "hook": "Indie, opened the show.",
   "name": "C2135: Kill God 17",
+  "released": null,
   "tba": true,
   "yt": {
    "channel": "Indie Games Hub",
@@ -507,12 +510,28 @@
    "title": "C2135: Kill God 17 - Official Announcement Trailer"
   }
  },
+ "event:exodus": {
+  "developers": [
+   "Archetype Entertainment"
+  ],
+  "hook": "Sci-fi RPG from ex-BioWare developers, new trailer and a free demo.",
+  "name": "Exodus",
+  "released": "2027-04-07",
+  "tba": false,
+  "yt": {
+   "channel": "IGN",
+   "checked": "2026-12-20",
+   "id": "jgs0-gmWDL4",
+   "title": "Exodus - Official Gameplay Trailer | The Game Awards 2026"
+  }
+ },
  "event:ovates-of-the-wheel": {
   "developers": [
    "Sabotage Studio"
   ],
   "hook": "Indie, set in the Sea of Stars universe.",
   "name": "Ovates of the Wheel",
+  "released": null,
   "tba": true,
   "yt": {
    "channel": "IGN",
@@ -527,6 +546,7 @@
   ],
   "hook": "Announced, from the publisher of Metaphor.",
   "name": "Persona 6",
+  "released": null,
   "tba": true,
   "yt": {
    "channel": "Official ATLUS West",
@@ -541,6 +561,7 @@
   ],
   "hook": "Indie, from the makers of Chants of Sennaar.",
   "name": "The Fall of Sil Myrrha",
+  "released": null,
   "tba": true,
   "yt": {
    "channel": "IGN",
@@ -555,6 +576,7 @@
   ],
   "hook": "Revealed.",
   "name": "The Lord of the Rings: Legolas",
+  "released": null,
   "tba": true,
   "yt": {
    "channel": "IGN",
@@ -569,6 +591,7 @@
   ],
   "hook": "New story trailer, voted Most Anticipated Game.",
   "name": "The Witcher IV",
+  "released": null,
   "tba": true,
   "yt": {
    "channel": "IGN",

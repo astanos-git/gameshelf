@@ -107,6 +107,15 @@ URL:https://rawg.io/games/no-rest-for-the-wicked-2024
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:release-exodus@gameshelf
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:🗓 Exodus is out
+DESCRIPTION:The Game Awards 2026: sci-fi RPG from ex-BioWare developers\, new trailer and a free demo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:release-final-fantasy-vii-revelations@gameshelf
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270408
