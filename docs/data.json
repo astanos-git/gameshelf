@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T07:14:03+00:00",
+ "generated_at": "2026-12-21T11:16:32+00:00",
  "login": {
   "fingerprint": "948aa65a52cc",
   "since": "2026-12-01T06:54:16+00:00",
@@ -10,15 +10,213 @@
   "account_id": "5030476681465522602",
   "avatar": "http://static-resource.np.community.playstation.net/avatar/WWS_E/E0030.png",
   "trophy_level": 335,
-  "level_progress": 16,
+  "level_progress": 23,
   "earned": {
-   "bronze": 2824,
-   "silver": 668,
+   "bronze": 2826,
+   "silver": 669,
    "gold": 241,
    "platinum": 25
   }
  },
  "games": [
+  {
+   "name": "The Midnight Walk",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202409/1110/b0815b75af7073ee06d73f71eef4d84f8b1c64b07a34cb53.png",
+   "platforms": [
+    "PS5"
+   ],
+   "owned": true,
+   "acquired": "2025-12-22T10:54:27Z",
+   "hours": 0.0,
+   "first_played": "2026-12-21T09:29:35.250000+00:00",
+   "last_played": "2026-12-21T09:36:49.380000+00:00",
+   "progress": 6,
+   "earned": {
+    "bronze": 2,
+    "silver": 1,
+    "gold": 0,
+    "platinum": 0
+   },
+   "defined": {
+    "bronze": 4,
+    "silver": 1,
+    "gold": 10,
+    "platinum": 1
+   },
+   "last_trophy": "2026-12-21T11:05:46+00:00",
+   "has_trophies": true,
+   "months": {
+    "2026-12": [
+     2,
+     1,
+     0,
+     0
+    ]
+   },
+   "trophy_lists": [
+    {
+     "id": "NPWR49116_00",
+     "platforms": [
+      "PS5"
+     ],
+     "progress": 6,
+     "groups": {}
+    }
+   ],
+   "rare": [
+    {
+     "n": "The Tale Of The Burnt One",
+     "t": "silver",
+     "r": 41.7,
+     "at": "2026-12-21T10:42:48+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49116_00/33f495bb-4710-46e7-82a6-94d53476e83b.png"
+    },
+    {
+     "n": "Shadow Work",
+     "t": "bronze",
+     "r": 48.6,
+     "at": "2026-12-21T10:36:34+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49116_00/1011ff24-cb36-4d16-a611-86fd357d46d6.png"
+    },
+    {
+     "n": "Fire Walk",
+     "t": "bronze",
+     "r": 55.9,
+     "at": "2026-12-21T10:01:48+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49116_00/84b92713-4611-421f-9d94-072fb52ab8f8.png"
+    }
+   ],
+   "aliases": [],
+   "trophies_earned": 3,
+   "trophies_total": 16,
+   "platinum": false,
+   "status": "started",
+   "last_activity": "2026-12-21T11:05:46+00:00",
+   "hours_by_year": {},
+   "metacritic": 79,
+   "genres": [
+    "Indie",
+    "Adventure"
+   ],
+   "released": "2025-05-07",
+   "rawg_slug": "the-midnight-walk",
+   "metacritic_source": "wikipedia",
+   "series": [],
+   "developers": [],
+   "publishers": [],
+   "tags": [
+    [
+     "atmospheric",
+     "Atmospheric"
+    ],
+    [
+     "story-rich",
+     "Story Rich"
+    ],
+    [
+     "horror",
+     "Horror"
+    ],
+    [
+     "fantasy",
+     "Fantasy"
+    ],
+    [
+     "exploration",
+     "Exploration"
+    ],
+    [
+     "stealth",
+     "Stealth"
+    ],
+    [
+     "action-adventure",
+     "Action-Adventure"
+    ],
+    [
+     "dark",
+     "Dark"
+    ],
+    [
+     "dark-fantasy",
+     "Dark Fantasy"
+    ],
+    [
+     "cinematic",
+     "Cinematic"
+    ],
+    [
+     "vr",
+     "VR"
+    ],
+    [
+     "hand-drawn",
+     "Hand-drawn"
+    ]
+   ],
+   "hltb": {
+    "main": 5.07,
+    "extra": 6.2,
+    "complete": 7.7,
+    "url": "https://howlongtobeat.com/game/157305"
+   },
+   "plat_rate": 3.0,
+   "rare_missing": 7,
+   "first_trophy_at": "2026-12-21T10:01:48+00:00",
+   "platinum_at": null,
+   "dlc": [],
+   "missing_n": 12,
+   "base": null,
+   "easy": [
+    {
+     "n": "Mind Over Body",
+     "t": "bronze",
+     "r": 21.7,
+     "h": null,
+     "p": null
+    },
+    {
+     "n": "The Tale Of The Loathsome Molgrim",
+     "t": "gold",
+     "r": 18.8,
+     "h": true,
+     "p": null
+    },
+    {
+     "n": "The Tale Of Coalhaven",
+     "t": "gold",
+     "r": 15.0,
+     "h": true,
+     "p": null
+    }
+   ],
+   "doing": [
+    {
+     "n": "Who's There?",
+     "t": "gold",
+     "r": 3.3,
+     "h": null,
+     "p": "6/25",
+     "pct": 24
+    },
+    {
+     "n": "Who Took The Sun Away?",
+     "t": "gold",
+     "r": 3.1,
+     "h": null,
+     "p": "3/15",
+     "pct": 20
+    },
+    {
+     "n": "Mad God",
+     "t": "gold",
+     "r": 3.2,
+     "h": null,
+     "p": "4/21",
+     "pct": 19
+    }
+   ]
+  },
   {
    "name": "WILL: Follow The Light",
    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202602/1219/fe067b7b589a59b50399d0dcd33a8526c7ff07ca981a2963.png",
@@ -9569,107 +9767,6 @@
      "p": null
     }
    ],
-   "doing": []
-  },
-  {
-   "name": "The Midnight Walk",
-   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202409/1110/b0815b75af7073ee06d73f71eef4d84f8b1c64b07a34cb53.png",
-   "platforms": [
-    "PS5"
-   ],
-   "owned": true,
-   "acquired": "2025-12-22T10:54:27Z",
-   "hours": 0.0,
-   "first_played": null,
-   "last_played": null,
-   "progress": null,
-   "earned": null,
-   "defined": null,
-   "last_trophy": null,
-   "has_trophies": false,
-   "months": {},
-   "trophy_lists": [],
-   "rare": [],
-   "aliases": [],
-   "trophies_earned": 0,
-   "trophies_total": 0,
-   "platinum": false,
-   "status": "unplayed",
-   "last_activity": null,
-   "hours_by_year": {},
-   "metacritic": 79,
-   "genres": [
-    "Indie",
-    "Adventure"
-   ],
-   "released": "2025-05-07",
-   "rawg_slug": "the-midnight-walk",
-   "metacritic_source": "wikipedia",
-   "series": [],
-   "developers": [],
-   "publishers": [],
-   "tags": [
-    [
-     "atmospheric",
-     "Atmospheric"
-    ],
-    [
-     "story-rich",
-     "Story Rich"
-    ],
-    [
-     "horror",
-     "Horror"
-    ],
-    [
-     "fantasy",
-     "Fantasy"
-    ],
-    [
-     "exploration",
-     "Exploration"
-    ],
-    [
-     "stealth",
-     "Stealth"
-    ],
-    [
-     "action-adventure",
-     "Action-Adventure"
-    ],
-    [
-     "dark",
-     "Dark"
-    ],
-    [
-     "dark-fantasy",
-     "Dark Fantasy"
-    ],
-    [
-     "cinematic",
-     "Cinematic"
-    ],
-    [
-     "vr",
-     "VR"
-    ],
-    [
-     "hand-drawn",
-     "Hand-drawn"
-    ]
-   ],
-   "hltb": {
-    "main": 5.07,
-    "extra": 6.2,
-    "complete": 7.7,
-    "url": "https://howlongtobeat.com/game/157305"
-   },
-   "first_trophy_at": null,
-   "platinum_at": null,
-   "dlc": [],
-   "missing_n": 0,
-   "base": null,
-   "easy": [],
    "doing": []
   },
   {
@@ -61061,7 +61158,8 @@
    "2026-12-11": 16,
    "2026-12-12": 3,
    "2026-12-13": 5,
-   "2026-12-18": 8
+   "2026-12-18": 8,
+   "2026-12-21": 3
   },
   "weekday_hour": {
    "2011": [
@@ -61246,7 +61344,7 @@
     1,
     7,
     35,
-    32,
+    35,
     51,
     18,
     37,
@@ -63796,7 +63894,7 @@
     0,
     1,
     3,
-    3,
+    6,
     2,
     0,
     1,
@@ -64296,8 +64394,8 @@
     "buckets": [
      66,
      504,
-     2176,
-     1012
+     2178,
+     1013
     ],
     "score": 26
    },
@@ -64431,8 +64529,8 @@
     "buckets": [
      9,
      68,
-     227,
-     80
+     229,
+     81
     ],
     "score": 28
    }

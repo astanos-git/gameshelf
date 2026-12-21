@@ -1,7 +1,5 @@
 {
-"blocked": {
-"truetrophies": "429 at https://www.truetrophies.com/searchresults.aspx?search=Assassin%27s+Creed+III"
-},
+"blocked": {},
 "games": {
 "A Plague Tale: Innocence": {
 "checked": {
@@ -7678,7 +7676,7 @@
 },
 "The Midnight Walk": {
 "checked": {
-"powerpyx": "2026-11-30",
+"powerpyx": "2026-12-21",
 "truetrophies": "2026-10-28"
 },
 "combined": {
@@ -8847,5 +8845,5 @@
 }
 }
 },
-"updated_at": "2026-12-14T20:46:31+00:00"
+"updated_at": "2026-12-21T11:17:11+00:00"
 }
