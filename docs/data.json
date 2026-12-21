@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T02:00:35+00:00",
+ "generated_at": "2026-12-21T07:14:03+00:00",
  "login": {
   "fingerprint": "948aa65a52cc",
   "since": "2026-12-01T06:54:16+00:00",
@@ -19,6 +19,1327 @@
   }
  },
  "games": [
+  {
+   "name": "WILL: Follow The Light",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202602/1219/fe067b7b589a59b50399d0dcd33a8526c7ff07ca981a2963.png",
+   "platforms": [
+    "PS5"
+   ],
+   "owned": true,
+   "acquired": "2026-12-21T06:36:55Z",
+   "hours": 0.0,
+   "first_played": null,
+   "last_played": null,
+   "progress": null,
+   "earned": null,
+   "defined": null,
+   "last_trophy": null,
+   "has_trophies": false,
+   "months": {},
+   "trophy_lists": [],
+   "rare": [],
+   "aliases": [],
+   "trophies_earned": 0,
+   "trophies_total": 0,
+   "platinum": false,
+   "status": "unplayed",
+   "last_activity": null,
+   "hours_by_year": {},
+   "metacritic": 81,
+   "genres": [
+    "Action"
+   ],
+   "released": "2016-02-09",
+   "rawg_slug": "dying-light-the-following",
+   "metacritic_source": "rawg",
+   "series": [],
+   "developers": [],
+   "publishers": [],
+   "tags": [],
+   "hltb": null,
+   "first_trophy_at": null,
+   "platinum_at": null,
+   "dlc": [],
+   "missing_n": 0,
+   "base": null,
+   "easy": [],
+   "doing": []
+  },
+  {
+   "name": "LISA: Definitive Edition",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202305/2420/ac2880aa4c736beca322d5e41ecdd15707603056ca7f11c1.png",
+   "platforms": [
+    "PS4",
+    "PS5"
+   ],
+   "owned": true,
+   "acquired": "2026-12-21T06:36:55Z",
+   "hours": 0.0,
+   "first_played": null,
+   "last_played": null,
+   "progress": null,
+   "earned": null,
+   "defined": null,
+   "last_trophy": null,
+   "has_trophies": false,
+   "months": {},
+   "trophy_lists": [],
+   "rare": [],
+   "aliases": [],
+   "trophies_earned": 0,
+   "trophies_total": 0,
+   "platinum": false,
+   "status": "unplayed",
+   "last_activity": null,
+   "hours_by_year": {},
+   "metacritic": null,
+   "genres": [
+    "Strategy"
+   ],
+   "released": "2014-09-23",
+   "rawg_slug": "castlestorm-definitive-edition",
+   "metacritic_source": null,
+   "series": [],
+   "developers": [],
+   "publishers": [],
+   "tags": [
+    [
+     "windows",
+     "windows"
+    ],
+    [
+     "zen",
+     "zen"
+    ]
+   ],
+   "hltb": null,
+   "first_trophy_at": null,
+   "platinum_at": null,
+   "dlc": [],
+   "missing_n": 0,
+   "base": null,
+   "easy": [],
+   "doing": []
+  },
+  {
+   "name": "Furi",
+   "image": "https://image.api.playstation.com/cdn/EP0771/CUSA04129_00/uRWHHKDn7vM9t8TXek05xceimyo25zOc.jpg",
+   "platforms": [
+    "PS4",
+    "PS5"
+   ],
+   "owned": true,
+   "acquired": "2026-12-21T06:36:55Z",
+   "hours": 0.0,
+   "first_played": null,
+   "last_played": null,
+   "progress": null,
+   "earned": null,
+   "defined": null,
+   "last_trophy": null,
+   "has_trophies": false,
+   "months": {},
+   "trophy_lists": [],
+   "rare": [],
+   "aliases": [],
+   "trophies_earned": 0,
+   "trophies_total": 0,
+   "platinum": false,
+   "status": "unplayed",
+   "last_activity": null,
+   "hours_by_year": {},
+   "metacritic": 76,
+   "genres": [
+    "Arcade",
+    "Action"
+   ],
+   "released": "2016-07-04",
+   "rawg_slug": "furi",
+   "metacritic_source": "rawg",
+   "series": [],
+   "developers": [
+    "The Game Bakers"
+   ],
+   "publishers": [
+    "The Game Bakers"
+   ],
+   "tags": [
+    [
+     "atmospheric",
+     "Atmospheric"
+    ],
+    [
+     "story-rich",
+     "Story Rich"
+    ],
+    [
+     "sci-fi",
+     "Sci-fi"
+    ],
+    [
+     "difficult",
+     "Difficult"
+    ],
+    [
+     "anime",
+     "Anime"
+    ],
+    [
+     "hack-and-slash",
+     "Hack and Slash"
+    ],
+    [
+     "fast-paced",
+     "Fast-Paced"
+    ],
+    [
+     "cyberpunk",
+     "Cyberpunk"
+    ],
+    [
+     "beat-em-up",
+     "Beat 'em up"
+    ],
+    [
+     "top-down",
+     "Top-Down"
+    ],
+    [
+     "stylized",
+     "Stylized"
+    ],
+    [
+     "shoot-em-up",
+     "Shoot 'Em Up"
+    ]
+   ],
+   "hltb": null,
+   "first_trophy_at": null,
+   "platinum_at": null,
+   "dlc": [],
+   "missing_n": 0,
+   "base": null,
+   "easy": [],
+   "doing": []
+  },
+  {
+   "name": "Cairn",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202502/2009/7c79fdb4b0dd99bf189d5fde6ad468635e14d03fc7819388.png",
+   "platforms": [
+    "PS5"
+   ],
+   "owned": true,
+   "acquired": "2026-12-21T06:36:55Z",
+   "hours": 0.0,
+   "first_played": null,
+   "last_played": null,
+   "progress": null,
+   "earned": null,
+   "defined": null,
+   "last_trophy": null,
+   "has_trophies": false,
+   "months": {},
+   "trophy_lists": [],
+   "rare": [],
+   "aliases": [],
+   "trophies_earned": 0,
+   "trophies_total": 0,
+   "platinum": false,
+   "status": "unplayed",
+   "last_activity": null,
+   "hours_by_year": {},
+   "metacritic": 83,
+   "genres": [
+    "Adventure"
+   ],
+   "released": "2026-01-28",
+   "rawg_slug": "cairn",
+   "metacritic_source": "wikipedia",
+   "series": [],
+   "developers": [],
+   "publishers": [],
+   "tags": [
+    [
+     "aventure",
+     "Aventure"
+    ],
+    [
+     "stack",
+     "stack"
+    ],
+    [
+     "ludum-dare-40",
+     "Ludum Dare 40"
+    ],
+    [
+     "stone",
+     "stone"
+    ],
+    [
+     "cairn",
+     "cairn"
+    ]
+   ],
+   "hltb": null,
+   "first_trophy_at": null,
+   "platinum_at": null,
+   "dlc": [],
+   "missing_n": 0,
+   "base": null,
+   "easy": [],
+   "doing": []
+  },
+  {
+   "name": "Bright Lights of Svetlov",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202307/0619/4033011b85d556b7148c17abe19a64b77df652858a3ff297.png",
+   "platforms": [
+    "PS5"
+   ],
+   "owned": true,
+   "acquired": "2026-12-21T06:36:55Z",
+   "hours": 0.0,
+   "first_played": null,
+   "last_played": null,
+   "progress": null,
+   "earned": null,
+   "defined": null,
+   "last_trophy": null,
+   "has_trophies": false,
+   "months": {},
+   "trophy_lists": [],
+   "rare": [],
+   "aliases": [],
+   "trophies_earned": 0,
+   "trophies_total": 0,
+   "platinum": false,
+   "status": "unplayed",
+   "last_activity": null,
+   "hours_by_year": {},
+   "metacritic": 65,
+   "genres": [
+    "Indie",
+    "Action"
+   ],
+   "released": "2021-11-12",
+   "rawg_slug": "bright-memory-infinite-guang-ming-ji-yi-wu-xian",
+   "metacritic_source": "rawg",
+   "series": [],
+   "developers": [
+    "FYQD-Studio"
+   ],
+   "publishers": [
+    "Playism"
+   ],
+   "tags": [
+    [
+     "sci-fi",
+     "Sci-fi"
+    ],
+    [
+     "fps",
+     "FPS"
+    ],
+    [
+     "gore",
+     "Gore"
+    ],
+    [
+     "female-protagonist",
+     "Female Protagonist"
+    ],
+    [
+     "violent",
+     "Violent"
+    ],
+    [
+     "anime",
+     "Anime"
+    ],
+    [
+     "hack-and-slash",
+     "Hack and Slash"
+    ],
+    [
+     "souls-like",
+     "Souls-like"
+    ]
+   ],
+   "hltb": null,
+   "first_trophy_at": null,
+   "platinum_at": null,
+   "dlc": [],
+   "missing_n": 0,
+   "base": null,
+   "easy": [],
+   "doing": []
+  },
+  {
+   "name": "Rivage",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202603/3116/620b4692f0c940b2aba3e3f3fc560a87133760a90872be61.png",
+   "platforms": [
+    "PS5"
+   ],
+   "owned": true,
+   "acquired": "2026-12-21T06:36:55Z",
+   "hours": 0.0,
+   "first_played": null,
+   "last_played": null,
+   "progress": null,
+   "earned": null,
+   "defined": null,
+   "last_trophy": null,
+   "has_trophies": false,
+   "months": {},
+   "trophy_lists": [],
+   "rare": [],
+   "aliases": [],
+   "trophies_earned": 0,
+   "trophies_total": 0,
+   "platinum": false,
+   "status": "unplayed",
+   "last_activity": null,
+   "hours_by_year": {},
+   "metacritic": null,
+   "genres": [],
+   "released": null,
+   "rawg_slug": null,
+   "metacritic_source": null,
+   "series": [],
+   "developers": [],
+   "publishers": [],
+   "tags": [],
+   "hltb": null,
+   "first_trophy_at": null,
+   "platinum_at": null,
+   "dlc": [],
+   "missing_n": 0,
+   "base": null,
+   "easy": [],
+   "doing": []
+  },
+  {
+   "name": "007 First Light",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202507/0215/f98041a10ccc22d45fc2f6eded09eec50abd106d01547a5d.png",
+   "platforms": [
+    "PS5"
+   ],
+   "owned": true,
+   "acquired": "2026-12-21T06:36:55Z",
+   "hours": 0.0,
+   "first_played": null,
+   "last_played": null,
+   "progress": null,
+   "earned": null,
+   "defined": null,
+   "last_trophy": null,
+   "has_trophies": false,
+   "months": {},
+   "trophy_lists": [],
+   "rare": [],
+   "aliases": [],
+   "trophies_earned": 0,
+   "trophies_total": 0,
+   "platinum": false,
+   "status": "unplayed",
+   "last_activity": null,
+   "hours_by_year": {},
+   "metacritic": 87,
+   "genres": [
+    "Action"
+   ],
+   "released": "2026-05-27",
+   "rawg_slug": "007-first-light",
+   "metacritic_source": "wikipedia",
+   "series": [
+    "James Bond"
+   ],
+   "developers": [],
+   "publishers": [],
+   "tags": [],
+   "hltb": null,
+   "first_trophy_at": null,
+   "platinum_at": null,
+   "dlc": [],
+   "missing_n": 0,
+   "base": null,
+   "easy": [],
+   "doing": []
+  },
+  {
+   "name": "MOUSE: P.I. For Hire",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202506/0206/ec04116f30616ee2ef7e91c70c96bb7773b9d95a54e4d2b9.png",
+   "platforms": [
+    "PS5"
+   ],
+   "owned": true,
+   "acquired": "2026-12-21T06:36:55Z",
+   "hours": 0.0,
+   "first_played": null,
+   "last_played": null,
+   "progress": null,
+   "earned": null,
+   "defined": null,
+   "last_trophy": null,
+   "has_trophies": false,
+   "months": {},
+   "trophy_lists": [],
+   "rare": [],
+   "aliases": [],
+   "trophies_earned": 0,
+   "trophies_total": 0,
+   "platinum": false,
+   "status": "unplayed",
+   "last_activity": null,
+   "hours_by_year": {},
+   "metacritic": 77,
+   "genres": [
+    "Indie",
+    "Action"
+   ],
+   "released": "2026-04-15",
+   "rawg_slug": "mouse-pi-for-hire",
+   "metacritic_source": "wikipedia",
+   "series": [],
+   "developers": [],
+   "publishers": [
+    "PlaySide Studios"
+   ],
+   "tags": [
+    [
+     "tir",
+     "tir"
+    ]
+   ],
+   "hltb": null,
+   "first_trophy_at": null,
+   "platinum_at": null,
+   "dlc": [],
+   "missing_n": 0,
+   "base": null,
+   "easy": [],
+   "doing": []
+  },
+  {
+   "name": "Mixtape",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202506/0416/a02d45b5ce43fb3f8a862561d5fda731f553a9f6e9a19d07.png",
+   "platforms": [
+    "PS5"
+   ],
+   "owned": true,
+   "acquired": "2026-12-21T06:36:55Z",
+   "hours": 0.0,
+   "first_played": null,
+   "last_played": null,
+   "progress": null,
+   "earned": null,
+   "defined": null,
+   "last_trophy": null,
+   "has_trophies": false,
+   "months": {},
+   "trophy_lists": [],
+   "rare": [],
+   "aliases": [],
+   "trophies_earned": 0,
+   "trophies_total": 0,
+   "platinum": false,
+   "status": "unplayed",
+   "last_activity": null,
+   "hours_by_year": {},
+   "metacritic": 86,
+   "genres": [
+    "Adventure"
+   ],
+   "released": "2026-05-07",
+   "rawg_slug": "mixtape",
+   "metacritic_source": "wikipedia",
+   "series": [],
+   "developers": [],
+   "publishers": [],
+   "tags": [],
+   "hltb": null,
+   "first_trophy_at": null,
+   "platinum_at": null,
+   "dlc": [],
+   "missing_n": 0,
+   "base": null,
+   "easy": [],
+   "doing": []
+  },
+  {
+   "name": "Resident Evil Requiem",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202506/0700/3f30b1b8ee413768bb08940e8f848cf88b430aa6622a8873.png",
+   "platforms": [
+    "PS5"
+   ],
+   "owned": true,
+   "acquired": "2026-12-21T06:32:39Z",
+   "hours": 0.0,
+   "first_played": null,
+   "last_played": null,
+   "progress": null,
+   "earned": null,
+   "defined": null,
+   "last_trophy": null,
+   "has_trophies": false,
+   "months": {},
+   "trophy_lists": [],
+   "rare": [],
+   "aliases": [],
+   "trophies_earned": 0,
+   "trophies_total": 0,
+   "platinum": false,
+   "status": "unplayed",
+   "last_activity": null,
+   "hours_by_year": {},
+   "metacritic": 90,
+   "genres": [
+    "Action"
+   ],
+   "released": "2026-02-27",
+   "rawg_slug": "resident-evil-9-requiem",
+   "metacritic_source": "wikipedia",
+   "series": [],
+   "developers": [
+    "Capcom"
+   ],
+   "publishers": [
+    "Capcom"
+   ],
+   "tags": [],
+   "hltb": null,
+   "first_trophy_at": null,
+   "platinum_at": null,
+   "dlc": [],
+   "missing_n": 0,
+   "base": null,
+   "easy": [],
+   "doing": []
+  },
+  {
+   "name": "Mutazione",
+   "image": "https://image.api.playstation.com/vulcan/img/cfn/11307FE28l3N3jNRjbp0OZIm1-l4vtE4mr7S42ptGe8b0fLgk9mM2QDCrJbubFDsDn8nGkUctC3qkvbZlkqplaZ5cwY8naAI.jpg",
+   "platforms": [
+    "PS4"
+   ],
+   "owned": true,
+   "acquired": "2026-12-21T06:32:39Z",
+   "hours": 0.0,
+   "first_played": null,
+   "last_played": null,
+   "progress": null,
+   "earned": null,
+   "defined": null,
+   "last_trophy": null,
+   "has_trophies": false,
+   "months": {},
+   "trophy_lists": [],
+   "rare": [],
+   "aliases": [],
+   "trophies_earned": 0,
+   "trophies_total": 0,
+   "platinum": false,
+   "status": "unplayed",
+   "last_activity": null,
+   "hours_by_year": {},
+   "metacritic": 76,
+   "genres": [
+    "Indie",
+    "Adventure"
+   ],
+   "released": "2019-09-19",
+   "rawg_slug": "mutazione",
+   "metacritic_source": "wikipedia",
+   "series": [],
+   "developers": [
+    "Die Gute Fabrik"
+   ],
+   "publishers": [
+    "Akupara Games"
+   ],
+   "tags": [],
+   "hltb": null,
+   "first_trophy_at": null,
+   "platinum_at": null,
+   "dlc": [],
+   "missing_n": 0,
+   "base": null,
+   "easy": [],
+   "doing": []
+  },
+  {
+   "name": "GRIME",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202210/2421/PXZKaGu7YGqqcOw1h5JwMIry.png",
+   "platforms": [
+    "PS4",
+    "PS5"
+   ],
+   "owned": true,
+   "acquired": "2026-12-21T06:32:39Z",
+   "hours": 0.0,
+   "first_played": null,
+   "last_played": null,
+   "progress": null,
+   "earned": null,
+   "defined": null,
+   "last_trophy": null,
+   "has_trophies": false,
+   "months": {},
+   "trophy_lists": [],
+   "rare": [],
+   "aliases": [],
+   "trophies_earned": 0,
+   "trophies_total": 0,
+   "platinum": false,
+   "status": "unplayed",
+   "last_activity": null,
+   "hours_by_year": {},
+   "metacritic": 81,
+   "genres": [],
+   "released": null,
+   "rawg_slug": null,
+   "metacritic_source": "wikipedia",
+   "series": [],
+   "developers": [],
+   "publishers": [],
+   "tags": [],
+   "hltb": null,
+   "first_trophy_at": null,
+   "platinum_at": null,
+   "dlc": [],
+   "missing_n": 0,
+   "base": null,
+   "easy": [],
+   "doing": []
+  },
+  {
+   "name": "The Rise of the Golden Idol",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202312/0701/b6e61163295e5bd2bb85e3e18bc0b4722d054cce8a6f917c.png",
+   "platforms": [
+    "PS5"
+   ],
+   "owned": true,
+   "acquired": "2026-12-21T06:32:39Z",
+   "hours": 0.0,
+   "first_played": null,
+   "last_played": null,
+   "progress": null,
+   "earned": null,
+   "defined": null,
+   "last_trophy": null,
+   "has_trophies": false,
+   "months": {},
+   "trophy_lists": [],
+   "rare": [],
+   "aliases": [],
+   "trophies_earned": 0,
+   "trophies_total": 0,
+   "platinum": false,
+   "status": "unplayed",
+   "last_activity": null,
+   "hours_by_year": {},
+   "metacritic": 85,
+   "genres": [
+    "Indie",
+    "Adventure",
+    "Puzzle"
+   ],
+   "released": "2024-11-12",
+   "rawg_slug": "the-rise-of-the-golden-idol",
+   "metacritic_source": "wikipedia",
+   "series": [
+    "The Golden Idol"
+   ],
+   "developers": [],
+   "publishers": [
+    "Playstack"
+   ],
+   "tags": [
+    [
+     "atmospheric",
+     "Atmospheric"
+    ],
+    [
+     "story-rich",
+     "Story Rich"
+    ],
+    [
+     "exploration",
+     "Exploration"
+    ],
+    [
+     "pixel-graphics",
+     "Pixel Graphics"
+    ],
+    [
+     "dark",
+     "Dark"
+    ],
+    [
+     "point-click",
+     "Point & Click"
+    ],
+    [
+     "mystery",
+     "Mystery"
+    ],
+    [
+     "choices-matter",
+     "Choices Matter"
+    ],
+    [
+     "historical",
+     "Historical"
+    ],
+    [
+     "crime",
+     "Crime"
+    ],
+    [
+     "detective",
+     "Detective"
+    ],
+    [
+     "family-sharing",
+     "Family Sharing"
+    ]
+   ],
+   "hltb": null,
+   "first_trophy_at": null,
+   "platinum_at": null,
+   "dlc": [],
+   "missing_n": 0,
+   "base": null,
+   "easy": [],
+   "doing": []
+  },
+  {
+   "name": "Inscryption",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202206/1621/OEZOTYnG11FGrewAwYdJ3EQF.png",
+   "platforms": [
+    "PS4",
+    "PS5"
+   ],
+   "owned": true,
+   "acquired": "2026-12-21T06:32:39Z",
+   "hours": 0.0,
+   "first_played": null,
+   "last_played": null,
+   "progress": null,
+   "earned": null,
+   "defined": null,
+   "last_trophy": null,
+   "has_trophies": false,
+   "months": {},
+   "trophy_lists": [],
+   "rare": [],
+   "aliases": [],
+   "trophies_earned": 0,
+   "trophies_total": 0,
+   "platinum": false,
+   "status": "unplayed",
+   "last_activity": null,
+   "hours_by_year": {},
+   "metacritic": 86,
+   "genres": [
+    "Indie",
+    "Strategy",
+    "Adventure"
+   ],
+   "released": "2021-10-19",
+   "rawg_slug": "inscryption",
+   "metacritic_source": "rawg",
+   "series": [],
+   "developers": [],
+   "publishers": [
+    "Devolver Digital"
+   ],
+   "tags": [
+    [
+     "story-rich",
+     "Story Rich"
+    ],
+    [
+     "horror",
+     "Horror"
+    ],
+    [
+     "pixel-graphics",
+     "Pixel Graphics"
+    ],
+    [
+     "dark",
+     "Dark"
+    ],
+    [
+     "point-click",
+     "Point & Click"
+    ],
+    [
+     "roguelike",
+     "Roguelike"
+    ],
+    [
+     "steam-trading-cards-2",
+     "Steam Trading Cards"
+    ],
+    [
+     "roguelite",
+     "Roguelite"
+    ],
+    [
+     "surreal",
+     "Surreal"
+    ],
+    [
+     "card-game",
+     "Card Game"
+    ],
+    [
+     "psychological",
+     "Psychological"
+    ],
+    [
+     "experimental",
+     "Experimental"
+    ]
+   ],
+   "hltb": null,
+   "first_trophy_at": null,
+   "platinum_at": null,
+   "dlc": [],
+   "missing_n": 0,
+   "base": null,
+   "easy": [],
+   "doing": []
+  },
+  {
+   "name": "Silver Pines",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202511/0314/829ba207099d13abdb6e758822ab2961ac9def7cebd3c87a.png",
+   "platforms": [
+    "PS5"
+   ],
+   "owned": true,
+   "acquired": "2026-12-21T06:32:39Z",
+   "hours": 0.0,
+   "first_played": null,
+   "last_played": null,
+   "progress": null,
+   "earned": null,
+   "defined": null,
+   "last_trophy": null,
+   "has_trophies": false,
+   "months": {},
+   "trophy_lists": [],
+   "rare": [],
+   "aliases": [],
+   "trophies_earned": 0,
+   "trophies_total": 0,
+   "platinum": false,
+   "status": "unplayed",
+   "last_activity": null,
+   "hours_by_year": {},
+   "metacritic": 67,
+   "genres": [
+    "Adventure"
+   ],
+   "released": "2016-10-06",
+   "rawg_slug": "the-silver-case",
+   "metacritic_source": "rawg",
+   "series": [],
+   "developers": [
+    "Grasshopper Manufacture"
+   ],
+   "publishers": [
+    "ASCII Corporation"
+   ],
+   "tags": [
+    [
+     "atmospheric",
+     "Atmospheric"
+    ],
+    [
+     "story-rich",
+     "Story Rich"
+    ],
+    [
+     "horror",
+     "Horror"
+    ],
+    [
+     "funny",
+     "Funny"
+    ],
+    [
+     "exploration",
+     "Exploration"
+    ],
+    [
+     "dark",
+     "Dark"
+    ],
+    [
+     "anime",
+     "Anime"
+    ],
+    [
+     "controller-support",
+     "controller support"
+    ],
+    [
+     "mystery",
+     "Mystery"
+    ],
+    [
+     "cinematic",
+     "Cinematic"
+    ],
+    [
+     "visual-novel",
+     "Visual Novel"
+    ],
+    [
+     "detective",
+     "Detective"
+    ]
+   ],
+   "hltb": null,
+   "first_trophy_at": null,
+   "platinum_at": null,
+   "dlc": [],
+   "missing_n": 0,
+   "base": null,
+   "easy": [],
+   "doing": []
+  },
+  {
+   "name": "Shady Part of Me",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202011/2017/AXERGfqDWRACHmUb5g3jDoIe.png",
+   "platforms": [
+    "PS4"
+   ],
+   "owned": true,
+   "acquired": "2026-12-21T06:32:39Z",
+   "hours": 0.0,
+   "first_played": null,
+   "last_played": null,
+   "progress": null,
+   "earned": null,
+   "defined": null,
+   "last_trophy": null,
+   "has_trophies": false,
+   "months": {},
+   "trophy_lists": [],
+   "rare": [],
+   "aliases": [],
+   "trophies_earned": 0,
+   "trophies_total": 0,
+   "platinum": false,
+   "status": "unplayed",
+   "last_activity": null,
+   "hours_by_year": {},
+   "metacritic": 77,
+   "genres": [
+    "Indie",
+    "Adventure"
+   ],
+   "released": "2020-12-11",
+   "rawg_slug": "shady-part-of-me",
+   "metacritic_source": "rawg",
+   "series": [],
+   "developers": [
+    "Douze Dixièmes"
+   ],
+   "publishers": [
+    "Focus Entertainment"
+   ],
+   "tags": [
+    [
+     "atmospheric",
+     "Atmospheric"
+    ],
+    [
+     "female-protagonist",
+     "Female Protagonist"
+    ],
+    [
+     "short",
+     "Short"
+    ],
+    [
+     "physics",
+     "Physics"
+    ],
+    [
+     "linear",
+     "Linear"
+    ],
+    [
+     "3d-platformer",
+     "3D Platformer"
+    ],
+    [
+     "psychological",
+     "Psychological"
+    ]
+   ],
+   "hltb": null,
+   "first_trophy_at": null,
+   "platinum_at": null,
+   "dlc": [],
+   "missing_n": 0,
+   "base": null,
+   "easy": [],
+   "doing": []
+  },
+  {
+   "name": "Darwin's Paradox!",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202502/1223/3098be7ad1447bdc06bc6f855a7945efe6c16b99bcfc7d07.png",
+   "platforms": [
+    "PS5"
+   ],
+   "owned": true,
+   "acquired": "2026-12-21T06:32:39Z",
+   "hours": 0.0,
+   "first_played": null,
+   "last_played": null,
+   "progress": null,
+   "earned": null,
+   "defined": null,
+   "last_trophy": null,
+   "has_trophies": false,
+   "months": {},
+   "trophy_lists": [],
+   "rare": [],
+   "aliases": [],
+   "trophies_earned": 0,
+   "trophies_total": 0,
+   "platinum": false,
+   "status": "unplayed",
+   "last_activity": null,
+   "hours_by_year": {},
+   "metacritic": 72,
+   "genres": [
+    "Platformer",
+    "Adventure",
+    "Action",
+    "Puzzle"
+   ],
+   "released": "2026-04-02",
+   "rawg_slug": "darwins-paradox-2",
+   "metacritic_source": "wikipedia",
+   "series": [],
+   "developers": [],
+   "publishers": [],
+   "tags": [],
+   "hltb": null,
+   "first_trophy_at": null,
+   "platinum_at": null,
+   "dlc": [],
+   "missing_n": 0,
+   "base": null,
+   "easy": [],
+   "doing": []
+  },
+  {
+   "name": "The Case of the Golden Idol",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202405/1511/b9d90f3884bb5e3edea6980ceda5112119c5bec54504ce94.png",
+   "platforms": [
+    "PS5"
+   ],
+   "owned": true,
+   "acquired": "2026-12-21T06:32:39Z",
+   "hours": 0.0,
+   "first_played": null,
+   "last_played": null,
+   "progress": null,
+   "earned": null,
+   "defined": null,
+   "last_trophy": null,
+   "has_trophies": false,
+   "months": {},
+   "trophy_lists": [],
+   "rare": [],
+   "aliases": [],
+   "trophies_earned": 0,
+   "trophies_total": 0,
+   "platinum": false,
+   "status": "unplayed",
+   "last_activity": null,
+   "hours_by_year": {},
+   "metacritic": 84,
+   "genres": [
+    "Indie",
+    "Adventure",
+    "Puzzle"
+   ],
+   "released": "2024-11-12",
+   "rawg_slug": "the-rise-of-the-golden-idol",
+   "metacritic_source": "wikipedia",
+   "series": [
+    "The Golden Idol"
+   ],
+   "developers": [],
+   "publishers": [
+    "Playstack"
+   ],
+   "tags": [
+    [
+     "atmospheric",
+     "Atmospheric"
+    ],
+    [
+     "story-rich",
+     "Story Rich"
+    ],
+    [
+     "exploration",
+     "Exploration"
+    ],
+    [
+     "pixel-graphics",
+     "Pixel Graphics"
+    ],
+    [
+     "dark",
+     "Dark"
+    ],
+    [
+     "point-click",
+     "Point & Click"
+    ],
+    [
+     "mystery",
+     "Mystery"
+    ],
+    [
+     "choices-matter",
+     "Choices Matter"
+    ],
+    [
+     "historical",
+     "Historical"
+    ],
+    [
+     "crime",
+     "Crime"
+    ],
+    [
+     "detective",
+     "Detective"
+    ],
+    [
+     "family-sharing",
+     "Family Sharing"
+    ]
+   ],
+   "hltb": null,
+   "first_trophy_at": null,
+   "platinum_at": null,
+   "dlc": [],
+   "missing_n": 0,
+   "base": null,
+   "easy": [],
+   "doing": []
+  },
+  {
+   "name": "Well Dweller",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0917/0d667e5de4e823ca39fc47245e0be15845494a2841648ad6.png",
+   "platforms": [
+    "PS5"
+   ],
+   "owned": true,
+   "acquired": "2026-12-21T06:32:39Z",
+   "hours": 0.0,
+   "first_played": null,
+   "last_played": null,
+   "progress": null,
+   "earned": null,
+   "defined": null,
+   "last_trophy": null,
+   "has_trophies": false,
+   "months": {},
+   "trophy_lists": [],
+   "rare": [],
+   "aliases": [],
+   "trophies_earned": 0,
+   "trophies_total": 0,
+   "platinum": false,
+   "status": "unplayed",
+   "last_activity": null,
+   "hours_by_year": {},
+   "metacritic": 88,
+   "genres": [
+    "Indie",
+    "Adventure",
+    "Action"
+   ],
+   "released": "2024-05-09",
+   "rawg_slug": "animal-well",
+   "metacritic_source": "wikipedia",
+   "series": [],
+   "developers": [],
+   "publishers": [
+    "Bigmode"
+   ],
+   "tags": [
+    [
+     "atmospheric",
+     "Atmospheric"
+    ],
+    [
+     "horror",
+     "Horror"
+    ],
+    [
+     "exploration",
+     "Exploration"
+    ],
+    [
+     "pixel-graphics",
+     "Pixel Graphics"
+    ],
+    [
+     "retro",
+     "Retro"
+    ],
+    [
+     "cute",
+     "Cute"
+    ],
+    [
+     "mystery",
+     "Mystery"
+    ],
+    [
+     "metroidvania",
+     "Metroidvania"
+    ],
+    [
+     "relaxing",
+     "Relaxing"
+    ],
+    [
+     "surreal",
+     "Surreal"
+    ],
+    [
+     "puzzle-platformer-2",
+     "Puzzle Platformer"
+    ],
+    [
+     "nonlinear",
+     "Nonlinear"
+    ]
+   ],
+   "hltb": null,
+   "first_trophy_at": null,
+   "platinum_at": null,
+   "dlc": [],
+   "missing_n": 0,
+   "base": null,
+   "easy": [],
+   "doing": []
+  },
   {
    "name": "Tenebris Somnia",
    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202605/0106/93cbe84e05f0cf38c15b0f59345ecb1c880c7ff930c7249c.png",
@@ -19797,8 +21118,8 @@
    "rawg_slug": "lego-2k-drive",
    "metacritic_source": "wikipedia",
    "series": [
-    "Lego",
-    "2K Drive"
+    "2K Drive",
+    "Lego"
    ],
    "developers": [
     "Visual Concepts"
@@ -30629,8 +31950,8 @@
    "rawg_slug": "final-fantasy-vii-remake",
    "metacritic_source": "rawg",
    "series": [
-    "Final Fantasy VII Remake",
-    "Compilation of Final Fantasy VII"
+    "Compilation of Final Fantasy VII",
+    "Final Fantasy VII Remake"
    ],
    "developers": [
     "Square Enix",
@@ -50729,9 +52050,9 @@
    "metacritic_source": "rawg",
    "series": [],
    "developers": [
-    "Aspyr",
     "Feral Interactive",
-    "Monolith Productions"
+    "Monolith Productions",
+    "Aspyr"
    ],
    "publishers": [
     "Feral Interactive",

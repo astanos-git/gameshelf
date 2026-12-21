@@ -1,4 +1,12 @@
 {
+ "007 First Light": {
+  "genres": [
+   "Action"
+  ],
+  "metacritic": null,
+  "released": "2026-05-27",
+  "slug": "007-first-light"
+ },
  "A Plague Tale: Innocence": {
   "genres": [
    "Adventure",
@@ -533,6 +541,15 @@
   "released": "2016-08-16",
   "slug": "bound"
  },
+ "Bright Lights of Svetlov": {
+  "genres": [
+   "Indie",
+   "Action"
+  ],
+  "metacritic": 65,
+  "released": "2021-11-12",
+  "slug": "bright-memory-infinite-guang-ming-ji-yi-wu-xian"
+ },
  "Burly Men At Sea": {
   "genres": [
    "Casual",
@@ -584,6 +601,14 @@
   "metacritic": null,
   "released": "2023-09-29",
   "slug": "cocoon-2"
+ },
+ "Cairn": {
+  "genres": [
+   "Adventure"
+  ],
+  "metacritic": null,
+  "released": "2026-01-28",
+  "slug": "cairn"
  },
  "Call of Duty®: Black Ops Cold War": {
   "genres": [
@@ -896,6 +921,17 @@
   "metacritic": 65,
   "released": "2018-11-27",
   "slug": "darksiders-iii"
+ },
+ "Darwin's Paradox!": {
+  "genres": [
+   "Platformer",
+   "Adventure",
+   "Action",
+   "Puzzle"
+  ],
+  "metacritic": null,
+  "released": "2026-04-02",
+  "slug": "darwins-paradox-2"
  },
  "Day of the Tentacle Remastered": {
   "genres": [
@@ -1464,6 +1500,15 @@
   "released": "2017-05-25",
   "slug": "friday-the-13th-the-game"
  },
+ "Furi": {
+  "genres": [
+   "Arcade",
+   "Action"
+  ],
+  "metacritic": 76,
+  "released": "2016-07-04",
+  "slug": "furi"
+ },
  "GRAVITY RUSH™ 2": {
   "genres": [
    "Action"
@@ -1472,6 +1517,7 @@
   "released": "2017-01-20",
   "slug": "gravity-rush-2"
  },
+ "GRIME": {},
  "GRIS": {
   "genres": [
    "Indie",
@@ -1961,6 +2007,16 @@
   "released": "2007-01-01",
   "slug": "lego-indiana-jones"
  },
+ "Inscryption": {
+  "genres": [
+   "Indie",
+   "Strategy",
+   "Adventure"
+  ],
+  "metacritic": 86,
+  "released": "2021-10-19",
+  "slug": "inscryption"
+ },
  "It Takes Two": {
   "genres": [
    "Platformer",
@@ -2249,6 +2305,14 @@
   "released": "2022-04-05",
   "slug": "lego-star-wars-the-sywalker-saga"
  },
+ "LISA: Definitive Edition": {
+  "genres": [
+   "Strategy"
+  ],
+  "metacritic": null,
+  "released": "2014-09-23",
+  "slug": "castlestorm-definitive-edition"
+ },
  "La Terre du Milieu™: L'Ombre de la Guerre™": {
   "genres": [
    "Indie",
@@ -2352,6 +2416,15 @@
   "metacritic": null,
   "released": "2026-01-19",
   "slug": "mio-memories-in-orbit"
+ },
+ "MOUSE: P.I. For Hire": {
+  "genres": [
+   "Indie",
+   "Action"
+  ],
+  "metacritic": null,
+  "released": "2026-04-15",
+  "slug": "mouse-pi-for-hire"
  },
  "MY HERO ONE'S JUSTICE 2": {
   "genres": [
@@ -2516,6 +2589,14 @@
   "released": "2023-04-18",
   "slug": "minecraft-legends"
  },
+ "Mixtape": {
+  "genres": [
+   "Adventure"
+  ],
+  "metacritic": null,
+  "released": "2026-05-07",
+  "slug": "mixtape"
+ },
  "Monster Hunter: World": {
   "genres": [
    "Adventure",
@@ -2570,6 +2651,15 @@
   "metacritic": null,
   "released": "2022-03-31",
   "slug": "moss-book-ii"
+ },
+ "Mutazione": {
+  "genres": [
+   "Indie",
+   "Adventure"
+  ],
+  "metacritic": null,
+  "released": "2019-09-19",
+  "slug": "mutazione"
  },
  "NARUTO TO BORUTO: SHINOBI STRIKER": {
   "genres": [
@@ -2996,6 +3086,14 @@
   "released": "2022-10-28",
   "slug": "reverse-4"
  },
+ "Resident Evil Requiem": {
+  "genres": [
+   "Action"
+  ],
+  "metacritic": null,
+  "released": "2026-02-27",
+  "slug": "resident-evil-9-requiem"
+ },
  "Resident Evil Village": {
   "genres": [
    "Adventure",
@@ -3032,6 +3130,7 @@
   "released": "2015-11-10",
   "slug": "rise-of-the-tomb-raider"
  },
+ "Rivage": {},
  "Roblox": {
   "genres": [
    "Racing",
@@ -3311,6 +3410,15 @@
   "released": "2018-09-14",
   "slug": "shadow-of-the-tomb-raider"
  },
+ "Shady Part of Me": {
+  "genres": [
+   "Indie",
+   "Adventure"
+  ],
+  "metacritic": 77,
+  "released": "2020-12-11",
+  "slug": "shady-part-of-me"
+ },
  "Sifu": {
   "genres": [
    "Action",
@@ -3319,6 +3427,14 @@
   "metacritic": 79,
   "released": "2022-02-08",
   "slug": "sifu"
+ },
+ "Silver Pines": {
+  "genres": [
+   "Adventure"
+  ],
+  "metacritic": 67,
+  "released": "2016-10-06",
+  "slug": "the-silver-case"
  },
  "Skul: The Hero Slayer": {
   "genres": [
@@ -3603,6 +3719,16 @@
   "released": "2022-12-01",
   "slug": "the-calisto-protocol"
  },
+ "The Case of the Golden Idol": {
+  "genres": [
+   "Indie",
+   "Adventure",
+   "Puzzle"
+  ],
+  "metacritic": null,
+  "released": "2024-11-12",
+  "slug": "the-rise-of-the-golden-idol"
+ },
  "The Dark Pictures Anthology: House of Ashes": {
   "genres": [
    "Adventure",
@@ -3772,6 +3898,16 @@
   "metacritic": null,
   "released": "2024-09-17",
   "slug": "the-plucky-squire"
+ },
+ "The Rise of the Golden Idol": {
+  "genres": [
+   "Indie",
+   "Adventure",
+   "Puzzle"
+  ],
+  "metacritic": null,
+  "released": "2024-11-12",
+  "slug": "the-rise-of-the-golden-idol"
  },
  "The Room VR: A Dark Matter": {
   "genres": [
@@ -4178,6 +4314,14 @@
   "released": "2014-05-27",
   "slug": "watch-dogs"
  },
+ "WILL: Follow The Light": {
+  "genres": [
+   "Action"
+  ],
+  "metacritic": 81,
+  "released": "2016-02-09",
+  "slug": "dying-light-the-following"
+ },
  "WIPEOUT™ OMEGA COLLECTION": {
   "genres": [
    "Racing"
@@ -4203,6 +4347,16 @@
   "metacritic": null,
   "released": "2014-09-23",
   "slug": "castlestorm-definitive-edition"
+ },
+ "Well Dweller": {
+  "genres": [
+   "Indie",
+   "Adventure",
+   "Action"
+  ],
+  "metacritic": null,
+  "released": "2024-05-09",
+  "slug": "animal-well"
  },
  "What Remains of Edith Finch": {
   "genres": [

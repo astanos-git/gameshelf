@@ -1,4 +1,11 @@
 {
+ "007-first-light": {
+  "developers": [],
+  "publishers": [],
+  "series": [
+   "James Bond"
+  ]
+ },
  "a-plague-tale-innocence": {
   "developers": [
    "Asobo Studio"
@@ -95,6 +102,13 @@
  "among-us": {
   "developers": [],
   "publishers": [],
+  "series": []
+ },
+ "animal-well": {
+  "developers": [],
+  "publishers": [
+   "Bigmode"
+  ],
   "series": []
  },
  "another-world-20th": {
@@ -358,6 +372,15 @@
   "series": [
    "Borderlands"
   ]
+ },
+ "bright-memory-infinite-guang-ming-ji-yi-wu-xian": {
+  "developers": [
+   "FYQD-Studio"
+  ],
+  "publishers": [
+   "Playism"
+  ],
+  "series": []
  },
  "burly-men-at-sea": {
   "developers": [],
@@ -924,8 +947,8 @@
    "Square Enix"
   ],
   "series": [
-   "Final Fantasy VII Remake",
-   "Compilation of Final Fantasy VII"
+   "Compilation of Final Fantasy VII",
+   "Final Fantasy VII Remake"
   ]
  },
  "firewatch": {
@@ -968,6 +991,15 @@
   ],
   "publishers": [
    "Gun Interactive"
+  ],
+  "series": []
+ },
+ "furi": {
+  "developers": [
+   "The Game Bakers"
+  ],
+  "publishers": [
+   "The Game Bakers"
   ],
   "series": []
  },
@@ -1282,6 +1314,13 @@
   ],
   "series": []
  },
+ "inscryption": {
+  "developers": [],
+  "publishers": [
+   "Devolver Digital"
+  ],
+  "series": []
+ },
  "inside": {
   "developers": [
    "Playdead"
@@ -1393,8 +1432,8 @@
    "2K"
   ],
   "series": [
-   "Lego",
-   "2K Drive"
+   "2K Drive",
+   "Lego"
   ]
  },
  "lego-dc-super-villains": {
@@ -1672,6 +1711,22 @@
   "series": [
    "Moss"
   ]
+ },
+ "mouse-pi-for-hire": {
+  "developers": [],
+  "publishers": [
+   "PlaySide Studios"
+  ],
+  "series": []
+ },
+ "mutazione": {
+  "developers": [
+   "Die Gute Fabrik"
+  ],
+  "publishers": [
+   "Akupara Games"
+  ],
+  "series": []
  },
  "my-hero-ones-justice-2": {
   "developers": [],
@@ -1986,6 +2041,15 @@
   ],
   "series": []
  },
+ "resident-evil-9-requiem": {
+  "developers": [
+   "Capcom"
+  ],
+  "publishers": [
+   "Capcom"
+  ],
+  "series": []
+ },
  "resident-evil-village": {
   "developers": [
    "Capcom"
@@ -2098,9 +2162,9 @@
  },
  "shadow-of-mordor": {
   "developers": [
-   "Aspyr",
    "Feral Interactive",
-   "Monolith Productions"
+   "Monolith Productions",
+   "Aspyr"
   ],
   "publishers": [
    "Feral Interactive",
@@ -2121,6 +2185,15 @@
    "Tomb Raider",
    "Tomb Raider: Survivor Trilogy"
   ]
+ },
+ "shady-part-of-me": {
+  "developers": [
+   "Douze Dixièmes"
+  ],
+  "publishers": [
+   "Focus Entertainment"
+  ],
+  "series": []
  },
  "shinobi-art-of-vengeance": {
   "developers": [],
@@ -2464,6 +2537,15 @@
   ],
   "series": []
  },
+ "the-rise-of-the-golden-idol": {
+  "developers": [],
+  "publishers": [
+   "Playstack"
+  ],
+  "series": [
+   "The Golden Idol"
+  ]
+ },
  "the-room-vr-a-dark-matter": {
   "developers": [
    "Fireproof Studios"
@@ -2474,6 +2556,15 @@
   "series": [
    "The Room"
   ]
+ },
+ "the-silver-case": {
+  "developers": [
+   "Grasshopper Manufacture"
+  ],
+  "publishers": [
+   "ASCII Corporation"
+  ],
+  "series": []
  },
  "the-texas-chain-saw-massacre": {
   "developers": [

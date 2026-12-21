@@ -1,4 +1,5 @@
 {
+ "007-first-light": [],
  "a-plague-tale-innocence": [
   [
    "singleplayer",
@@ -621,6 +622,80 @@
   [
    "spaceship",
    "spaceship"
+  ]
+ ],
+ "animal-well": [
+  [
+   "singleplayer",
+   "Singleplayer"
+  ],
+  [
+   "steam-achievements",
+   "Steam Achievements"
+  ],
+  [
+   "full-controller-support",
+   "Full controller support"
+  ],
+  [
+   "steam-cloud",
+   "Steam Cloud"
+  ],
+  [
+   "atmospheric",
+   "Atmospheric"
+  ],
+  [
+   "2d",
+   "2D"
+  ],
+  [
+   "horror",
+   "Horror"
+  ],
+  [
+   "exploration",
+   "Exploration"
+  ],
+  [
+   "pixel-graphics",
+   "Pixel Graphics"
+  ],
+  [
+   "controller",
+   "Controller"
+  ],
+  [
+   "retro",
+   "Retro"
+  ],
+  [
+   "cute",
+   "Cute"
+  ],
+  [
+   "mystery",
+   "Mystery"
+  ],
+  [
+   "metroidvania",
+   "Metroidvania"
+  ],
+  [
+   "relaxing",
+   "Relaxing"
+  ],
+  [
+   "surreal",
+   "Surreal"
+  ],
+  [
+   "puzzle-platformer-2",
+   "Puzzle Platformer"
+  ],
+  [
+   "nonlinear",
+   "Nonlinear"
   ]
  ],
  "another-world-20th": [
@@ -3166,6 +3241,52 @@
    "exclusive"
   ]
  ],
+ "bright-memory-infinite-guang-ming-ji-yi-wu-xian": [
+  [
+   "singleplayer",
+   "Singleplayer"
+  ],
+  [
+   "first-person",
+   "First-Person"
+  ],
+  [
+   "sci-fi",
+   "Sci-fi"
+  ],
+  [
+   "partial-controller-support",
+   "Partial Controller Support"
+  ],
+  [
+   "fps",
+   "FPS"
+  ],
+  [
+   "gore",
+   "Gore"
+  ],
+  [
+   "female-protagonist",
+   "Female Protagonist"
+  ],
+  [
+   "violent",
+   "Violent"
+  ],
+  [
+   "anime",
+   "Anime"
+  ],
+  [
+   "hack-and-slash",
+   "Hack and Slash"
+  ],
+  [
+   "souls-like",
+   "Souls-like"
+  ]
+ ],
  "burly-men-at-sea": [
   [
    "singleplayer",
@@ -3340,6 +3461,28 @@
   [
    "aventure",
    "Aventure"
+  ]
+ ],
+ "cairn": [
+  [
+   "aventure",
+   "Aventure"
+  ],
+  [
+   "stack",
+   "stack"
+  ],
+  [
+   "ludum-dare-40",
+   "Ludum Dare 40"
+  ],
+  [
+   "stone",
+   "stone"
+  ],
+  [
+   "cairn",
+   "cairn"
   ]
  ],
  "call-of-duty-black-ops-cold-war": [
@@ -5086,6 +5229,7 @@
    "Dark Fantasy"
   ]
  ],
+ "darwins-paradox-2": [],
  "day-of-the-tentacle-remastered": [
   [
    "singleplayer",
@@ -7667,6 +7811,7 @@
    "virus"
   ]
  ],
+ "dying-light-the-following": [],
  "ea-sports-fc-24": [
   [
    "singleplayer",
@@ -10107,6 +10252,88 @@
   [
    "illuminati",
    "Illuminati"
+  ]
+ ],
+ "furi": [
+  [
+   "singleplayer",
+   "Singleplayer"
+  ],
+  [
+   "full-controller-support",
+   "Full controller support"
+  ],
+  [
+   "atmospheric",
+   "Atmospheric"
+  ],
+  [
+   "great-soundtrack",
+   "Great Soundtrack"
+  ],
+  [
+   "story-rich",
+   "Story Rich"
+  ],
+  [
+   "sci-fi",
+   "Sci-fi"
+  ],
+  [
+   "difficult",
+   "Difficult"
+  ],
+  [
+   "controller",
+   "Controller"
+  ],
+  [
+   "anime",
+   "Anime"
+  ],
+  [
+   "hack-and-slash",
+   "Hack and Slash"
+  ],
+  [
+   "fast-paced",
+   "Fast-Paced"
+  ],
+  [
+   "cyberpunk",
+   "Cyberpunk"
+  ],
+  [
+   "beat-em-up",
+   "Beat 'em up"
+  ],
+  [
+   "top-down",
+   "Top-Down"
+  ],
+  [
+   "stylized",
+   "Stylized"
+  ],
+  [
+   "shoot-em-up",
+   "Shoot 'Em Up"
+  ],
+  [
+   "bullet-hell",
+   "Bullet Hell"
+  ],
+  [
+   "character-action-game",
+   "Character Action Game"
+  ],
+  [
+   "spectacle-fighter",
+   "Spectacle fighter"
+  ],
+  [
+   "boss-battle",
+   "Boss battle"
   ]
  ],
  "game-of-thrones": [
@@ -12624,6 +12851,92 @@
   [
    "true-exclusive",
    "true exclusive"
+  ]
+ ],
+ "inscryption": [
+  [
+   "singleplayer",
+   "Singleplayer"
+  ],
+  [
+   "steam-achievements",
+   "Steam Achievements"
+  ],
+  [
+   "steam-cloud",
+   "Steam Cloud"
+  ],
+  [
+   "story-rich",
+   "Story Rich"
+  ],
+  [
+   "first-person",
+   "First-Person"
+  ],
+  [
+   "2d",
+   "2D"
+  ],
+  [
+   "horror",
+   "Horror"
+  ],
+  [
+   "pixel-graphics",
+   "Pixel Graphics"
+  ],
+  [
+   "dark",
+   "Dark"
+  ],
+  [
+   "point-click",
+   "Point & Click"
+  ],
+  [
+   "3d",
+   "3D"
+  ],
+  [
+   "roguelike",
+   "Roguelike"
+  ],
+  [
+   "steam-trading-cards-2",
+   "Steam Trading Cards"
+  ],
+  [
+   "roguelite",
+   "Roguelite"
+  ],
+  [
+   "surreal",
+   "Surreal"
+  ],
+  [
+   "card-game",
+   "Card Game"
+  ],
+  [
+   "psychological",
+   "Psychological"
+  ],
+  [
+   "experimental",
+   "Experimental"
+  ],
+  [
+   "fmv",
+   "FMV"
+  ],
+  [
+   "deckbuilding",
+   "deckbuilding"
+  ],
+  [
+   "card-battler",
+   "Card Battler"
   ]
  ],
  "inside": [
@@ -15954,6 +16267,7 @@
   ]
  ],
  "mio-memories-in-orbit": [],
+ "mixtape": [],
  "monster-hunter-world-2": [
   [
    "singleplayer",
@@ -16314,6 +16628,30 @@
   [
    "sequel",
    "sequel"
+  ]
+ ],
+ "mouse-pi-for-hire": [
+  [
+   "tir",
+   "tir"
+  ]
+ ],
+ "mutazione": [
+  [
+   "singleplayer",
+   "Singleplayer"
+  ],
+  [
+   "steam-achievements",
+   "Steam Achievements"
+  ],
+  [
+   "full-controller-support",
+   "Full controller support"
+  ],
+  [
+   "2d",
+   "2D"
   ]
  ],
  "my-hero-ones-justice-2": [
@@ -19118,6 +19456,7 @@
    "America"
   ]
  ],
+ "resident-evil-9-requiem": [],
  "resident-evil-village": [
   [
    "singleplayer",
@@ -20155,6 +20494,48 @@
   [
    "lara-croft",
    "Lara Croft"
+  ]
+ ],
+ "shady-part-of-me": [
+  [
+   "singleplayer",
+   "Singleplayer"
+  ],
+  [
+   "steam-achievements",
+   "Steam Achievements"
+  ],
+  [
+   "atmospheric",
+   "Atmospheric"
+  ],
+  [
+   "partial-controller-support",
+   "Partial Controller Support"
+  ],
+  [
+   "female-protagonist",
+   "Female Protagonist"
+  ],
+  [
+   "short",
+   "Short"
+  ],
+  [
+   "physics",
+   "Physics"
+  ],
+  [
+   "linear",
+   "Linear"
+  ],
+  [
+   "3d-platformer",
+   "3D Platformer"
+  ],
+  [
+   "psychological",
+   "Psychological"
   ]
  ],
  "shinobi-art-of-vengeance": [
@@ -24061,6 +24442,96 @@
    "book"
   ]
  ],
+ "the-rise-of-the-golden-idol": [
+  [
+   "singleplayer",
+   "Singleplayer"
+  ],
+  [
+   "steam-achievements",
+   "Steam Achievements"
+  ],
+  [
+   "steam-cloud",
+   "Steam Cloud"
+  ],
+  [
+   "atmospheric",
+   "Atmospheric"
+  ],
+  [
+   "story-rich",
+   "Story Rich"
+  ],
+  [
+   "2d",
+   "2D"
+  ],
+  [
+   "partial-controller-support",
+   "Partial Controller Support"
+  ],
+  [
+   "exploration",
+   "Exploration"
+  ],
+  [
+   "pixel-graphics",
+   "Pixel Graphics"
+  ],
+  [
+   "dark",
+   "Dark"
+  ],
+  [
+   "point-click",
+   "Point & Click"
+  ],
+  [
+   "mystery",
+   "Mystery"
+  ],
+  [
+   "choices-matter",
+   "Choices Matter"
+  ],
+  [
+   "historical",
+   "Historical"
+  ],
+  [
+   "crime",
+   "Crime"
+  ],
+  [
+   "detective",
+   "Detective"
+  ],
+  [
+   "family-sharing",
+   "Family Sharing"
+  ],
+  [
+   "interactive-fiction",
+   "Interactive Fiction"
+  ],
+  [
+   "thriller",
+   "Thriller"
+  ],
+  [
+   "conspiracy",
+   "Conspiracy"
+  ],
+  [
+   "investigation",
+   "Investigation"
+  ],
+  [
+   "narrative",
+   "Narrative"
+  ]
+ ],
  "the-room-vr-a-dark-matter": [
   [
    "singleplayer",
@@ -24089,6 +24560,88 @@
   [
    "investigation",
    "Investigation"
+  ]
+ ],
+ "the-silver-case": [
+  [
+   "singleplayer",
+   "Singleplayer"
+  ],
+  [
+   "steam-achievements",
+   "Steam Achievements"
+  ],
+  [
+   "atmospheric",
+   "Atmospheric"
+  ],
+  [
+   "steam-trading-cards",
+   "steam-trading-cards"
+  ],
+  [
+   "great-soundtrack",
+   "Great Soundtrack"
+  ],
+  [
+   "story-rich",
+   "Story Rich"
+  ],
+  [
+   "partial-controller-support",
+   "Partial Controller Support"
+  ],
+  [
+   "horror",
+   "Horror"
+  ],
+  [
+   "funny",
+   "Funny"
+  ],
+  [
+   "exploration",
+   "Exploration"
+  ],
+  [
+   "classic",
+   "Classic"
+  ],
+  [
+   "dark",
+   "Dark"
+  ],
+  [
+   "anime",
+   "Anime"
+  ],
+  [
+   "controller-support",
+   "controller support"
+  ],
+  [
+   "mystery",
+   "Mystery"
+  ],
+  [
+   "cinematic",
+   "Cinematic"
+  ],
+  [
+   "visual-novel",
+   "Visual Novel"
+  ],
+  [
+   "detective",
+   "Detective"
+  ],
+  [
+   "cult-classic",
+   "Cult Classic"
+  ],
+  [
+   "psychological",
+   "Psychological"
   ]
  ],
  "the-texas-chain-saw-massacre": [

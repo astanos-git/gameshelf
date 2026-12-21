@@ -1,4 +1,10 @@
 {
+ "007 First Light": {
+  "checked": "2026-12-21",
+  "score": 87,
+  "title": "007 First Light",
+  "v": 4
+ },
  "A Plague Tale: Requiem": {
   "checked": "2026-09-29",
   "score": 83,
@@ -134,6 +140,12 @@
   "title": "Cocoon (video game)",
   "v": 2
  },
+ "Cairn": {
+  "checked": "2026-12-21",
+  "score": 83,
+  "title": "Cairn (video game)",
+  "v": 4
+ },
  "Clair Obscur: Expedition 33": {
   "checked": "2026-09-29",
   "score": 92,
@@ -176,6 +188,12 @@
   "score": 80,
   "title": "Dredge (video game)",
   "v": 2
+ },
+ "Darwin's Paradox!": {
+  "checked": "2026-12-21",
+  "score": 72,
+  "title": "Darwin's Paradox!",
+  "v": 4
  },
  "Dead Island 2": {
   "checked": "2026-11-08",
@@ -293,6 +311,12 @@
   "checked": "2026-09-30",
   "score": 78,
   "title": "Fortnite Save the World",
+  "v": 4
+ },
+ "GRIME": {
+  "checked": "2026-12-21",
+  "score": 81,
+  "title": "Grime (video game)",
   "v": 4
  },
  "Game of Thrones": {
@@ -436,6 +460,10 @@
   "title": "Lego Horizon Adventures",
   "v": 2
  },
+ "LISA: Definitive Edition": {
+  "checked": "2026-12-21",
+  "v": 4
+ },
  "Lies of P": {
   "checked": "2026-09-29",
   "score": 80,
@@ -459,6 +487,12 @@
   "score": 81,
   "title": "MIO: Memories in Orbit",
   "v": 2
+ },
+ "MOUSE: P.I. For Hire": {
+  "checked": "2026-12-21",
+  "score": 77,
+  "title": "Mouse: P.I. for Hire",
+  "v": 4
  },
  "Mafia: Trilogy": {
   "checked": "2026-12-01",
@@ -488,6 +522,12 @@
   "title": "Minecraft Legends",
   "v": 2
  },
+ "Mixtape": {
+  "checked": "2026-12-21",
+  "score": 86,
+  "title": "Mixtape (video game)",
+  "v": 4
+ },
  "Monster Train 2": {
   "checked": "2026-12-09",
   "title": "Monster Train",
@@ -502,6 +542,12 @@
   "score": 85,
   "title": "Moss (video game)",
   "v": 2
+ },
+ "Mutazione": {
+  "checked": "2026-12-21",
+  "score": 76,
+  "title": "Mutazione",
+  "v": 4
  },
  "NBA 2K23": {
   "checked": "2026-09-29",
@@ -588,6 +634,16 @@
  },
  "Resident Evil Re:Verse": {
   "checked": "2026-12-01",
+  "v": 4
+ },
+ "Resident Evil Requiem": {
+  "checked": "2026-12-21",
+  "score": 90,
+  "title": "Resident Evil Requiem",
+  "v": 4
+ },
+ "Rivage": {
+  "checked": "2026-12-21",
   "v": 4
  },
  "Roblox": {
@@ -733,6 +789,12 @@
   "title": "The Alters",
   "v": 2
  },
+ "The Case of the Golden Idol": {
+  "checked": "2026-12-21",
+  "score": 84,
+  "title": "The Case of the Golden Idol",
+  "v": 4
+ },
  "The Dark Pictures Anthology: The Devil in Me": {
   "checked": "2026-09-29",
   "score": 69,
@@ -760,6 +822,12 @@
   "score": 72,
   "title": "The Plucky Squire",
   "v": 2
+ },
+ "The Rise of the Golden Idol": {
+  "checked": "2026-12-21",
+  "score": 85,
+  "title": "The Rise of the Golden Idol",
+  "v": 4
  },
  "The Room VR: A Dark Matter": {
   "checked": "2026-12-01",
@@ -826,6 +894,12 @@
   "score": 76,
   "title": "Weird West (video game)",
   "v": 2
+ },
+ "Well Dweller": {
+  "checked": "2026-12-21",
+  "score": 88,
+  "title": "Well Dweller",
+  "v": 4
  },
  "Wobbly Life": {
   "checked": "2026-12-01",
