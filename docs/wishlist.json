@@ -30,6 +30,11 @@
   "released": "2013-08-07",
   "url": "https://rawg.io/games/brothers-a-tale-of-two-sons-2"
  },
+ "cairn": {
+  "added": "2026-12-21T06:07:14Z",
+  "name": "Cairn",
+  "pending": true
+ },
  "control-resonant": {
   "added": "2026-11-07T22:20:56Z",
   "found": "2026-11-16",
@@ -61,6 +66,21 @@
   "released": "2026-03-19",
   "url": "https://rawg.io/games/crimson-desert"
  },
+ "denshattack": {
+  "added": "2026-12-21T06:07:14Z",
+  "name": "Denshattack",
+  "pending": true
+ },
+ "dressmaker": {
+  "added": "2026-12-21T06:07:14Z",
+  "name": "Dressmaker",
+  "pending": true
+ },
+ "esoteric-ebb": {
+  "added": "2026-12-21T06:07:14Z",
+  "name": "Esoteric Ebb",
+  "pending": true
+ },
  "fez": {
   "added": "2026-12-01T07:08:49Z",
   "genres": [
@@ -77,6 +97,11 @@
   ],
   "released": "2012-04-13",
   "url": "https://rawg.io/games/fez"
+ },
+ "forever-ago": {
+  "added": "2026-12-21T06:07:14Z",
+  "name": "Forever Ago",
+  "pending": true
  },
  "grand-theft-aito-vi": {
   "added": "2026-12-20T23:00:42Z",
@@ -135,6 +160,11 @@
   "tba": false,
   "url": "https://rawg.io/games/kena-scars-of-kosmora"
  },
+ "lily-s-world-xd": {
+  "added": "2026-12-21T06:07:14Z",
+  "name": "Lily's World XD",
+  "pending": true
+ },
  "mariachi-legends": {
   "added": "2026-11-07T22:12:25Z",
   "found": "2026-11-16",
@@ -162,6 +192,11 @@
   "tba": true,
   "url": "https://rawg.io/games/marvels-spider-man-3"
  },
+ "mewgenics": {
+  "added": "2026-12-21T06:07:14Z",
+  "name": "Mewgenics",
+  "pending": true
+ },
  "mina-the-hollower": {
   "added": "2026-12-20T21:45:32Z",
   "found": "2026-12-20",
@@ -173,6 +208,16 @@
   "name": "Mina the Hollower",
   "released": "2026-05-28",
   "url": "https://rawg.io/games/mina-the-hollower"
+ },
+ "mixtape": {
+  "added": "2026-12-21T06:07:14Z",
+  "name": "Mixtape",
+  "pending": true
+ },
+ "mouse-p-i-for-hire": {
+  "added": "2026-12-21T06:07:14Z",
+  "name": "Mouse: P.I. for Hire",
+  "pending": true
  },
  "owlboy": {
   "added": "2026-10-05T05:02:35Z",
@@ -236,6 +281,11 @@
   "released": "2021-06-11",
   "url": "https://rawg.io/games/ratchet-clank-rift-apart"
  },
+ "replaced": {
+  "added": "2026-12-21T06:07:14Z",
+  "name": "Replaced",
+  "pending": true
+ },
  "resident-evil-9-requiem": {
   "added": "2026-11-11T07:11:25Z",
   "found": "2026-11-16",
@@ -265,6 +315,11 @@
   ],
   "released": "2019-03-22",
   "url": "https://rawg.io/games/shadows-die-twice"
+ },
+ "silver-pines": {
+  "added": "2026-12-21T06:07:14Z",
+  "name": "Silver Pines",
+  "pending": true
  },
  "sky-dust": {
   "added": "2026-12-01T10:05:10Z",
@@ -304,6 +359,11 @@
   ],
   "tba": true,
   "url": "https://rawg.io/games/the-witcher-4"
+ },
+ "windblown": {
+  "added": "2026-12-21T06:07:14Z",
+  "name": "Windblown",
+  "pending": true
  },
  "wolverine-2022": {
   "added": "2026-12-20T23:00:42Z",
