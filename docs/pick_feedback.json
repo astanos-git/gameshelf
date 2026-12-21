@@ -1160,6 +1160,107 @@
    ]
   ]
  },
+ "pillars-of-eternity": {
+  "at": "2026-12-21T12:21:44Z",
+  "feedback": "down",
+  "genres": [
+   "RPG"
+  ],
+  "name": "Pillars of Eternity",
+  "tags": [
+   [
+    "atmospheric",
+    "Atmospheric"
+   ],
+   [
+    "rpg",
+    "RPG"
+   ],
+   [
+    "story-rich",
+    "Story Rich"
+   ],
+   [
+    "open-world",
+    "Open World"
+   ],
+   [
+    "fantasy",
+    "Fantasy"
+   ],
+   [
+    "exploration",
+    "Exploration"
+   ],
+   [
+    "character-customization",
+    "Character Customization"
+   ],
+   [
+    "dark-fantasy",
+    "Dark Fantasy"
+   ],
+   [
+    "isometric",
+    "Isometric"
+   ],
+   [
+    "commentary-available",
+    "Commentary available"
+   ]
+  ]
+ },
+ "quake": {
+  "at": "2026-12-21T12:21:44Z",
+  "feedback": "up",
+  "genres": [
+   "Shooter",
+   "Action"
+  ],
+  "name": "Quake",
+  "tags": [
+   [
+    "atmospheric",
+    "Atmospheric"
+   ],
+   [
+    "cooperative",
+    "cooperative"
+   ],
+   [
+    "sci-fi",
+    "Sci-fi"
+   ],
+   [
+    "horror",
+    "Horror"
+   ],
+   [
+    "fps",
+    "FPS"
+   ],
+   [
+    "gore",
+    "Gore"
+   ],
+   [
+    "retro",
+    "Retro"
+   ],
+   [
+    "zombies",
+    "Zombies"
+   ],
+   [
+    "moddable",
+    "Moddable"
+   ],
+   [
+    "fast-paced",
+    "Fast-Paced"
+   ]
+  ]
+ },
  "ratchet-clank-rift-apart": {
   "at": "2026-10-14T10:53:30Z",
   "feedback": "up",
