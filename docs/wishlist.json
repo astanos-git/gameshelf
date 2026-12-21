@@ -16,6 +16,11 @@
   "released": "2013-08-07",
   "url": "https://rawg.io/games/brothers-a-tale-of-two-sons-2"
  },
+ "c2135-kill-god-17": {
+  "added": "2026-12-21T16:31:02Z",
+  "name": "C2135: Kill God 17",
+  "pending": true
+ },
  "control-resonant": {
   "added": "2026-11-07T22:20:56Z",
   "found": "2026-11-16",
@@ -61,6 +66,17 @@
   "released": "2026-07-15",
   "url": "https://rawg.io/games/denshattack"
  },
+ "exodus-3": {
+  "added": "2026-12-21T16:31:02Z",
+  "genres": [
+   "Action",
+   "RPG"
+  ],
+  "image": "https://media.rawg.io/media/games/f45/f45c92bc40edc102f93026ee489157bf.jpg",
+  "name": "Exodus",
+  "released": "2026-02-27",
+  "url": "https://rawg.io/games/exodus-3"
+ },
  "fez": {
   "added": "2026-12-01T07:08:49Z",
   "genres": [
@@ -77,6 +93,35 @@
   ],
   "released": "2012-04-13",
   "url": "https://rawg.io/games/fez"
+ },
+ "final-fantasy-vii-revelations": {
+  "added": "2026-12-21T16:31:02Z",
+  "genres": [
+   "RPG"
+  ],
+  "image": "https://media.rawg.io/media/games/75c/75c97cd1d18ab97cf21bf0bd8a4ef205.jpg",
+  "name": "Final Fantasy VII: Revelation",
+  "platforms": [
+   "PS5"
+  ],
+  "released": "2027-04-08",
+  "tba": false,
+  "url": "https://rawg.io/games/final-fantasy-vii-revelations"
+ },
+ "god-of-war-laufey": {
+  "added": "2026-12-21T16:31:02Z",
+  "genres": [
+   "Adventure",
+   "Action"
+  ],
+  "image": "https://media.rawg.io/media/games/d9e/d9e30f2182a8535a0ef02949dfb1ffed.jpg",
+  "name": "God of War Laufey",
+  "platforms": [
+   "PS5"
+  ],
+  "released": "2027-05-20",
+  "tba": false,
+  "url": "https://rawg.io/games/god-of-war-laufey"
  },
  "grand-theft-aito-vi": {
   "added": "2026-12-20T23:00:42Z",
@@ -206,6 +251,19 @@
   "tba": false,
   "url": "https://rawg.io/games/phantom-blade-zero"
  },
+ "project-sanguis": {
+  "added": "2026-12-21T16:31:02Z",
+  "genres": [
+   "Adventure"
+  ],
+  "image": "https://media.rawg.io/media/screenshots/b30/b30f9433922b2f718791d499e8ab5bf8.jpg",
+  "name": "Project Sanguis",
+  "platforms": [
+   "PS5"
+  ],
+  "tba": true,
+  "url": "https://rawg.io/games/project-sanguis"
+ },
  "ratchet-clank-rift-apart": {
   "added": "2026-10-14T10:53:30Z",
   "genres": [
@@ -276,6 +334,21 @@
   ],
   "tba": true,
   "url": "https://rawg.io/games/the-witcher-4"
+ },
+ "tomb-raider-catalyst": {
+  "added": "2026-12-21T16:31:02Z",
+  "genres": [
+   "Adventure",
+   "Action"
+  ],
+  "image": "https://media.rawg.io/media/screenshots/4c2/4c23a1f571e1569c518da6c1da1be6d2.jpg",
+  "name": "Tomb Raider: Catalyst",
+  "platforms": [
+   "PS5"
+  ],
+  "released": "2027-12-31",
+  "tba": false,
+  "url": "https://rawg.io/games/tomb-raider-catalyst"
  },
  "wolverine-2022": {
   "added": "2026-12-20T23:00:42Z",

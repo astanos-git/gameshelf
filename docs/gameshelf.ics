@@ -17,6 +17,26 @@ DESCRIPTION:About 16 h left at ~1.8 h/week. Moves as you play.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:release-final-fantasy-vii-revelations@gameshelf
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:⭐ Final Fantasy VII: Revelation is out
+DESCRIPTION:On your wishlist.
+URL:https://rawg.io/games/final-fantasy-vii-revelations
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:release-god-of-war-laufey@gameshelf
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:⭐ God of War Laufey is out
+DESCRIPTION:On your wishlist.
+URL:https://rawg.io/games/god-of-war-laufey
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:release-kena-scars-of-kosmora@gameshelf
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20271231
@@ -24,6 +44,16 @@ DTEND;VALUE=DATE:20280101
 SUMMARY:⭐ Kena: Scars of Kosmora is out
 DESCRIPTION:On your wishlist.
 URL:https://rawg.io/games/kena-scars-of-kosmora
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:release-tomb-raider-catalyst@gameshelf
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:⭐ Tomb Raider: Catalyst is out
+DESCRIPTION:On your wishlist.
+URL:https://rawg.io/games/tomb-raider-catalyst
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -116,16 +146,6 @@ DESCRIPTION:The Game Awards 2026: sci-fi RPG from ex-BioWare developers\, new tr
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:release-final-fantasy-vii-revelations@gameshelf
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270408
-DTEND;VALUE=DATE:20270409
-SUMMARY:🗓 Final Fantasy VII: Revelation is out
-DESCRIPTION:The Game Awards 2026: the trilogy's finale\, after Rebirth
-URL:https://rawg.io/games/final-fantasy-vii-revelations
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:release-lords-of-the-fallen-2-2@gameshelf
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270429
@@ -136,16 +156,6 @@ URL:https://rawg.io/games/lords-of-the-fallen-2-2
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:release-god-of-war-laufey@gameshelf
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270520
-DTEND;VALUE=DATE:20270521
-SUMMARY:🗓 God of War Laufey is out
-DESCRIPTION:The Game Awards 2026: story trailer
-URL:https://rawg.io/games/god-of-war-laufey
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:release-judas-2@gameshelf
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20271231
@@ -153,16 +163,6 @@ DTEND;VALUE=DATE:20280101
 SUMMARY:🗓 Judas is out
 DESCRIPTION:The Game Awards 2026: story trailer\, Ken Levine's next game
 URL:https://rawg.io/games/judas-2
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:release-tomb-raider-catalyst@gameshelf
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20271231
-DTEND;VALUE=DATE:20280101
-SUMMARY:🗓 Tomb Raider: Catalyst is out
-DESCRIPTION:Your taste: adventure\, action
-URL:https://rawg.io/games/tomb-raider-catalyst
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
