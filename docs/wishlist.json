@@ -32,8 +32,18 @@
  },
  "cairn": {
   "added": "2026-12-21T06:07:14Z",
+  "found": "2026-12-21",
+  "genres": [
+   "Adventure"
+  ],
+  "image": "https://media.rawg.io/media/games/e13/e1395f34907fdcc9da63e72e24d868f8.jpg",
+  "length": 2,
   "name": "Cairn",
-  "pending": true
+  "platforms": [
+   "PS5"
+  ],
+  "released": "2026-01-28",
+  "url": "https://rawg.io/games/cairn"
  },
  "control-resonant": {
   "added": "2026-11-07T22:20:56Z",
@@ -68,8 +78,17 @@
  },
  "denshattack": {
   "added": "2026-12-21T06:07:14Z",
-  "name": "Denshattack",
-  "pending": true
+  "found": "2026-12-21",
+  "genres": [
+   "Platformer"
+  ],
+  "image": "https://media.rawg.io/media/games/4c8/4c87922955d0494dda7ce812a8ee4c6d.jpg",
+  "name": "Denshattack!",
+  "platforms": [
+   "PS5"
+  ],
+  "released": "2026-07-15",
+  "url": "https://rawg.io/games/denshattack"
  },
  "dressmaker": {
   "added": "2026-12-21T06:07:14Z",
@@ -78,8 +97,14 @@
  },
  "esoteric-ebb": {
   "added": "2026-12-21T06:07:14Z",
+  "found": "2026-12-21",
+  "genres": [
+   "Adventure"
+  ],
+  "image": "https://media.rawg.io/media/games/412/41289ad8950a417a0aa9a6860152ac22.jpg",
   "name": "Esoteric Ebb",
-  "pending": true
+  "released": "2026-03-03",
+  "url": "https://rawg.io/games/esoteric-ebb"
  },
  "fez": {
   "added": "2026-12-01T07:08:49Z",
@@ -100,8 +125,14 @@
  },
  "forever-ago": {
   "added": "2026-12-21T06:07:14Z",
+  "found": "2026-12-21",
+  "genres": [
+   "Adventure",
+   "Indie"
+  ],
+  "image": "https://media.rawg.io/media/screenshots/75a/75a6cc0ad99a35c94b61f41c58680fee.jpg",
   "name": "Forever Ago",
-  "pending": true
+  "url": "https://rawg.io/games/forever-ago"
  },
  "grand-theft-aito-vi": {
   "added": "2026-12-20T23:00:42Z",
@@ -160,10 +191,17 @@
   "tba": false,
   "url": "https://rawg.io/games/kena-scars-of-kosmora"
  },
- "lily-s-world-xd": {
+ "lilys-world-xd": {
   "added": "2026-12-21T06:07:14Z",
+  "found": "2026-12-21",
+  "genres": [
+   "Casual",
+   "Indie"
+  ],
+  "image": "https://media.rawg.io/media/games/3ea/3ea3624524929c413552cf8ad49c5482.jpg",
   "name": "Lily's World XD",
-  "pending": true
+  "released": "2026-09-17",
+  "url": "https://rawg.io/games/lilys-world-xd"
  },
  "mariachi-legends": {
   "added": "2026-11-07T22:12:25Z",
@@ -194,8 +232,15 @@
  },
  "mewgenics": {
   "added": "2026-12-21T06:07:14Z",
+  "found": "2026-12-21",
+  "genres": [
+   "Strategy"
+  ],
+  "image": "https://media.rawg.io/media/games/43a/43a9694f5ffe22302bbf1cc93bca4ea1.jpg",
+  "length": 57,
   "name": "Mewgenics",
-  "pending": true
+  "released": "2026-02-10",
+  "url": "https://rawg.io/games/mewgenics"
  },
  "mina-the-hollower": {
   "added": "2026-12-20T21:45:32Z",
@@ -211,13 +256,33 @@
  },
  "mixtape": {
   "added": "2026-12-21T06:07:14Z",
+  "found": "2026-12-21",
+  "genres": [
+   "Adventure"
+  ],
+  "image": "https://media.rawg.io/media/games/a57/a571fcbc2b2ef30fb3e13a4272ef3a93.jpeg",
   "name": "Mixtape",
-  "pending": true
+  "platforms": [
+   "PS5"
+  ],
+  "released": "2026-05-07",
+  "url": "https://rawg.io/games/mixtape"
  },
- "mouse-p-i-for-hire": {
+ "mouse-pi-for-hire": {
   "added": "2026-12-21T06:07:14Z",
-  "name": "Mouse: P.I. for Hire",
-  "pending": true
+  "found": "2026-12-21",
+  "genres": [
+   "Action",
+   "Indie"
+  ],
+  "image": "https://media.rawg.io/media/games/cf1/cf13436dea02745b8844d98bfa887740.jpg",
+  "name": "MOUSE: P.I. For Hire",
+  "platforms": [
+   "PS4",
+   "PS5"
+  ],
+  "released": "2026-04-15",
+  "url": "https://rawg.io/games/mouse-pi-for-hire"
  },
  "owlboy": {
   "added": "2026-10-05T05:02:35Z",
@@ -283,8 +348,15 @@
  },
  "replaced": {
   "added": "2026-12-21T06:07:14Z",
+  "found": "2026-12-21",
+  "genres": [
+   "Action",
+   "Platformer"
+  ],
+  "image": "https://media.rawg.io/media/games/041/041e04184322bc859d617b790d8bfab9.jpg",
   "name": "Replaced",
-  "pending": true
+  "released": "2026-04-14",
+  "url": "https://rawg.io/games/replaced"
  },
  "resident-evil-9-requiem": {
   "added": "2026-11-11T07:11:25Z",
@@ -318,8 +390,14 @@
  },
  "silver-pines": {
   "added": "2026-12-21T06:07:14Z",
+  "found": "2026-12-21",
+  "genres": [
+   "Action"
+  ],
+  "image": "https://media.rawg.io/media/games/a09/a095493defc44ec3ea6484d9c33209af.jpg",
   "name": "Silver Pines",
-  "pending": true
+  "released": "2026-10-08",
+  "url": "https://rawg.io/games/silver-pines"
  },
  "sky-dust": {
   "added": "2026-12-01T10:05:10Z",
@@ -362,8 +440,16 @@
  },
  "windblown": {
   "added": "2026-12-21T06:07:14Z",
+  "found": "2026-12-21",
+  "genres": [
+   "Action",
+   "Indie"
+  ],
+  "image": "https://media.rawg.io/media/screenshots/475/4754999490eff781e58ade4a50c04213.jpg",
+  "length": 5,
   "name": "Windblown",
-  "pending": true
+  "tba": true,
+  "url": "https://rawg.io/games/windblown"
  },
  "wolverine-2022": {
   "added": "2026-12-20T23:00:42Z",
