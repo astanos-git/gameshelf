@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14",
+ "checked": "2026-12-21",
  "games": [
   {
    "first_seen": "2026-11-09",
@@ -583,7 +583,7 @@
   },
   {
    "first_seen": "2026-12-14",
-   "from": "2026-12-15",
+   "from": null,
    "name": "Astro Bot",
    "systems": [
     "PS5"
@@ -1848,9 +1848,9 @@
    "from": null,
    "name": "Dead or Alive 5: Last Round",
    "systems": [
-    "PS3"
+    "PS4"
    ],
-   "tier": "Premium",
+   "tier": "Extra",
    "until": null
   },
   {
@@ -1978,7 +1978,7 @@
    "from": null,
    "name": "Deliver Us the Moon",
    "systems": [
-    "PS4"
+    "PS5"
    ],
    "tier": "Extra",
    "until": null
@@ -2581,7 +2581,7 @@
   },
   {
    "first_seen": "2026-12-14",
-   "from": "2026-12-15",
+   "from": null,
    "name": "Dynasty Warriors: Origins",
    "systems": [
     "PS5"
@@ -2923,16 +2923,6 @@
    ],
    "tier": "Premium",
    "until": null
-  },
-  {
-   "first_seen": "2026-11-09",
-   "from": null,
-   "name": "Fade to Silence",
-   "systems": [
-    "PS4"
-   ],
-   "tier": "Extra",
-   "until": "2026-12-15"
   },
   {
    "first_seen": "2026-11-09",
@@ -3509,17 +3499,6 @@
    ],
    "tier": "Extra",
    "until": null
-  },
-  {
-   "first_seen": "2026-11-09",
-   "from": null,
-   "name": "Granblue Fantasy: Relink",
-   "systems": [
-    "PS4",
-    "PS5"
-   ],
-   "tier": "Extra",
-   "until": "2026-12-15"
   },
   {
    "first_seen": "2026-11-09",
@@ -4768,7 +4747,7 @@
     "PS5"
    ],
    "tier": "Extra",
-   "until": null
+   "until": "2027-01-19"
   },
   {
    "first_seen": "2026-11-16",
@@ -5096,7 +5075,7 @@
   },
   {
    "first_seen": "2026-12-14",
-   "from": "2026-12-15",
+   "from": null,
    "name": "Mass Effect Legendary Edition",
    "systems": [
     "PS4"
@@ -5230,7 +5209,7 @@
    "from": null,
    "name": "Metro Redux",
    "systems": [
-    "PS5"
+    "PS4"
    ],
    "tier": "Premium",
    "until": null
@@ -5669,7 +5648,7 @@
     "PS5"
    ],
    "tier": "Extra",
-   "until": null
+   "until": "2027-01-19"
   },
   {
    "first_seen": "2026-11-09",
@@ -5790,7 +5769,7 @@
     "PS4"
    ],
    "tier": "Extra",
-   "until": null
+   "until": "2027-01-19"
   },
   {
    "first_seen": "2026-11-09",
@@ -6600,7 +6579,7 @@
   },
   {
    "first_seen": "2026-12-14",
-   "from": "2026-12-15",
+   "from": null,
    "name": "Ratchet & Clank",
    "systems": [
     "PS2"
@@ -6887,7 +6866,7 @@
     "PS5"
    ],
    "tier": "Extra",
-   "until": null
+   "until": "2027-01-19"
   },
   {
    "first_seen": "2026-11-09",
@@ -7765,17 +7744,6 @@
   {
    "first_seen": "2026-11-09",
    "from": null,
-   "name": "Somerville",
-   "systems": [
-    "PS4",
-    "PS5"
-   ],
-   "tier": "Extra",
-   "until": "2026-12-15"
-  },
-  {
-   "first_seen": "2026-11-09",
-   "from": null,
    "name": "Sonic X Shadow Generations",
    "systems": [
     "PS4",
@@ -8345,7 +8313,7 @@
     "PS5"
    ],
    "tier": "Extra",
-   "until": null
+   "until": "2027-01-19"
   },
   {
    "first_seen": "2026-11-09",
@@ -8509,7 +8477,7 @@
   },
   {
    "first_seen": "2026-12-14",
-   "from": "2026-12-15",
+   "from": null,
    "name": "Tetris Forever",
    "systems": [
     "PS5"
@@ -9133,7 +9101,7 @@
     "PS5"
    ],
    "tier": "Extra",
-   "until": null
+   "until": "2027-01-19"
   },
   {
    "first_seen": "2026-11-09",
@@ -9596,7 +9564,7 @@
    "from": null,
    "name": "UNO",
    "systems": [
-    "PS4"
+    "PS5"
    ],
    "tier": "Extra",
    "until": null

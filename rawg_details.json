@@ -1128,6 +1128,56 @@
    "title": "God of War Ragnarok - Story Trailer | State of Play 2022"
   }
  },
+ "gone-home": {
+  "added": 4417,
+  "art": "https://media.rawg.io/media/screenshots/4e4/4e4dc82edec17d5c4d82b8051174b15d.jpg",
+  "description": "Portland. It's June 7, 1995. After a year of living abroad, the game's main character, 21-year-old girl Katie Greenbriar, finally returns home, waiting for a warm welcome from her family. But somehow, she finds that there is no one in the house! Where is everyone? What happened here? This will be seen in Gone Home - a unique adventure game.",
+  "developer_ids": [
+   [
+    10345,
+    "The Fullbright Company"
+   ]
+  ],
+  "developers": [
+   "The Fullbright Company"
+  ],
+  "esrb": "Teen",
+  "hook": "Portland. It's June 7, 1995.",
+  "loved": 69,
+  "metacritic": 86,
+  "movies": [],
+  "name": "Gone Home",
+  "playtime": 3,
+  "publishers": [
+   "Annapurna Interactive",
+   "Majesco Entertainment",
+   "The Fullbright Company"
+  ],
+  "rating": 3.73,
+  "ratings_count": 887,
+  "reception": {
+   "text": "Emily Morganti for Adventure Gamers commented that Gone Home had a \"realistic, engrossing story that's beautifully told through environmental clues and audio narration\" and that \"many people read books for the opportunity to see life through someone else's eyes, but it's rare for a game to do it as well as this one does.\" The Financial Post's Matthew Braga also noted that \"This is a game that some will hold up as forward-thinking evidence in the ongoing debate of…",
+   "url": "https://en.wikipedia.org/wiki/Gone_Home"
+  },
+  "released": "2013-08-14",
+  "shots": [
+   "https://media.rawg.io/media/resize/1280/-/screenshots/701/701d063ccc8dab39ed6e230a72e72b76.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/037/03717a25772f97b587922ecc6c2254bc.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/3eb/3ebee92d3a699fbc35c81921abce47ad.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/052/0529b88e50f312ce8ae3719b12e7db9a.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/c31/c31de50bfc4df71daef49e903f6b9f96.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/e5e/e5ef9536af8b4138dabccf7ab519a9f5.jpg"
+  ],
+  "tba": false,
+  "v": 2,
+  "website": "http://www.gonehomegame.com",
+  "yt": {
+   "channel": "Fullbright",
+   "checked": "2026-12-21",
+   "id": "x5KJzLsyfBI",
+   "title": "Gone Home - Launch Trailer"
+  }
+ },
  "grand-theft-aito-vi": {
   "added": 1079,
   "art": "https://media.rawg.io/media/screenshots/ec9/ec9922dc506358d5937d181215b01fd3.jpg",
@@ -2288,6 +2338,54 @@
    "title": "Phantom Blade Zero - Official Launch Trailer"
   }
  },
+ "pillars-of-eternity": {
+  "added": 4741,
+  "art": "https://media.rawg.io/media/screenshots/000/00067eaa82643599395a252d8ceeb712.jpg",
+  "description": "In the land of Dyrwood, which suffers from a supernatural and inexplicable misfortune: children in Dyrwood are become \"Hollowborn\",  what means, without a soul. The main character gets into a storm, discovering the talent of the \"Watcher\", which allows him to communicate directly with other people's souls and see other people's lives.",
+  "developer_ids": [
+   [
+    409,
+    "Obsidian Entertainment"
+   ]
+  ],
+  "developers": [
+   "Obsidian Entertainment"
+  ],
+  "esrb": null,
+  "hook": "In the land of Dyrwood, which suffers from a supernatural and inexplicable misfortune: children in Dyrwood are become \"Hollowborn\",  what means, without a…",
+  "loved": 76,
+  "metacritic": 89,
+  "movies": [],
+  "name": "Pillars of Eternity",
+  "playtime": 9,
+  "publishers": [
+   "Paradox Interactive"
+  ],
+  "rating": 3.95,
+  "ratings_count": 728,
+  "reception": {
+   "text": "The Escapist wrote that while it caters to a nostalgic fan base, it is an \"excellent\" role-playing game on its own merit, and also said that it is the best isometric role-playing game to come out \"in years\". PC Gamer said that Obsidian made their best game thus far with Pillars of Eternity, and wrote that it is a worthy successor to the games it was inspired by. IGN praised the game, saying that it is a representation of what is good about old school role-playing games.",
+   "url": "https://en.wikipedia.org/wiki/Pillars_of_Eternity"
+  },
+  "released": "2015-03-26",
+  "shots": [
+   "https://media.rawg.io/media/resize/1280/-/screenshots/39a/39aa1fafa9f78d86cd994ecb82d526e8.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/f18/f1862af97d2cd03f2a51ec51e1de568d.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/863/86377a1569f856ef3f9a3445f2c8c422.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/6b5/6b5a49913b8928e47d63216c9bac8fc3.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/1e9/1e9ae8049329ae1705743d312ee832d8.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/19e/19ee8e7e0220c0db1b8e03cdc99abec0.jpg"
+  ],
+  "tba": false,
+  "v": 2,
+  "website": "https://eternity.obsidian.net/",
+  "yt": {
+   "channel": "Paradox Interactive",
+   "checked": "2026-12-21",
+   "id": "YPqNSy0JoIA",
+   "title": "Pillars of Eternity: Complete Edition - Launch Trailer"
+  }
+ },
  "pragmata": {
   "added": 582,
   "art": "https://media.rawg.io/media/screenshots/e58/e5855734025dcdf64ba2ab3107e96d51.jpg",
@@ -2408,6 +2506,66 @@
    "checked": "2026-12-20",
    "id": "nrIYwjo7lvs",
    "title": "Project Sanguis - Official Announcement Teaser Trailer | The Game Awards 2026"
+  }
+ },
+ "quake": {
+  "added": 3326,
+  "art": "https://media.rawg.io/media/screenshots/955/9559353e4524f952246b8dd87b4e68f6.jpg",
+  "description": "One of the classic representatives of the first-person shooter genre. Designed and released in 1996 by the authors of the groundbreaking game Doom - iD Software. This is the first game to start the still ongoing series. Unlike its famous predecessor, the game uses an engine capable of rendering full-fledged 3D: the game supports an earlier version of 3D acceleration through OpenGL.",
+  "developer_ids": [
+   [
+    343,
+    "id Software"
+   ],
+   [
+    13149,
+    "Midway Games"
+   ],
+   [
+    14673,
+    "Lion Entertainment"
+   ]
+  ],
+  "developers": [
+   "id Software",
+   "Midway Games",
+   "Lion Entertainment"
+  ],
+  "esrb": null,
+  "hook": "One of the classic representatives of the first-person shooter genre.",
+  "loved": 88,
+  "metacritic": 94,
+  "movies": [],
+  "name": "Quake",
+  "playtime": 1,
+  "publishers": [
+   "SEGA",
+   "id Software",
+   "GT Interactive Software"
+  ],
+  "rating": 4.25,
+  "ratings_count": 494,
+  "reception": {
+   "text": "Quake was critically acclaimed on the PC. Trent Ward of GameSpot scored it 9.3 out of 10 and said it lived up to the unusually heavy hype that had preceded it; he praised its fully three-dimensional environments, smooth animation and atmosphere, and said the deathmatch maps rewarded skill rather than luck, while noting that the new control scheme took time to learn and a three-button mouse was close to essential. Other early reviews were more measured.",
+   "url": "https://en.wikipedia.org/wiki/Quake_(video_game)"
+  },
+  "released": "1996-06-22",
+  "shots": [
+   "https://media.rawg.io/media/resize/1280/-/screenshots/516/516f05bad9352d66cc36cefd19b3ad40.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/6cd/6cd8eef81aa03110135e433c7d325348.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/349/349a628e3cae86abdfc54182676e4af5.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/94e/94e72547393473b741b8cb37d1acd992.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/714/714f106d4624b13c2eafd283ce17febe.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/7e6/7e66676d58fc7c1ffdff65c4b34d6179.jpg"
+  ],
+  "tba": false,
+  "v": 2,
+  "website": "https://quake.bethesda.net/en",
+  "yt": {
+   "channel": "Nintendo of America",
+   "checked": "2026-12-21",
+   "id": "XlrlUdzFKyA",
+   "title": "QUAKE - Launch Trailer - Nintendo Switch"
   }
  },
  "ratchet-clank-rift-apart": {

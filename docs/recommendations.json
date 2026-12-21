@@ -1,83 +1,82 @@
 {
- "week": "2026-W51",
- "generated_at": "2026-12-14T20:43:27+00:00",
+ "week": "2026-W52",
+ "generated_at": "2026-12-21T11:43:02+00:00",
  "picks": [
   {
-   "slug": "limbo",
-   "name": "Limbo",
-   "image": "https://media.rawg.io/media/games/942/9424d6bb763dc38d9378b488603c87fa.jpg",
-   "metacritic": 88,
-   "released": "2010-07-21",
+   "slug": "quake",
+   "name": "Quake",
+   "image": "https://media.rawg.io/media/games/3a8/3a82d7f5c90ab082fe475e28d58bee8b.jpg",
+   "metacritic": 94,
+   "released": "1996-06-22",
    "genres": [
-    "Adventure",
-    "Action",
-    "Puzzle"
+    "Shooter",
+    "Action"
    ],
    "platforms": [
+    "PS5",
     "PS4"
    ],
    "length": null,
-   "why": "Close to Hollow Knight, which you enjoyed; matches your taste for atmospheric, action-adventure, cinematic.",
-   "url": "https://rawg.io/games/limbo",
+   "why": "Close to DOOM, which you enjoyed; matches your taste for atmospheric, sci-fi, horror.",
+   "url": "https://rawg.io/games/quake",
    "tags": [
     [
      "atmospheric",
      "Atmospheric"
     ],
     [
+     "cooperative",
+     "cooperative"
+    ],
+    [
+     "sci-fi",
+     "Sci-fi"
+    ],
+    [
      "horror",
      "Horror"
     ],
     [
-     "difficult",
-     "Difficult"
+     "fps",
+     "FPS"
     ],
     [
-     "action-adventure",
-     "Action-Adventure"
+     "gore",
+     "Gore"
     ],
     [
-     "pixel-graphics",
-     "Pixel Graphics"
+     "retro",
+     "Retro"
     ],
     [
-     "dark",
-     "Dark"
+     "zombies",
+     "Zombies"
     ],
     [
-     "controller-support",
-     "controller support"
+     "moddable",
+     "Moddable"
     ],
     [
-     "short",
-     "Short"
-    ],
-    [
-     "dark-fantasy",
-     "Dark Fantasy"
-    ],
-    [
-     "cinematic",
-     "Cinematic"
+     "fast-paced",
+     "Fast-Paced"
     ]
    ]
   },
   {
-   "slug": "divinity-original-sin-2",
-   "name": "Divinity: Original Sin 2",
-   "image": "https://media.rawg.io/media/games/424/424facd40f4eb1f2794fe4b4bb28a277.jpg",
-   "metacritic": 95,
-   "released": "2017-09-14",
+   "slug": "pillars-of-eternity",
+   "name": "Pillars of Eternity",
+   "image": "https://media.rawg.io/media/games/789/7896837ec22a83e4007018ddd55e8c9a.jpg",
+   "metacritic": 89,
+   "released": "2015-03-26",
    "genres": [
-    "Strategy",
     "RPG"
    ],
    "platforms": [
     "PS4"
    ],
    "length": null,
-   "why": "Close to Clair Obscur: Expedition 33, which you enjoyed; matches your taste for atmospheric, story rich, open world.",
-   "url": "https://rawg.io/games/divinity-original-sin-2",
+   "why": "Close to Clair Obscur: Expedition 33, which you enjoyed; matches your taste for atmospheric, story rich, exploration.",
+   "url": "https://rawg.io/games/pillars-of-eternity",
    "tags": [
     [
      "atmospheric",
@@ -96,89 +95,87 @@
      "Open World"
     ],
     [
-     "cooperative",
-     "cooperative"
-    ],
-    [
      "fantasy",
      "Fantasy"
     ],
     [
-     "female-protagonist",
-     "Female Protagonist"
-    ],
-    [
-     "role-playing",
-     "role-playing"
+     "exploration",
+     "Exploration"
     ],
     [
      "character-customization",
      "Character Customization"
     ],
     [
-     "turn-based",
-     "Turn-Based"
+     "dark-fantasy",
+     "Dark Fantasy"
+    ],
+    [
+     "isometric",
+     "Isometric"
+    ],
+    [
+     "commentary-available",
+     "Commentary available"
     ]
    ]
   },
   {
-   "slug": "metal-hellsinger",
-   "name": "Metal: Hellsinger",
-   "image": "https://media.rawg.io/media/games/34e/34eb79862b32835924d999d575e08202.jpg",
-   "metacritic": 79,
-   "released": "2022-09-14",
+   "slug": "gone-home",
+   "name": "Gone Home",
+   "image": "https://media.rawg.io/media/games/9e5/9e5b91a6d02e66b8d450a977a59ae123.jpg",
+   "metacritic": 86,
+   "released": "2013-08-14",
    "genres": [
-    "Shooter",
-    "Adventure",
-    "Action"
+    "Indie",
+    "Adventure"
    ],
    "platforms": [
-    "PS5",
     "PS4"
    ],
    "length": null,
-   "why": "Close to Clair Obscur: Expedition 33, which you enjoyed; matches your taste for atmospheric, female protagonist, fantasy.",
-   "url": "https://rawg.io/games/metal-hellsinger",
+   "why": "Close to Life Is Strange™, which you enjoyed; matches your taste for atmospheric, story rich, exploration.",
+   "url": "https://rawg.io/games/gone-home",
    "tags": [
     [
      "atmospheric",
      "Atmospheric"
     ],
     [
-     "fps",
-     "FPS"
+     "story-rich",
+     "Story Rich"
     ],
     [
-     "fantasy",
-     "Fantasy"
+     "exploration",
+     "Exploration"
     ],
     [
      "female-protagonist",
      "Female Protagonist"
     ],
     [
-     "dark",
-     "Dark"
+     "point-click",
+     "Point & Click"
     ],
     [
-     "dark-fantasy",
-     "Dark Fantasy"
+     "captions-available",
+     "Captions available"
     ],
     [
-     "cinematic",
-     "Cinematic"
+     "mystery",
+     "Mystery"
     ],
     [
-     "combat",
-     "combat"
+     "short",
+     "Short"
     ],
     [
-     "music",
-     "Music"
+     "realistic",
+     "Realistic"
     ],
     [
-     "stylized",
-     "Stylized"
+     "walking-simulator",
+     "Walking Simulator"
     ]
    ]
   }
@@ -197,12 +194,24 @@
    "Exploration",
    "Open World",
    "RPG",
-   "Female Protagonist",
-   "Action RPG"
+   "Action RPG",
+   "Female Protagonist"
   ],
   "usual_length": 16
  },
  "history": [
+  {
+   "slug": "quake",
+   "week": "2026-W52"
+  },
+  {
+   "slug": "pillars-of-eternity",
+   "week": "2026-W52"
+  },
+  {
+   "slug": "gone-home",
+   "week": "2026-W52"
+  },
   {
    "slug": "limbo",
    "week": "2026-W51"

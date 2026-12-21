@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T11:16:32+00:00",
+ "generated_at": "2026-12-21T11:42:33+00:00",
  "login": {
   "fingerprint": "948aa65a52cc",
   "since": "2026-12-01T06:54:16+00:00",
@@ -65,25 +65,25 @@
    ],
    "rare": [
     {
-     "n": "The Tale Of The Burnt One",
-     "t": "silver",
-     "r": 41.7,
      "at": "2026-12-21T10:42:48+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49116_00/33f495bb-4710-46e7-82a6-94d53476e83b.png"
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49116_00/33f495bb-4710-46e7-82a6-94d53476e83b.png",
+     "n": "The Tale Of The Burnt One",
+     "r": 41.7,
+     "t": "silver"
     },
     {
-     "n": "Shadow Work",
-     "t": "bronze",
-     "r": 48.6,
      "at": "2026-12-21T10:36:34+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49116_00/1011ff24-cb36-4d16-a611-86fd357d46d6.png"
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49116_00/1011ff24-cb36-4d16-a611-86fd357d46d6.png",
+     "n": "Shadow Work",
+     "r": 48.6,
+     "t": "bronze"
     },
     {
-     "n": "Fire Walk",
-     "t": "bronze",
-     "r": 55.9,
      "at": "2026-12-21T10:01:48+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49116_00/84b92713-4611-421f-9d94-072fb52ab8f8.png"
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49116_00/84b92713-4611-421f-9d94-072fb52ab8f8.png",
+     "n": "Fire Walk",
+     "r": 55.9,
+     "t": "bronze"
     }
    ],
    "aliases": [],
@@ -21215,8 +21215,8 @@
    "rawg_slug": "lego-2k-drive",
    "metacritic_source": "wikipedia",
    "series": [
-    "2K Drive",
-    "Lego"
+    "Lego",
+    "2K Drive"
    ],
    "developers": [
     "Visual Concepts"

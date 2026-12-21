@@ -9,10 +9,25 @@
   "concept": "10017682",
   "page": "control-resonant"
  },
+ "crimson-desert": {
+  "checked": "2026-12-21",
+  "concept": "10002363",
+  "page": "crimson-desert"
+ },
+ "denshattack": {
+  "checked": "2026-12-21",
+  "concept": "10015063",
+  "page": "denshattack"
+ },
  "fez": {
   "checked": "2026-12-08",
   "concept": null,
   "page": null
+ },
+ "grand-theft-aito-vi": {
+  "checked": "2026-12-21",
+  "concept": "10000730",
+  "page": "grand-theft-auto-vi"
  },
  "holstin": {
   "checked": "2026-12-08",
@@ -25,7 +40,7 @@
   "page": null
  },
  "intergalactic-the-heretic-prophet": {
-  "checked": "2026-11-30",
+  "checked": "2026-12-21",
   "concept": null,
   "page": null
  },
@@ -35,17 +50,22 @@
   "page": "kena-scars-of-kosmora"
  },
  "mariachi-legends": {
-  "checked": "2026-11-30",
+  "checked": "2026-12-21",
   "concept": null,
   "page": null
  },
  "marvels-spider-man-3": {
-  "checked": "2026-11-30",
+  "checked": "2026-12-21",
+  "concept": null,
+  "page": null
+ },
+ "mina-the-hollower": {
+  "checked": "2026-12-21",
   "concept": null,
   "page": null
  },
  "owlboy": {
-  "checked": "2026-11-30",
+  "checked": "2026-12-21",
   "concept": null,
   "page": null
  },
@@ -54,20 +74,10 @@
   "concept": "10017620",
   "page": "phantom-blade-zero"
  },
- "pragmata": {
-  "checked": "2026-11-16",
-  "concept": "10002075",
-  "page": "pragmata"
- },
  "ratchet-clank-rift-apart": {
   "checked": "2026-11-09",
   "concept": "10000669",
   "page": "ratchet-and-clank-rift-apart"
- },
- "resident-evil-9-requiem": {
-  "checked": "2026-12-08",
-  "concept": null,
-  "page": null
  },
  "shadows-die-twice": {
   "checked": "2026-11-09",
@@ -84,9 +94,19 @@
   "concept": null,
   "page": null
  },
+ "the-blood-of-dawnwalker": {
+  "checked": "2026-12-21",
+  "concept": "10013855",
+  "page": "the-blood-of-dawnwalker"
+ },
  "the-witcher-4": {
-  "checked": "2026-11-30",
+  "checked": "2026-12-21",
   "concept": null,
   "page": null
+ },
+ "wolverine-2022": {
+  "checked": "2026-12-21",
+  "concept": "10002861",
+  "page": "marvels-wolverine"
  }
 }

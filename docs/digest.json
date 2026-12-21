@@ -1,59 +1,51 @@
 {
- "week": "2026-W51",
- "date": "2026-12-14",
- "from": "2026-12-07",
+ "week": "2026-W52",
+ "date": "2026-12-21",
+ "from": "2026-12-14",
  "title": "Game Shelf · Your week",
  "lines": [
-  "Last week: 14 h played, Tenebris Somnia (6.5 h), Still Wakes the Deep (5 h), MIO: Memories in Orbit (2.5 h) · 42 trophies",
-  "🏆 Platinum: Neva",
-  "New picks: Limbo (88), Divinity: Original Sin 2 (95), Metal: Hellsinger (79)",
-  "Out soon: Prince of Persia: The Sands of Time Remake (31 Dec)",
-  "🎮 In PS Plus now, no need to buy: Phantom Blade Zero",
-  "🎁 Your 2026 Wrapped is ready",
-  "📅 10 years ago this Thursday: Bacon! in Rise of the Tomb Raider (3.0%)"
+  "Last week: 5 h played, MIO: Memories in Orbit (3 h), Tenebris Somnia (2 h) · 8 trophies",
+  "New picks: Quake (94), Pillars of Eternity (89), Gone Home (86)",
+  "Out soon: Prince of Persia: The Sands of Time Remake (31 Dec), ananta (15 Jan), Titan Quest 2 (19 Jan)",
+  "🔎 News on your wishlist: Crimson Desert, Denshattack!, Grand Theft Auto VI, Mina the Hollower, The Blood Of Dawnwalker, Marvel's Wolverine",
+  "📅 11 years ago this Monday: Power of Observation in The Order: 1886 (7.6%)"
  ],
  "stats": {
-  "trophies": 42,
-  "platinums": [
-   "Neva"
-  ],
-  "hours": 13.8,
+  "trophies": 8,
+  "platinums": [],
+  "hours": 4.8,
   "top": [
    {
-    "name": "Tenebris Somnia",
-    "h": 6.3
-   },
-   {
-    "name": "Still Wakes the Deep",
-    "h": 5.0
-   },
-   {
     "name": "MIO: Memories in Orbit",
-    "h": 2.5
+    "h": 2.9
+   },
+   {
+    "name": "Tenebris Somnia",
+    "h": 1.9
    }
   ]
  },
  "picks": [
   {
-   "slug": "limbo",
-   "name": "Limbo",
-   "image": "https://media.rawg.io/media/games/942/9424d6bb763dc38d9378b488603c87fa.jpg",
-   "metacritic": 88,
-   "why": "Close to Hollow Knight, which you enjoyed; matches your taste for atmospheric, action-adventure, cinematic."
+   "slug": "quake",
+   "name": "Quake",
+   "image": "https://media.rawg.io/media/games/3a8/3a82d7f5c90ab082fe475e28d58bee8b.jpg",
+   "metacritic": 94,
+   "why": "Close to DOOM, which you enjoyed; matches your taste for atmospheric, sci-fi, horror."
   },
   {
-   "slug": "divinity-original-sin-2",
-   "name": "Divinity: Original Sin 2",
-   "image": "https://media.rawg.io/media/games/424/424facd40f4eb1f2794fe4b4bb28a277.jpg",
-   "metacritic": 95,
-   "why": "Close to Clair Obscur: Expedition 33, which you enjoyed; matches your taste for atmospheric, story rich, open world."
+   "slug": "pillars-of-eternity",
+   "name": "Pillars of Eternity",
+   "image": "https://media.rawg.io/media/games/789/7896837ec22a83e4007018ddd55e8c9a.jpg",
+   "metacritic": 89,
+   "why": "Close to Clair Obscur: Expedition 33, which you enjoyed; matches your taste for atmospheric, story rich, exploration."
   },
   {
-   "slug": "metal-hellsinger",
-   "name": "Metal: Hellsinger",
-   "image": "https://media.rawg.io/media/games/34e/34eb79862b32835924d999d575e08202.jpg",
-   "metacritic": 79,
-   "why": "Close to Clair Obscur: Expedition 33, which you enjoyed; matches your taste for atmospheric, female protagonist, fantasy."
+   "slug": "gone-home",
+   "name": "Gone Home",
+   "image": "https://media.rawg.io/media/games/9e5/9e5b91a6d02e66b8d450a977a59ae123.jpg",
+   "metacritic": 86,
+   "why": "Close to Life Is Strange™, which you enjoyed; matches your taste for atmospheric, story rich, exploration."
   }
  ],
  "rows": [
@@ -64,26 +56,29 @@
    "text": "Prince of Persia: The Sands of Time Remake"
   },
   {
-   "kind": "plus-in",
-   "icon": "🎮",
-   "label": "Now in PS Plus",
-   "text": "Phantom Blade Zero: no need to buy",
-   "tone": "good",
-   "href": "#discover"
+   "kind": "soon",
+   "icon": "📆",
+   "label": "Out 15 Jan",
+   "text": "ananta"
   },
   {
-   "kind": "wrapped",
-   "icon": "🎁",
-   "label": "2026 Wrapped",
-   "text": "Your year in games is ready",
-   "tone": "good",
-   "href": "wrapped.html"
+   "kind": "soon",
+   "icon": "📆",
+   "label": "Out 19 Jan",
+   "text": "Titan Quest 2"
+  },
+  {
+   "kind": "wish",
+   "icon": "🔎",
+   "label": "Wishlist news",
+   "text": "Crimson Desert, Denshattack!, Grand Theft Auto VI, Mina the Hollower, The Blood Of Dawnwalker, Marvel's Wolverine: details found",
+   "href": "#discover"
   },
   {
    "kind": "memory",
    "icon": "📅",
-   "label": "10 years ago this Thursday",
-   "text": "Bacon! in Rise of the Tomb Raider (3.0%)"
+   "label": "11 years ago this Monday",
+   "text": "Power of Observation in The Order: 1886 (7.6%)"
   }
  ]
 }

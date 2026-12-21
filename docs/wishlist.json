@@ -1,18 +1,4 @@
 {
- "007-first-light": {
-  "added": "2026-12-20T23:00:42Z",
-  "found": "2026-12-20",
-  "genres": [
-   "Action"
-  ],
-  "image": "https://media.rawg.io/media/games/86f/86f2dc1b9671f25a13ff92e069b51786.jpg",
-  "name": "007 First Light",
-  "platforms": [
-   "PS5"
-  ],
-  "released": "2026-05-27",
-  "url": "https://rawg.io/games/007-first-light"
- },
  "brothers-a-tale-of-two-sons-2": {
   "added": "2026-10-14T10:53:30Z",
   "genres": [
@@ -29,21 +15,6 @@
   ],
   "released": "2013-08-07",
   "url": "https://rawg.io/games/brothers-a-tale-of-two-sons-2"
- },
- "cairn": {
-  "added": "2026-12-21T06:07:14Z",
-  "found": "2026-12-21",
-  "genres": [
-   "Adventure"
-  ],
-  "image": "https://media.rawg.io/media/games/e13/e1395f34907fdcc9da63e72e24d868f8.jpg",
-  "length": 2,
-  "name": "Cairn",
-  "platforms": [
-   "PS5"
-  ],
-  "released": "2026-01-28",
-  "url": "https://rawg.io/games/cairn"
  },
  "control-resonant": {
   "added": "2026-11-07T22:20:56Z",
@@ -203,36 +174,6 @@
   "released": "2026-05-28",
   "url": "https://rawg.io/games/mina-the-hollower"
  },
- "mixtape": {
-  "added": "2026-12-21T06:07:14Z",
-  "found": "2026-12-21",
-  "genres": [
-   "Adventure"
-  ],
-  "image": "https://media.rawg.io/media/games/a57/a571fcbc2b2ef30fb3e13a4272ef3a93.jpeg",
-  "name": "Mixtape",
-  "platforms": [
-   "PS5"
-  ],
-  "released": "2026-05-07",
-  "url": "https://rawg.io/games/mixtape"
- },
- "mouse-pi-for-hire": {
-  "added": "2026-12-21T06:07:14Z",
-  "found": "2026-12-21",
-  "genres": [
-   "Action",
-   "Indie"
-  ],
-  "image": "https://media.rawg.io/media/games/cf1/cf13436dea02745b8844d98bfa887740.jpg",
-  "name": "MOUSE: P.I. For Hire",
-  "platforms": [
-   "PS4",
-   "PS5"
-  ],
-  "released": "2026-04-15",
-  "url": "https://rawg.io/games/mouse-pi-for-hire"
- },
  "owlboy": {
   "added": "2026-10-05T05:02:35Z",
   "genres": [
@@ -265,20 +206,6 @@
   "tba": false,
   "url": "https://rawg.io/games/phantom-blade-zero"
  },
- "pragmata": {
-  "added": "2026-11-10T18:37:43Z",
-  "found": "2026-11-16",
-  "genres": [
-   "Action"
-  ],
-  "image": "https://media.rawg.io/media/games/9b2/9b20adbf00491d56ad6793654067f2fd.jpg",
-  "name": "Pragmata",
-  "platforms": [
-   "PS5"
-  ],
-  "released": "2026-04-17",
-  "url": "https://rawg.io/games/pragmata"
- },
  "ratchet-clank-rift-apart": {
   "added": "2026-10-14T10:53:30Z",
   "genres": [
@@ -294,20 +221,6 @@
   ],
   "released": "2021-06-11",
   "url": "https://rawg.io/games/ratchet-clank-rift-apart"
- },
- "resident-evil-9-requiem": {
-  "added": "2026-11-11T07:11:25Z",
-  "found": "2026-11-16",
-  "genres": [
-   "Action"
-  ],
-  "image": "https://media.rawg.io/media/games/ed6/ed613937e113a4d43fa0db771e527a2f.jpg",
-  "name": "Resident Evil 9: Requiem",
-  "platforms": [
-   "PS5"
-  ],
-  "released": "2026-02-27",
-  "url": "https://rawg.io/games/resident-evil-9-requiem"
  },
  "shadows-die-twice": {
   "added": "2026-10-02T10:10:37Z",
