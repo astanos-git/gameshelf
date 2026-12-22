@@ -428,6 +428,7 @@ async function start() {
   GP.ratings = RATINGS;
   if (!DATA.isSample) try { const r = await fetch("snapshots.json", { cache: "no-store" }); if (r.ok) GP.snaps = await r.json(); } catch {}
   if (!DATA.isSample) try { const r = await fetch("difficulty.json", { cache: "no-store" }); if (r.ok) GP.difficulty = (await r.json()).games || {}; } catch {}
+  if (!DATA.isSample) try { const r = await fetch("metacritic.json", { cache: "no-store" }); if (r.ok) GP.mcPages = await r.json(); } catch {}
   // PS Plus games: when they leave the catalogue (psplus.json, weekly)
   if (!DATA.isSample) try { const r = await fetch("psplus.json", { cache: "no-store" }); if (r.ok) {
     const k = t => String(t || "").toLowerCase().replace(/&/g, "and").replace(/[™®©]/g, "").replace(/[^a-z0-9]+/g, " ").trim();

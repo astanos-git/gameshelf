@@ -146,9 +146,17 @@ const GP = (() => {
   const easiest = x => (x.easy || []).length && x.base_status !== "completed" ? `<div class="sh-sec"><div class="sh-h"><h3>Easiest ones left</h3><span class="note">players who have it</span></div>
       <ul class="sh-rows">${x.easy.map(t => `<li><span><span class="dot d-${t.t}"></span> ${t.h ? "Hidden trophy" : esc(t.n)}${t.p ? ` <span class="note">${esc(t.p)}</span>` : ""}</span><span class="num">${t.r != null ? `${Math.round(t.r)}%` : ""}</span></li>`).join("")}</ul></div>` : "";
 
+  /* Metacritic page (metacritic.json, built by mclinks.py): the game's own page when we know it for sure, otherwise their search. */
+  api.mcPages = {};
+  api.mcUrl = (name, slug) => {
+    const id = api.mcPages.games?.[name] || (slug && api.mcPages.slugs?.[slug]);
+    return id ? `https://www.metacritic.com/game/${encodeURIComponent(id)}/`
+      : `https://www.metacritic.com/search/${encodeURIComponent(name.replace(/[™®©]/g, "").replace(/\//g, " ").replace(/\s+/g, " ").trim())}/`;
+  };
+
   api.panel = x => {
     const st = x.eff || x.status, r = ratingOf(x), diff = diffLine(x), repo = repoUrl();
-    const sub = [x.last_played ? `Last played ${day(x.last_played)}` : x.acquired ? `Yours since ${fmtDate(x.acquired)}` : "", x.metacritic != null ? `Metacritic ${x.metacritic}` : ""].filter(Boolean);
+    const sub = [x.last_played ? `Last played ${day(x.last_played)}` : x.acquired ? `Yours since ${fmtDate(x.acquired)}` : "", x.metacritic != null ? `<a class="mc-link" href="${esc(api.mcUrl(x.name))}" target="_blank" rel="noopener">Metacritic ${x.metacritic}</a>` : ""].filter(Boolean);
     const names = [x.name, ...(x.aliases || [])], queued = names.some(n => api.queue.includes(n));
     // second button: queue a backlog game, rate anything you've played
     const second = st === "unplayed" && repo && !r

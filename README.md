@@ -69,6 +69,8 @@ To refresh right now, tap **Refresh** at the top of the Library: it opens the wo
 
 When PlayStation's servers refuse a request (it happens now and then), the refresh waits and tries twice more. If it still fails, nothing changes on the dashboard and the next scheduled run tries again; the "Last refresh failed" banner only appears once your data is more than a day old. An expired PSN login shows the red banner at once, and your phone gets a push (if `NTFY_TOPIC` is set).
 
+The Metacritic score in a game's sheet links to its Metacritic page (`mclinks.py`, page ids from Wikidata, matched on the title). When there's no sure match, it opens Metacritic's search for the name.
+
 Wikidata (Metacritic gaps, series and studios) is asked once a week, or when your library changes, instead of on every refresh.
 
 

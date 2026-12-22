@@ -783,7 +783,7 @@ function discoverPanel(slug) {
   if (x.pending) return `<div class="detail sh">${hero}<div class="sh-body">${acts}<p class="sh-text">Added by name only: no details found yet. It's looked up again every Monday, and fills in here once something turns up.</p>${pb}${rm}</div></div>`;
   const strip = shots.length ? `<div class="sc-shots" data-shots='${esc(JSON.stringify(shots))}'>${shots.map((u, i) => `<button type="button" data-shot="${i}" aria-label="Screenshot ${i + 1}"><img src="${esc(u)}" alt="" loading="lazy"></button>`).join("")}</div>` : "";
   const loved = d.loved && d.ratings_count >= 20 ? d.loved : null;
-  const nums = [mc ? `<div><span class="sh-big ${mcClass(mc)}">${mc}</span><span class="note">Metacritic</span></div>` : "",
+  const nums = [mc ? `<a class="mc-big" href="${esc(GP.mcUrl(name, slug))}" target="_blank" rel="noopener"><span class="sh-big ${mcClass(mc)}">${mc}</span><span class="note">Metacritic</span></a>` : "",
     loved ? `<div><span class="sh-big ${mcClass(loved)}">${loved}%</span><span class="note">of players loved it (${big(d.ratings_count)} ratings on RAWG)</span></div>` : ""].join("");
   const why = x.why || x.reason;
   const full = d.description || "", hook = d.hook && d.hook.length < full.length - 20 ? d.hook : full;
@@ -993,7 +993,7 @@ document.addEventListener("click", e => {
 async function extrasStart() {
   [QUEUE, WISH, FEEDBACK, SNAPS, GOALS, FLAGS, GP.ratings] = await Promise.all([getJSON("queue.json", []), getJSON("wishlist.json", {}), getJSON("pick_feedback.json", {}),
     getJSON("snapshots.json", []), getJSON("goals.json", {}), getJSON("flags.json", {}), getJSON("ratings.json", {})]);
-  UPC = await getJSON("upcoming.json", {});
+  UPC = await getJSON("upcoming.json", {}); GP.mcPages = await getJSON("metacritic.json", {});
   [PRICES, PLUS, TIDY] = await Promise.all([getJSON("prices.json", {}), getJSON("psplus.json", { games: [] }), getJSON("tidy.json", { kept: {}, reviews: [] })]);
   tidyRun = lsGet(TIDY_LIVE, null);
   thisWeek(await getJSON("digest.json", null));
