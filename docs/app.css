@@ -317,7 +317,7 @@ html.sheet-open { overflow: hidden; }
 .sh-bar i { display: block; height: 100%; background: var(--bar); border-radius: 3px; }
 .sh-bar.plat i { background: var(--plat); }
 .sh-tiers { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); font-size: 13px; color: var(--muted); margin-top: 6px; }
-.sh-tiers i { display: block; width: 24px; height: 4px; border-radius: 2px; margin-bottom: 6px; }
+.sh-tiers svg { display: block; margin-bottom: 4px; }
 .sh-tiers b { display: block; color: var(--fg); font-weight: 600; font-size: 14px; }
 .sh-text { margin: 0; font-size: 16px; line-height: 1.5; }
 .sh-text button { border: 0; background: none; color: var(--accent); font: inherit; padding: 0 2px; cursor: pointer; }
@@ -377,3 +377,14 @@ html.sheet-open { overflow: hidden; }
 .tmeta .rate { font-weight: 500; color: var(--fg); }
 .tmeta .rate.ultra { color: var(--plat); }
 }
+
+/* ---------- PSN profile strip, on every page (profile.js) ---------- */
+.me { display: grid; grid-template-columns: 48px minmax(0, 1fr); grid-template-rows: auto auto; gap: 3px 12px; align-items: center; min-height: 52px; }
+.me-av { grid-row: 1 / -1; position: relative; width: 48px; height: 48px; border-radius: 50%; overflow: hidden; background: var(--accent-soft); display: grid; place-items: center; font: 600 22px var(--display); color: var(--accent); }
+.me-av img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; background: var(--accent-soft); }
+.me-top { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.me-name { font: 600 24px/1 var(--display); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.me-lvl { display: inline-flex; align-items: center; gap: 5px; font: 600 20px/1 var(--display); font-variant-numeric: tabular-nums; }
+.me-lvl b { font-weight: 600; }
+.me-tr { display: flex; flex-wrap: wrap; gap: 2px 14px; font-size: 14px; font-variant-numeric: tabular-nums; }
+.me-tr > span { display: inline-flex; align-items: center; gap: 4px; } .me-tr b { font-weight: 600; }

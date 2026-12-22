@@ -20,13 +20,8 @@
 .notice { background: var(--accent-soft); border: 1px solid var(--accent); border-radius: 8px; padding: 8px 12px; font-size: 13.5px; margin: 0; }
 
 
-.profile { display: grid; grid-template-columns: auto 1fr; gap: 2px 14px; align-items: center; }
-.profile .avatar { width: 56px; height: 56px; border-radius: 50%; overflow: hidden; background: var(--accent-soft); display: grid; place-items: center; font: 600 22px var(--display); color: var(--accent); }
-.profile .avatar img { width: 100%; height: 100%; object-fit: cover; }
-.profile .who { display: grid; gap: 4px; min-width: 0; }
-.profile h2 { font-size: 26px; line-height: 1; }
-.profile .line { display: flex; flex-wrap: wrap; gap: 2px 14px; align-items: center; font-size: 14px; color: var(--muted); font-variant-numeric: tabular-nums; }
-.profile .line b { color: var(--fg); font-weight: 600; }
+.lvl { display: grid; gap: 8px; font-size: 14px; color: var(--muted); }
+.lvl > div:first-child { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 14px; } .lvl b { color: var(--fg); font-weight: 600; }
 
 .tops { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 .head { display: flex; align-items: baseline; justify-content: space-between; gap: 4px 12px; flex-wrap: wrap; }
@@ -189,6 +184,8 @@ details.fold[open] > summary { margin-bottom: 8px; }
 <main class="wrap" id="main">
   <h1 class="vh">Stats</h1>
   <nav class="tabs" aria-label="Main"><a href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h4v16H4zM10 4h4v16h-4zM16.5 4.6l3.8 1 -4 15.4 -3.8 -1z"/></svg><span>Library</span></a><a href="play.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l5.5-3.5z"/></svg><span>Play next</span></a><a href="stats.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/></svg><span>Stats</span></a><a href="review.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg><span>Review</span></a></nav>
+  <header class="me" id="me" aria-label="PSN profile"></header>
+  <script src="trophy.js"></script><script src="profile.js"></script>
   <p class="notice" id="notice" hidden></p>
 
   <div class="chips" id="years" role="group" aria-label="Choose a year"></div>
@@ -197,7 +194,7 @@ details.fold[open] > summary { margin-bottom: 8px; }
   </div></nav>
 
   <div class="part-body" data-part="overview">
-    <header class="profile" id="profile" hidden></header>
+    <div class="lvl" id="profile" hidden></div>
     <section class="digest" id="digest" hidden></section>
     <a class="viz-link" href="visuals.html"><span class="viz-ic" aria-hidden="true">✦</span><span><b>Your history, visualized</b><small>Ocean, planet, pixel quest, time tunnel, fingerprint, hours race</small></span><span aria-hidden="true">›</span></a>
     <header class="head"><h2 id="title" class="h1">All time</h2><p class="note" id="subtitle"></p></header>
@@ -253,7 +250,6 @@ details.fold[open] > summary { margin-bottom: 8px; }
   </div>
 </main>
 
-<script src="trophy.js"></script>
 <script src="app.js"></script>
 <script>
 const $ = id => document.getElementById(id);
@@ -1011,14 +1007,13 @@ document.addEventListener("click", e => { if (e.target.id === "seriesMore") { se
 $("gHours").addEventListener("click", () => { state.genre = "hours"; save(); genres(period(state.year)); });
 $("gGames").addEventListener("click", () => { state.genre = "games"; save(); genres(period(state.year)); });
 
-// PSN profile (moved from the Library)
+// Level progress and PSN login countdown (name, level and trophies are in the strip on top: profile.js)
 function profile() {
   const p = DATA.profile; if (!p) return;
-  const L = DATA.login || {}, days = L.expires_estimate && !L.error ? Math.round((new Date(L.expires_estimate) - Date.now()) / 864e5) : null;
+  Me.set(p);
+  const L = DATA.login || {}, days = L.expires_estimate && !L.error ? Math.round((new Date(L.expires_estimate) - Date.now()) / 864e5) : null, pct = p.level_progress || 0;
   $("profile").hidden = false;
-  $("profile").innerHTML = `<div class="avatar">${pic(p.avatar, p.online_id)}</div><div class="who"><h2>${esc(p.online_id)}</h2>
-    <div class="line"><span>Level <b>${p.trophy_level}</b>, ${p.level_progress || 0}% to the next</span>${days != null && days >= 0 ? `<span>PSN login: ${days} days left</span>` : ""}</div>
-    <div class="line">${TIERS.map(t => `<span title="${t}"><span class="dot d-${t}"></span> <b>${p.earned[t].toLocaleString()}</b></span>`).join("")}</div></div>`;
+  $("profile").innerHTML = `<div><span><b>${pct}%</b> of the way to level ${p.trophy_level + 1}</span>${days != null && days >= 0 ? `<span${days <= 14 ? ' style="color:var(--bad);font-weight:600"' : ""}>PSN login: ${days} day${days === 1 ? "" : "s"} left</span>` : ""}</div><div class="sh-bar"><i style="width:${pct}%"></i></div>`;
 }
 async function start() {
   try {

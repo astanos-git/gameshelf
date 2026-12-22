@@ -141,7 +141,7 @@ const GP = (() => {
     return `<div class="sh-sec"><div class="sh-h"><h3>Trophies</h3><span class="note">${x.platinum ? "Platinum earned" : `${x.progress ?? 0}% complete`}</span></div>
       <div class="sh-big">${x.trophies_earned} of ${x.trophies_total}</div>${bar(x.progress ?? 0, x.platinum ? "plat" : "")}
       ${forPlat ? `<div class="sh-h"><span class="note">${x.defined.platinum ? "For the platinum" : "Base game"}</span><span class="note">${x.base.earned} of ${x.base.total} · ${x.base.pct}%</span></div>${bar(x.base.pct, "plat")}` : ""}
-      <div class="sh-tiers">${TIERS.map(t => `<div><i class="d-${t}"></i><b class="num">${x.earned[t]}/${x.defined[t]}</b>${T_NAME[t]}</div>`).join("")}</div></div>`;
+      <div class="sh-tiers">${TIERS.map(t => `<div>${trophyIcon(t, 24)}<b class="num">${x.earned[t]}/${x.defined[t]}</b>${T_NAME[t]}</div>`).join("")}</div></div>`;
   }
   const easiest = x => (x.easy || []).length && x.base_status !== "completed" ? `<div class="sh-sec"><div class="sh-h"><h3>Easiest ones left</h3><span class="note">players who have it</span></div>
       <ul class="sh-rows">${x.easy.map(t => `<li><span><span class="dot d-${t.t}"></span> ${t.h ? "Hidden trophy" : esc(t.n)}${t.p ? ` <span class="note">${esc(t.p)}</span>` : ""}</span><span class="num">${t.r != null ? `${Math.round(t.r)}%` : ""}</span></li>`).join("")}</ul></div>` : "";

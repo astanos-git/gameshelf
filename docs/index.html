@@ -27,8 +27,6 @@
 .alert a { color: inherit; font-weight: 600; }
 .alert code { font: 13px var(--mono); overflow-wrap: anywhere; }
 .alert p { margin: 0; }
-.expiry.soon { color: var(--warn); font-weight: 600; }
-.expiry.past { color: var(--bad); font-weight: 600; }
 
 .updated { display: flex; flex-wrap: wrap; gap: 2px 12px; align-items: center; margin: -8px 0 0; font-size: 13px; color: var(--muted); }
 .refresh { color: var(--accent); font-weight: 600; text-decoration: none; min-height: 32px; display: inline-flex; align-items: center; }
@@ -97,6 +95,8 @@ body.selecting .wrap { padding-bottom: 170px; }
   <div class="sample" id="sample" hidden>Showing <b>sample data</b>. Your own games appear here after the first successful refresh on GitHub.</div>
   <section class="alert" id="alert" hidden></section>
   <nav class="tabs" aria-label="Main"><a href="index.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h4v16H4zM10 4h4v16h-4zM16.5 4.6l3.8 1 -4 15.4 -3.8 -1z"/></svg><span>Library</span></a><a href="play.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l5.5-3.5z"/></svg><span>Play next</span></a><a href="stats.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/></svg><span>Stats</span></a><a href="review.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg><span>Review</span></a></nav>
+  <header class="me" id="me" aria-label="PSN profile"></header>
+  <script src="trophy.js"></script><script src="profile.js"></script>
 
   <div class="controls">
     <div class="lib-head"><h1>Library</h1><button class="btn" id="filterBtn" aria-expanded="false" aria-controls="filters">Search and filter</button></div>
@@ -116,14 +116,13 @@ body.selecting .wrap { padding-bottom: 170px; }
       </select><button class="selbtn" id="selectBtn" aria-pressed="false">Select</button></div>
     </div>
   </div>
-  <p class="updated"><span id="updated"></span><a class="refresh" id="refresh" target="_blank" rel="noopener" hidden>Refresh</a><span class="expiry" id="expiry" hidden></span></p>
+  <p class="updated"><span id="updated"></span><a class="refresh" id="refresh" target="_blank" rel="noopener" hidden>Refresh</a></p>
 
   <div class="list" id="list"></div>
 </main>
 <div class="selbar" id="selbar" hidden><div class="selbar-in" id="selbarIn"></div>
 </div>
 
-<script src="trophy.js"></script>
 <script src="gamepanel.js"></script>
 <script src="sheet.js"></script>
 <script>
@@ -221,8 +220,8 @@ function renewSteps() {
 }
 
 function renderLogin() {
-  const L = DATA.login || {}, box = $("alert"), exp = $("expiry");
-  box.hidden = true; exp.hidden = true;
+  const L = DATA.login || {}, box = $("alert");
+  box.hidden = true;
   if (L.error === "login_expired") {
     box.className = "alert bad"; box.hidden = false;
     box.innerHTML = `<h2>PSN login expired</h2>
@@ -238,16 +237,9 @@ function renderLogin() {
   }
   if (L.expires_estimate) {
     const days = Math.round((new Date(L.expires_estimate) - Date.now()) / 864e5);
-    exp.hidden = false;
-    if (days < 0) {
-      exp.className = "expiry past"; exp.textContent = "PSN login has probably expired";
+    if (days < 0) {                                // the countdown itself is on Stats
       box.className = "alert warn"; box.hidden = false;
       box.innerHTML = `<h2>Renew your PSN login before refreshing</h2><p>Logins last about two months, and this one started on ${fmtDate(L.since)}.</p>${renewSteps()}`;
-    } else {
-      exp.className = "expiry" + (days <= 14 ? " soon" : "");
-      exp.hidden = days > 14;                      // the full countdown is on Stats
-      exp.textContent = `PSN login: ${days} day${days === 1 ? "" : "s"} left`;
-      exp.title = `Login in use since ${fmtDate(L.since)}. Estimate based on Sony's usual two-month limit.`;
     }
   }
 }
@@ -422,6 +414,7 @@ async function start() {
     DATA = await r.json();
   } catch { DATA = { ...SAMPLE, isSample: true }; }
   if (!DATA.profile) DATA = { ...SAMPLE, login: DATA.login, isSample: true };  // first refresh failed
+  Me.set(DATA.profile, !DATA.isSample);
   $("sample").hidden = !DATA.isSample;
   let flags = DATA.isSample ? SAMPLE_FLAGS : {};
   if (!DATA.isSample) try { const f = await fetch("flags.json", { cache: "no-store" }); if (f.ok) flags = await f.json(); } catch {}

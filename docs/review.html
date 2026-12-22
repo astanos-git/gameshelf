@@ -99,6 +99,8 @@ h3 { font-family: var(--display); }
 
 <main class="wrap" id="main">
   <nav class="tabs" aria-label="Main"><a href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h4v16H4zM10 4h4v16h-4zM16.5 4.6l3.8 1 -4 15.4 -3.8 -1z"/></svg><span>Library</span></a><a href="play.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l5.5-3.5z"/></svg><span>Play next</span></a><a href="stats.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/></svg><span>Stats</span></a><a href="review.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg><span>Review</span></a></nav>
+  <header class="me" id="me" aria-label="PSN profile"></header>
+  <script src="trophy.js"></script><script src="profile.js"></script>
   <div class="years chips" id="years" role="group" aria-label="Choose a year"></div>
   <a class="wrapped-link" id="wrappedLink" href="wrapped.html"><span class="wl-play" aria-hidden="true">▶</span><span><b id="wrappedTitle">Your Wrapped</b><small>Your year as a story, card by card</small></span></a>
   <div id="page"></div>
@@ -314,7 +316,7 @@ render = function () { _render(); syncGoalLink(); $("wrappedLink").href = `wrapp
 document.addEventListener("click", e => { const b = e.target.closest("#years .chip"); if (b) { year = b.dataset.y; try { localStorage.setItem("shelf-review", year); } catch {} render(); } });
 
 async function start() {
-  try { DATA = await (await fetch("data.json", { cache: "no-store" })).json(); } catch { $("page").innerHTML = `<p class="empty">No game data yet.</p>`; return; }
+  try { DATA = await (await fetch("data.json", { cache: "no-store" })).json(); Me.set(DATA.profile); } catch { $("page").innerHTML = `<p class="empty">No game data yet.</p>`; return; }
   for (const [file, set] of [["flags.json", v => FLAGS = v], ["ratings.json", v => RATINGS = v], ["goals.json", v => GOALS = v], ["sessions.json", v => SESS = v]])
     try { const r = await fetch(file, { cache: "no-store" }); if (r.ok) set(await r.json()); } catch {}
   const ys = [...new Set(DATA.games.flatMap(g => [...Object.keys(g.months || {}).map(m => m.slice(0, 4)), ...Object.keys(g.hours_by_year || {})]))].sort().reverse();

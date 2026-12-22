@@ -219,6 +219,8 @@ select.mini { background: var(--surface); border: 1px solid var(--line); border-
 <main class="wrap" id="main">
   <h1 class="vh">Play next</h1>
   <nav class="tabs" aria-label="Main"><a href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h4v16H4zM10 4h4v16h-4zM16.5 4.6l3.8 1 -4 15.4 -3.8 -1z"/></svg><span>Library</span></a><a href="play.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l5.5-3.5z"/></svg><span>Play next</span></a><a href="stats.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/></svg><span>Stats</span></a><a href="review.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg><span>Review</span></a></nav>
+  <header class="me" id="me" aria-label="PSN profile"></header>
+  <script src="trophy.js"></script><script src="profile.js"></script>
   <nav class="subnav" aria-label="Play next sections"><div class="seg" role="group">
     <button data-show="now">Now</button><button data-show="discover">Discover</button><button data-show="trophies">Trophy hunting</button>
   </div></nav>
@@ -321,7 +323,6 @@ select.mini { background: var(--surface); border: 1px solid var(--line); border-
 </main>
 
 <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Screenshots"><button class="lb-x" type="button" aria-label="Close">×</button><div class="lb-track"></div><div class="lb-n"></div></div>
-<script src="trophy.js"></script>
 <script src="app.js"></script>
 <script src="gamepanel.js"></script>
 <script src="sheet.js"></script>
@@ -1051,7 +1052,7 @@ $("poolSel").addEventListener("change", e => { state.pool = e.target.value; save
 $("surprise").addEventListener("click", surprise);
 
 async function start() {
-  try { DATA = await (await fetch("data.json", { cache: "no-store" })).json(); } catch { document.querySelector(".wrap").insertAdjacentHTML("beforeend", `<p class="empty">No game data yet.</p>`); return; }
+  try { DATA = await (await fetch("data.json", { cache: "no-store" })).json(); Me.set(DATA.profile); } catch { document.querySelector(".wrap").insertAdjacentHTML("beforeend", `<p class="empty">No game data yet.</p>`); return; }
   let flags = {}; try { const f = await fetch("flags.json", { cache: "no-store" }); if (f.ok) flags = await f.json(); } catch {}
   applyFlags(DATA.games, flags);
   const genres = [...new Set(DATA.games.filter(x => x.eff === "unplayed" || x.eff === "started").flatMap(x => x.genres || []))].sort();
