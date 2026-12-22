@@ -1,16 +1,15 @@
 {
-"blocked": {
-"truetrophies": "403 at https://www.truetrophies.com/searchresults.aspx?search=BATMAN+%3A+ARKHAM+KNIGHT"
-},
+"blocked": {},
 "games": {
 "007 First Light": {
 "checked": {
-"powerpyx": "2026-12-21"
+"powerpyx": "2026-12-21",
+"truetrophies": "2026-12-22"
 },
 "combined": {
 "difficulty": 2.0,
 "glitched": 0,
-"hours": 20,
+"hours": 21,
 "missable": 0,
 "online": 5,
 "playthroughs": 1
@@ -25,6 +24,12 @@
 "online": 5,
 "playthroughs": 1,
 "url": "https://www.powerpyx.com/007-first-light-trophy-guide-roadmap/"
+},
+"truetrophies": {
+"hours": 22,
+"hours_text": "20–25",
+"missable": 0,
+"url": "https://www.truetrophies.com/game/007-First-Light/trophies"
 }
 }
 },
@@ -92,7 +97,8 @@
 },
 "ABSOLVER": {
 "checked": {
-"powerpyx": "2026-12-08"
+"powerpyx": "2026-12-08",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -102,7 +108,8 @@
 },
 "AC Brotherhood": {
 "checked": {
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -112,7 +119,8 @@
 },
 "AC Revelations": {
 "checked": {
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -122,7 +130,8 @@
 },
 "ACE COMBAT™ 7: SKIES UNKNOWN": {
 "checked": {
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -344,7 +353,8 @@
 },
 "Amnesia: The Bunker": {
 "checked": {
-"powerpyx": "2026-12-08"
+"powerpyx": "2026-12-08",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -460,12 +470,13 @@
 },
 "Assassin's Creed Odyssey": {
 "checked": {
-"powerpyx": "2026-12-12"
+"powerpyx": "2026-12-12",
+"truetrophies": "2026-12-22"
 },
 "combined": {
 "difficulty": 3.5,
 "glitched": 7,
-"hours": 65,
+"hours": 78,
 "missable": 1,
 "online": 0,
 "playthroughs": 1
@@ -480,6 +491,12 @@
 "online": 0,
 "playthroughs": 1,
 "url": "https://www.powerpyx.com/assassins-creed-odyssey-trophy-guide-roadmap/"
+},
+"truetrophies": {
+"hours": 90,
+"hours_text": "80–100",
+"missable": 10,
+"url": "https://www.truetrophies.com/game/Assassins-Creed-Odyssey/trophies"
 }
 }
 },
@@ -505,12 +522,13 @@
 },
 "Assassin's Creed® III": {
 "checked": {
-"powerpyx": "2026-10-28"
+"powerpyx": "2026-10-28",
+"truetrophies": "2026-12-22"
 },
 "combined": {
 "difficulty": 3.0,
 "glitched": 1,
-"hours": 60,
+"hours": 52,
 "missable": 0,
 "online": 0,
 "playthroughs": 1
@@ -526,7 +544,12 @@
 "playthroughs": 1,
 "url": "https://www.powerpyx.com/assassins-creed-origins-trophy-guide-roadmap/"
 },
-"truetrophies": null
+"truetrophies": {
+"hours": 45,
+"hours_text": "40–50",
+"missable": 0,
+"url": "https://www.truetrophies.com/game/Assassins-Creed-3/trophies"
+}
 }
 },
 "Assassin's Creed® IV Black Flag": {
@@ -720,7 +743,8 @@
 },
 "Batman": {
 "checked": {
-"powerpyx": "2026-12-08"
+"powerpyx": "2026-12-08",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -995,7 +1019,8 @@
 },
 "Black Desert": {
 "checked": {
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -1150,7 +1175,8 @@
 },
 "Bound": {
 "checked": {
-"powerpyx": "2026-12-08"
+"powerpyx": "2026-12-08",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -1160,11 +1186,13 @@
 },
 "Bright Lights of Svetlov": {
 "checked": {
-"powerpyx": "2026-12-21"
+"powerpyx": "2026-12-21",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
-"powerpyx": null
+"powerpyx": null,
+"truetrophies": null
 }
 },
 "Burly Men At Sea": {
@@ -1189,7 +1217,8 @@
 },
 "Bye Sweet Carole": {
 "checked": {
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -1199,7 +1228,8 @@
 },
 "Bō: Path of the Teal Lotus": {
 "checked": {
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -1249,11 +1279,13 @@
 },
 "Cairn": {
 "checked": {
-"powerpyx": "2026-12-21"
+"powerpyx": "2026-12-21",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
-"powerpyx": null
+"powerpyx": null,
+"truetrophies": null
 }
 },
 "Call of Duty®: Black Ops Cold War": {
@@ -1350,7 +1382,8 @@
 },
 "Chivalry 2": {
 "checked": {
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -1514,12 +1547,13 @@
 },
 "Cronos: The New Dawn": {
 "checked": {
-"powerpyx": "2026-12-21"
+"powerpyx": "2026-12-21",
+"truetrophies": "2026-12-22"
 },
 "combined": {
 "difficulty": 4.0,
 "glitched": 0,
-"hours": 25,
+"hours": 32,
 "missable": 6,
 "online": 0,
 "playthroughs": 2
@@ -1534,12 +1568,19 @@
 "online": 0,
 "playthroughs": 2,
 "url": "https://www.powerpyx.com/cronos-the-new-dawn-trophy-guide-roadmap/"
+},
+"truetrophies": {
+"hours": 38,
+"hours_text": "35–40",
+"missable": 0,
+"url": "https://www.truetrophies.com/game/Cronos-The-New-Dawn/trophies"
 }
 }
 },
 "CrossCode": {
 "checked": {
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -1654,7 +1695,8 @@
 },
 "DEATH STRANDING 2: ON THE BEACH": {
 "checked": {
-"powerpyx": "2026-10-28"
+"powerpyx": "2026-10-28",
+"truetrophies": "2026-12-22"
 },
 "combined": {
 "difficulty": 3.0,
@@ -1769,17 +1811,30 @@
 },
 "DOOM": {
 "checked": {
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
-"combined": {},
+"combined": {
+"hours": 18,
+"missable": 0,
+"missable_src": "truetrophies",
+"online": 27
+},
 "sources": {
 "powerpyx": null,
-"truetrophies": null
+"truetrophies": {
+"hours": 18,
+"hours_text": "15–20",
+"missable": 0,
+"online": 27,
+"url": "https://www.truetrophies.com/game/DOOM-2016/trophies"
+}
 }
 },
 "DRAGON BALL XENOVERSE 2": {
 "checked": {
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -1885,12 +1940,13 @@
 },
 "Darksiders II": {
 "checked": {
-"powerpyx": "2026-10-28"
+"powerpyx": "2026-10-28",
+"truetrophies": "2026-12-22"
 },
 "combined": {
 "difficulty": 6.0,
 "glitched": 3,
-"hours": 30,
+"hours": 34,
 "missable": 3,
 "online": 0,
 "playthroughs": 1
@@ -1906,17 +1962,24 @@
 "playthroughs": 1,
 "url": "https://www.powerpyx.com/darksiders-3-trophy-guide-roadmap/"
 },
-"truetrophies": null
+"truetrophies": {
+"hours": 38,
+"hours_text": "35–40",
+"missable": 0,
+"several_playthroughs": true,
+"url": "https://www.truetrophies.com/game/Darksiders-2/trophies"
+}
 }
 },
 "Darksiders III": {
 "checked": {
-"powerpyx": "2026-10-28"
+"powerpyx": "2026-10-28",
+"truetrophies": "2026-12-22"
 },
 "combined": {
 "difficulty": 6.0,
 "glitched": 3,
-"hours": 30,
+"hours": 34,
 "missable": 3,
 "online": 0,
 "playthroughs": 1
@@ -1932,17 +1995,24 @@
 "playthroughs": 1,
 "url": "https://www.powerpyx.com/darksiders-3-trophy-guide-roadmap/"
 },
-"truetrophies": null
+"truetrophies": {
+"hours": 38,
+"hours_text": "35–40",
+"missable": 12,
+"several_playthroughs": true,
+"url": "https://www.truetrophies.com/game/Darksiders-3/trophies"
+}
 }
 },
 "Darwin's Paradox!": {
 "checked": {
 "guides100": "2026-12-22",
-"powerpyx": "2026-12-21"
+"powerpyx": "2026-12-21",
+"truetrophies": "2026-12-22"
 },
 "combined": {
 "difficulty": 1.0,
-"hours": 10,
+"hours": 8,
 "missable": 0,
 "playthroughs": 1
 },
@@ -1955,7 +2025,13 @@
 "playthroughs": 1,
 "url": "https://www.100pguides.com/trophy-guides/darwins-paradox"
 },
-"powerpyx": null
+"powerpyx": null,
+"truetrophies": {
+"hours": 7,
+"hours_text": "6–8",
+"missable": 0,
+"url": "https://www.truetrophies.com/game/Darwins-Paradox/trophies"
+}
 }
 },
 "Day of the Tentacle Remastered": {
@@ -1980,7 +2056,8 @@
 },
 "DayZ": {
 "checked": {
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -2085,7 +2162,8 @@
 },
 "Dead by Daylight": {
 "checked": {
-"powerpyx": "2026-12-08"
+"powerpyx": "2026-12-08",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -2115,7 +2193,8 @@
 },
 "Deep Rock Galactic": {
 "checked": {
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -2125,12 +2204,13 @@
 },
 "Destiny 2": {
 "checked": {
-"powerpyx": "2026-10-28"
+"powerpyx": "2026-10-28",
+"truetrophies": "2026-12-22"
 },
 "combined": {
 "difficulty": 5.0,
 "glitched": 0,
-"hours": 50,
+"hours": 26,
 "missable": 0,
 "online": 14,
 "playthroughs": 3
@@ -2146,7 +2226,12 @@
 "playthroughs": 3,
 "url": "https://www.powerpyx.com/destiny-2-trophy-guide-roadmap/"
 },
-"truetrophies": null
+"truetrophies": {
+"hours": 1,
+"hours_text": "0–0.5",
+"online": 22,
+"url": "https://www.truetrophies.com/game/Destiny-2/trophies"
+}
 }
 },
 "Detroit: Become Human™": {
@@ -2563,7 +2648,8 @@
 },
 "EA SPORTS FC™ 26": {
 "checked": {
-"powerpyx": "2026-10-28"
+"powerpyx": "2026-10-28",
+"truetrophies": "2026-12-22"
 },
 "combined": {
 "difficulty": 2.0,
@@ -2641,7 +2727,8 @@
 },
 "EARTH DEFENSE FORCE:WORLD BROTHERS 2": {
 "checked": {
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -2883,7 +2970,8 @@
 },
 "FIFA 12": {
 "checked": {
-"powerpyx": "2026-10-28"
+"powerpyx": "2026-10-28",
+"truetrophies": "2026-12-22"
 },
 "combined": {
 "difficulty": 3.0,
@@ -3061,7 +3149,8 @@
 },
 "Fallout 76": {
 "checked": {
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -3071,7 +3160,8 @@
 },
 "Farpoint": {
 "checked": {
-"powerpyx": "2026-12-08"
+"powerpyx": "2026-12-08",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -3121,7 +3211,8 @@
 },
 "Fortnite": {
 "checked": {
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -3131,7 +3222,8 @@
 },
 "Friday the 13th: The Game": {
 "checked": {
-"powerpyx": "2026-12-08"
+"powerpyx": "2026-12-08",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -3141,11 +3233,13 @@
 },
 "Furi": {
 "checked": {
-"powerpyx": "2026-12-21"
+"powerpyx": "2026-12-21",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
-"powerpyx": null
+"powerpyx": null,
+"truetrophies": null
 }
 },
 "GRAVITY RUSH™ 2": {
@@ -3170,11 +3264,23 @@
 },
 "GRIME": {
 "checked": {
-"powerpyx": "2026-12-21"
+"powerpyx": "2026-12-21",
+"truetrophies": "2026-12-22"
 },
-"combined": {},
+"combined": {
+"hours": 32,
+"missable": 3,
+"missable_src": "truetrophies"
+},
 "sources": {
-"powerpyx": null
+"powerpyx": null,
+"truetrophies": {
+"hours": 32,
+"hours_text": "30–35",
+"missable": 3,
+"several_playthroughs": true,
+"url": "https://www.truetrophies.com/game/GRIME/trophies"
+}
 }
 },
 "GRIS": {
@@ -3553,7 +3659,8 @@
 },
 "Grand Kingdom": {
 "checked": {
-"powerpyx": "2026-12-08"
+"powerpyx": "2026-12-08",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -3615,7 +3722,8 @@
 },
 "GreedFall": {
 "checked": {
-"powerpyx": "2026-12-08"
+"powerpyx": "2026-12-08",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -3725,7 +3833,8 @@
 },
 "HUNT: SHOWDOWN 1896": {
 "checked": {
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -3787,7 +3896,8 @@
 },
 "Hellblade II: Senua’s Saga": {
 "checked": {
-"powerpyx": "2026-10-28"
+"powerpyx": "2026-10-28",
+"truetrophies": "2026-12-22"
 },
 "combined": {
 "difficulty": 7.0,
@@ -3973,7 +4083,8 @@
 },
 "Hollow Knight": {
 "checked": {
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -3983,7 +4094,8 @@
 },
 "Hollow Knight: Silksong": {
 "checked": {
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -4109,12 +4221,22 @@
 },
 "I Have No Mouth, and I Must Scream": {
 "checked": {
-"powerpyx": "2026-12-08"
+"powerpyx": "2026-12-08",
+"truetrophies": "2026-12-22"
 },
-"combined": {},
+"combined": {
+"hours": 1,
+"missable": 1,
+"missable_src": "truetrophies"
+},
 "sources": {
 "powerpyx": null,
-"truetrophies": null
+"truetrophies": {
+"hours": 1,
+"hours_text": "0–0.5",
+"missable": 1,
+"url": "https://www.truetrophies.com/game/I-Have-No-Mouth-and-I-Must-Scream/trophies"
+}
 }
 },
 "INDIKA": {
@@ -4171,7 +4293,8 @@
 },
 "Iconoclasts": {
 "checked": {
-"powerpyx": "2026-12-08"
+"powerpyx": "2026-12-08",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -4233,11 +4356,13 @@
 },
 "Inscryption": {
 "checked": {
-"powerpyx": "2026-12-21"
+"powerpyx": "2026-12-21",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
-"powerpyx": null
+"powerpyx": null,
+"truetrophies": null
 }
 },
 "It Takes Two": {
@@ -4296,7 +4421,8 @@
 },
 "Journey to Foundation": {
 "checked": {
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -4400,7 +4526,8 @@
 },
 "KINGDOM HEARTS Ⅲ": {
 "checked": {
-"powerpyx": "2026-10-28"
+"powerpyx": "2026-10-28",
+"truetrophies": "2026-12-22"
 },
 "combined": {
 "difficulty": 3.0,
@@ -4767,11 +4894,13 @@
 },
 "LISA: Definitive Edition": {
 "checked": {
-"powerpyx": "2026-12-21"
+"powerpyx": "2026-12-21",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
-"powerpyx": null
+"powerpyx": null,
+"truetrophies": null
 }
 },
 "Legendary Edition: Mass Effect": {
@@ -4829,12 +4958,22 @@
 },
 "Life Is Strange™": {
 "checked": {
-"powerpyx": "2026-12-08"
+"powerpyx": "2026-12-08",
+"truetrophies": "2026-12-22"
 },
-"combined": {},
+"combined": {
+"hours": 2,
+"missable": 0,
+"missable_src": "truetrophies"
+},
 "sources": {
 "powerpyx": null,
-"truetrophies": null
+"truetrophies": {
+"hours": 2,
+"hours_text": "2–3",
+"missable": 0,
+"url": "https://www.truetrophies.com/game/Life-Is-Strange/trophies"
+}
 }
 },
 "Little Nightmares": {
@@ -4871,7 +5010,8 @@
 },
 "Little Nightmares II": {
 "checked": {
-"powerpyx": "2026-10-28"
+"powerpyx": "2026-10-28",
+"truetrophies": "2026-12-22"
 },
 "combined": {
 "difficulty": 3.0,
@@ -4994,7 +5134,8 @@
 "MIO: Memories in Orbit": {
 "checked": {
 "guides100": "2026-12-22",
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
 "combined": {
 "difficulty": 6.0,
@@ -5017,12 +5158,15 @@
 },
 "MOUSE: P.I. For Hire": {
 "checked": {
-"powerpyx": "2026-12-21"
+"powerpyx": "2026-12-21",
+"truetrophies": "2026-12-22"
 },
 "combined": {
 "difficulty": 3.0,
 "glitched": 0,
-"hours": 20,
+"hours": 21,
+"missable": 4,
+"missable_src": "truetrophies",
 "online": 0,
 "playthroughs": 1
 },
@@ -5035,6 +5179,12 @@
 "online": 0,
 "playthroughs": 1,
 "url": "https://www.powerpyx.com/mouse-p-i-for-hire-trophy-guide-roadmap/"
+},
+"truetrophies": {
+"hours": 22,
+"hours_text": "20–25",
+"missable": 4,
+"url": "https://www.truetrophies.com/game/MOUSE-PI-For-Hire/trophies"
 }
 }
 },
@@ -5082,11 +5232,12 @@
 },
 "Mafia II": {
 "checked": {
-"powerpyx": "2026-10-28"
+"powerpyx": "2026-10-28",
+"truetrophies": "2026-12-22"
 },
 "combined": {
 "difficulty": 3.0,
-"hours": 50,
+"hours": 34,
 "missable": 15,
 "online": 0,
 "playthroughs": 2
@@ -5101,7 +5252,12 @@
 "playthroughs": 2,
 "url": "https://www.powerpyx.com/mafia-3-trophy-guide-roadmap/"
 },
-"truetrophies": null
+"truetrophies": {
+"hours": 18,
+"hours_text": "15–20",
+"missable": 0,
+"url": "https://www.truetrophies.com/game/Mafia-2/trophies"
+}
 }
 },
 "Mafia II: Definitive Edition": {
@@ -5176,11 +5332,12 @@
 },
 "Marvel's Spider-Man": {
 "checked": {
-"powerpyx": "2026-10-28"
+"powerpyx": "2026-10-28",
+"truetrophies": "2026-12-22"
 },
 "combined": {
 "difficulty": 2.0,
-"hours": 30,
+"hours": 29,
 "missable": 0,
 "online": 0,
 "playthroughs": 1
@@ -5195,7 +5352,13 @@
 "playthroughs": 1,
 "url": "https://www.powerpyx.com/marvels-spider-man-2-trophy-guide-roadmap/"
 },
-"truetrophies": null
+"truetrophies": {
+"hours": 28,
+"hours_text": "25–30",
+"missable": 0,
+"several_playthroughs": true,
+"url": "https://www.truetrophies.com/game/SpiderMan/trophies"
+}
 }
 },
 "Marvel's Spider-Man 2": {
@@ -5231,12 +5394,13 @@
 },
 "Marvel’s Spider-Man: Miles Morales": {
 "checked": {
-"powerpyx": "2026-10-28"
+"powerpyx": "2026-10-28",
+"truetrophies": "2026-12-22"
 },
 "combined": {
 "difficulty": 2.0,
 "glitched": 0,
-"hours": 15,
+"hours": 16,
 "missable": 0,
 "online": 0,
 "playthroughs": 2
@@ -5252,7 +5416,13 @@
 "playthroughs": 2,
 "url": "https://www.powerpyx.com/spider-man-miles-morales-trophy-guide-roadmap/"
 },
-"truetrophies": null
+"truetrophies": {
+"hours": 18,
+"hours_text": "15–20",
+"missable": 0,
+"several_playthroughs": true,
+"url": "https://www.truetrophies.com/game/SpiderMan-Miles-Morales/trophies"
+}
 }
 },
 "Mass Effect™ Legendary Edition": {
@@ -5376,7 +5546,8 @@
 },
 "Mighty No. 9": {
 "checked": {
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -5386,7 +5557,8 @@
 },
 "Minecraft Legends": {
 "checked": {
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -5396,7 +5568,8 @@
 },
 "Mixtape": {
 "checked": {
-"powerpyx": "2026-12-21"
+"powerpyx": "2026-12-21",
+"truetrophies": "2026-12-22"
 },
 "combined": {
 "difficulty": 3.0,
@@ -5416,6 +5589,12 @@
 "online": 0,
 "playthroughs": 1,
 "url": "https://www.powerpyx.com/mixtape-trophy-guide-roadmap/"
+},
+"truetrophies": {
+"hours": 4,
+"hours_text": "4–5",
+"missable": 0,
+"url": "https://www.truetrophies.com/game/Mixtape/trophies"
 }
 }
 },
@@ -5454,7 +5633,8 @@
 },
 "Monster Train 2": {
 "checked": {
-"powerpyx": "2026-12-12"
+"powerpyx": "2026-12-12",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -5526,7 +5706,8 @@
 },
 "Moss II VR": {
 "checked": {
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -5556,16 +5737,19 @@
 },
 "Mutazione": {
 "checked": {
-"powerpyx": "2026-12-21"
+"powerpyx": "2026-12-21",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
-"powerpyx": null
+"powerpyx": null,
+"truetrophies": null
 }
 },
 "NARUTO TO BORUTO: SHINOBI STRIKER": {
 "checked": {
-"powerpyx": "2026-10-28"
+"powerpyx": "2026-10-28",
+"truetrophies": "2026-12-22"
 },
 "combined": {
 "difficulty": 5.5,
@@ -5591,7 +5775,8 @@
 },
 "NBA 2K20": {
 "checked": {
-"powerpyx": "2026-12-08"
+"powerpyx": "2026-12-08",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -5601,7 +5786,8 @@
 },
 "NBA 2K23": {
 "checked": {
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -5751,7 +5937,8 @@
 },
 "Never Alone": {
 "checked": {
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -5961,12 +6148,13 @@
 },
 "Nobody Wants to Die": {
 "checked": {
-"powerpyx": "2026-12-21"
+"powerpyx": "2026-12-21",
+"truetrophies": "2026-12-22"
 },
 "combined": {
 "difficulty": 2.0,
 "glitched": 0,
-"hours": 4,
+"hours": 8,
 "missable": 13,
 "online": 0,
 "playthroughs": 1
@@ -5981,6 +6169,12 @@
 "online": 0,
 "playthroughs": 1,
 "url": "https://www.powerpyx.com/nobody-wants-to-die-trophy-guide-roadmap/"
+},
+"truetrophies": {
+"hours": 11,
+"hours_text": "10–12",
+"missable": 1,
+"url": "https://www.truetrophies.com/game/Nobody-Wants-to-Die/trophies"
 }
 }
 },
@@ -6006,7 +6200,8 @@
 },
 "OlliOlli World": {
 "checked": {
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -6066,7 +6261,8 @@
 },
 "P.T.": {
 "checked": {
-"powerpyx": "2026-12-08"
+"powerpyx": "2026-12-08",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -6076,7 +6272,8 @@
 },
 "PAC-MAN WORLD Re-PAC": {
 "checked": {
-"powerpyx": "2026-10-28"
+"powerpyx": "2026-10-28",
+"truetrophies": "2026-12-22"
 },
 "combined": {
 "difficulty": 7.0,
@@ -6122,12 +6319,13 @@
 },
 "PRAGMATA": {
 "checked": {
-"powerpyx": "2026-12-21"
+"powerpyx": "2026-12-21",
+"truetrophies": "2026-12-22"
 },
 "combined": {
 "difficulty": 6.0,
 "glitched": 0,
-"hours": 30,
+"hours": 34,
 "missable": 1,
 "online": 0,
 "playthroughs": 2
@@ -6142,6 +6340,13 @@
 "online": 0,
 "playthroughs": 2,
 "url": "https://www.powerpyx.com/pragmata-trophy-guide-roadmap/"
+},
+"truetrophies": {
+"hours": 38,
+"hours_text": "35–40",
+"missable": 0,
+"several_playthroughs": true,
+"url": "https://www.truetrophies.com/game/Pragmata/trophies"
 }
 }
 },
@@ -6239,7 +6444,8 @@
 },
 "Powers": {
 "checked": {
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -6249,7 +6455,8 @@
 },
 "Predator: Hunting Grounds": {
 "checked": {
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -6300,7 +6507,8 @@
 },
 "Ratchet & Clank™": {
 "checked": {
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -6435,12 +6643,15 @@
 },
 "Resident Evil Requiem": {
 "checked": {
-"powerpyx": "2026-12-21"
+"powerpyx": "2026-12-21",
+"truetrophies": "2026-12-22"
 },
 "combined": {
 "difficulty": 4.0,
 "glitched": 0,
-"hours": 20,
+"hours": 24,
+"missable": 4,
+"missable_src": "truetrophies",
 "online": 0,
 "playthroughs": 2
 },
@@ -6453,6 +6664,12 @@
 "online": 0,
 "playthroughs": 2,
 "url": "https://www.powerpyx.com/resident-evil-requiem-trophy-guide-roadmap/"
+},
+"truetrophies": {
+"hours": 28,
+"hours_text": "25–30",
+"missable": 4,
+"url": "https://www.truetrophies.com/game/Resident-Evil-Requiem/trophies"
 }
 }
 },
@@ -6491,7 +6708,8 @@
 },
 "Rez Infinite": {
 "checked": {
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -6553,11 +6771,13 @@
 },
 "Rivage": {
 "checked": {
-"powerpyx": "2026-12-21"
+"powerpyx": "2026-12-21",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
-"powerpyx": null
+"powerpyx": null,
+"truetrophies": null
 }
 },
 "Roblox": {
@@ -6649,7 +6869,8 @@
 },
 "SHINOBI: Art of Vengeance": {
 "checked": {
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -7101,11 +7322,22 @@
 },
 "Shady Part of Me": {
 "checked": {
-"powerpyx": "2026-12-21"
+"powerpyx": "2026-12-21",
+"truetrophies": "2026-12-22"
 },
-"combined": {},
+"combined": {
+"hours": 6,
+"missable": 0,
+"missable_src": "truetrophies"
+},
 "sources": {
-"powerpyx": null
+"powerpyx": null,
+"truetrophies": {
+"hours": 6,
+"hours_text": "5–6",
+"missable": 0,
+"url": "https://www.truetrophies.com/game/Shady-Part-of-Me/trophies"
+}
 }
 },
 "Sifu": {
@@ -7142,16 +7374,19 @@
 },
 "Silver Pines": {
 "checked": {
-"powerpyx": "2026-12-21"
+"powerpyx": "2026-12-21",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
-"powerpyx": null
+"powerpyx": null,
+"truetrophies": null
 }
 },
 "Skul: The Hero Slayer": {
 "checked": {
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -7195,7 +7430,8 @@
 },
 "Sniper Elite: Resistance": {
 "checked": {
-"powerpyx": "2026-10-28"
+"powerpyx": "2026-10-28",
+"truetrophies": "2026-12-22"
 },
 "combined": {
 "difficulty": 5.0,
@@ -7305,7 +7541,8 @@
 },
 "StarBlood Arena™": {
 "checked": {
-"powerpyx": "2026-12-08"
+"powerpyx": "2026-12-08",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -7355,12 +7592,22 @@
 },
 "Stranded Deep": {
 "checked": {
-"powerpyx": "2026-12-08"
+"powerpyx": "2026-12-08",
+"truetrophies": "2026-12-22"
 },
-"combined": {},
+"combined": {
+"hours": 1,
+"missable": 4,
+"missable_src": "truetrophies"
+},
 "sources": {
 "powerpyx": null,
-"truetrophies": null
+"truetrophies": {
+"hours": 1,
+"hours_text": "0–0.5",
+"missable": 4,
+"url": "https://www.truetrophies.com/game/Stranded-Deep/trophies"
+}
 }
 },
 "Stray": {
@@ -7658,7 +7905,8 @@
 },
 "Tenebris Somnia": {
 "checked": {
-"powerpyx": "2026-12-08"
+"powerpyx": "2026-12-08",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -7668,7 +7916,8 @@
 },
 "The Alters": {
 "checked": {
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -7731,11 +7980,13 @@
 },
 "The Case of the Golden Idol": {
 "checked": {
-"powerpyx": "2026-12-21"
+"powerpyx": "2026-12-21",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
-"powerpyx": null
+"powerpyx": null,
+"truetrophies": null
 }
 },
 "The Dark Pictures Anthology: House of Ashes": {
@@ -7915,7 +8166,8 @@
 },
 "The Last of Us™": {
 "checked": {
-"powerpyx": "2026-10-28"
+"powerpyx": "2026-10-28",
+"truetrophies": "2026-12-22"
 },
 "combined": {
 "difficulty": 2.0,
@@ -8065,7 +8317,8 @@
 },
 "The Persistence": {
 "checked": {
-"powerpyx": "2026-10-28"
+"powerpyx": "2026-10-28",
+"truetrophies": "2026-12-22"
 },
 "combined": {
 "difficulty": 5.0,
@@ -8133,16 +8386,28 @@
 },
 "The Rise of the Golden Idol": {
 "checked": {
-"powerpyx": "2026-12-21"
+"powerpyx": "2026-12-21",
+"truetrophies": "2026-12-22"
 },
-"combined": {},
+"combined": {
+"hours": 14,
+"missable": 0,
+"missable_src": "truetrophies"
+},
 "sources": {
-"powerpyx": null
+"powerpyx": null,
+"truetrophies": {
+"hours": 14,
+"hours_text": "12–15",
+"missable": 0,
+"url": "https://www.truetrophies.com/game/The-Rise-of-the-Golden-Idol/trophies"
+}
 }
 },
 "The Room VR: A Dark Matter": {
 "checked": {
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -8152,7 +8417,8 @@
 },
 "The Texas Chain Saw Massacre": {
 "checked": {
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -8222,7 +8488,8 @@
 },
 "The Walking Dead: Saints & Sinners": {
 "checked": {
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -8312,7 +8579,8 @@
 },
 "Thumper": {
 "checked": {
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -8428,7 +8696,8 @@
 },
 "Tomb Raider I-III Remastered Starring Lara Croft": {
 "checked": {
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -8438,7 +8707,8 @@
 },
 "Tomb Raider IV-VI Remastered": {
 "checked": {
-"powerpyx": "2026-12-12"
+"powerpyx": "2026-12-12",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -8490,7 +8760,8 @@
 },
 "Trials Fusion™": {
 "checked": {
-"powerpyx": "2026-12-08"
+"powerpyx": "2026-12-08",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -8532,7 +8803,8 @@
 },
 "Ultros": {
 "checked": {
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -8687,7 +8959,8 @@
 },
 "Until Then": {
 "checked": {
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -8697,7 +8970,8 @@
 },
 "Until You Fall": {
 "checked": {
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -8739,7 +9013,8 @@
 },
 "VANQUISH": {
 "checked": {
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -8819,7 +9094,8 @@
 },
 "Visage": {
 "checked": {
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -8851,11 +9127,13 @@
 },
 "WILL: Follow The Light": {
 "checked": {
-"powerpyx": "2026-12-21"
+"powerpyx": "2026-12-21",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
-"powerpyx": null
+"powerpyx": null,
+"truetrophies": null
 }
 },
 "WIPEOUT™ OMEGA COLLECTION": {
@@ -8934,11 +9212,13 @@
 },
 "Well Dweller": {
 "checked": {
-"powerpyx": "2026-12-21"
+"powerpyx": "2026-12-21",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
-"powerpyx": null
+"powerpyx": null,
+"truetrophies": null
 }
 },
 "What Remains of Edith Finch": {
@@ -8963,7 +9243,8 @@
 },
 "Wobbly Life": {
 "checked": {
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -9026,7 +9307,8 @@
 },
 "Worms Rumble": {
 "checked": {
-"powerpyx": "2026-12-08"
+"powerpyx": "2026-12-08",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -9058,7 +9340,8 @@
 },
 "Yakuza Kiwami": {
 "checked": {
-"powerpyx": "2026-12-08"
+"powerpyx": "2026-12-08",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -9120,7 +9403,8 @@
 },
 "despelote": {
 "checked": {
-"powerpyx": "2026-11-30"
+"powerpyx": "2026-11-30",
+"truetrophies": "2026-12-22"
 },
 "combined": {},
 "sources": {
@@ -9189,5 +9473,5 @@
 }
 }
 },
-"updated_at": "2026-12-22T20:28:07+00:00"
+"updated_at": "2026-12-22T22:21:50+00:00"
 }
