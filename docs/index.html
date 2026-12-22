@@ -62,7 +62,7 @@
 .end { min-width: 40px; text-align: right; font-weight: 500; font-variant-numeric: tabular-nums; }
 .end.sc { font: 600 22px/1 var(--display); }
 .end.good { color: var(--mc-good); } .end.mid { color: var(--mc-mid); } .end.bad { color: var(--mc-bad); }
-.end.you { min-width: 38px; height: 34px; display: grid; place-items: center; border: 2px solid; border-radius: 8px; font-size: 19px; padding-bottom: 2px; }
+.end.mine { width: 42px; height: 34px; min-width: 0; box-sizing: border-box; padding: 0; display: flex; align-items: center; justify-content: center; border: 2px solid; border-radius: 8px; font-size: 20px; }
 .grp > .more { padding-left: 2px; min-height: 44px; }
 .chip.torate[aria-pressed="false"] { border-color: var(--accent); color: var(--accent); }
 .selbtn { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 7px 12px; font-size: 14px; cursor: pointer; flex: none; }
@@ -300,7 +300,7 @@ function row(x, flat) {
     x.hours ? `<span>${x.hours.toLocaleString()} h played</span>` : "", ["completed", "beaten"].includes(x.status) && state.sort !== "beat" ? "" : beat(x),
     state.sort === "left" && x.defined ? `<span>${x.trophies_total - x.trophies_earned} trophies left</span>` : "", plat, tidyTag(x)].join("");
   const end = showBar ? `<span class="end">${pct ?? 0}%</span>`
-    : r && state.sort !== "metacritic" ? `<span class="end sc you ${mcClass(r.score)}" title="Your rating" aria-label="Your rating ${r.score}">${r.score}</span>`
+    : r && state.sort !== "metacritic" ? `<span class="end sc mine ${mcClass(r.score)}" title="Your rating" aria-label="Your rating ${r.score}">${r.score}</span>`
     : x.metacritic != null ? `<span class="end sc ${mcClass(x.metacritic)}" title="Metacritic" aria-label="Metacritic ${x.metacritic}">${x.metacritic}</span>` : "<span></span>";
   return `<article class="game${picked ? " sel" : ""}${locked ? " locked" : ""}"><button data-id="${id}" ${sel ? `aria-pressed="${picked}"${locked ? ` aria-disabled="true" title="Completed games can't be flagged"` : ""}` : `aria-haspopup="dialog"`}>
       <span class="cover">${pic(x.image, x.name)}${sel ? '<span class="check"></span>' : ""}</span>
