@@ -29,46 +29,41 @@ h3 { font-family: var(--display); }
 .hero { background: var(--hero); color: var(--hero-fg); border-radius: 18px; padding: 22px 20px 20px; display: grid; gap: 14px; overflow: hidden; position: relative; }
 .hero::after { content: ""; position: absolute; right: -40px; top: -40px; width: 220px; height: 220px; border-radius: 50%;
   border: 22px solid color-mix(in srgb, var(--plat) 35%, transparent); pointer-events: none; }
-.hero .kicker { font: 600 13px var(--body); text-transform: uppercase; letter-spacing: .14em; color: var(--hero-muted); }
+.hero .kicker { font: 600 13px var(--body); color: var(--hero-muted); }
 .hero h1 { font-size: clamp(88px, 26vw, 168px); line-height: .82; font-weight: 800; letter-spacing: -.01em; }
 .hero .line { font-size: 17px; max-width: 34ch; color: var(--hero-fg); position: relative; z-index: 1; }
 .big4 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px 16px; position: relative; z-index: 1; }
 .big4 div { display: grid; min-width: 0; }
 .big4 b { font: 700 38px/1 var(--display); }
-.big4 span { font-size: 11px; text-transform: uppercase; letter-spacing: .1em; color: var(--hero-muted); }
+.big4 span { font-size: 12.5px; color: var(--hero-muted); }
 .big4 em { font: 500 12px var(--mono); font-style: normal; }
 .big4 em.up { color: #8fe39b; } .big4 em.down { color: #ffb0a4; }
 @media (max-width: 480px) { .big4 { grid-template-columns: 1fr 1fr; } }
 
-.goty { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px; display: grid; grid-template-columns: 120px 1fr; gap: 16px; align-items: center; }
+.goty { background: var(--surface); border-radius: var(--radius); padding: 14px; display: grid; grid-template-columns: 120px 1fr; gap: 16px; align-items: center; }
 .goty .cover { width: 120px; height: 120px; border-radius: 12px; font-size: 32px; }
 .goty h2 { font-size: 28px; line-height: 1; }
 @media (max-width: 420px) { .goty { grid-template-columns: 84px 1fr; } .goty .cover { width: 84px; height: 84px; } }
 
 .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
 @media (max-width: 640px) { .cards { grid-template-columns: 1fr 1fr; } }
-.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px; display: grid; gap: 4px; align-content: start; min-width: 0; }
+.card { background: var(--surface); border-radius: var(--radius); padding: 12px; display: grid; gap: 4px; align-content: start; min-width: 0; }
 .card b { font: 600 22px/1.1 var(--display); overflow-wrap: anywhere; }
-.card .lbl { font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+.card .lbl { font-size: 12.5px; color: var(--muted); }
 .card .sub { font-size: 12.5px; color: var(--muted); }
 
 .plats h2, .hall h2 { font-size: 22px; }
 .hall { min-width: 0; max-width: 100%; }
 .hall h2 { margin-bottom: 8px; }
 .hall .hof { margin: 0; padding: 0 0 4px; scroll-padding-inline: 0; }
-.hof { list-style: none; margin: 0 -14px; padding: 0 14px 4px; display: grid; grid-auto-flow: column; grid-auto-columns: 112px; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 14px; scrollbar-width: thin; }
-.hof li { display: grid; gap: 4px; min-width: 0; align-content: start; scroll-snap-align: start; }
-.hcover { position: relative; aspect-ratio: 1; max-width: 100%; border-radius: 10px; overflow: hidden; background: var(--accent-soft); display: grid; place-items: center; font: 600 18px var(--display); color: var(--accent); }
-.hcover img { width: 100%; height: 100%; object-fit: cover; }
-.hrank { position: absolute; top: 4px; left: 4px; background: var(--fg); color: var(--bg); font: 700 13px var(--display); border-radius: 4px; padding: 0 6px; }
-.hscore { position: absolute; bottom: 4px; right: 4px; background: var(--accent); color: var(--on-accent); font: 700 15px var(--display); border-radius: 5px; padding: 1px 6px; }
-.hname { font-size: 12px; line-height: 1.25; overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-.plats ol { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 6px; }
-.plats li { display: grid; grid-template-columns: 12px 1fr auto; gap: 10px; align-items: baseline; font-size: 14px; }
+
+.plats ol { list-style: none; margin: 8px 0 0; padding: 0; display: grid; background: var(--surface); border-radius: var(--radius); overflow: hidden; }
+.plats li { display: grid; grid-template-columns: 12px 1fr auto; gap: 10px; align-items: baseline; font-size: 15px; padding: 11px 14px; border-bottom: 1px solid var(--grid); }
+.plats li:last-child { border-bottom: 0; }
 .plats li::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--plat); align-self: center; }
-.plats .d { font: 12px var(--mono); color: var(--muted); }
+.plats .d { font-size: 13px; color: var(--muted); }
 #page { display: grid; gap: 14px; }
-.goals { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px; display: grid; gap: 12px; }
+.goals { background: var(--surface); border-radius: var(--radius); padding: 14px; display: grid; gap: 12px; }
 .goals h2 { font-size: 22px; }
 .goal { display: grid; gap: 4px; }
 .goal-head { display: flex; justify-content: space-between; font-size: 14px; }
@@ -81,10 +76,10 @@ h3 { font-family: var(--display); }
 .gf { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 10px 0 8px; }
 @media (max-width: 520px) { .gf { grid-template-columns: 1fr 1fr; } }
 .gf label { display: grid; gap: 3px; font-size: 12px; color: var(--muted); }
-.gf input { font: 600 18px var(--display); padding: 6px 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--fg); width: 100%; min-width: 0; }
+.gf input { font: 600 18px var(--display); padding: 6px 8px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg); color: var(--fg); width: 100%; min-width: 0; }
 .gf-actions { display: flex; gap: 12px; align-items: center; margin-bottom: 6px; }
 .gf-actions a { color: var(--accent); font-size: 14px; }
-.gf-actions a.save { background: var(--accent); color: var(--on-accent); border-radius: 8px; padding: 6px 14px; text-decoration: none; font-weight: 600; }
+.gf-actions a.save { background: var(--accent); color: var(--on-accent); border-radius: 12px; padding: 6px 14px; text-decoration: none; font-weight: 600; }
 .gf-actions a.save.off { background: var(--line); color: var(--muted); pointer-events: none; }
 .dna-head { margin: 0; font: 600 26px/1.15 var(--display); }
 .dna-bars { list-style: none; margin: 4px 0 0; padding: 0; display: grid; gap: 6px; }
@@ -162,14 +157,12 @@ function syncGoalLink() {
 }
 document.addEventListener("input", e => { if (e.target.matches("[data-goal]")) syncGoalLink(); });
 
-
 const THIS_YEAR = String(new Date().getFullYear());
 function delta(now, before) {
   if (!before || year === THIS_YEAR) return "";   // a year still in progress can't be compared fairly
   const p = Math.round(100 * (now - before) / before);
   return p === 0 ? `<em>same as last year</em>` : `<em class="${p > 0 ? "up" : "down"}">${p > 0 ? "+" : ""}${p}% vs ${+year - 1}</em>`;
 }
-
 
 function render() {
   document.querySelectorAll("#years .chip").forEach(b => b.setAttribute("aria-pressed", b.dataset.y === year));
@@ -211,7 +204,7 @@ function render() {
       <p class="note">~${fmt(s.hoursOf(goty))} h · ${s.trophiesOf(goty)} trophies${goty.metacritic ? ` · Metacritic ${goty.metacritic}` : ""}</p>
       ${runner.length ? `<p class="note">Runners-up: ${runner.map(g => `${esc(g.name)} (~${fmt(s.hoursOf(g))} h)`).join(", ")}</p>` : ""}</div></section>` : ""}
     <section class="cards">${cards.map(([l, b, sub]) => `<div class="card"><span class="lbl">${l}</span>${b ? `<b>${esc(b)}</b>` : ""}<span class="sub">${esc(sub)}</span></div>`).join("")}</section>
-    ${s.top10.length >= 3 ? `<section class="hall"><h2>Hall of fame ${year}</h2><ol class="hof" tabindex="0" aria-label="Hall of fame ${year}, scroll sideways">${s.top10.map((o, i) => `<li><span class="hcover">${pic(o.g.image, o.g.name)}<span class="hrank">${i + 1}</span><span class="hscore">${o.r.score}</span></span><span class="hname">${esc(o.g.name)}</span></li>`).join("")}</ol><p class="note">Your best-rated games among those you played in ${year} · swipe</p></section>` : ""}
+    ${s.top10.length >= 3 ? `<section class="hall"><h2>Hall of fame ${year}</h2><ol class="hof" tabindex="0" aria-label="Hall of fame ${year}, scroll sideways">${s.top10.map((o, i) => `<li><span class="hcover">${pic(o.g.image, o.g.name)}<span class="hrank">${i + 1}</span><span class="on-art mine ${scoreTone(o.r.score)}">${o.r.score}</span></span><span class="hname">${esc(o.g.name)}</span></li>`).join("")}</ol><p class="note">Your best-rated games among those you played in ${year} · swipe</p></section>` : ""}
     ${s.platList.length ? `<section class="plats"><h2>Platinums of ${year}</h2><ol>${s.platList.map(m => `<li><span>${esc(m.game)}</span><span class="d">${fmtDate(m.at)}${m.r != null ? ` · ${m.r}%` : ""}</span></li>`).join("")}</ol></section>` : ""}
     ${dnaBlock()}
     ${goalsBlock(s)}`;

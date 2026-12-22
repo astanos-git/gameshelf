@@ -19,7 +19,6 @@
 /* Layout: tabs → year chips → sticky part switcher → one part at a time (Overview, Trophies, Habits, Taste, Collection) */
 .notice { background: var(--accent-soft); border: 1px solid var(--accent); border-radius: 8px; padding: 8px 12px; font-size: 13.5px; margin: 0; }
 
-
 .lvl { display: grid; gap: 8px; font-size: 14px; color: var(--muted); }
 .lvl > div:first-child { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 14px; } .lvl b { color: var(--fg); font-weight: 600; }
 
@@ -27,21 +26,20 @@
 .head { display: flex; align-items: baseline; justify-content: space-between; gap: 4px 12px; flex-wrap: wrap; }
 @media (max-width: 640px) { .tops { grid-template-columns: 1fr; } }
 .top { display: grid; gap: 8px; align-content: start; min-width: 0; }
-.top ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
-.cover { width: 44px; height: 44px; border-radius: 7px; font-size: 15px; }
+
 .dot { margin-right: 3px; vertical-align: 1px; }
 .tbl th:not(:first-child) { text-align: right; }
 .tbl tr:last-child td { border-bottom: 0; }
-.top li { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; display: grid; grid-template-columns: 20px 44px 1fr auto; gap: 10px; align-items: center; }
-.top li.rare { grid-template-columns: 20px 44px 1fr auto; }
+.top li { grid-template-columns: 20px 52px minmax(0, 1fr) auto; gap: 12px; }
+
 .top li.rare .cover img { border-radius: 7px; }
 .rank { font: 700 22px var(--display); color: var(--muted); text-align: center; }
 .top li:first-child .rank { color: var(--accent); }
 .tname { min-width: 0; display: grid; gap: 2px; }
-.tname b { font-weight: 600; line-height: 1.2; overflow-wrap: anywhere; }
-.tname small { color: var(--muted); font-size: 12px; display: flex; gap: 0 8px; flex-wrap: wrap; }
+.tname b { font-weight: 600; font-size: 16px; line-height: 1.25; overflow-wrap: anywhere; }
+.tname small { color: var(--muted); font-size: 13px; display: flex; gap: 0 8px; flex-wrap: wrap; }
 .tval { font: 600 24px var(--display); text-align: right; line-height: 1; }
-.tval small { display: block; font: 11px var(--body); color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+.tval small { display: block; font: 12.5px var(--body); color: var(--muted); }
 
 .chart { position: relative; }
 .chart svg { display: block; width: 100%; height: auto; overflow: visible; }
@@ -65,7 +63,7 @@
 @media (max-width: 560px) { .facts4 { grid-template-columns: 1fr 1fr; } }
 .facts4 div { display: grid; min-width: 0; }
 .facts4 b { font: 600 24px/1.1 var(--display); }
-.facts4 span { font-size: 11px; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); }
+.facts4 span { font-size: 12.5px; color: var(--muted); }
 .big { margin: 0; font-size: 16px; line-height: 1.3; } .big b { font: 600 32px/1 var(--display); }
 .callout { margin: 0; background: var(--accent-soft); border-radius: 8px; padding: 8px 12px; font-size: 14px; }
 .hm { display: grid; grid-template-columns: 30px repeat(24, 1fr); gap: 2px; align-items: center; }
@@ -131,13 +129,7 @@
 .radar .shape { fill: color-mix(in srgb, var(--bar) 30%, transparent); stroke: var(--bar); stroke-width: 2; }
 .radar .rdot { fill: var(--bar); stroke: var(--surface); stroke-width: 1.5; }
 .radar .rlabel { fill: var(--fg); font: 600 14px var(--body); }
-.hof { list-style: none; margin: 0 -14px; padding: 0 14px 4px; display: grid; grid-auto-flow: column; grid-auto-columns: 112px; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 14px; scrollbar-width: thin; }
-.hof li { display: grid; gap: 4px; min-width: 0; align-content: start; scroll-snap-align: start; }
-.hcover { position: relative; aspect-ratio: 1; max-width: 100%; border-radius: 10px; overflow: hidden; background: var(--accent-soft); display: grid; place-items: center; font: 600 18px var(--display); color: var(--accent); }
-.hcover img { width: 100%; height: 100%; object-fit: cover; }
-.hrank { position: absolute; top: 4px; left: 4px; background: var(--fg); color: var(--bg); font: 700 13px var(--display); border-radius: 4px; padding: 0 6px; }
-.hscore { position: absolute; bottom: 4px; right: 4px; background: var(--accent); color: var(--on-accent); font: 700 15px var(--display); border-radius: 5px; padding: 1px 6px; }
-.hname { font-size: 12px; line-height: 1.25; overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+
 .chart .line { fill: none; stroke: var(--bar); stroke-width: 2; }
 .chart .proj { fill: none; stroke: var(--bar); stroke-width: 2; stroke-dasharray: 5 4; opacity: .7; }
 .chart .end, .chart .hov { fill: var(--accent); stroke: var(--surface); stroke-width: 2; }
@@ -157,7 +149,7 @@
 .sr-bar { display: flex; gap: 8px; align-items: center; }
 .sr-bar .bar { flex: 0 1 200px; height: 6px; background: var(--grid); border-radius: 3px; overflow: hidden; }
 .sr-bar .bar i { display: block; height: 100%; background: var(--bar); }
-.panel ul { margin: 0; padding-left: 18px; display: grid; gap: 4px; font-size: 14px; }
+.panel ul:not(.genres, .series, .ms) { margin: 0; padding-left: 18px; display: grid; gap: 4px; font-size: 14px; }
 details.fold > summary { cursor: pointer; list-style: none; color: var(--accent); font-weight: 600; font-size: 14px; }
 details.fold > summary::-webkit-details-marker { display: none; }
 details.fold > summary::after { content: " ▸"; } details.fold[open] > summary::after { content: " ▾"; }
@@ -168,11 +160,11 @@ details.fold[open] > summary { margin-bottom: 8px; }
 .sh-bars { display: grid; grid-template-columns: repeat(24, 1fr); gap: 2px; align-items: end; height: 70px; }
 .sh-b { background: var(--bar); border-radius: 2px 2px 0 0; display: block; min-height: 2px; }
 .sh-x { display: flex; justify-content: space-between; font: 11px var(--mono); color: var(--muted); }
-.digest { margin-bottom: 4px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px; display: grid; gap: 8px; }
+.digest { margin-bottom: 4px; background: var(--surface); border-radius: var(--radius); padding: 14px; display: grid; gap: 8px; }
 .digest p { margin: 0; font-size: 14px; }
 .dg-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; }
 .dg-figs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
-.dg-figs div { display: grid; } .dg-figs b { font: 600 26px/1 var(--display); } .dg-figs span { font-size: 11px; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); }
+.dg-figs div { display: grid; } .dg-figs b { font: 600 26px/1 var(--display); } .dg-figs span { font-size: 12.5px; color: var(--muted); }
 .dg-goals { color: var(--muted); }
 .viz-link { display: grid; grid-template-columns: 44px 1fr auto; gap: 12px; align-items: center; padding: 12px 14px; border-radius: var(--radius); text-decoration: none; color: #eef2ff;
   background: radial-gradient(circle at 15% 50%, #3b2f8f 0, #10162e 55%, #05070f 100%); margin-bottom: 4px; font-size: 22px; }
@@ -398,7 +390,6 @@ function rarest(y) {
       <span class="tval num">${r.r}%<small>of players</small></span></li>`).join("")
     : `<p class="empty">${DATA.games.some(g => g.rare && g.rare.length) ? "No trophies earned in this period." : "Trophy rarity appears after the next refresh."}</p>`;
 }
-
 
 const beatTime = x => x.hltb?.extra || x.hltb?.main || null;   // HowLongToBeat Main + Extras (Main Story if missing)
 /* ---------- extra data: flags, ratings ---------- */
@@ -830,7 +821,7 @@ function treemap(y) {
   for (const b of boxes) {
     const pad = 2, head = b.h > 34 && b.w > 60 ? 16 : 0;
     s += `<rect class="tm-group" x="${b.x + 1}" y="${b.y + 1}" width="${Math.max(0, b.w - 2)}" height="${Math.max(0, b.h - 2)}"/>`;
-    if (head) s += `<text class="tm-glabel" x="${b.x + 6}" y="${b.y + 13}">${esc(b.name)} · ${fmt(b.v)} h</text>`;
+    if (head) s += `<text class="tm-glabel" x="${b.x + 6}" y="${b.y + 13}">${esc(((full, room) => full.length <= room ? full : b.name.length <= room ? b.name : b.name.slice(0, Math.max(1, room - 1)) + "…")(`${b.name} · ${fmt(b.v)} h`, Math.floor((b.w - 8) / 6.3)))}</text>`;
     // small games merged so tiles stay readable
     const big = b.gs.filter(g => g.v / total >= 0.004), small = b.gs.filter(g => g.v / total < 0.004);
     const items = [...big.map(g => ({ v: g.v, g })), ...(small.length ? [{ v: sum(small.map(g => g.v)), more: small.length }] : [])];
@@ -880,7 +871,6 @@ function studios(y) {
     ${how(`Ranked by your hours${y === "all" ? "" : ` in ${y} (est.)`}. MC (Metacritic) and "You" (your rating) are averages over their games. Studios from Wikidata.`)}`
     : `<p class="empty">No playtime with a known studio in this period.</p>`;
 }
-
 
 /* ---------- 9. Trophy calendar ---------- */
 function trophyCalendar(y) {
@@ -967,14 +957,13 @@ function hallOfFame(y) {
   const pool = y === "all" ? DATA.games : period(y).map(r => r.g);
   $("hofNote").textContent = y === "all" ? "Your top 10 of all time · swipe" : `Your top 10 among games played in ${y} · swipe`;
   const top = pool.map(x => ({ x, r: ratingOf(x) })).filter(o => o.r).sort((a, b) => b.r.score - a.r.score || (b.x.hours || 0) - (a.x.hours || 0)).slice(0, 10);
-  $("hof").innerHTML = top.length >= 3 ? `<ol class="hof" tabindex="0" aria-label="Hall of fame, scroll sideways">${top.map((o, i) => `<li><span class="hcover">${pic(o.x.image, o.x.name)}<span class="hrank">${i + 1}</span><span class="hscore">${o.r.score}</span></span><span class="hname">${esc(o.x.name)}</span></li>`).join("")}</ol>`
+  $("hof").innerHTML = top.length >= 3 ? `<ol class="hof" tabindex="0" aria-label="Hall of fame, scroll sideways">${top.map((o, i) => `<li><span class="hcover">${pic(o.x.image, o.x.name)}<span class="hrank">${i + 1}</span><span class="on-art mine ${scoreTone(o.r.score)}">${o.r.score}</span></span><span class="hname">${esc(o.x.name)}</span></li>`).join("")}</ol>`
     : `<p class="empty">${y === "all" ? "Rate at least 3 games to build your hall of fame." : `Fewer than 3 games you played in ${y} are rated yet.`}</p>`;
 }
 
 function extras3(y) { trophyCalendar(y); tasteMap(); ratingPatterns(); hallOfFame(y); }
 
 function extras2(y) { extras3(y); levelHistory(y); rarityProfile(y); releaseLag(y); finishRate(y); treemap(y); seriesView(); studios(y); }
-
 
 function niceStep(raw) {
   const p = 10 ** Math.floor(Math.log10(Math.max(raw, 1)));

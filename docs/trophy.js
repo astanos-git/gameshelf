@@ -1,5 +1,6 @@
 /* Game Shelf: trophy icons in the four PSN grades, and a level badge. Our own drawings, returned as inline SVG.
    trophyIcon(grade, size, label), platIcon(size, label), levelIcon(grade, size) */
+const scoreTone = s => s == null ? "none" : s >= 75 ? "good" : s >= 50 ? "mid" : "bad";   // colour class of a score out of 100
 let platIconN = 0;
 const METAL = {   // light, base, shine, shade, outline
   platinum: ["#f4f9ff", "#a9c6ee", "#dbe9fc", "#6488c2", "#4f71a8"],
