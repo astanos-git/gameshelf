@@ -1,6 +1,6 @@
 {
 "blocked": {
-"truetrophies": "403 at https://www.truetrophies.com/searchresults.aspx?search=Hollow+Knight"
+"truetrophies": "429 at https://www.truetrophies.com/searchresults.aspx?search=VANQUISH"
 },
 "games": {
 "007 First Light": {
@@ -1937,10 +1937,24 @@
 },
 "Darwin's Paradox!": {
 "checked": {
+"guides100": "2026-12-22",
 "powerpyx": "2026-12-21"
 },
-"combined": {},
+"combined": {
+"difficulty": 1.0,
+"hours": 10,
+"missable": 0,
+"playthroughs": 1
+},
 "sources": {
+"guides100": {
+"difficulty": 1.0,
+"hours": 10,
+"hours_text": "10",
+"missable": 0,
+"playthroughs": 1,
+"url": "https://www.100pguides.com/trophy-guides/darwins-paradox"
+},
 "powerpyx": null
 }
 },
@@ -4979,10 +4993,24 @@
 },
 "MIO: Memories in Orbit": {
 "checked": {
+"guides100": "2026-12-22",
 "powerpyx": "2026-11-30"
 },
-"combined": {},
+"combined": {
+"difficulty": 6.0,
+"hours": 22,
+"missable": 0,
+"playthroughs": 1
+},
 "sources": {
+"guides100": {
+"difficulty": 6.0,
+"hours": 22,
+"hours_text": "20–25",
+"missable": 0,
+"playthroughs": 1,
+"url": "https://www.100pguides.com/trophy-guides/mio-memories-in-orbit-trophy-guide"
+},
 "powerpyx": null,
 "truetrophies": null
 }
@@ -7957,15 +7985,23 @@
 },
 "The Midnight Walk": {
 "checked": {
+"guides100": "2026-12-22",
 "powerpyx": "2026-12-21",
 "truetrophies": "2026-10-28"
 },
 "combined": {
+"difficulty": 2.0,
 "hours": 7,
-"missable": 0,
-"missable_src": "truetrophies"
+"missable": 0
 },
 "sources": {
+"guides100": {
+"difficulty": 2.0,
+"hours": 7,
+"hours_text": "7",
+"missable": 0,
+"url": "https://www.100pguides.com/guides/the-midnight-walk-platinum-trophy-guide"
+},
 "powerpyx": null,
 "truetrophies": {
 "hours": 7,
@@ -9153,5 +9189,5 @@
 }
 }
 },
-"updated_at": "2026-12-22T20:17:58+00:00"
+"updated_at": "2026-12-22T20:23:27+00:00"
 }
