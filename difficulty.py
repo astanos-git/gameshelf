@@ -202,7 +202,7 @@ def powerpyx(names: list[str]) -> dict | None:
 def truetrophies(names: list[str], platforms: list[str]) -> dict | None:
     answered = False
     for q in dict.fromkeys(search_name(n) for n in names):
-        r = fetch(f"https://www.truetrophies.com/searchresults.aspx?search={quote_plus(q)}")
+        r = fetch(f"https://www.truetrophies.com/searchresults.aspx?search={quote_plus(q)}", delay=4)
         if not r:
             continue
         games = list(dict.fromkeys(re.findall(r'href="/game/([^/"]+)/trophies"', r.text)))
@@ -216,7 +216,7 @@ def truetrophies(names: list[str], platforms: list[str]) -> dict | None:
             print(f"    TrueTrophies: no match for {q!r} among {len(games)} games listed ({', '.join(games[:3])})")
         for _, g in sorted(cands)[:1]:
             url = f"https://www.truetrophies.com/game/{g}/trophies"
-            page = fetch(url)
+            page = fetch(url, delay=4)
             if not page:
                 continue
             t = " ".join(text_of(page.text).split())
@@ -236,6 +236,11 @@ def truetrophies(names: list[str], platforms: list[str]) -> dict | None:
             if out.get("hours"):
                 return {**out, "url": url}
             print(f"    TrueTrophies: {g} has no completion time ({len(t)} characters of text)")
+            if not getattr(truetrophies, "shown", False):        # diagnostic: what does such a page say?
+                truetrophies.shown = True
+                print("    TTPAGE", t[:2600])
+                rb = S.get("https://www.truetrophies.com/robots.txt", timeout=25)
+                print("    TTROBOTS", rb.status_code, " | ".join(rb.text.split("\n"))[:2500])
     if not answered:
         # Searches that list no game at all are what TrueTrophies serves while it throttles us:
         # don't record them as "no guide", or the game wouldn't be retried for a month
