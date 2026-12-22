@@ -209,6 +209,7 @@ def tt_page(page: str) -> dict:
     if m:
         num = lambda v: float(v.replace(",", "")) if v else None
         lo, hi = num(m.group(1)), num(m.group(2))
+    if m and (hi or lo) > 0.5:         # "between 0 and 0.5 hours" is what it says without real votes (Destiny 2, Stranded Deep)
         out["hours"] = max(1, round((lo + hi) / 2 if hi else lo))
         out["hours_text"] = f"{lo:g}–{hi:g}" if hi and hi > lo else f"{lo:g}"
     m = re.search(r"\bMissable (\d+)\b", t)
@@ -236,12 +237,24 @@ def tt_readable() -> bool:
     return TT_READABLE
 
 
+def tt_names(names: list[str]) -> list[str]:
+    """Names the way TrueTrophies lists them: its search finds nothing for "Dragon Age : The Veilguard" (space left by a TM)."""
+    out = []
+    for n in names:
+        n = re.sub(r"\s+([:,])", r"\1", search_name(n))
+        n = re.sub(r"^AC (?=[A-Z])", "Assassin's Creed ", n)
+        n = re.sub(r"(?i)\s+starring .*$", "", n)
+        out += [n] + ([m.group(1)] if (m := re.match(r"(.+ \d+): ", n)) else [])        # DEATH STRANDING 2: ON THE BEACH
+    return list(dict.fromkeys(out))
+
+
 def truetrophies(names: list[str], platforms: list[str]) -> dict | None:
+    names = tt_names(names)
     answered = False
     digits = lambda v: re.findall(r"\d+", v)
     plain = lambda n: " ".join(ROMAN.get(w, w) for w in re.sub(r"^marvels? ", "", norm(n).replace("marvel s ", "marvels ")).split())
     wanted = {plain(search_name(n)) for n in names} | {plain(n) for n in names}
-    for q in dict.fromkeys(search_name(n) for n in names):
+    for q in names:
         r = fetch(f"https://www.truetrophies.com/searchresults.aspx?search={quote_plus(q)}", delay=4)
         if not r:
             continue
@@ -352,6 +365,9 @@ def combine(src: dict) -> dict:
     vals = [v for v in src.values() if v]
     pick = lambda k: [v[k] for v in vals if v.get(k) is not None]
     d, h = pick("difficulty"), pick("hours")
+    px, tt = ((src.get(k) or {}).get("hours") for k in ("powerpyx", "truetrophies"))
+    if px and tt and max(px, tt) > 3 * min(px, tt):      # not the same thing measured (HITMAN 2: 40-50 h vs 2-3 h): trust the guide
+        h = [px]
     out = {}
     if d:
         out["difficulty"] = round(sum(d) / len(d), 1)
