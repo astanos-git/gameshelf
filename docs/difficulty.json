@@ -1,5 +1,7 @@
 {
-"blocked": {},
+"blocked": {
+"truetrophies": "403 at https://www.truetrophies.com/searchresults.aspx?search=BATMAN+%3A+ARKHAM+KNIGHT"
+},
 "games": {
 "007 First Light": {
 "checked": {
@@ -9190,5 +9192,5 @@
 }
 }
 },
-"updated_at": "2026-12-22T20:26:44+00:00"
+"updated_at": "2026-12-22T20:28:07+00:00"
 }
