@@ -17,6 +17,15 @@ DESCRIPTION:About 16 h left at ~1.7 h/week. Moves as you play.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:release-exodus@gameshelf
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:⭐ Exodus is out
+DESCRIPTION:On your wishlist.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:release-final-fantasy-vii-revelations@gameshelf
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270408
@@ -47,16 +56,6 @@ URL:https://rawg.io/games/kena-scars-of-kosmora
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:release-ananta@gameshelf
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:🗓 ananta is out
-DESCRIPTION:Your taste: open world\, spider-man
-URL:https://rawg.io/games/ananta
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:release-titan-quest-2@gameshelf
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270119
@@ -77,16 +76,6 @@ URL:https://rawg.io/games/until-dawn-2-2
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:release-metro-2039@gameshelf
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270204
-DTEND;VALUE=DATE:20270205
-SUMMARY:🗓 Metro 2039 is out
-DESCRIPTION:The Game Awards 2026: new trailer
-URL:https://rawg.io/games/metro-2039
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:release-tomb-raider-legacy-of-atlantis@gameshelf
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270212
@@ -97,16 +86,6 @@ URL:https://rawg.io/games/tomb-raider-legacy-of-atlantis
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:release-fable2020@gameshelf
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270223
-DTEND;VALUE=DATE:20270224
-SUMMARY:🗓 Fable is out
-DESCRIPTION:Big release\, much awaited
-URL:https://rawg.io/games/fable2020
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:release-the-expanse-osiris-reborn@gameshelf
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270327
@@ -114,25 +93,6 @@ DTEND;VALUE=DATE:20270328
 SUMMARY:🗓 The Expanse: Osiris Reborn is out
 DESCRIPTION:Big release\, much awaited
 URL:https://rawg.io/games/the-expanse-osiris-reborn
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:release-no-rest-for-the-wicked-2024@gameshelf
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270331
-DTEND;VALUE=DATE:20270401
-SUMMARY:🗓 No Rest for the Wicked is out
-DESCRIPTION:Your taste: atmospheric\, exploration
-URL:https://rawg.io/games/no-rest-for-the-wicked-2024
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:release-exodus@gameshelf
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270407
-DTEND;VALUE=DATE:20270408
-SUMMARY:🗓 Exodus is out
-DESCRIPTION:The Game Awards 2026: sci-fi RPG from ex-BioWare developers\, new trailer and a free demo
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

@@ -1041,7 +1041,7 @@
   }
  },
  "god-of-war-laufey": {
-  "added": 54,
+  "added": 55,
   "art": "https://media.rawg.io/media/games/d9e/d9e30f2182a8535a0ef02949dfb1ffed.jpg",
   "description": "",
   "developer_ids": [
@@ -1412,7 +1412,7 @@
   }
  },
  "judas-2": {
-  "added": 124,
+  "added": 125,
   "art": "https://media.rawg.io/media/screenshots/3ac/3acdf801848b38008fe6635c9ca873a3.jpg",
   "description": "A disintegrating starship. A desperate escape plan. You are the mysterious and troubled Judas. Your only hope for survival is to make or break alliances with your worst enemies. Will you work together to fix what you broke – or will you leave it to burn?",
   "developer_ids": [
@@ -1454,7 +1454,7 @@
   }
  },
  "kena-scars-of-kosmora": {
-  "added": 67,
+  "added": 68,
   "art": "https://media.rawg.io/media/screenshots/fbd/fbd47013add2bd8363dc65e989c208d9.jpg",
   "description": "In Kena: Scars of Kosmora, Kena is older and renowned as a Spirit Guide. In hopes of finding answers to the affliction she has endured all her life, Kena travels to the mysterious island of Kosmora. Home to distinct cultures and regions, Kosmora is full of buried secrets from a tragic past.",
   "developer_ids": [
@@ -2084,6 +2084,54 @@
   "tba": false,
   "website": "https://www.activision.com/games/call-of-duty/call-of-duty-modern-warfare-remastered"
  },
+ "moonscars": {
+  "added": 625,
+  "art": "https://media.rawg.io/media/screenshots/4b8/4b8ab720f5f3d7d1e729767c75f616fd.jpg",
+  "description": "Push the limits of your combat skills, and master new abilities to progress through an unforgiving nonlinear 2D world. Face off against the relentless darkness that seeks to destroy you. In Moonscars, every death is a lesson learnt—and as you overcome each challenge, new truths will be revealed.",
+  "developer_ids": [
+   [
+    375241,
+    "Black Mermaid"
+   ]
+  ],
+  "developers": [
+   "Black Mermaid"
+  ],
+  "esrb": null,
+  "hook": "Push the limits of your combat skills, and master new abilities to progress through an unforgiving nonlinear 2D world.",
+  "loved": 69,
+  "metacritic": null,
+  "movies": [],
+  "name": "Moonscars",
+  "playtime": 2,
+  "publishers": [
+   "Humble Games"
+  ],
+  "rating": 3.66,
+  "ratings_count": 31,
+  "reception": {
+   "text": "According to review aggregator website Metacritic, the PC version of Moonscars has received \"generally favorable reviews\", while the PlayStation 5 and Switch versions have received \"Mixed or average reviews\". Nintendo World Report rated the game a 5/10, praising the game's art style and options in combat, but criticizing the high level of difficulty and the rarity of the Gland items.",
+   "url": "https://en.wikipedia.org/wiki/Moonscars"
+  },
+  "released": "2022-09-27",
+  "shots": [
+   "https://media.rawg.io/media/resize/1280/-/screenshots/2fc/2fc64ddebce69daa24bf0e27ab54de98.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/d50/d50cd64b2f0206f7a4bb8c8d06b1f3de.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/d0b/d0ba3e3a462459eacae042dd01f4c0d2.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/537/537f87f83030c56f27e576f676e844e9.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/1e8/1e8b1909a00939fc89cfaa33afd98b4d.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/af1/af1b7c306a1bbea09b300e8ce019066f.jpg"
+  ],
+  "tba": false,
+  "v": 2,
+  "website": "https://store.steampowered.com/app/1374970/Moonscars/",
+  "yt": {
+   "channel": "IGN",
+   "checked": "2026-12-22",
+   "id": "eSYal5lmPyA",
+   "title": "Moonscars - Official Launch Trailer"
+  }
+ },
  "mouse-pi-for-hire": {
   "added": 156,
   "art": "https://media.rawg.io/media/screenshots/b64/b64a2dfac70e48fb87503c72ba8ffca0.jpg",
@@ -2435,7 +2483,7 @@
   }
  },
  "prince-of-persia-the-sands-of-time-remake": {
-  "added": 1057,
+  "added": 1058,
   "art": "https://media.rawg.io/media/screenshots/997/997d1f79363dd5e440bff6a6c8d4b187.jpg",
   "description": "The Prince has returned! Experience the classic tale that redefined action-adventure gaming in this full-scale remake for a new generation. - You are the Prince of Persia. Embark on a journey to save your kingdom from the treacherous Vizier. - Master the Sands of Time and use your dagger to reverse, accelerate, freeze, and slow time itself. - Fight cursed enemies and solve puzzles along the way.",
   "developer_ids": [
@@ -3031,7 +3079,7 @@
   "website": "http://elderscrolls.com/"
  },
  "the-expanse-osiris-reborn": {
-  "added": 69,
+  "added": 70,
   "art": "https://media.rawg.io/media/screenshots/676/676565b4628547e14d7b4467b4bf5921.jpg",
   "description": "The Expanse: Osiris Reborn is a third-person Action RPG set in the world of The Expanse. You are not a hero, but a simple mercenary who found himself in the wrong place at the wrong time. Assemble a team, break through the web of lies and leave your mark on the history of the solar system.",
   "developer_ids": [
@@ -3268,7 +3316,7 @@
   }
  },
  "tomb-raider-catalyst": {
-  "added": 89,
+  "added": 90,
   "art": "https://media.rawg.io/media/screenshots/384/384cf40349a6a05dcdad3291582b46ef.jpg",
   "description": "Tomb Raider: Catalyst marks a bold direction for the series as Lara Croft embarks on a new adventure across Northern India. Tomb Raider: Catalyst is set in the wake of a mythical cataclysm that has unleashed ancient secrets and awakened the mysterious forces that guard them.",
   "developer_ids": [
@@ -3306,7 +3354,7 @@
   }
  },
  "tomb-raider-legacy-of-atlantis": {
-  "added": 129,
+  "added": 130,
   "art": "https://media.rawg.io/media/games/c2b/c2b8a3ef89b3edd35c1804dc0d68d7bb.jpg",
   "description": "",
   "developer_ids": [
