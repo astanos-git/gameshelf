@@ -164,6 +164,20 @@
   "tba": true,
   "url": "https://rawg.io/games/intergalactic-the-heretic-prophet"
  },
+ "katana-zero": {
+  "added": "2026-12-22T07:36:44Z",
+  "genres": [
+   "Action",
+   "Indie",
+   "Platformer"
+  ],
+  "image": "https://media.rawg.io/media/games/d37/d37e110ddcc0bd52d99f0f647b737a0a.jpg",
+  "length": 5,
+  "metacritic": 83,
+  "name": "Katana ZERO",
+  "released": "2019-04-17",
+  "url": "https://rawg.io/games/katana-zero"
+ },
  "kena-scars-of-kosmora": {
   "added": "2026-12-01T07:15:01Z",
   "genres": [
@@ -218,6 +232,23 @@
   "name": "Mina the Hollower",
   "released": "2026-05-28",
   "url": "https://rawg.io/games/mina-the-hollower"
+ },
+ "moonscars": {
+  "added": "2026-12-22T07:36:44Z",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Fighting"
+  ],
+  "image": "https://media.rawg.io/media/screenshots/236/236729a999d0be4cb3c60297d264492a.jpg",
+  "length": 2,
+  "name": "Moonscars",
+  "platforms": [
+   "PS4",
+   "PS5"
+  ],
+  "released": "2022-09-27",
+  "url": "https://rawg.io/games/moonscars"
  },
  "owlboy": {
   "added": "2026-10-05T05:02:35Z",
