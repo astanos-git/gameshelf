@@ -9,7 +9,7 @@ const GP = (() => {
   const fmtH = h => h >= 10 ? Math.round(h) + " h" : (Math.round(h * 2) / 2) + " h";
   const mcClass = m => m == null ? "none" : m >= 75 ? "good" : m >= 50 ? "mid" : "bad";
   const api = { ratings: {}, queue: [], difficulty: {} };
-  const SRC = { psthc: "PSTHC", powerpyx: "PowerPyx", truetrophies: "TrueTrophies" };
+  const SRC = { psthc: "PSTHC", powerpyx: "PowerPyx", guides100: "100% Guides", truetrophies: "TrueTrophies" };
   // PSTHC can't be read automatically (bot protection): link to its guide, found by DuckDuckGo's "first result" search
   const psthcUrl = name => `https://duckduckgo.com/?q=${encodeURIComponent("\\ site:psthc.fr " + name + " guide trophées")}`;
   // Platinum difficulty from trophy guides (difficulty.json, weekly): "Platinum 3/10 · ~120 h · 10 missable · 2 playthroughs"

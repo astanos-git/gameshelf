@@ -3,6 +3,7 @@
 Sources (public pages; neither has an official API):
 - PowerPyx      www.powerpyx.com: the roadmap at the top of each trophy guide (difficulty /10, time to platinum,
                 missable / online / glitched trophies, minimum playthroughs).
+- 100% Guides   www.100pguides.com: few games, but it reads fine. Only used when PowerPyx (and PSTHC) have no guide.
 - TrueTrophies  www.truetrophies.com: community completion time and the number of missable trophies.
 PSNProfiles and PlayStationTrophies.org were tried too, but they block GitHub's servers (HTTP 403).
 
@@ -35,7 +36,8 @@ ROOT = Path(__file__).parent
 OUT = ROOT / "docs" / "difficulty.json"
 OVERRIDES = ROOT / "overrides.json"
 RETRY_DAYS = 30
-UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_5) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Safari/605.1.15",
+# Say who we are: a small personal dashboard, not a browser. Sites that don't want it can refuse it.
+UA = {"User-Agent": "GameShelf/1.0 (personal PSN dashboard; +https://github.com/astanos-git/gameshelf)",
       "Accept": "text/html,application/xhtml+xml,application/json;q=0.9,*/*;q=0.8", "Accept-Language": "en-GB,en;q=0.9"}
 
 
@@ -250,8 +252,40 @@ def from_url(url: str) -> dict | None:
     return {**found, "url": url} if found.get("difficulty") is not None or found.get("hours") else None
 
 
-SOURCES = {"powerpyx": lambda g: from_url(g["guide"]) if g.get("guide") else None if g.get("no_guide") else powerpyx(g["names"]), "truetrophies": lambda g: truetrophies(g["names"], g.get("platforms", []))}
-LABELS = {"powerpyx": "PowerPyx", "truetrophies": "TrueTrophies"}
+GUIDES_100P: list[str] | None = None      # its guide addresses, from the sitemap, read once per run and only when needed
+
+
+def guides100(names: list[str]) -> dict | None:
+    global GUIDES_100P
+    if GUIDES_100P is None:
+        r = fetch("https://www.100pguides.com/sitemap.xml")
+        GUIDES_100P = re.findall(r"<loc>(https://www\.100pguides\.com/(?:trophy-guides/[^<]+|guides/[^<]+-platinum-trophy-guide))</loc>", r.text) if r else []
+    want = {slugify(n) for n in names}
+    for url in GUIDES_100P:
+        if re.sub(r"(-(platinum|trophy|guide|wiki))+$", "", url.rsplit("/", 1)[-1]) not in want:      # the exact name: "mortal-shell-2" isn't Mortal Shell
+            continue
+        page = fetch(url)
+        t = " ".join(text_of(page.text).split()) if page else ""
+        d = re.search(r"(?i)\bdifficulty:\s*(\d+(?:\.\d+)?)(?:\s*[-–]\s*(\d+(?:\.\d+)?))?\s*/\s*10", t)
+        if not d:
+            continue
+        out = {"difficulty": round((float(d.group(1)) + float(d.group(2) or d.group(1))) / 2, 1), "url": url}
+        h = re.search(r"(?i)time to platinum:\s*(\d+)(?:\s*[-–]\s*(\d+))?\s*\+?\s*h", t)
+        if h:
+            lo, hi = int(h.group(1)), int(h.group(2) or h.group(1))
+            out |= {"hours": round((lo + hi) / 2), "hours_text": f"{lo}–{hi}" if hi > lo else str(lo)}
+        m = re.search(r"(?i)missable trophies:\s*(\d+|none|no)\b", t)
+        if m:
+            out["missable"] = int(m.group(1)) if m.group(1).isdigit() else 0
+        m = re.search(r"(?i)playthroughs? needed:\s*(\d+)", t)
+        if m:
+            out["playthroughs"] = int(m.group(1))
+        return out
+    return None
+
+
+SOURCES = {"powerpyx": lambda g: from_url(g["guide"]) if g.get("guide") else None if g.get("no_guide") else powerpyx(g["names"]), "truetrophies": lambda g: truetrophies(g["names"], g.get("platforms", [])), "guides100": lambda g: None if g.get("no_guide") else guides100(g["names"])}
+LABELS = {"powerpyx": "PowerPyx", "truetrophies": "TrueTrophies", "guides100": "100% Guides"}
 
 
 # ---------------------------------------------------------------- main
@@ -280,6 +314,8 @@ def combine(src: dict) -> dict:
         if p.get("missable") is not None:
             out.pop("missable_src", None)
         return out
+    if src.get("powerpyx"):       # 100% Guides only stands in when PowerPyx has nothing
+        src = {k: v for k, v in src.items() if k != "guides100"}
     vals = [v for v in src.values() if v]
     pick = lambda k: [v[k] for v in vals if v.get(k) is not None]
     d, h = pick("difficulty"), pick("hours")
@@ -292,7 +328,7 @@ def combine(src: dict) -> dict:
     # It answers for the platinum: base game only, and a trophy you can still get through chapter select isn't missable.
     # TrueTrophies counts every trophy its users tagged, DLC included, even when chapter select fixes it, so its number
     # is often higher (Neva: 0 vs 1, Rise of the Tomb Raider: 0 vs 25). It only fills the gap when PowerPyx has no guide.
-    main = next((src[k] for k in ("powerpyx",) if src.get(k)), None)
+    main = next((src[k] for k in ("powerpyx", "guides100") if src.get(k)), None)
     for k in ("missable", "online", "glitched", "playthroughs"):
         if main and main.get(k) is not None:
             out[k] = main[k]
@@ -401,7 +437,7 @@ def main() -> None:
         info = guide_info(g, names_override)
         touched = False
         for key, fn in SOURCES.items():
-            if key in blocked or entry["sources"].get(key):
+            if key in blocked or entry["sources"].get(key) or (key == "guides100" and entry["sources"].get("powerpyx")):
                 continue
             last = entry["checked"].get(key)
             if last and (today - date.fromisoformat(last)).days < RETRY_DAYS:
@@ -417,6 +453,8 @@ def main() -> None:
                 continue
             except Exception as e:      # one bad page shouldn't stop the run
                 print(f"  {LABELS[key]} failed for {g['name']!r}: {e}")
+                continue
+            if key == "guides100" and not res:      # looked up in a list we already have: no need to wait a month before trying again
                 continue
             entry["checked"][key] = today.isoformat()
             entry["sources"][key] = res
@@ -445,7 +483,7 @@ def main() -> None:
     with_psthc(store)
     OUT.write_text(json.dumps(store, ensure_ascii=False, indent=0, sort_keys=True))
     have = sum(1 for e in store["games"].values() if e.get("combined", {}).get("difficulty") is not None)
-    pending = sum(1 for g in games if any(not store["games"].get(g["name"], {}).get("checked", {}).get(k) for k in SOURCES))
+    pending = sum(1 for g in games if any(not store["games"].get(g["name"], {}).get("checked", {}).get(k) for k in SOURCES if k != "guides100"))
     print(f"::notice::Platinum difficulty: checked {done} games this run · "
           + " · ".join(f"{LABELS[k]} {v['found']} found / {v['missing']} not found" + (f" / {v['unsure']} unclear, retried next run" if v.get('unsure') else "") + (" (blocked)" if k in blocked else "") for k, v in stats.items())
           + f" · {have} games rated in total · {pending} still to check")
