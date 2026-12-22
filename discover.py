@@ -268,7 +268,7 @@ def main() -> None:
     found: dict[str, dict] = {}
     log: list[str] = []
     feedback = load(DOCS / "pick_feedback.json", {})
-    skip = lambda x: mine(x) or feedback.get(x["slug"], {}).get("feedback") == "down" \
+    skip = lambda x: mine(x) or feedback.get(x["slug"], {}).get("feedback") in ("down", "hide") \
         or ADULT & {t.get("slug") for t in x.get("tags") or []} or x.get("esrb_rating", {}) and (x.get("esrb_rating") or {}).get("slug") == "adults-only"
 
     def add(x: dict, cat: str, reason: str) -> bool:
@@ -377,7 +377,11 @@ def main() -> None:
         hits, by_name = 0, []
         for g in ev["games"]:
             reason = f"{ev['event']}: {g['why']}"
+            if feedback.get(re.sub(r"[^a-z0-9]+", "-", g["name"].lower()).strip("-"), {}).get("feedback") in ("down", "hide"):
+                continue
             x = event_match(g, key, today)
+            if x and feedback.get(x["slug"], {}).get("feedback") in ("down", "hide"):
+                continue
             if x:
                 plats = {p["platform"]["name"] for p in x.get("platforms") or []}
                 why_not = "you own it" if mine(x) else "already out" if not unreleased(x, today) else \

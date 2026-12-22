@@ -274,8 +274,8 @@ def apply_wish(body: str, created: str) -> str | None:
 
 
 def apply_feedback(body: str, created: str) -> str | None:
-    """👍 / 👎 on a weekly pick: "feedback: up|down|none" and "slug:"."""
-    m = re.search(r"^feedback:\s*(up|down|none)\s*$", body or "", re.M | re.I)
+    """👍 / 👎 on a weekly pick, or ✕ on a coming-soon game: "feedback: up|down|hide|none" and "slug:"."""
+    m = re.search(r"^feedback:\s*(up|down|hide|none)\s*$", body or "", re.M | re.I)
     if not m:
         return None
     slug = re.search(r"^slug:\s*([a-z0-9-]+)\s*$", body, re.M)
@@ -290,6 +290,8 @@ def apply_feedback(body: str, created: str) -> str | None:
     pick = next((p for p in _load(RECS, {}).get("picks", []) + _load(RECS.parent / "upcoming.json", {}).get("upcoming", []) if p["slug"] == slug), None) or store.get(slug) or {"name": slug}
     store[slug] = {"feedback": fb, "at": created, "name": pick.get("name"), "genres": pick.get("genres", []), "tags": pick.get("tags", [])}
     _save(FEEDBACK, store)
+    if fb == "hide":
+        return f"Removed {store[slug]['name']} from Coming soon. It won't come back. The dashboard updates in about a minute."
     return (f"Noted: you like the look of {store[slug]['name']}. Future picks will lean towards games like it."
             if fb == "up" else f"Noted: {store[slug]['name']} isn't for you. It won't be suggested again, and similar games will rank lower.") \
         + " The dashboard updates in about a minute."

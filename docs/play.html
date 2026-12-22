@@ -218,6 +218,9 @@ a.cal { text-decoration: none; color: var(--accent); font-weight: 600; }
 .list.compact .meta > span { flex: none; } .list.compact .meta > span:last-child { flex: 0 1 auto; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
 .list.compact .mc { width: 34px; height: 34px; font-size: 16px; }
 .list.compact .item > .detail { margin: 2px -10px -8px; }
+.sc-rms { display: flex; gap: 8px; flex-wrap: wrap; margin: 14px 0 0; }
+.sc-rm { font-size: 13px; color: var(--muted); text-decoration: none; border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; }
+.acts { display: flex; gap: 6px; align-items: center; }
 a.x { width: 30px; height: 30px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 50%; color: var(--muted); text-decoration: none; font-size: 13px; }
 a.x:hover { border-color: var(--accent); color: var(--accent); }
 a.x.add { color: var(--accent); border-color: var(--accent); font-size: 18px; font-weight: 600; }
@@ -755,7 +758,7 @@ function outLabel(slug, w) {   // "Out 12 Mar 2027" / "Release date TBA" for gam
 }
 const SOON_CATS = { all: "All", event: "Game Awards", soon: "Out soon", series: "Your series", studio: "Your studios", taste: "Your taste", big: "Big releases", indie: "Indie" };
 function comingSoon() {
-  const list = UPC.upcoming || [], today = new Date().toISOString().slice(0, 10), in60 = new Date(Date.now() + 60 * 864e5).toISOString().slice(0, 10);
+  const list = (UPC.upcoming || []).filter(x => !["down", "hide"].includes(FEEDBACK[x.slug]?.feedback)), today = new Date().toISOString().slice(0, 10), in60 = new Date(Date.now() + 60 * 864e5).toISOString().slice(0, 10);
   $("soonSec").hidden = !list.length && !UPC.generated_at;
   list.forEach(x => { ITEMS[x.slug] = x; x.cats ||= [x.reason?.startsWith("Studio") ? "studio" : "series"];
     const yt = UPC.details?.[x.slug]?.yt?.id; if (!x.image && yt) x.image = `https://i.ytimg.com/vi/${yt}/mqdefault.jpg`; });   // not on RAWG yet: the trailer's thumbnail
@@ -775,7 +778,7 @@ function comingSoon() {
   $("soonList").innerHTML = shown.length ? shown.map(x => `<li class="item nomc tap" data-d="${esc(x.slug)}"><span class="cover">${pic(x.image, x.name)}</span>
       <span class="main"><span class="name">${esc(x.name)}</span>
         <span class="meta"><span class="out">${x.released && !x.tba ? fmtDay(x.released) : "TBA"}</span>${x.released && !x.tba && daysTo(x.released) > 0 && daysTo(x.released) <= 60 ? `<span class="soon-in">in ${daysTo(x.released)} d</span>` : ""}<span>${esc(x.reason)}</span></span></span>
-      ${WISH[x.slug] ? `<span class="wished" title="On your wishlist">★</span>` : repoUrl() ? `<a class="x add" href="${issueUrl(`Wishlist: add ${x.name}`, ["wish: add", ...(x.nameonly ? [] : [`slug: ${x.slug}`]), `name: ${x.name}`])}" target="_blank" rel="noopener" aria-label="Add ${esc(x.name)} to your wishlist" title="Add to wishlist">+</a>` : ""}</li>`).join("")
+      <span class="acts">${WISH[x.slug] ? `<span class="wished" title="On your wishlist">★</span>` : repoUrl() ? `<a class="x add" href="${issueUrl(`Wishlist: add ${x.name}`, ["wish: add", ...(x.nameonly ? [] : [`slug: ${x.slug}`]), `name: ${x.name}`])}" target="_blank" rel="noopener" aria-label="Add ${esc(x.name)} to your wishlist" title="Add to wishlist">+</a>` : ""}${repoUrl() ? `<a class="x" href="${issueUrl(`Pick ✕ ${x.name}`, ["feedback: hide", `slug: ${x.slug}`])}" target="_blank" rel="noopener" aria-label="Remove ${esc(x.name)} from Coming soon" title="Remove from Coming soon">✕</a>` : ""}</span></li>`).join("")
     : `<p class="empty">Nothing announced in this category right now.</p>`;
   $("soonMore").hidden = rows.length <= 8; $("soonMore").textContent = soonAll ? "Show fewer" : `Show all ${rows.length}`;
   reopen();
@@ -793,7 +796,11 @@ function discoverPanel(slug) {
   const x = ITEMS[slug] || {}, d = UPC.details?.[slug] || {}, name = d.name || x.name || slug;
   const rel = d.released || x.released, tba = d.tba ?? x.tba, mc = d.metacritic ?? x.metacritic;
   const pb = WISH[slug] ? priceBox(slug, WISH[slug]) : "";
-  if (x.pending) return `<div class="detail">${pb}<p class="note">Added by name only: no details found yet. It's looked up again every Monday, and fills in here (and in your Monday push) once something turns up.</p></div>`;
+  const rmLink = (t, lines, label) => `<a class="sc-rm" href="${issueUrl(t, lines)}" target="_blank" rel="noopener">${label}</a>`;
+  const rm = !repoUrl() ? "" : [WISH[slug] && rmLink(`Wishlist: remove ${name}`, ["wish: remove", `slug: ${slug}`], "Remove from wishlist"),
+    (UPC.upcoming || []).some(u => u.slug === slug) && rmLink(`Pick ✕ ${name}`, ["feedback: hide", `slug: ${slug}`], "Remove from Coming soon")].filter(Boolean).join("");
+  const rmRow = rm ? `<p class="sc-rms">${rm}</p>` : "";
+  if (x.pending) return `<div class="detail">${pb}<p class="note">Added by name only: no details found yet. It's looked up again every Monday, and fills in here (and in your Monday push) once something turns up.</p>${rmRow}</div>`;
   const yt = d.yt?.id, art = rz(d.art || (x.nameonly && yt ? `https://i.ytimg.com/vi/${yt}/maxresdefault.jpg` : x.image)), mv = yt ? null : (d.movies || [])[0], shots = (d.shots || []).filter(u => u !== art);
   const cd = countdown(rel, tba), mcCls = mc >= 75 ? "mcg" : mc >= 50 ? "mcm" : "mcb";
   const chips = [cd ? `<span class="sc-chip cd">${cd}</span>` : rel ? `<span class="sc-chip">${new Date(rel).getFullYear()}</span>` : "",
@@ -825,6 +832,7 @@ function discoverPanel(slug) {
     ${love}${pb}
     ${facts.length ? `<dl class="facts">${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>` : ""}
     <span class="links"><a href="${yt ? `https://www.youtube.com/watch?v=${encodeURIComponent(yt)}` : ytUrl(name)}" target="_blank" rel="noopener">${yt ? "Trailer on YouTube" : "Trailers on YouTube"}</a>${x.nameonly ? "" : ` · <a href="${esc(x.url || `https://rawg.io/games/${slug}`)}" target="_blank" rel="noopener">RAWG</a>`}${d.website ? ` · <a href="${esc(d.website)}" target="_blank" rel="noopener">Official site</a>` : ""}</span>
+    ${rmRow}
   </div></div>`;
 }
 const calm = () => matchMedia("(prefers-reduced-motion: reduce)").matches;

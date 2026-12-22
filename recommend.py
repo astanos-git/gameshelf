@@ -105,6 +105,8 @@ def build_profile(games: list[dict], flags: dict, ratings: dict, key: str, feedb
 
     # Your 👍 / 👎 on past picks: like a game you enjoyed (+4) or dropped (-4)
     for fb in (feedback or {}).values():
+        if fb.get("feedback") not in ("up", "down"):
+            continue    # ✕ on a coming-soon game only hides it; it says nothing about taste
         w = 4.0 if fb.get("feedback") == "up" else -4.0
         for gn in fb.get("genres", []):
             genre_w[gn] = genre_w.get(gn, 0) + w / 2
@@ -230,7 +232,7 @@ def main() -> None:
     scored = []
     for slug, x in candidates(profile, key).items():
         if slug in owned_slugs or same(x["name"]) in owned_names or slug in recent or slug in wishlist \
-                or feedback.get(slug, {}).get("feedback") == "down":
+                or feedback.get(slug, {}).get("feedback") in ("down", "hide"):
             continue
         if not {"PlayStation 5", "PlayStation 4"} & {p["platform"]["name"] for p in x.get("platforms") or []}:
             continue
