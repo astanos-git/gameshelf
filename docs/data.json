@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T22:03:35+00:00",
+ "generated_at": "2026-12-22T03:54:24+00:00",
  "login": {
   "fingerprint": "948aa65a52cc",
   "since": "2026-12-01T06:54:16+00:00",
@@ -21215,8 +21215,8 @@
    "rawg_slug": "lego-2k-drive",
    "metacritic_source": "wikipedia",
    "series": [
-    "Lego",
-    "2K Drive"
+    "2K Drive",
+    "Lego"
    ],
    "developers": [
     "Visual Concepts"
@@ -35311,9 +35311,7 @@
    "released": "2020-06-19",
    "rawg_slug": "the-last-of-us-part-2",
    "metacritic_source": "rawg",
-   "series": [
-    "The Last of Us"
-   ],
+   "series": [],
    "developers": [
     "Naughty Dog"
    ],
@@ -36038,9 +36036,7 @@
    "released": "2020-06-19",
    "rawg_slug": "the-last-of-us-part-2",
    "metacritic_source": "rawg",
-   "series": [
-    "The Last of Us"
-   ],
+   "series": [],
    "developers": [
     "Naughty Dog"
    ],
@@ -38043,9 +38039,7 @@
    "released": "2016-09-13",
    "rawg_slug": "bioshock-the-collection",
    "metacritic_source": "rawg",
-   "series": [
-    "BioShock"
-   ],
+   "series": [],
    "developers": [
     "Blind Squirrel Entertainment"
    ],
@@ -53432,9 +53426,7 @@
    "released": "2013-03-26",
    "rawg_slug": "bioshock-infinite",
    "metacritic_source": "rawg",
-   "series": [
-    "BioShock"
-   ],
+   "series": [],
    "developers": [
     "2K",
     "Aspyr",
@@ -56155,9 +56147,7 @@
    "released": "2020-06-19",
    "rawg_slug": "the-last-of-us-part-2",
    "metacritic_source": "rawg",
-   "series": [
-    "The Last of Us"
-   ],
+   "series": [],
    "developers": [
     "Naughty Dog"
    ],

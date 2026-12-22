@@ -305,9 +305,7 @@
   "publishers": [
    "2K"
   ],
-  "series": [
-   "BioShock"
-  ]
+  "series": []
  },
  "bioshock-the-collection": {
   "developers": [
@@ -316,9 +314,7 @@
   "publishers": [
    "2K"
   ],
-  "series": [
-   "BioShock"
-  ]
+  "series": []
  },
  "black-desert-online": {
   "developers": [
@@ -1432,8 +1428,8 @@
    "2K"
   ],
   "series": [
-   "Lego",
-   "2K Drive"
+   "2K Drive",
+   "Lego"
   ]
  },
  "lego-dc-super-villains": {
@@ -2510,9 +2506,7 @@
   "publishers": [
    "Sony Interactive Entertainment"
   ],
-  "series": [
-   "The Last of Us"
-  ]
+  "series": []
  },
  "the-pathless": {
   "developers": [
