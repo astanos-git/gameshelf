@@ -210,6 +210,8 @@ def truetrophies(names: list[str], platforms: list[str]) -> dict | None:
             base, plat = re.match(r"(.*?)(?:-(PS[345]|PS-Vita))?$", g).groups()
             if same_game(base.replace("-", " "), names):
                 cands.append((0 if (plat or "PS5") in platforms or not plat else 1, g))
+        if not cands:
+            print(f"    TrueTrophies: no match for {q!r} among {len(games)} games listed ({', '.join(games[:3])})")
         for _, g in sorted(cands)[:1]:
             url = f"https://www.truetrophies.com/game/{g}/trophies"
             page = fetch(url)
@@ -231,6 +233,7 @@ def truetrophies(names: list[str], platforms: list[str]) -> dict | None:
                 out["several_playthroughs"] = True
             if out.get("hours"):
                 return {**out, "url": url}
+            print(f"    TrueTrophies: {g} has no completion time ({len(t)} characters of text)")
     if not answered:
         # Searches that list no game at all are what TrueTrophies serves while it throttles us:
         # don't record them as "no guide", or the game wouldn't be retried for a month
@@ -386,6 +389,7 @@ def main() -> None:
                     (e.get("checked") or {}).pop(src, None)
     blocked: dict[str, str] = {}
     stats = {k: {"found": 0, "missing": 0} for k in SOURCES}
+    missed: dict[str, list[dict]] = {k: [] for k in SOURCES}      # this run's "not found", in case they can't be trusted
     done = 0
 
     for g in games:
@@ -417,6 +421,8 @@ def main() -> None:
             entry["checked"][key] = today.isoformat()
             entry["sources"][key] = res
             stats[key]["found" if res else "missing"] += 1
+            if not res:
+                missed[key].append(entry)
             touched = True
         if touched:
             entry["combined"] = combine(entry["sources"])
@@ -424,6 +430,15 @@ def main() -> None:
             if done % 10 == 0:
                 with_psthc(store)
     OUT.write_text(json.dumps(store, ensure_ascii=False, indent=0, sort_keys=True))
+
+    # A site that ends up blocking us, or finds nothing at all, was already answering badly before that (Hollow Knight
+    # "not found" on 21 Dec). Forget this run's misses so those games are tried next time, not in a month
+    for key, entries in missed.items():
+        if entries and (key in blocked or (len(entries) >= 5 and not stats[key]["found"])):
+            for e in entries:
+                e["checked"].pop(key, None)
+            stats[key]["unsure"] = stats[key].get("unsure", 0) + len(entries)
+            stats[key]["missing"] = 0
 
     store["updated_at"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
     store["blocked"] = blocked
