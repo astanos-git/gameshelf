@@ -1,6 +1,6 @@
 /* Game Shelf: the game panel shared by Library and Play next.
-   GP.panel(game, { id, extra }) returns the panel HTML: trophies by grade, HowLongToBeat, facts,
-   and the "You" box (rating, Up next, Beaten / Dropped). Library adds its trophy list through `extra`.
+   GP.panel(game) returns the HTML shown in the sheet (sheet.js): status and rating, playtime, trophies with the
+   full list, platinum guide, facts. Games you don't own have their own panel in play.html (discoverPanel).
    Set GP.ratings and GP.queue once the page has loaded ratings.json and queue.json. */
 const GP = (() => {
   const TIERS = ["platinum", "gold", "silver", "bronze"];
@@ -116,24 +116,149 @@ const GP = (() => {
     return `<div class="flagbar">${q}${b}${d}</div>${note ? `<p class="flagnote">${note}</p>` : ""}`;
   }
 
-  api.panel = (x, { id = "", extra = "" } = {}) => {
-    const pend = x.defined
-      ? `<div class="pending">${TIERS.map(t => `<span class="tier"><span class="dot d-${t}"></span>${x.earned[t]}/${x.defined[t]}</span>`).join("")}<span class="tleft">${x.trophies_total - x.trophies_earned} left</span></div>`
-      : `<div class="pending"><span class="tleft">No trophies yet</span></div>`;
+  /* ---------- the sheet of a game in your library ---------- */
+  const STATUS = { unplayed: "Backlog", started: "In progress", beaten: "Beaten", completed: "Completed", dropped: "Dropped" };
+  const T_NAME = { platinum: "Platinum", gold: "Gold", silver: "Silver", bronze: "Bronze" };
+  const chev = `<svg class="chev" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5"/></svg>`;
+  const day = s => new Date(s).toLocaleDateString(undefined, { day: "numeric", month: "short", ...(new Date(s).getFullYear() !== new Date().getFullYear() ? { year: "numeric" } : {}) });
+  const bar = (pct, cls = "") => `<div class="sh-bar ${cls}"><i style="width:${Math.min(100, Math.max(0, pct))}%"></i></div>`;
+
+  function playtime(x) {
+    const H = x.hltb || {}, beat = H.extra || H.main, fc = api.forecast(x);
+    const na = !x.hours && (x.platforms || []).some(p => p === "PS3" || p === "PSVITA");
+    if (!x.hours && !beat && !na) return "";
+    const times = [["Main story", H.main], ["With extras", H.extra], ["Everything", H.complete]].filter(([, v]) => v);
+    const done = ["completed", "beaten"].includes(x.eff || x.status);
+    return `<div class="sh-sec"><div class="sh-h"><h3>Playtime</h3><span class="note">${beat ? `about ${fmtH(beat)} to beat` : ""}</span></div>
+      <div class="sh-big">${na ? "Not tracked" : x.hours ? `${x.hours.toLocaleString()} h` : "0 h"}</div>
+      ${beat && x.hours && !done ? bar(100 * x.hours / beat) : ""}
+      ${fc ? `<p class="note">${esc(fc.text)}</p>` : ""}
+      ${times.length ? `<p class="note">${times.map(([k, v]) => `${k} ${fmtH(v)}`).join(" · ")}${H.url ? ` · <a href="${esc(H.url)}" target="_blank" rel="noopener">HowLongToBeat</a>` : ""}</p>` : ""}</div>`;
+  }
+  function trophies(x) {
+    if (!x.defined) return x.hours ? `<div class="sh-sec"><h3>Trophies</h3><p class="note">None earned yet.</p></div>` : "";
+    const forPlat = x.base && !x.platinum;       // DLC trophies aren't needed for the platinum: show that goal on its own
+    return `<div class="sh-sec"><div class="sh-h"><h3>Trophies</h3><span class="note">${x.platinum ? "Platinum earned" : `${x.progress ?? 0}% complete`}</span></div>
+      <div class="sh-big">${x.trophies_earned} of ${x.trophies_total}</div>${bar(x.progress ?? 0, x.platinum ? "plat" : "")}
+      ${forPlat ? `<div class="sh-h"><span class="note">${x.defined.platinum ? "For the platinum" : "Base game"}</span><span class="note">${x.base.earned} of ${x.base.total} · ${x.base.pct}%</span></div>${bar(x.base.pct, "plat")}` : ""}
+      <div class="sh-tiers">${TIERS.map(t => `<div><i class="d-${t}"></i><b class="num">${x.earned[t]}/${x.defined[t]}</b>${T_NAME[t]}</div>`).join("")}</div></div>`;
+  }
+  const easiest = x => (x.easy || []).length && x.base_status !== "completed" ? `<div class="sh-sec"><div class="sh-h"><h3>Easiest ones left</h3><span class="note">players who have it</span></div>
+      <ul class="sh-rows">${x.easy.map(t => `<li><span><span class="dot d-${t.t}"></span> ${t.h ? "Hidden trophy" : esc(t.n)}${t.p ? ` <span class="note">${esc(t.p)}</span>` : ""}</span><span class="num">${t.r != null ? `${Math.round(t.r)}%` : ""}</span></li>`).join("")}</ul></div>` : "";
+
+  api.panel = x => {
+    const st = x.eff || x.status, r = ratingOf(x), diff = diffLine(x), repo = repoUrl();
+    const sub = [x.last_played ? `Last played ${day(x.last_played)}` : x.acquired ? `Yours since ${fmtDate(x.acquired)}` : "", x.metacritic != null ? `Metacritic ${x.metacritic}` : ""].filter(Boolean);
+    const names = [x.name, ...(x.aliases || [])], queued = names.some(n => api.queue.includes(n));
+    // second button: queue a backlog game, rate anything you've played
+    const second = st === "unplayed" && repo && !r
+      ? queued ? `<button class="sh-btn" type="button" data-unfold="status" aria-expanded="false">✓ In Up next</button>`
+        : api.queue.length >= 15 ? `<span class="sh-btn still">Up next is full</span>`
+        : `<a class="sh-btn main" target="_blank" rel="noopener" href="${issue(`Up next: add ${x.name}`, ["queue: add", `game: ${x.name}`])}">Add to Up next</a>`
+      : `<button class="sh-btn" type="button" data-unfold="rate" aria-expanded="false">${r ? `Your rating: ${r.score}` : "Rate it"}</button>`;
     const facts = [
-      ["Genres", (x.genres || []).join(", ") || "—"],
-      ["Released", fmtDate(x.released)],
-      ["Owned", x.owned ? (x.via_plus ? "Through PS Plus" + (api.plusLeaves?.(x) ? ` · leaves ${fmtDate(api.plusLeaves(x))}` : "") : x.acquired ? "Since " + fmtDate(x.acquired) : "Yes") : "Not in digital library"],
-      ["First played", fmtDate(x.first_played)],
-      ["Last played", fmtDate(x.last_played)],
-      ["Last trophy", fmtDate(x.last_trophy)],
-    ];
-    const fc = api.forecast(x), fcLine = fc ? `<div class="forecast">⏱ ${esc(fc.text)}</div>` : "";
-    const H = x.hltb, hl = H ? `<div class="hltb"><span>HowLongToBeat</span>${[["Main story", H.main], ["Main + extras", H.extra], ["Completionist", H.complete]].filter(([, v]) => v).map(([k, v]) => `<span>${k} <b>${fmtH(v)}</b></span>`).join("")}${H.url ? `<a href="${esc(H.url)}" target="_blank" rel="noopener">Open</a>` : ""}</div>` : "";
-    const link = x.rawg_slug ? `<a href="https://rawg.io/games/${esc(x.rawg_slug)}" target="_blank" rel="noopener">Game page on RAWG</a>` : "";
-    return `<div class="detail"${id ? ` id="${id}"` : ""}>${pend}${diffLine(x)}${hl}${fcLine}<dl class="facts">${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>${link}
-      <div class="you"><div class="you-h">You</div>${ratingBar(x)}${actionsBar(x)}</div>${fixForm(x)}${extra}</div>`;
+      ["Genres", (x.genres || []).join(", ")],
+      ["Released", x.released ? fmtDate(x.released) : ""],
+      ["Platforms", (x.platforms || []).join(", ")],
+      ["Owned", x.owned ? (x.via_plus ? "Through PS Plus" + (api.plusLeaves?.(x) ? `, leaves ${fmtDate(api.plusLeaves(x))}` : "") : x.acquired ? "Since " + fmtDate(x.acquired) : "Yes") : "Not in digital library"],
+      ["First played", x.first_played ? fmtDate(x.first_played) : ""],
+      ["Last trophy", x.last_trophy ? fmtDate(x.last_trophy) : ""],
+    ].filter(f => f[1]);
+    return `<div class="detail sh"><div class="sh-hero box">${x.image ? `<span class="bg" style="background-image:url('${esc(x.image)}')"></span>` : ""}
+        <span class="cover">${x.image ? `<img src="${esc(x.image)}" alt="">` : ""}</span>
+        <div class="sh-over"><h2>${esc(x.name)}</h2>${sub.length ? `<p>${sub.join("<br>")}</p>` : ""}</div></div>
+      <div class="sh-body">
+        <div class="sh-acts"><button class="sh-btn" type="button" data-unfold="status" aria-expanded="false">${STATUS[st] || "Status"} ${chev}</button>${second}</div>
+        <div class="sh-box" data-box="status" hidden>${actionsBar(x)}</div><div class="sh-box" data-box="rate" hidden>${ratingBar(x)}</div>
+        ${playtime(x)}${trophies(x)}${easiest(x)}${trophyList(x)}
+        ${diff ? `<div class="sh-sec"><h3>${x.platinum || x.base_status === "completed" ? "Platinum guide" : "Going for the platinum"}</h3>${diff}</div>` : ""}
+        <dl class="sh-rows">${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>
+        ${x.rawg_slug ? `<span class="links"><a href="https://rawg.io/games/${esc(x.rawg_slug)}" target="_blank" rel="noopener">Game page on RAWG</a></span>` : ""}
+        ${fixForm(x)}</div></div>`;
   };
+
+  /* ---------- trophy list, loaded when unfolded ---------- */
+  /* Trophy lists live in trophies/<list id>.json and load when you open a game. */
+  const T = { tfilter: "all", tsort: "order", twhen: "any", topen: false };
+  let listOf = null;     // the game whose list is shown
+  const TROPHIES = {};
+  const loadList = id => TROPHIES[id] ||= fetch(`trophies/${encodeURIComponent(id)}.json`, { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null);
+  const rarity = r => r == null ? "" : r < 5 ? "Ultra rare" : r < 15 ? "Very rare" : r < 50 ? "Rare" : "Common";
+
+  async function renderTrophies() {
+    const box = document.querySelector("#sheet .tlist"), x = listOf; if (!box || !box.open || !x) return;
+    const lists = await Promise.all(x.trophy_lists.map(l => loadList(l.id).then(d => ({ ...l, d }))));
+    const body = box.querySelector(".tl-body"); if (!body.isConnected) return;
+    const avail = lists.filter(l => l.d);
+    if (!avail.length) { body.innerHTML = `<p class="flagnote">Trophy details appear after your next refresh.</p>`; return; }
+    const tpct = t => { if (t.e || !t.p) return -1; const [d, o] = t.p.split("/").map(Number); return o > 0 ? d / o : -1; };
+    const sorts = { order: (a, b) => a.id - b.id, rare: (a, b) => (a.r ?? 101) - (b.r ?? 101), common: (a, b) => (b.r ?? -1) - (a.r ?? -1),
+      newest: (a, b) => (b.at || "").localeCompare(a.at || "") || a.id - b.id,          // not-earned trophies go last
+      progress: (a, b) => a.e - b.e || tpct(b) - tpct(a) || (b.r ?? 0) - (a.r ?? 0) || a.id - b.id,   // missing trophies with a counter, most advanced first
+      oldest: (a, b) => (!a.at) - (!b.at) || (a.at || "").localeCompare(b.at || "") || a.id - b.id };
+    // "Earned in": only trophies earned in that period
+    const since = { "30d": 30, "90d": 91 }[T.twhen];
+    const inPeriod = t => T.twhen === "any" || (t.e && t.at && (since ? Date.now() - new Date(t.at) <= since * 864e5 : new Date(t.at).getFullYear() === +T.twhen));
+    const row = t => {
+      const desc = t.h && !t.e ? `<details><summary>Hidden trophy · tap to reveal</summary><span>${esc(t.d)}</span></details>` : `<span>${esc(t.d)}</span>`;
+      const [done, of] = t.p ? t.p.split("/").map(Number) : [], pct = of > 0 ? Math.min(99, Math.round(done / of * 100)) : null;   // the trophy's own counter, when PlayStation tracks one
+      const tprog = pct == null || t.e ? "" : `<span class="tprog" role="img" aria-label="${done} of ${of} done, ${pct}%"><span class="bar"><i style="width:${pct}%"></i></span><span class="num">${done} / ${of} · ${pct}%</span></span>`;
+      const when = t.e ? (t.at ? fmtDate(t.at) : "Earned") : (pct != null ? (done ? "In progress" : "Not started") : "Not earned");
+      const guide = t.e ? "" : `<a class="tguide" href="${guideUrl(x.name, t.n)}" target="_blank" rel="noopener">Guide</a>`;
+      return `<div class="trophy${t.e ? " got" : ""}"><span class="ticon">${t.i ? `<img src="${esc(t.i)}" alt="" loading="lazy" onerror="this.remove()">` : ""}</span>
+        <span class="tname"><b><span class="dot d-${t.t}" title="${t.t}"></span> ${esc(t.n)}</b>${desc}${tprog}</span>
+        <span class="tmeta">${t.r != null ? `<span class="rate${t.r < 5 ? " ultra" : ""}" title="${rarity(t.r)}">${t.r}%</span>` : ""}<span>${when}</span>${guide}</span></div>`;
+    };
+    body.innerHTML = avail.map(l => {
+      const head = avail.length > 1 ? `<div class="tl-sub">${esc(l.platforms.join(" · ") || "Trophy list")} · ${l.progress}%</div>` : "";
+      // Split by base game and DLC packs when the list has DLC
+      const groups = {};
+      for (const t of l.d.trophies) (groups[t.g || "default"] ||= []).push(t);
+      const ids = Object.keys(groups).sort((a, b) => (a === "default" ? -1 : b === "default" ? 1 : a.localeCompare(b)));  // base game first
+      const parts = ids.map(gid => {
+        const all = groups[gid], got = all.filter(t => t.e).length;
+        const rows = all.filter(t => (T.tfilter === "all" || (T.tfilter === "earned") === t.e) && inPeriod(t)).sort(sorts[T.tsort]);
+        const label = gid === "default" ? "Base game" : (l.groups?.[gid] || `DLC ${gid}`);
+        const sub = ids.length > 1 ? `<div class="tl-group"><span>${esc(label)}</span><span class="num">${got}/${all.length}${got === all.length ? " · done" : ""}</span></div>` : "";
+        return rows.length ? sub + rows.map(row).join("") : (ids.length > 1 && (T.tfilter !== "all" || T.twhen !== "any") ? "" : sub);
+      }).join("");
+      const empty = T.twhen !== "any" ? (T.tfilter === "missing" ? "Missing trophies have no earned date: set “Earned any time” to see them." : "No trophies earned in this period.")
+        : T.tfilter === "missing" ? "Nothing missing here." : "No trophies earned yet.";
+      return head + (parts || `<p class="flagnote">${empty}</p>`);
+    }).join("");
+  }
+
+  function dlcSummary(x) {
+    if (!x.dlc?.length) return "";
+    const multi = new Set(x.dlc.map(d => d.list)).size > 1;
+    return `<div class="dlc">${x.dlc.map(d => { const done = d.earned === d.total;
+      return `<span class="dlc-row${done ? " done" : ""}"><span>${esc(d.name)}${multi ? ` <span class="note">(${esc(d.platforms.join("/"))})</span>` : ""}</span>
+        <span class="bar"><i style="width:${Math.round(100 * d.earned / d.total)}%"></i></span><span class="num">${d.earned}/${d.total}</span></span>`; }).join("")}</div>`;
+  }
+
+  const guideUrl = (game, trophy) => `https://www.google.com/search?q=${encodeURIComponent(`"${game}" "${trophy}" trophy guide`)}`;
+  const listGuideUrl = game => `https://psnprofiles.com/search/guides?q=${encodeURIComponent(game.replace(/[™®]/g, ""))}`;
+  function trophyList(x) {
+    if (listOf !== x) T.twhen = "any";
+    listOf = x;
+    const total = x.trophies_total || 0, missing = total - (x.trophies_earned || 0);
+    return x.trophy_lists?.length ? `<details class="tlist"${T.topen ? " open" : ""}>
+      <summary>Trophy list <span class="note">${total} trophies${missing ? ` · ${missing} missing` : " · all earned"}</span></summary><div class="tl-inner">
+      <div class="tl-head"><a class="tguide" href="${listGuideUrl(x.name)}" target="_blank" rel="noopener">Trophy guide</a>
+        <span class="seg" role="group" aria-label="Show trophies">${[["all", "All"], ["missing", "Missing"], ["earned", "Earned"]].map(([k, l]) => `<button data-tf="${k}" aria-pressed="${T.tfilter === k}">${l}</button>`).join("")}</span>
+        <select data-ts aria-label="Sort trophies">${[["order", "Game order"], ["newest", "Newest earned first"], ["oldest", "Oldest earned first"], ["rare", "Rarest first"], ["common", "Most common first"], ["progress", "Closest to done first"]].map(([k, l]) => `<option value="${k}"${T.tsort === k ? " selected" : ""}>${l}</option>`).join("")}</select>
+        <select data-tw aria-label="Earned in">${[["any", "Earned any time"], ["30d", "Last 30 days"], ["90d", "Last 3 months"],
+          ...[...new Set(Object.keys(x.months || {}).map(m => m.slice(0, 4)))].sort().reverse().map(y => [y, `Earned in ${y}`])]
+          .map(([k, l]) => `<option value="${k}"${T.twhen === k ? " selected" : ""}>${l}</option>`).join("")}</select>
+      </div>${dlcSummary(x)}<div class="tl-body"><p class="flagnote">Loading trophies…</p></div></div></details>` : "";
+  }
+  document.addEventListener("click", e => { const tf = e.target.closest("#sheet button[data-tf]"); if (!tf) return;
+    T.tfilter = tf.dataset.tf; document.querySelectorAll("#sheet [data-tf]").forEach(b => b.setAttribute("aria-pressed", b === tf)); renderTrophies(); });
+  document.addEventListener("toggle", e => { if (e.target.matches?.("#sheet .tlist")) { T.topen = e.target.open; renderTrophies(); } }, true);
+  document.addEventListener("change", e => {
+    if (e.target.matches("#sheet [data-ts]")) { T.tsort = e.target.value; renderTrophies(); }
+    if (e.target.matches("#sheet [data-tw]")) { T.twhen = e.target.value; renderTrophies(); }
+  });
 
   /* "Wrong info?": correct a match or a name. Saved like everything else (pending changes → one GitHub issue),
      written to overrides.json; the trophy guide is re-read straight away, the rest at the next data refresh. */
@@ -167,6 +292,6 @@ const GP = (() => {
   // Rating slider and ± buttons, and "✓ Added" once a change goes into the pending list
   document.addEventListener("input", e => { if (e.target.matches(".detail .rater input")) syncRater(e.target.closest(".rating"), +e.target.value); });
   document.addEventListener("click", e => { const st = e.target.closest(".detail .rater .step"); if (st) { const box = st.closest(".rating"); syncRater(box, +box.querySelector("input").value + +st.dataset.step); } });
-  document.addEventListener("pending-added", e => { const a = e.target.closest(".detail a.save, .detail a.flagbtn"); if (a) { a.classList.add("added"); a.textContent = "✓ Added"; } });
+  document.addEventListener("pending-added", e => { const a = e.target.closest(".detail a.save, .detail a.flagbtn, .detail a.sh-btn, .detail a.sh-rm"); if (a) { a.classList.add("added"); a.textContent = "✓ Added"; } });
   return api;
 })();

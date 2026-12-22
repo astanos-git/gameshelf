@@ -65,7 +65,7 @@ Ratings, Beaten / Dropped flags, Up next, wishlist, 👍 / 👎 on picks, goals 
 ### Refreshing data
 The data refreshes by itself at about 06, 09, 12, 15, 18, 21 and 00 h (Geneva time, an hour later in summer; GitHub can start a scheduled run a few minutes late). A refresh takes about a minute when nothing big changed. The site stays usable the whole time: it shows the last data until the new data is published, and saving a rating, flag or Up next change never waits for a refresh.
 
-To refresh right now, tap **Refresh data** at the top of the Library: it opens the workflow on GitHub, tap **Run workflow**. A scheduled run skips itself when the data is less than 2 hours old, so refreshing by hand never causes a double sign-in to PSN.
+To refresh right now, tap **Refresh** at the top of the Library: it opens the workflow on GitHub, tap **Run workflow**. A scheduled run skips itself when the data is less than 2 hours old, so refreshing by hand never causes a double sign-in to PSN.
 
 When PlayStation's servers refuse a request (it happens now and then), the refresh waits and tries twice more. If it still fails, nothing changes on the dashboard and the next scheduled run tries again; the "Last refresh failed" banner only appears once your data is more than a day old. An expired PSN login shows the red banner at once, and your phone gets a push (if `NTFY_TOPIC` is set).
 
@@ -75,7 +75,8 @@ Wikidata (Metacritic gaps, series and studios) is asked once a week, or when you
 ### Library
 - **Each row:** status, hours played, "Beat ~N h" (HowLongToBeat Main + Extras), the platinum estimate from trophy guides (🏆 3/10 · 120 h, green/amber/red), trophy progress, your rating (outlined badge) and the Metacritic score (filled badge).
 - **Filters:** Backlog, In progress, Beaten, Completed, Dropped, **🏆 Easy platinum** (rated 3.5/10 or less, not finished) and **To rate** (finished games without your rating). Sort by recent activity, Metacritic, hours, progress, trophies left, time to beat, **easiest** or **shortest platinum**, or name.
-- **Game panel** (tap a game):
+- **Rows and filters:** games are grouped by status (long groups show 8 games until **Show all**). A row shows playtime, time to beat, and trophy progress or a score (outlined = your rating, plain = Metacritic). **Search and filter** opens search, status filters, sorting and Select. Your PSN profile and the login countdown are on Stats (the Library warns when 14 days or less are left).
+- **Game sheet** (tap a game, here or on Play next): slides up over the page (`sheet.js`); close it with ✕, a swipe down or the back gesture. Its address (`?game=g:<name>` or `?game=d:<slug>`) opens it directly. Library games:
   - trophies by grade;
   - the platinum line ("Platinum 3/10 · ~110 h · 2 playthroughs · 11 missable", with links to the guides);
   - HowLongToBeat times and a **finish forecast** for games in progress ("at your recent pace, ~7 h/week, you'd finish around 28 Nov");
@@ -99,7 +100,7 @@ Wikidata (Metacritic gaps, series and studios) is asked once a week, or when you
   - **This week's picks:** 3 games you don't own, matched to your taste and usual length, with 👍 / 👎 and + Wishlist.
   - **Wishlist** (dashboard only, not your PSN wishlist): search any game by name and tap **+** to add it (the save fills in cover, release date, genres and Metacritic from RAWG). Not found, or not announced yet? Add it by name: it's looked up again every Monday and filled in once RAWG knows it (the Monday push tells you); sort it (also **Cheapest first**), filter Out now / Not out yet, ✕ to remove.
     - **Prices:** each Monday the Swiss PS Store price (CHF) of every wishlist game is checked: discount and end date, "PS Plus" when it's included with your subscription, and the lowest price seen. Tap a game and **Set alert** at a price: the Monday push (and your calendar, on the sale's last day) tells you when it's at or below it. Prices come from public store pages; nothing is bought.
-  - **Coming soon:** unreleased PS4/PS5 games by category: Your series, Your studios, Your taste, Big releases, Indie (often empty: RAWG rarely lists consoles for unreleased indies), plus Out soon (next 60 days). Tap **+** to wishlist one, or **✕** to remove it for good (it doesn't count against similar games in your picks, unlike 👎). Each game's showcase also has **Remove from wishlist** / **Remove from Coming soon**. After a big show, a hand-picked selection goes in `events.json` and gets its own chip (e.g. **Game Awards**) until its `until` date: games RAWG already knows show with full details; the others show by name with their YouTube trailer (and its thumbnail as cover) until RAWG catches up. Owned, released or not-on-PlayStation games drop out by themselves.
+  - **Coming soon:** unreleased PS4/PS5 games: cards for the next big releases, then a list grouped by month. The star adds a game to your wishlist; its sheet says why it's there and has **Remove from Coming soon** (it stays out for good and doesn't count against similar games, unlike 👎). After a big show, a hand-picked selection goes in `events.json` and shows here until its `until` date: games RAWG already knows show with full details; the others show by name with their YouTube trailer (and its thumbnail as cover) until RAWG catches up. Owned, released or not-on-PlayStation games drop out by themselves.
 - **Game showcase:** tap a weekly pick, a wishlist game or a coming-soon game (or a pick on the week card) for its showcase: key art or the trailer playing silently with Metacritic, player rating and popularity on top, a screenshot strip (tap for full screen), why it's for you, the story hook, what critics said (the Reception section of its Wikipedia article, for released games), and the facts. **▶ Trailer** plays the official trailer from YouTube right in the showcase (found every Monday with the `YOUTUBE_API_KEY` secret: one search per game, well within YouTube's free daily allowance; it prefers videos titled "trailer" from the publisher, developer or PlayStation/Xbox/IGN channels and skips reviews, reactions and walkthroughs; no trailer found yet = looked for again every 2 weeks). Without a match it plays RAWG's trailer when there is one, or opens YouTube's search. Coming soon starts with a **spotlight** of the next releases with a countdown. Data from `discover.py` every Monday (screenshots, trailers and reception are kept for released games).
 - **Trophy hunting:**
   - **Closest to platinum:** with the easiest trophies left. For a game whose platinum you don't have yet, progress counts only the base-game trophies (the ones the platinum needs, not DLC); after the platinum, it's 100% with DLC.
@@ -107,7 +108,7 @@ Wikidata (Metacritic gaps, series and studios) is asked once a week, or when you
   - **Next platinum: how hard?** Guide rating where there is one, otherwise an estimate from PSN rarity.
   - **DLC to finish.**
 - In the Library, games with DLC trophies show two bars: **Plat** (base-game trophies, what the platinum needs) and **All** (everything, DLC included, as on PSN).
-- Tap any game for its panel. Games you don't own show a description, studios and release date instead.
+- Tap any game for its sheet. Games you don't own show a description, studios and release date instead.
 
 ### Stats
 Pick a year or all time, then a tab:
@@ -154,7 +155,7 @@ To run one part by hand: **Actions → Weekly recommendations → Run workflow**
 **Monday push to your phone:** install the free **ntfy** app, subscribe to a topic with a long random name, and add that name as the repo secret `NTFY_TOPIC`. Anyone who knows the name can read the messages. It sends last week's recap, the new picks, games out in the next 30 days, PS Plus games leaving soon and wishlist games newly in PS Plus, price alerts reached, when the backlog tidy-up is due, your Wrapped in mid-December, a memory from this week in past years, and a warning two weeks before the PSN login expires.
 
 ### Fixing wrong info
-Open the game's panel and tap **Wrong info?**. You can correct:
+Open the game's sheet and tap **Wrong info?**. You can correct:
 - the **trophy guide** (paste the PowerPyx address): read straight away;
 - the **HowLongToBeat match**;
 - the **game match** (a rawg.io address: genres, Metacritic, release date);

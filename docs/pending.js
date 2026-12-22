@@ -4,7 +4,7 @@
 (() => {
   const KEY = "shelf-pending", SENT = "shelf-pending-sent", MAX_URL = 6000;
   const read = k => { try { return JSON.parse(localStorage.getItem(k) || "[]"); } catch { return []; } };
-  const write = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
+  const write = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} setTimeout(() => document.dispatchEvent(new CustomEvent("pending-changed")), 0); };
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   let repo = null, open = false;
 

@@ -20,6 +20,14 @@
 .notice { background: var(--accent-soft); border: 1px solid var(--accent); border-radius: 8px; padding: 8px 12px; font-size: 13.5px; margin: 0; }
 
 
+.profile { display: grid; grid-template-columns: auto 1fr; gap: 2px 14px; align-items: center; }
+.profile .avatar { width: 56px; height: 56px; border-radius: 50%; overflow: hidden; background: var(--accent-soft); display: grid; place-items: center; font: 600 22px var(--display); color: var(--accent); }
+.profile .avatar img { width: 100%; height: 100%; object-fit: cover; }
+.profile .who { display: grid; gap: 4px; min-width: 0; }
+.profile h2 { font-size: 26px; line-height: 1; }
+.profile .line { display: flex; flex-wrap: wrap; gap: 2px 14px; align-items: center; font-size: 14px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.profile .line b { color: var(--fg); font-weight: 600; }
+
 .tops { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 .head { display: flex; align-items: baseline; justify-content: space-between; gap: 4px 12px; flex-wrap: wrap; }
 @media (max-width: 640px) { .tops { grid-template-columns: 1fr; } }
@@ -189,6 +197,7 @@ details.fold[open] > summary { margin-bottom: 8px; }
   </div></nav>
 
   <div class="part-body" data-part="overview">
+    <header class="profile" id="profile" hidden></header>
     <section class="digest" id="digest" hidden></section>
     <a class="viz-link" href="visuals.html"><span class="viz-ic" aria-hidden="true">✦</span><span><b>Your history, visualized</b><small>Ocean, planet, pixel quest, time tunnel, fingerprint, hours race</small></span><span aria-hidden="true">›</span></a>
     <header class="head"><h2 id="title" class="h1">All time</h2><p class="note" id="subtitle"></p></header>
@@ -1002,6 +1011,15 @@ document.addEventListener("click", e => { if (e.target.id === "seriesMore") { se
 $("gHours").addEventListener("click", () => { state.genre = "hours"; save(); genres(period(state.year)); });
 $("gGames").addEventListener("click", () => { state.genre = "games"; save(); genres(period(state.year)); });
 
+// PSN profile (moved from the Library)
+function profile() {
+  const p = DATA.profile; if (!p) return;
+  const L = DATA.login || {}, days = L.expires_estimate && !L.error ? Math.round((new Date(L.expires_estimate) - Date.now()) / 864e5) : null;
+  $("profile").hidden = false;
+  $("profile").innerHTML = `<div class="avatar">${pic(p.avatar, p.online_id)}</div><div class="who"><h2>${esc(p.online_id)}</h2>
+    <div class="line"><span>Level <b>${p.trophy_level}</b>, ${p.level_progress || 0}% to the next</span>${days != null && days >= 0 ? `<span>PSN login: ${days} days left</span>` : ""}</div>
+    <div class="line">${TIERS.map(t => `<span title="${t}"><span class="dot d-${t}"></span> <b>${p.earned[t].toLocaleString()}</b></span>`).join("")}</div></div>`;
+}
 async function start() {
   try {
     const r = await fetch("data.json", { cache: "no-store" });
@@ -1014,6 +1032,7 @@ async function start() {
     document.querySelectorAll(".wrap > :not(.tabs):not(#notice)").forEach(n => n.hidden = true); document.querySelector(".subnav").hidden = true;
     return;
   }
+  profile();
   if (!DATA.games.some(g => g.hours_by_year)) {
     $("notice").hidden = false;
     $("notice").textContent = "Yearly stats appear after the next refresh. It takes longer than usual the first time, up to about 40 minutes, while your full trophy history loads.";

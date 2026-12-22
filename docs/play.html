@@ -62,8 +62,6 @@ a.act.primary { background: var(--accent); color: var(--on-accent); border-color
 .wk .item { grid-template-columns: 96px 1fr auto; align-items: start; }
 .wk .cover { width: 96px; height: 64px; border-radius: 8px; }
 .wk .why { font-size: 13px; color: var(--fg); line-height: 1.4; }
-.wk .name a { color: inherit; text-decoration: none; }
-.wk .name a:hover { text-decoration: underline; }
 .wk .owned { font-size: 12px; color: var(--muted); }
 @media (max-width: 420px) { .wk .item { grid-template-columns: 72px 1fr auto; } .wk .cover { width: 72px; height: 52px; } }
 @media (max-width: 420px) { .pick { grid-template-columns: 72px 1fr; } .pick .cover { width: 72px; height: 72px; } }
@@ -106,41 +104,14 @@ a.act.primary { background: var(--accent); color: var(--on-accent); border-color
 .tn-win { display: grid; grid-template-columns: 64px 1fr; gap: 12px; align-items: center; background: var(--surface); border: 2px solid var(--gold); border-radius: var(--radius); padding: 10px; margin-bottom: 10px; }
 .tn-win .cover { width: 64px; height: 64px; border-radius: 8px; }
 .tn-win > span:last-child { display: grid; gap: 2px; }
-/* Showcase: the panel of a game you don't own (weekly picks, wishlist, coming soon) */
-.item > .detail.show { padding: 0 0 12px; gap: 14px; border-top: 0; overflow: hidden; border-radius: 0 0 10px 10px; }
-.sc-hero { position: relative; aspect-ratio: 16 / 9; background: #0b0f18 center / cover no-repeat; color: #fff; overflow: hidden; }
-.sc-hero video, .sc-hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-.sc-hero iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-.sc-hero.playing { background: #000 !important; }
-.sc-hero.playing::after { display: none; }
-.sc-hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,8,15,.05) 35%, rgba(5,8,15,.88)); pointer-events: none; }
-.sc-over { position: absolute; left: 12px; right: 12px; bottom: 10px; z-index: 1; display: grid; gap: 6px; }
-.sc-over .ttl { font: 600 26px/1.05 var(--display); letter-spacing: .01em; text-shadow: 0 1px 12px rgba(0,0,0,.5); }
+/* Showcase bits */
 .sc-chips { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 .sc-chip { display: inline-flex; align-items: center; gap: 5px; padding: 3px 9px; border-radius: 999px; background: rgba(255,255,255,.16); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); font-size: 12.5px; font-weight: 600; white-space: nowrap; }
-.sc-chip.mcg { background: var(--mc-good); color: #fff; } .sc-chip.mcm { background: var(--mc-mid); color: #fff; } .sc-chip.mcb { background: var(--mc-bad); color: #fff; }
-.sc-chip.cd { background: #fff; color: #0b1220; }
-.sc-play, .sc-play:visited { position: absolute; top: 10px; right: 10px; z-index: 2; display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px 7px 10px; min-height: 36px; border-radius: 999px; border: 0; background: rgba(5,8,15,.62); color: #fff; font: 600 13px var(--body, inherit); text-decoration: none; cursor: pointer; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
-.sc-play:hover { background: rgba(5,8,15,.8); }
-.sc-shots { display: flex; gap: 8px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 0 12px; scrollbar-width: none; }
+.sc-shots { display: flex; gap: 8px; overflow-x: auto; scroll-snap-type: x mandatory; margin: 0 -20px; padding: 0 20px; scroll-padding: 20px; scrollbar-width: none; }
 .sc-shots::-webkit-scrollbar { display: none; }
-.sc-shots button { flex: 0 0 auto; width: 46%; max-width: 220px; aspect-ratio: 16 / 9; padding: 0; border: 0; border-radius: 8px; overflow: hidden; background: var(--grid); scroll-snap-align: start; cursor: zoom-in; }
+.sc-shots button { flex: 0 0 auto; width: 78%; max-width: 380px; aspect-ratio: 16 / 9; padding: 0; border: 0; border-radius: 8px; overflow: hidden; background: var(--grid); scroll-snap-align: start; cursor: zoom-in; }
+.sc-shots button:only-child { width: 100%; max-width: none; }
 .sc-shots img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.sc-body { padding: 0 12px; display: grid; gap: 12px; }
-.sc-why { background: var(--accent-soft); border-radius: 10px; padding: 10px 12px; display: grid; gap: 3px; }
-.sc-why b { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--accent); }
-.sc-why span { font-size: 14.5px; line-height: 1.45; }
-.sc-hook { font-size: 15px; line-height: 1.55; margin: 0; }
-.sc-hook button { border: 0; background: none; color: var(--accent); font: inherit; padding: 0 2px; cursor: pointer; }
-.sc-crit { margin: 0; border-left: 3px solid var(--plat); padding: 2px 0 2px 12px; display: grid; gap: 4px; }
-.sc-crit p { margin: 0; font-size: 14.5px; line-height: 1.5; font-style: italic; }
-.sc-crit cite { font-style: normal; font-size: 12.5px; color: var(--muted); }
-.sc-crit cite a { color: inherit; }
-.sc-love { display: grid; grid-template-columns: auto 1fr; gap: 4px 10px; align-items: center; font-size: 13px; color: var(--muted); }
-.sc-love .bar { height: 6px; border-radius: 3px; background: var(--grid); overflow: hidden; }
-.sc-love .bar i { display: block; height: 100%; background: linear-gradient(90deg, var(--mc-good), #8fd19a); }
-.sc-body .facts { margin: 0; }
-.sc-body .links { font-size: 13px; }
 /* spotlight: the next big releases, as large cards above the Coming soon list */
 .spot { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; margin: 0 -14px; padding: 2px 14px 6px; scrollbar-width: none; }
 .spot::-webkit-scrollbar { display: none; }
@@ -150,7 +121,6 @@ a.act.primary { background: var(--accent); color: var(--on-accent); border-color
 .spot .in b { font: 600 21px/1.05 var(--display); }
 .spot .cdn { position: absolute; top: 10px; left: 10px; z-index: 1; background: #fff; color: #0b1220; border-radius: 9px; padding: 4px 9px; font: 600 12px/1.15 var(--body, inherit); text-align: center; }
 .spot .cdn big { display: block; font: 600 22px/1 var(--display); }
-.soon-in { font-variant-numeric: tabular-nums; font-weight: 600; color: var(--accent); }
 /* full-screen screenshots */
 .lightbox { position: fixed; inset: 0; z-index: 100; background: rgba(3,5,10,.96); display: grid; grid-template-rows: auto 1fr auto; }
 .lightbox[hidden] { display: none; }
@@ -208,19 +178,13 @@ a.act.primary { background: var(--accent); color: var(--on-accent); border-color
 .memories ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; font-size: 14px; }
 .memories .yr { display: inline-block; min-width: 92px; font: 12px var(--mono); color: var(--muted); }
 a.cal { text-decoration: none; color: var(--accent); font-weight: 600; }
-.item.nomc { grid-template-columns: 52px 1fr; }
 /* compact rows (wishlist, coming soon): small cover, one meta line, icon actions */
 .list.compact { gap: 6px; }
 .list.compact .item { grid-template-columns: 44px minmax(0, 1fr) auto auto; gap: 10px; padding: 8px 10px; }
-.list.compact .item.nomc { grid-template-columns: 44px minmax(0, 1fr) auto; }
 .list.compact .cover { width: 44px; height: 44px; font-size: 14px; }
 .list.compact .meta { flex-wrap: nowrap; overflow: hidden; white-space: nowrap; }
 .list.compact .meta > span { flex: none; } .list.compact .meta > span:last-child { flex: 0 1 auto; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
 .list.compact .mc { width: 34px; height: 34px; font-size: 16px; }
-.list.compact .item > .detail { margin: 2px -10px -8px; }
-.sc-rms { display: flex; gap: 8px; flex-wrap: wrap; margin: 14px 0 0; }
-.sc-rm { font-size: 13px; color: var(--muted); text-decoration: none; border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; }
-.acts { display: flex; gap: 6px; align-items: center; }
 a.x { width: 30px; height: 30px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 50%; color: var(--muted); text-decoration: none; font-size: 13px; }
 a.x:hover { border-color: var(--accent); color: var(--accent); }
 a.x.add { color: var(--accent); border-color: var(--accent); font-size: 18px; font-weight: 600; }
@@ -234,12 +198,22 @@ a.x.added { background: var(--accent-soft); }
 select.mini { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 4px 8px; font-size: 13px; }
 .meta .out { color: var(--accent); font-weight: 600; }
 .detail .desc { margin: 0; font-size: 14px; line-height: 1.5; }
-tr.ptr > td { padding: 0 0 8px; border-bottom: 1px solid var(--line); }
-tr.ptr .detail { border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
-tr.tap.open td { background: var(--accent-soft); }
-.item > .detail { grid-column: 1 / -1; margin: 2px -12px -10px; }
-.pick > .detail { grid-column: 1 / -1; margin: 0 -14px -14px; }
-.tap.open { border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); }
+/* Coming soon: light rows grouped by month */
+.mgrps { display: grid; gap: 18px; }
+.mgrp { display: grid; gap: 6px; }
+.mgrp h3 { margin: 0; font: 600 13px/1.3 var(--body); letter-spacing: 0; text-transform: none; color: var(--muted); }
+.lite { list-style: none; margin: 0; padding: 0; background: var(--surface); border-radius: 14px; overflow: hidden; }
+.lite li { display: flex; align-items: center; border-bottom: 1px solid var(--grid); }
+.lite li:last-child { border-bottom: 0; }
+.lite .open-game { all: unset; box-sizing: border-box; flex: 1; min-width: 0; display: flex; align-items: center; gap: 14px; padding: 10px 0 10px 12px; cursor: pointer; }
+.lite .open-game:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; border-radius: 14px; }
+.lite .cover { width: 72px; height: 48px; }
+.lite .name { font-size: 16px; } .lite .meta { font-size: 13px; }
+.star { width: 52px; height: 60px; flex: none; display: grid; place-items: center; color: var(--muted); }
+.star svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linejoin: round; }
+.star.on { color: var(--gold); } .star.on svg { fill: currentColor; }
+.list.compact .item { grid-template-columns: 44px minmax(0, 1fr) auto; }
+.wsearch .list.compact .item { grid-template-columns: 44px minmax(0, 1fr) auto auto; }
 </style>
 
 <main class="wrap" id="main">
@@ -313,10 +287,9 @@ tr.tap.open td { background: var(--accent-soft); }
     <section class="block" id="soonSec" hidden>
       <h2 class="sec">Coming soon</h2>
       <div class="spot" id="soonSpot" aria-label="Next big releases"></div>
-      <div class="chips" id="soonChips" role="group" aria-label="Category"></div>
-      <ol class="list compact" id="soonList"></ol>
+      <div id="soonList" class="mgrps"></div>
       <button class="more" id="soonMore" hidden></button>
-      <details class="how"><summary>How this works</summary><p>Unreleased PS4/PS5 games from RAWG, updated every Monday. <b>Your series</b>: next games in the series you played most. <b>Your studios</b>: from the studios you spent most hours with. <b>Your taste</b>: matching the same taste profile as the weekly picks (genres and tags of the games you play long, finish and rate highly). <b>Big releases</b> and <b>Indie</b>: the most awaited (how many RAWG users added them), with a date in the next 18 months. <b>Out soon</b>: anything here released in the next 60 days. Games you own or gave a 👎 are left out. Release dates often move.</p></details>
+      <details class="how"><summary>How this works</summary><p>Unreleased PS4/PS5 games from RAWG, updated every Monday: the next games in the series and from the studios you played most, games that match your taste, the most awaited releases, a few indies, and picks from big shows. Tap a game to see why it's here, and to remove it for good. The star adds it to your wishlist. Games you own are left out. Release dates often move.</p></details>
     </section>
   </div>
 
@@ -351,6 +324,7 @@ tr.tap.open td { background: var(--accent-soft); }
 <script src="trophy.js"></script>
 <script src="app.js"></script>
 <script src="gamepanel.js"></script>
+<script src="sheet.js"></script>
 <script>
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -360,7 +334,7 @@ const mcClass = m => m == null ? "none" : m >= 75 ? "good" : m >= 50 ? "mid" : "
 const fmtH = h => h >= 10 ? Math.round(h) + " h" : (Math.round(h * 2) / 2) + " h";
 const beatTime = x => x.hltb?.extra || x.hltb?.main || null;   // HowLongToBeat Main + Extras (Main Story if missing)
 const LENGTHS = { any: ["Any length", () => true], short: ["Under 10 h", h => h && h < 10], medium: ["10–30 h", h => h >= 10 && h <= 30], long: ["30 h +", h => h > 30] };
-let DATA, state = { length: "any", pool: "backlog", genre: "", mode: "best", wishSort: "added", wishF: "all", soonCat: "all" };
+let DATA, state = { length: "any", pool: "backlog", genre: "", mode: "best", wishSort: "added", wishF: "all" };
 try { Object.assign(state, JSON.parse(localStorage.getItem("shelf-play") || "{}")); } catch {}
 
 // Same rules as the Library: platinum wins; a dropped game played again returns to normal.
@@ -406,7 +380,6 @@ function render() {
       <span class="mc ${mcClass(x.metacritic)}">${x.metacritic ?? "n/a"}</span></li>`).join("")
     : `<p class="empty">Nothing matches. Try another length or genre.</p>`;
   $("surprise").disabled = !p.length;
-  reopen();
 }
 
 function surprise() {
@@ -433,7 +406,6 @@ function closest() {
         <span class="easy">${easy}</span></span>
       <span class="left num">${x.missing_n ?? "?"}<small>left</small></span></li>`;
   }).join("") : `<p class="empty">No game at 70% or more right now.</p>`;
-  reopen();
 }
 
 let dlcAll = false, closeAll = false, hardAll = false;
@@ -450,7 +422,7 @@ function almostThere() {                             // single trophies with a c
       <span class="left num">${t.pct}%</span></li>`; }).join("");
 }
 $("doingMore").addEventListener("click", () => { doingAll = !doingAll; almostThere(); });
-document.addEventListener("click", e => { const b = e.target.closest("[data-spot]"); if (b) openShowcase("soonList", b.dataset.spot); });
+document.addEventListener("click", e => { const b = e.target.closest("[data-spot]"); if (b) openSheet("d:" + b.dataset.spot); });
 function dlcToFinish() {
   const rows = DATA.games.map(x => {
     const open = (x.dlc || []).filter(d => d.earned < d.total);
@@ -465,7 +437,6 @@ function dlcToFinish() {
     : `<p class="empty">${DATA.games.some(x => x.dlc) ? "No DLC left in games you've finished." : "Appears after the next refresh."}</p>`;
   $("dlcMore").hidden = rows.length <= 5;
   $("dlcMore").textContent = dlcAll ? "Show fewer" : `Show all ${rows.length}`;
-  reopen();
 }
 $("dlcMore").addEventListener("click", () => { dlcAll = !dlcAll; dlcToFinish(); });
 
@@ -477,14 +448,13 @@ async function weekly() {
   $("wkWhen").textContent = `Updated ${d.toLocaleDateString(undefined, { weekday: "short", day: "numeric", month: "short" })}`;
   const pr = R.profile || {};
   $("wkProfile").innerHTML = how(`${pr.top_tags?.length ? `Based on your taste for ${esc(pr.top_genres.slice(0, 3).join(", "))} and ${esc(pr.top_tags.slice(0, 4).map(t => t.toLowerCase()).join(", "))} games, usually around ${pr.usual_length} h. ` : ""}Three games you don't own, new every Monday. 👍 / 👎 teach next week's picks; 👎 also means that game won't come back.`, "Why these games?");
-  R.picks.forEach(p => ITEMS[p.slug] = p);
+  R.picks.forEach(p => { ITEMS[p.slug] = { ...ITEMS[p.slug], ...p, pending: false }; PICKS.add(p.slug); });
   $("wkList").innerHTML = R.picks.map(p => `<li class="item tap" data-d="${esc(p.slug)}"><span class="cover">${pic(p.image, p.name)}</span>
     <span class="main"><span class="name">${esc(p.name)}</span>
       <span class="meta"><span>${esc(p.platforms.join(" · "))}</span>${p.released ? `<span>${new Date(p.released).getFullYear()}</span>` : ""}${p.length ? `<span>~${p.length} h</span>` : ""}<span>${esc(p.genres.join(", "))}</span></span>
-      <span class="why">${esc(p.why)}</span>${pickActions(p)}${owned.has(p.slug) ? `<span class="owned">Already in your library now</span>` : ""}</span>
+      <span class="why">${esc(p.why)}</span>${owned.has(p.slug) ? `<span class="owned">Already in your library now</span>` : ""}</span>
     <span class="mc ${mcClass(p.metacritic)}">${p.metacritic ?? "n/a"}</span></li>`).join("");
   $("weekly").hidden = false;
-  reopen();
 }
 
 
@@ -501,32 +471,22 @@ function issueUrl(title, lines) {
 }
 const act = (url, label, cls = "") => url ? `<a class="act ${cls}" href="${url}" target="_blank" rel="noopener">${label}</a>` : "";
 const getJSON = async (f, d) => { try { const r = await fetch(f, { cache: "no-store" }); return r.ok ? await r.json() : d; } catch { return d; } };
-let QUEUE = [], WISH = {}, FEEDBACK = {}, SNAPS = [], GOALS = {}, FLAGS = {}, UPC = {}, ITEMS = {};
+let QUEUE = [], WISH = {}, FEEDBACK = {}, SNAPS = [], GOALS = {}, FLAGS = {}, UPC = {}, ITEMS = {}; const PICKS = new Set();   // ITEMS: every game you don't own that has a sheet
 const byName = n => DATA.games.find(g => g.name === n || (g.aliases || []).includes(n));
 const sum = a => a.reduce((x, y) => x + y, 0);
 const left = x => { const b = beatTime(x); return b ? Math.max(1, Math.round(b - (x.eff === "started" ? (x.hours || 0) : 0))) : null; };
 
-/* ---------- game panel on tap (Now tab): same panel as the Library, without the trophy list ---------- */
-let openG = null;   // { list, key } of the open panel, so it survives re-renders
-const keyOf = el => el.dataset.g != null ? "g:" + el.dataset.g : "d:" + el.dataset.d;
-function reopen() {
-  if (!openG) return;
-  const el = [...document.querySelectorAll(`#${openG.list} .tap`)].find(e => keyOf(e) === openG.key);
-  const g = el && el.dataset.g != null ? byName(el.dataset.g) : null;
-  if (!el || (el.dataset.g != null && !g)) { openG = null; return; }
-  const html = g ? GP.panel(g) : discoverPanel(el.dataset.d);
-  el.classList.add("open");
-  if (el.tagName === "TR") el.insertAdjacentHTML("afterend", `<tr class="ptr"><td colspan="9">${html}</td></tr>`);
-  else el.insertAdjacentHTML("beforeend", html);
+/* ---------- tap a game: its sheet (sheet.js). Library games use GP.panel, the others the showcase below ---------- */
+function sheetOf(key) {
+  const id = key.slice(2);
+  if (key.startsWith("g:")) { const g = byName(id); return g ? { html: GP.panel(g), label: g.name } : null; }
+  return ITEMS[id] ? { html: discoverPanel(id), label: ITEMS[id].name } : null;
 }
+function openSheet(key) { const s = sheetOf(key); if (s) Sheet.open(key, s.html, s.label); }
 document.addEventListener("click", e => {
   const el = e.target.closest(".tap");
-  if (!el || e.target.closest("a, button, input, select, label, .detail")) return;
-  const list = el.closest("[id]").id, key = keyOf(el), same = openG && openG.list === list && openG.key === key;
-  document.querySelectorAll(".tap.open").forEach(o => { o.classList.remove("open"); o.querySelector(":scope > .detail")?.remove(); });
-  document.querySelectorAll("tr.ptr").forEach(r => r.remove());
-  openG = same ? null : { list, key };
-  reopen();
+  if (!el || e.target.closest("a, select, input, label, .detail") || (e.target.closest("button") && !e.target.closest(".open-game"))) return;
+  if (el.dataset.g != null || el.dataset.d != null) openSheet(el.dataset.g != null ? "g:" + el.dataset.g : "d:" + el.dataset.d);
 });
 
 /* ---------- Backlog tournament: 10 backlog games, winner stays on, the last one standing joins My ranking ---------- */
@@ -605,7 +565,6 @@ function rankList() {
   $("rankList").innerHTML = rows.map(({ c, g }, i) => `<li class="item uq tap" data-g="${esc(g.name)}"><span class="rank">${i + 1}</span><span class="cover">${pic(g.image, g.name)}</span>
       <span class="main"><span class="name">${esc(g.name)}</span><span class="meta">${g.eff === "started" ? `<span class="out">Playing</span>` : ""}<span>Won ${new Date(c.at).toLocaleDateString(undefined, { day: "numeric", month: "short" })}</span>${beatTime(g) ? `<span>~${fmtH(beatTime(g))}</span>` : ""}</span></span>
       <span class="mc ${mcClass(g.metacritic)}">${g.metacritic ?? "–"}</span></li>`).join("");
-  reopen();
 }
 
 /* ---------- This week: the full text of the Monday push (digest.json, written by notify.py --digest) ---------- */
@@ -639,7 +598,7 @@ function thisWeek(D) {
   const legacy = !D.stats && D.lines?.length ? `<ul class="dg-rows">${D.lines.map(l => `<li><div class="dg-row"><span></span><span class="tx"><span>${esc(l)}</span></span><span></span></div></li>`).join("")}</ul>` : "";
   el.innerHTML = head + stats + played + picks + rows + legacy;
   el.querySelector(".x").addEventListener("click", () => { try { localStorage.setItem("digest-hidden", D.week); } catch {} el.hidden = true; });
-  el.querySelectorAll("[data-pick]").forEach(a => a.addEventListener("click", e => { e.preventDefault(); openShowcase("wkList", a.dataset.pick); }));
+  el.querySelectorAll("[data-pick]").forEach(a => a.addEventListener("click", e => { e.preventDefault(); openSheet("d:" + a.dataset.pick); }));
   // links to a section of this tab scroll to it; "#discover" switches tab
   el.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener("click", e => { const t = document.getElementById(a.getAttribute("href").slice(1));
     if (t && !t.closest("[hidden]")) { e.preventDefault(); t.scrollIntoView({ behavior: "smooth", block: "start" }); } }));
@@ -673,22 +632,27 @@ function upNext() {
       ${list.length > 6 ? `<button class="more" data-q="all">${qAll ? "Show fewer" : `Show all ${list.length}`}</button>` : ""}
       ${changed ? `<div class="row">${act(issueUrl("Up next: new order", ["queue: set", ...(qDraft.length ? qDraft.map(n => `game: ${n}`) : [])]), "Save order", "primary")}<button class="chip" data-q="reset">Undo</button></div>` : ""}`
     : `<p class="empty">Nothing queued yet. Open a game in the Library and tap <b>+ Up next</b> (up to 15 games).</p>`;
-  reopen();
 }
 
-/* ---------- 7 + 6. feedback and wishlist on the weekly picks ---------- */
+/* ---------- 👍 / 👎 on the weekly picks (in the sheet) ---------- */
 function pickActions(p) {
-  const fb = FEEDBACK[p.slug]?.feedback, wished = !!WISH[p.slug];
-  const up = act(issueUrl(`Pick 👍 ${p.name}`, ["feedback: up", `slug: ${p.slug}`]), "👍", fb === "up" ? "on" : "");
-  const down = act(issueUrl(`Pick 👎 ${p.name}`, ["feedback: down", `slug: ${p.slug}`]), "👎", fb === "down" ? "on" : "");
-  const wl = wished ? `<span class="note">On your wishlist</span>` : act(issueUrl(`Wishlist: add ${p.name}`, ["wish: add", `slug: ${p.slug}`, `name: ${p.name}`]), "+ Wishlist");
-  return repoUrl() ? `<span class="pact">${up}${down}${wl}${fb ? `<span class="note">${fb === "up" ? "You liked this pick" : "Not for you"}</span>` : ""}</span>` : "";
+  if (!repoUrl()) return "";
+  const fb = FEEDBACK[p.slug]?.feedback;
+  const b = (v, icon, label) => act(issueUrl(`Pick ${icon} ${p.name}`, [`feedback: ${v}`, `slug: ${p.slug}`]), `${icon} ${label}`, fb === v ? "on" : "");
+  return `<span class="pact">${b("up", "👍", "More like this")}${b("down", "👎", "Not for me")}</span>`;
 }
+/* Changes tapped but not sent or refreshed yet (the pending bar): lists already show them */
+function pendingWish(slug, name) {
+  const cmds = [...lsGet("shelf-pending-sent", []), ...lsGet("shelf-pending", [])].map(i => String(i.cmd || "").split("\n"));
+  const mine = cmds.filter(c => /^wish: (add|remove)$/.test(c[0]) && (c.includes(`slug: ${slug}`) || c.includes(`name: ${name}`)));
+  return mine.length ? mine[mine.length - 1][0].slice(6) : null;
+}
+const pendingHide = slug => [...lsGet("shelf-pending-sent", []), ...lsGet("shelf-pending", [])].some(i => /^feedback: (hide|down)\n/.test(i.cmd || "") && i.cmd.split("\n").includes(`slug: ${slug}`));
+const wishedNow = (slug, name) => { const p = pendingWish(slug, name); return p ? p === "add" : !!WISH[slug]; };
 
 let wishAll = false, soonAll = false;
 const relOf = (slug, w) => (UPC.details?.[slug]?.released) || w?.released || null;
 const notOut = (slug, w) => { const r = relOf(slug, w); return !r || r > new Date().toISOString().slice(0, 10) || !!(UPC.details?.[slug]?.tba ?? w?.tba); };
-const dropBtn = (s, name) => repoUrl() ? `<a class="x" href="${issueUrl(`Wishlist: remove ${name}`, ["wish: remove", `slug: ${s}`])}" target="_blank" rel="noopener" aria-label="Remove ${esc(name)} from your wishlist" title="Remove from wishlist">✕</a>` : "";
 /* Search games online (Wikipedia: game articles only, free and no key needed) and add one to the wishlist.
    The save finds the game on RAWG to fill in cover, release date, genres and Metacritic. */
 const wNorm = t => String(t || "").toLowerCase().replace(/\(.*?\)|[™®©:'’.,!?-]/g, " ").replace(/\s+/g, " ").trim();
@@ -724,8 +688,8 @@ document.addEventListener("click", e => { const a = e.target.closest("[data-wadd
 
 function wishlist() {
   const owned = new Set(DATA.games.map(g => g.rawg_slug));
-  const all = Object.entries(WISH).filter(([s]) => !owned.has(s));
-  all.forEach(([s, w]) => ITEMS[s] = { ...w, slug: s });
+  const all = Object.entries(WISH).filter(([s, w]) => !owned.has(s) && pendingWish(s, w.name) !== "remove");
+  all.forEach(([s, w]) => ITEMS[s] = { ...w, ...ITEMS[s], slug: s });    // a weekly pick or coming-soon game keeps its richer entry
   const nOut = all.filter(([s, w]) => notOut(s, w)).length, split = nOut > 0 && nOut < all.length;
   const F = { all: ["All", all.length], out: ["Out now", all.length - nOut], soon: ["Not out yet", nOut] };
   if (!F[state.wishF] || !split) state.wishF = "all";
@@ -743,10 +707,9 @@ function wishlist() {
     const meta = priceTag(s, w) + (w.pending ? `<span>No info yet · checked every Monday</span>` : [outLabel(s, w) ? `<span class="out">${outLabel(s, w)}</span>` : (relOf(s, w) ? `<span>${relOf(s, w).slice(0, 4)}</span>` : ""), w.length ? `<span>~${w.length} h</span>` : "", w.genres?.length ? `<span>${esc(w.genres.slice(0, 2).join(", "))}</span>` : ""].join(""));
     return `<li class="item tap" data-d="${esc(s)}"><span class="cover">${pic(w.image, w.name)}</span>
       <span class="main"><span class="name">${esc(w.name)}</span><span class="meta">${meta}</span></span>
-      ${w.metacritic == null && notOut(s, w) ? "<span></span>" : `<span class="mc ${mcClass(w.metacritic)}">${w.metacritic ?? "–"}</span>`}${dropBtn(s, w.name)}</li>`; }).join("")
-    : `<p class="empty">${all.length ? "Nothing in this filter." : "Empty. Search above, tap <b>+ Wishlist</b> on a weekly pick, or <b>+</b> on a coming-soon game, to keep it here. Games leave the list once they're in your library."}</p>`;
+      ${w.metacritic == null && notOut(s, w) ? "<span></span>" : `<span class="mc ${mcClass(w.metacritic)}">${w.metacritic ?? "–"}</span>`}</li>`; }).join("")
+    : `<p class="empty">${all.length ? "Nothing in this filter." : "Empty. Search above, open a weekly pick, or the star on a coming-soon game, to keep it here. Games leave the list once they're in your library."}</p>`;
   $("wishMore").hidden = items.length <= 6; $("wishMore").textContent = wishAll ? "Show fewer" : `Show all ${items.length}`;
-  reopen();
 }
 
 /* ---------- Coming soon (upcoming.json, weekly) ---------- */
@@ -756,83 +719,95 @@ function outLabel(slug, w) {   // "Out 12 Mar 2027" / "Release date TBA" for gam
   if (tba && !rel) return "Release date TBA";
   return rel && rel > new Date().toISOString().slice(0, 10) ? `Out ${fmtDay(rel)}` : "";
 }
-const SOON_CATS = { all: "All", event: "Game Awards", soon: "Out soon", series: "Your series", studio: "Your studios", taste: "Your taste", big: "Big releases", indie: "Indie" };
+const SOON_CUT = 8;
+// RAWG puts 31 December for "some time that year"
+const vague = d => /-12-31$/.test(d || "");
+const dayOnly = d => new Date(d + "T00:00:00").toLocaleDateString(undefined, { day: "numeric", month: "short" });
+const starIcon = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9l-5.2 2.8 1-5.9L3.5 9.7l5.9-.8z"/></svg>`;
+const wishAddUrl = x => issueUrl(`Wishlist: add ${x.name}`, ["wish: add", ...(x.nameonly ? [] : [`slug: ${x.slug}`]), `name: ${x.name}`]);
 function comingSoon() {
-  const list = (UPC.upcoming || []).filter(x => !["down", "hide"].includes(FEEDBACK[x.slug]?.feedback)), today = new Date().toISOString().slice(0, 10), in60 = new Date(Date.now() + 60 * 864e5).toISOString().slice(0, 10);
+  const today = new Date().toISOString().slice(0, 10);
+  const list = (UPC.upcoming || []).filter(x => !["down", "hide"].includes(FEEDBACK[x.slug]?.feedback) && !pendingHide(x.slug));
   $("soonSec").hidden = !list.length && !UPC.generated_at;
-  list.forEach(x => { ITEMS[x.slug] = x; x.cats ||= [x.reason?.startsWith("Studio") ? "studio" : "series"];
-    const yt = UPC.details?.[x.slug]?.yt?.id; if (!x.image && yt) x.image = `https://i.ytimg.com/vi/${yt}/mqdefault.jpg`; });   // not on RAWG yet: the trailer's thumbnail
-  if (UPC.event) SOON_CATS.event = UPC.event.label;
-  const inCat = (x, c) => c === "all" || (c === "soon" ? !x.tba && x.released && x.released >= today && x.released <= in60 : x.cats.includes(c));
-  const counts = Object.fromEntries(Object.keys(SOON_CATS).map(c => [c, list.filter(x => inCat(x, c)).length]));
-  if (!counts[state.soonCat]) state.soonCat = "all";
-  $("soonChips").innerHTML = Object.entries(SOON_CATS).filter(([c]) => counts[c]).map(([c, l]) => `<button class="chip" data-sc="${c}" aria-pressed="${state.soonCat === c}">${l}<small>${counts[c]}</small></button>`).join("");
-  // spotlight: the next dated releases, most awaited first among the next 6
-  const next = list.filter(x => !x.tba && x.released && daysTo(x.released) >= 0).slice(0, 6).sort((a, b) => (b.added || 0) - (a.added || 0) || a.released.localeCompare(b.released));
+  list.forEach(x => {
+    const yt = UPC.details?.[x.slug]?.yt?.id; if (!x.image && yt) x.image = `https://i.ytimg.com/vi/${yt}/mqdefault.jpg`;
+    ITEMS[x.slug] = { ...ITEMS[x.slug], ...x, pending: false }; });   // not on RAWG yet: the trailer's thumbnail
+  // cards: the next dated releases, most awaited first among the next 6
+  const dated = x => !x.tba && x.released && !vague(x.released);
+  const next = list.filter(x => dated(x) && daysTo(x.released) >= 0).slice(0, 6).sort((a, b) => (b.added || 0) - (a.added || 0) || a.released.localeCompare(b.released));
   $("soonSpot").innerHTML = next.map(x => { const d = UPC.details?.[x.slug] || {}, n = daysTo(x.released);
     return `<button type="button" data-spot="${esc(x.slug)}" style="background-image:url('${esc(rz(d.art || x.image) || "")}')">
       <span class="cdn">${n === 0 ? "Today" : `<big>${n}</big>day${n === 1 ? "" : "s"}`}</span>
       <span class="in"><b>${esc(x.name)}</b><span class="sc-chips"><span class="sc-chip">${fmtDay(x.released)}</span>${d.added >= 50 ? `<span class="sc-chip">${big(d.added)} waiting</span>` : ""}</span></span></button>`; }).join("");
   $("soonSpot").hidden = !next.length;
-  const rows = list.filter(x => inCat(x, state.soonCat)), shown = soonAll ? rows : rows.slice(0, 8);
-  $("soonList").innerHTML = shown.length ? shown.map(x => `<li class="item nomc tap" data-d="${esc(x.slug)}"><span class="cover">${pic(x.image, x.name)}</span>
-      <span class="main"><span class="name">${esc(x.name)}</span>
-        <span class="meta"><span class="out">${x.released && !x.tba ? fmtDay(x.released) : "TBA"}</span>${x.released && !x.tba && daysTo(x.released) > 0 && daysTo(x.released) <= 60 ? `<span class="soon-in">in ${daysTo(x.released)} d</span>` : ""}<span>${esc(x.reason)}</span></span></span>
-      <span class="acts">${WISH[x.slug] ? `<span class="wished" title="On your wishlist">★</span>` : repoUrl() ? `<a class="x add" href="${issueUrl(`Wishlist: add ${x.name}`, ["wish: add", ...(x.nameonly ? [] : [`slug: ${x.slug}`]), `name: ${x.name}`])}" target="_blank" rel="noopener" aria-label="Add ${esc(x.name)} to your wishlist" title="Add to wishlist">+</a>` : ""}${repoUrl() ? `<a class="x" href="${issueUrl(`Pick ✕ ${x.name}`, ["feedback: hide", `slug: ${x.slug}`])}" target="_blank" rel="noopener" aria-label="Remove ${esc(x.name)} from Coming soon" title="Remove from Coming soon">✕</a>` : ""}</span></li>`).join("")
-    : `<p class="empty">Nothing announced in this category right now.</p>`;
-  $("soonMore").hidden = rows.length <= 8; $("soonMore").textContent = soonAll ? "Show fewer" : `Show all ${rows.length}`;
-  reopen();
+  // the list, grouped by month
+  const month = x => { if (!x.released || x.tba) return "No date yet"; if (vague(x.released)) return `Some time in ${x.released.slice(0, 4)}`;
+    const d = new Date(x.released + "T00:00:00"); return d.toLocaleDateString(undefined, { month: "long", ...(daysTo(x.released) > 330 ? { year: "numeric" } : {}) }); };
+  const shown = soonAll ? list : list.slice(0, SOON_CUT), groups = [];
+  shown.forEach(x => { const m = month(x), g = groups.find(o => o.m === m); g ? g.rows.push(x) : groups.push({ m, rows: [x] }); });
+  $("soonList").innerHTML = groups.length ? groups.map(g => `<section class="mgrp"><h3>${esc(g.m)}</h3><ol class="lite">${g.rows.map(x => {
+      const n = dated(x) ? daysTo(x.released) : null, when = !dated(x) ? "" : n > 0 && n <= 60 ? `${dayOnly(x.released)}, in ${n} day${n === 1 ? "" : "s"}` : dayOnly(x.released), on = wishedNow(x.slug, x.name);
+      const star = on ? `<span class="star on" role="img" aria-label="On your wishlist">${starIcon}</span>`
+        : repoUrl() ? `<a class="star" href="${wishAddUrl(x)}" target="_blank" rel="noopener" aria-label="Add ${esc(x.name)} to your wishlist">${starIcon}</a>` : "";
+      return `<li class="tap" data-d="${esc(x.slug)}"><button type="button" class="open-game" aria-haspopup="dialog"><span class="cover">${pic(x.image, x.name)}</span>
+        <span class="main"><span class="name">${esc(x.name)}</span>${when ? `<span class="meta">${when}</span>` : ""}</span></button>${star}</li>`; }).join("")}</ol></section>`).join("")
+    : `<p class="empty">Nothing announced right now.</p>`;
+  $("soonMore").hidden = list.length <= SOON_CUT; $("soonMore").textContent = soonAll ? "Show fewer" : `Show all ${list.length}`;
 }
 
 /* Showcase: the panel for games you don't own (weekly picks, wishlist, coming soon).
    Trailer (RAWG) or key art, scores, screenshots, why it fits you, the story hook, what critics said (Wikipedia). */
 const daysTo = d => Math.ceil((new Date(d + "T00:00:00") - new Date(new Date().toDateString())) / 864e5);
-const countdown = (rel, tba) => { if (tba && !rel) return "Date TBA"; if (!rel) return ""; const n = daysTo(rel);
-  return n > 1 ? `Out in ${n} days` : n === 1 ? "Out tomorrow" : n === 0 ? "Out today" : ""; };
 const big = n => n >= 1e6 ? (n / 1e6).toFixed(1).replace(".0", "") + "M" : n >= 1e3 ? Math.round(n / 100) / 10 + "k" : String(n);
 const rz = u => u && u.includes("media.rawg.io/media/") && !u.includes("/resize/") ? u.replace("/media/", "/media/resize/1280/-/") : u;   // RAWG full-size art is huge
 const ytUrl = name => `https://www.youtube.com/results?search_query=${encodeURIComponent(name + " official trailer")}`;
 function discoverPanel(slug) {
   const x = ITEMS[slug] || {}, d = UPC.details?.[slug] || {}, name = d.name || x.name || slug;
-  const rel = d.released || x.released, tba = d.tba ?? x.tba, mc = d.metacritic ?? x.metacritic;
-  const pb = WISH[slug] ? priceBox(slug, WISH[slug]) : "";
-  const rmLink = (t, lines, label) => `<a class="sc-rm" href="${issueUrl(t, lines)}" target="_blank" rel="noopener">${label}</a>`;
-  const rm = !repoUrl() ? "" : [WISH[slug] && rmLink(`Wishlist: remove ${name}`, ["wish: remove", `slug: ${slug}`], "Remove from wishlist"),
-    (UPC.upcoming || []).some(u => u.slug === slug) && rmLink(`Pick ✕ ${name}`, ["feedback: hide", `slug: ${slug}`], "Remove from Coming soon")].filter(Boolean).join("");
-  const rmRow = rm ? `<p class="sc-rms">${rm}</p>` : "";
-  if (x.pending) return `<div class="detail">${pb}<p class="note">Added by name only: no details found yet. It's looked up again every Monday, and fills in here (and in your Monday push) once something turns up.</p>${rmRow}</div>`;
+  const rel = d.released || x.released, tba = d.tba ?? x.tba, mc = d.metacritic ?? x.metacritic, wished = wishedNow(slug, x.name || name);
+  const inSoon = (UPC.upcoming || []).some(u => u.slug === slug), pick = PICKS.has(slug);
+  const rmLink = (t, lines, label) => `<a class="sh-rm" href="${issueUrl(t, lines)}" target="_blank" rel="noopener">${label}</a>`;
+  const rm = !repoUrl() ? "" : [WISH[slug] && wished && rmLink(`Wishlist: remove ${name}`, ["wish: remove", `slug: ${slug}`], "Remove from wishlist"),
+    inSoon && rmLink(`Pick ✕ ${name}`, ["feedback: hide", `slug: ${slug}`], "Remove from Coming soon")].filter(Boolean).join("");
   const yt = d.yt?.id, art = rz(d.art || (x.nameonly && yt ? `https://i.ytimg.com/vi/${yt}/maxresdefault.jpg` : x.image)), mv = yt ? null : (d.movies || [])[0], shots = (d.shots || []).filter(u => u !== art);
-  const cd = countdown(rel, tba), mcCls = mc >= 75 ? "mcg" : mc >= 50 ? "mcm" : "mcb";
-  const chips = [cd ? `<span class="sc-chip cd">${cd}</span>` : rel ? `<span class="sc-chip">${new Date(rel).getFullYear()}</span>` : "",
-    mc ? `<span class="sc-chip ${mcCls}">Metacritic ${mc}</span>` : "",
-    d.loved && d.ratings_count >= 20 ? `<span class="sc-chip">❤ ${d.loved}% of players</span>` : "",
-    d.added >= 50 ? `<span class="sc-chip">${big(d.added)} ${cd ? "waiting" : "players"}</span>` : ""].join("");
-  const hero = `<div class="sc-hero" style="${art ? `background-image:url('${esc(art)}')` : ""}">
+  const n = rel && !vague(rel) ? daysTo(rel) : null, out = rel && !vague(rel) && n <= 0;
+  const when = !rel ? (tba ? "No release date yet" : "") : vague(rel) && daysTo(rel) > 0 ? `Expected in ${rel.slice(0, 4)}` : n > 1 ? `Out ${fmtDay(rel)}, in ${n} days` : n === 1 ? "Out tomorrow" : n === 0 ? "Out today" : `Out since ${fmtDay(rel)}`;
+  const sub = [when, wished && !inSoon ? "on your wishlist" : ""].filter(Boolean).join(", ");
+  const hero = `<div class="sh-hero" style="${art ? `background-image:url('${esc(art)}')` : ""}">
       ${mv && !calm() ? `<video muted autoplay loop playsinline preload="metadata" poster="${esc(mv.preview || art || "")}" src="${esc(mv.mp4)}"></video>` : ""}
-      ${yt ? `<button class="sc-play" type="button" data-yt="${esc(yt)}" aria-label="Play the trailer">▶ Trailer</button>`
-        : mv ? `<button class="sc-play" type="button" data-movie="${esc(mv.hd || mv.mp4)}">▶ Trailer</button>` : `<a class="sc-play" href="${ytUrl(name)}" target="_blank" rel="noopener">▶ Trailer</a>`}
-      <div class="sc-over"><span class="ttl">${esc(name)}</span><span class="sc-chips">${chips}</span></div></div>`;
+      <div class="sh-over"><h2>${esc(name)}</h2>${sub ? `<p>${esc(sub)}</p>` : ""}</div></div>`;
+  const trailer = yt ? `<button class="sh-btn main" type="button" data-yt="${esc(yt)}">Watch trailer</button>`
+    : mv ? `<button class="sh-btn main" type="button" data-movie="${esc(mv.hd || mv.mp4)}">Watch trailer</button>`
+    : `<a class="sh-btn main" href="${ytUrl(name)}" target="_blank" rel="noopener">Find the trailer</a>`;
+  const concept = PRICES[slug]?.concept;
+  const second = !wished ? (repoUrl() ? `<a class="sh-btn" href="${wishAddUrl({ ...x, slug, name })}" target="_blank" rel="noopener">Add to wishlist</a>` : "")
+    : concept ? `<a class="sh-btn" href="https://store.playstation.com/fr-ch/concept/${encodeURIComponent(concept)}" target="_blank" rel="noopener">See on PS Store</a>` : `<span class="sh-btn still">On your wishlist</span>`;
+  const pb = WISH[slug] && !(n > 0 && PRICES[slug]?.price == null) ? priceBox(slug, WISH[slug]) : "";      // no price box for a game that isn't on sale yet
+  const acts = `<div class="sh-acts">${trailer}${second}</div>`;
+  if (x.pending) return `<div class="detail sh">${hero}<div class="sh-body">${acts}<p class="sh-text">Added by name only: no details found yet. It's looked up again every Monday, and fills in here once something turns up.</p>${pb}${rm}</div></div>`;
   const strip = shots.length ? `<div class="sc-shots" data-shots='${esc(JSON.stringify(shots))}'>${shots.map((u, i) => `<button type="button" data-shot="${i}" aria-label="Screenshot ${i + 1}"><img src="${esc(u)}" alt="" loading="lazy"></button>`).join("")}</div>` : "";
+  const loved = d.loved && d.ratings_count >= 20 ? d.loved : null;
+  const nums = [mc ? `<div><span class="sh-big ${mcClass(mc)}">${mc}</span><span class="note">Metacritic</span></div>` : "",
+    loved ? `<div><span class="sh-big ${mcClass(loved)}">${loved}%</span><span class="note">of players loved it (${big(d.ratings_count)} ratings on RAWG)</span></div>` : ""].join("");
   const why = x.why || x.reason;
   const full = d.description || "", hook = d.hook && d.hook.length < full.length - 20 ? d.hook : full;
   const facts = [
-    [cd ? "Release" : "Released", tba && !rel ? "TBA" : rel ? fmtDay(rel) : ""],
+    [rel && n > 0 ? "Release" : "Released", tba && !rel ? "TBA" : !rel ? "" : vague(rel) ? rel.slice(0, 4) : fmtDay(rel)],
     ["Length", x.length ? `~${x.length} h (HowLongToBeat)` : d.playtime ? `~${d.playtime} h (RAWG players)` : ""],
+    ["Genres", (x.genres || []).join(", ")],
     ["Developer", (d.developers || []).join(", ")],
     ["Publisher", (d.publishers || []).join(", ")],
     ["Platforms", (x.platforms || []).join(", ")],
+    ["Waiting for it", n > 0 && d.added >= 50 ? `${big(d.added)} players on RAWG` : ""],
     ["Age rating", d.esrb || ""],
   ].filter(f => f[1]);
-  const love = d.loved && d.ratings_count >= 20 ? `<div class="sc-love"><span>Players</span><span class="bar" role="img" aria-label="${d.loved}% loved it"><i style="width:${d.loved}%"></i></span>
-      <span></span><span>${d.loved}% rated it exceptional or recommended · ${big(d.ratings_count)} ratings on RAWG</span></div>` : "";
-  return `<div class="detail show">${hero}${strip}<div class="sc-body">
-    ${why ? `<div class="sc-why"><b>${x.why ? "Why you'll love it" : "Why it's here"}</b><span>${esc(why)}</span></div>` : ""}
-    ${hook ? `<p class="sc-hook" data-full="${esc(full)}">${esc(hook)}${hook !== full ? ` <button type="button" class="sc-more">More</button>` : ""}</p>` : `<p class="note">${UPC.generated_at ? "No description on RAWG yet." : "Details appear after the next Monday update."}</p>`}
-    ${d.reception ? `<blockquote class="sc-crit"><p>${esc(d.reception.text)}</p><cite>What critics said · <a href="${esc(d.reception.url)}" target="_blank" rel="noopener">Wikipedia</a></cite></blockquote>` : ""}
-    ${love}${pb}
-    ${facts.length ? `<dl class="facts">${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>` : ""}
-    <span class="links"><a href="${yt ? `https://www.youtube.com/watch?v=${encodeURIComponent(yt)}` : ytUrl(name)}" target="_blank" rel="noopener">${yt ? "Trailer on YouTube" : "Trailers on YouTube"}</a>${x.nameonly ? "" : ` · <a href="${esc(x.url || `https://rawg.io/games/${slug}`)}" target="_blank" rel="noopener">RAWG</a>`}${d.website ? ` · <a href="${esc(d.website)}" target="_blank" rel="noopener">Official site</a>` : ""}</span>
-    ${rmRow}
+  return `<div class="detail sh">${hero}<div class="sh-body">${acts}${pb}${strip}
+    ${why ? `<div class="sh-sec"><h3>${x.why ? "Why you'll love it" : "Why it's here"}</h3><p class="sh-text">${esc(why)}</p>${pick ? pickActions(x) : ""}</div>` : ""}
+    ${nums ? `<div class="sh-nums">${nums}</div>` : ""}
+    ${d.reception ? `<div class="sh-sec"><h3>What critics said</h3><p class="sh-text">${esc(d.reception.text)}</p><p class="note"><a href="${esc(d.reception.url)}" target="_blank" rel="noopener">From Wikipedia</a></p></div>` : ""}
+    ${hook ? `<div class="sh-sec"><h3>About</h3><p class="sh-text" data-full="${esc(full)}">${esc(hook)}${hook !== full ? ` <button type="button" class="sc-more">More</button>` : ""}</p></div>` : ""}
+    ${facts.length ? `<dl class="sh-rows">${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>` : ""}
+    <span class="links">${yt ? `<a href="https://www.youtube.com/watch?v=${encodeURIComponent(yt)}" target="_blank" rel="noopener">Trailer on YouTube</a>` : ""}${x.nameonly ? "" : `<a href="${esc(x.url || `https://rawg.io/games/${slug}`)}" target="_blank" rel="noopener">RAWG</a>`}${d.website ? `<a href="${esc(d.website)}" target="_blank" rel="noopener">Official site</a>` : ""}</span>
+    ${rm ? `<div>${rm}</div>` : ""}
   </div></div>`;
 }
 const calm = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -842,14 +817,14 @@ document.addEventListener("click", e => {
   if (more) { const p = more.parentElement; p.textContent = p.dataset.full; return; }
   const ytb = e.target.closest("[data-yt]");
   if (ytb) {   // the official trailer, playing in place of the hero (youtube-nocookie: no YouTube cookies until you press play)
-    const hero = ytb.closest(".sc-hero");
+    const hero = ytb.closest(".detail").querySelector(".sh-hero"); ytb.closest(".sh-scroll")?.scrollTo({ top: 0, behavior: calm() ? "auto" : "smooth" });
     hero.classList.add("playing");
     hero.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(ytb.dataset.yt)}?autoplay=1&playsinline=1&rel=0&modestbranding=1" title="Trailer" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
     return;
   }
   const play = e.target.closest("[data-movie]");
-  if (play) { const v = play.parentElement.querySelector("video") || Object.assign(document.createElement("video"), { playsInline: true });
-    if (!v.isConnected) { v.src = play.dataset.movie; play.parentElement.prepend(v); }
+  if (play) { const hero = play.closest(".detail").querySelector(".sh-hero"), v = hero.querySelector("video") || Object.assign(document.createElement("video"), { playsInline: true });
+    if (!v.isConnected) { v.src = play.dataset.movie; hero.prepend(v); }
     v.src !== play.dataset.movie && (v.src = play.dataset.movie); v.muted = false; v.controls = true; v.currentTime = 0; v.play().catch(() => {});
     (v.webkitEnterFullscreen ? v.webkitEnterFullscreen() : v.requestFullscreen?.())?.catch?.(() => {}); return; }
   const shot = e.target.closest("[data-shot]");
@@ -861,15 +836,6 @@ document.addEventListener("click", e => {
 const closeLb = () => { $("lightbox").hidden = true; document.body.style.overflow = ""; };
 $("lightbox").addEventListener("click", e => { if (e.target.closest(".lb-x") || e.target === e.currentTarget) closeLb(); });
 addEventListener("keydown", e => { if (e.key === "Escape" && !$("lightbox").hidden) closeLb(); });
-// open a game's showcase from elsewhere (the week card, the spotlight): switch tab, show the row, open it
-function openShowcase(list, slug) {
-  if (list === "soonList" && ![...document.querySelectorAll("#soonList [data-d]")].some(e => e.dataset.d === slug)) { state.soonCat = "all"; soonAll = true; comingSoon(); }
-  if (location.hash !== "#discover") location.hash = "#discover";
-  document.querySelectorAll(".tap.open").forEach(o => { o.classList.remove("open"); o.querySelector(":scope > .detail")?.remove(); });
-  openG = { list, key: "d:" + slug }; reopen();
-  setTimeout(() => document.querySelector(`#${list} .tap.open`)?.scrollIntoView({ behavior: "smooth", block: "start" }), 80);
-}
-
 /* ---------- 10. Platinum difficulty ---------- */
 function platDifficulty() {
   // Guide rating (difficulty.json) when there is one, otherwise an estimate from PSN rarity
@@ -885,7 +851,6 @@ function platDifficulty() {
     ${shown.map(r => `<tr class="tap" data-g="${esc(r.x.name)}"><td>${esc(r.x.name)}</td><td class="num">${goalPct(r.x)}%</td><td class="num">${r.gd != null ? r.gd + "/10" : "—"}</td><td class="num">${r.x.plat_rate}%</td><td><span class="lvl ${r.level.toLowerCase()}">${r.level}</span></td></tr>`).join("")}</tbody></table></div>
     ${rows.length > 6 ? `<button class="more" id="hardMore">${hardAll ? "Show fewer" : `Show all ${rows.length}`}</button>` : ""}`
     : `<p class="empty">Appears after the next refresh.</p>`;
-  reopen();
 }
 
 /* ---------- Prices and PS Plus (store.py, weekly) ---------- */
@@ -953,7 +918,6 @@ function plusCard() {
       row(g, `<span class="out">Leaves ${fmtShort(h.until)}</span>${g.eff === "started" ? `<span>In progress · ${g.progress ?? 0}%</span>` : beatTime(g) ? `<span>~${fmtH(beatTime(g))} to beat</span>` : ""}`)).join("")}</ol>` : "")
     + (wishPlus.length ? `<p class="note"><b>On your wishlist and included with PS Plus:</b> no need to buy.</p><ol class="list compact">${wishPlus.map(([s, w]) =>
       `<li class="item tap" data-d="${esc(s)}"><span class="cover">${pic(w.image, w.name)}</span><span class="main"><span class="name">${esc(w.name)}</span><span class="meta"><span class="plusb">PS Plus</span>${PRICES[s]?.price ? `<span>instead of ${chf(PRICES[s].price)}</span>` : ""}</span></span><span></span></li>`).join("")}</ol>` : "");
-  reopen();
 }
 
 /* ---------- Backlog tidy-up: every 3 months, games you'll probably never play; Keep or Drop ---------- */
@@ -1059,14 +1023,18 @@ document.addEventListener("click", e => {
   qDraft = q; upNext();
 });
 document.addEventListener("click", e => {
-  const wf = e.target.closest("[data-wf]"), sc = e.target.closest("[data-sc]");
+  const wf = e.target.closest("[data-wf]");
   if (wf) { state.wishF = wf.dataset.wf; wishAll = false; save(); wishlist(); }
-  if (sc) { state.soonCat = sc.dataset.sc; soonAll = false; save(); comingSoon(); }
   if (e.target.id === "wishMore") { wishAll = !wishAll; wishlist(); }
   if (e.target.id === "soonMore") { soonAll = !soonAll; comingSoon(); }
 });
 document.addEventListener("change", e => { if (e.target.id === "wishSort") { state.wishSort = e.target.value; save(); wishlist(); } });
-document.addEventListener("pending-added", e => { const a = e.target.closest("a.x"); if (a) { a.classList.add("added"); a.textContent = "✓"; } });
+document.addEventListener("pending-added", e => {
+  const a = e.target.closest("a.x"); if (a) { a.classList.add("added"); a.textContent = "✓"; }
+  if (e.target.closest(".sh-rm")) Sheet.close();             // removed: back to the list, where it's gone
+});
+document.addEventListener("pending-changed", () => { wishlist(); comingSoon(); });
+document.addEventListener("pending-added", e => { const a = e.target.closest(".detail a.act"); if (a) { a.parentElement.querySelectorAll(".act").forEach(x => x.classList.toggle("on", x === a)); } });
 document.addEventListener("click", e => {
   if (e.target.id === "hardMore") { hardAll = !hardAll; platDifficulty(); }
   const m = e.target.closest("[data-mode]"); if (m) { state.mode = m.dataset.mode; save(); render(); }
@@ -1089,8 +1057,10 @@ async function start() {
   if (state.genre && !genres.includes(state.genre)) state.genre = "";
   $("genre").innerHTML = `<option value="">All genres</option>` + genres.map(g => `<option${g === state.genre ? " selected" : ""}>${esc(g)}</option>`).join("");
   await extrasStart();
-  render(); closest(); almostThere(); dlcToFinish(); weekly(); tourney();
+  render(); closest(); almostThere(); dlcToFinish(); tourney();
+  await weekly();
   setupParts();
+  Sheet.start(sheetOf);
 }
 start();
 </script>
