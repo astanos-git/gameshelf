@@ -51,6 +51,15 @@
    ]
   ]
  },
+ "ananta": {
+  "at": "2026-12-22T07:48:22Z",
+  "feedback": "hide",
+  "genres": [
+   "Action"
+  ],
+  "name": "ananta",
+  "tags": []
+ },
  "anno-mutationem": {
   "at": "2026-11-02T06:17:13Z",
   "feedback": "down",
@@ -593,6 +602,16 @@
    ]
   ]
  },
+ "fable2020": {
+  "at": "2026-12-22T07:48:22Z",
+  "feedback": "hide",
+  "genres": [
+   "Action",
+   "RPG"
+  ],
+  "name": "Fable",
+  "tags": []
+ },
  "far-cry-3": {
   "at": "2026-10-02T10:10:37Z",
   "feedback": "down",
@@ -1055,6 +1074,26 @@
     "Stylized"
    ]
   ]
+ },
+ "metro-2039": {
+  "at": "2026-12-22T07:48:22Z",
+  "feedback": "hide",
+  "genres": [
+   "Shooter"
+  ],
+  "name": "Metro 2039",
+  "tags": []
+ },
+ "no-rest-for-the-wicked-2024": {
+  "at": "2026-12-22T07:48:22Z",
+  "feedback": "hide",
+  "genres": [
+   "Adventure",
+   "Action",
+   "RPG"
+  ],
+  "name": "No Rest for the Wicked",
+  "tags": []
  },
  "oddworld-new-n-tasty": {
   "at": "2026-12-09T06:16:53Z",

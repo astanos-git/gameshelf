@@ -52,20 +52,6 @@
   "released": "2026-03-19",
   "url": "https://rawg.io/games/crimson-desert"
  },
- "denshattack": {
-  "added": "2026-12-21T06:07:14Z",
-  "found": "2026-12-21",
-  "genres": [
-   "Platformer"
-  ],
-  "image": "https://media.rawg.io/media/games/4c8/4c87922955d0494dda7ce812a8ee4c6d.jpg",
-  "name": "Denshattack!",
-  "platforms": [
-   "PS5"
-  ],
-  "released": "2026-07-15",
-  "url": "https://rawg.io/games/denshattack"
- },
  "exodus-3": {
   "added": "2026-12-21T16:31:02Z",
   "genres": [
@@ -123,20 +109,6 @@
   "tba": false,
   "url": "https://rawg.io/games/god-of-war-laufey"
  },
- "grand-theft-aito-vi": {
-  "added": "2026-12-20T23:00:42Z",
-  "found": "2026-12-20",
-  "genres": [
-   "Action"
-  ],
-  "image": "https://media.rawg.io/media/games/734/7342a1cd82c8997ec620084ae4c2e7e4.jpg",
-  "name": "Grand Theft Auto VI",
-  "platforms": [
-   "PS5"
-  ],
-  "released": "2026-11-19",
-  "url": "https://rawg.io/games/grand-theft-aito-vi"
- },
  "holstin": {
   "added": "2026-11-12T22:19:11Z",
   "found": "2026-11-16",
@@ -163,20 +135,6 @@
   ],
   "tba": true,
   "url": "https://rawg.io/games/intergalactic-the-heretic-prophet"
- },
- "katana-zero": {
-  "added": "2026-12-22T07:36:44Z",
-  "genres": [
-   "Action",
-   "Indie",
-   "Platformer"
-  ],
-  "image": "https://media.rawg.io/media/games/d37/d37e110ddcc0bd52d99f0f647b737a0a.jpg",
-  "length": 5,
-  "metacritic": 83,
-  "name": "Katana ZERO",
-  "released": "2019-04-17",
-  "url": "https://rawg.io/games/katana-zero"
  },
  "kena-scars-of-kosmora": {
   "added": "2026-12-01T07:15:01Z",
@@ -220,18 +178,6 @@
   ],
   "tba": true,
   "url": "https://rawg.io/games/marvels-spider-man-3"
- },
- "mina-the-hollower": {
-  "added": "2026-12-20T21:45:32Z",
-  "found": "2026-12-20",
-  "genres": [
-   "Adventure",
-   "RPG"
-  ],
-  "image": "https://media.rawg.io/media/games/9e5/9e5914a9b6537391752af07412cd8ce3.jpg",
-  "name": "Mina the Hollower",
-  "released": "2026-05-28",
-  "url": "https://rawg.io/games/mina-the-hollower"
  },
  "moonscars": {
   "added": "2026-12-22T07:36:44Z",
@@ -327,11 +273,6 @@
   "released": "2019-03-22",
   "url": "https://rawg.io/games/shadows-die-twice"
  },
- "sky-dust": {
-  "added": "2026-12-01T10:05:10Z",
-  "name": "Sky Dust",
-  "pending": true
- },
  "the-ashen-oz": {
   "added": "2026-11-19T07:31:09Z",
   "name": "The Ashen Oz",
@@ -365,21 +306,6 @@
   ],
   "tba": true,
   "url": "https://rawg.io/games/the-witcher-4"
- },
- "tomb-raider-catalyst": {
-  "added": "2026-12-21T16:31:02Z",
-  "genres": [
-   "Adventure",
-   "Action"
-  ],
-  "image": "https://media.rawg.io/media/screenshots/4c2/4c23a1f571e1569c518da6c1da1be6d2.jpg",
-  "name": "Tomb Raider: Catalyst",
-  "platforms": [
-   "PS5"
-  ],
-  "released": "2027-12-31",
-  "tba": false,
-  "url": "https://rawg.io/games/tomb-raider-catalyst"
  },
  "wolverine-2022": {
   "added": "2026-12-20T23:00:42Z",

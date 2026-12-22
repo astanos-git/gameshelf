@@ -47,16 +47,6 @@ URL:https://rawg.io/games/kena-scars-of-kosmora
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:release-tomb-raider-catalyst@gameshelf
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20271231
-DTEND;VALUE=DATE:20280101
-SUMMARY:⭐ Tomb Raider: Catalyst is out
-DESCRIPTION:On your wishlist.
-URL:https://rawg.io/games/tomb-raider-catalyst
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:release-ananta@gameshelf
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270115
@@ -163,6 +153,16 @@ DTEND;VALUE=DATE:20280101
 SUMMARY:🗓 Judas is out
 DESCRIPTION:The Game Awards 2026: story trailer\, Ken Levine's next game
 URL:https://rawg.io/games/judas-2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:release-tomb-raider-catalyst@gameshelf
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:🗓 Tomb Raider: Catalyst is out
+DESCRIPTION:Your taste: adventure\, action
+URL:https://rawg.io/games/tomb-raider-catalyst
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
