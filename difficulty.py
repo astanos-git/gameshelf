@@ -199,8 +199,48 @@ def powerpyx(names: list[str]) -> dict | None:
     return None
 
 
+def tt_page(page: str) -> dict:
+    """What a TrueTrophies game page says: time to complete, in either of its wordings, and trophy flags."""
+    t = " ".join(text_of(page).split())
+    out = {}
+    old = re.search(r"(?i)Completion est\s*(\d+)\s*(?:-\s*(\d+))?\+?\s*hours", t)
+    # the FAQ: "It takes between 15 and 20 hours to complete the trophies in ASTRO BOT." (also in the page's hidden data)
+    m = old or re.search(r"(?i)\btakes\s+(?:between\s+|around\s+|about\s+|over\s+|up to\s+)?([\d.,]+)(?:\s*(?:and|to|-|–)\s*([\d.,]+))?\+?\s*hours?\s+to\s+complete", t + " " + html.unescape(page))
+    if m:
+        num = lambda v: float(v.replace(",", "")) if v else None
+        lo, hi = num(m.group(1)), num(m.group(2))
+        out["hours"] = max(1, round((lo + hi) / 2 if hi else lo))
+        out["hours_text"] = f"{lo:g}–{hi:g}" if hi and hi > lo else f"{lo:g}"
+    m = re.search(r"\bMissable (\d+)\b", t)
+    if m or old:                       # the newer pages may not list flags: then we don't know, which isn't "no missables"
+        out["missable"] = int(m.group(1)) if m else 0
+    m = re.search(r"\bOnline (?:Game )?Mode (\d+)\b", t)
+    if m:
+        out["online"] = int(m.group(1))
+    if "Multiple Playthroughs Req" in t:
+        out["several_playthroughs"] = True
+    return out
+
+
+TT_CONTROL = "https://www.truetrophies.com/game/Astro-Bot/trophies"      # a page known to have a time
+TT_READABLE: bool | None = None
+
+
+def tt_readable() -> bool:
+    """Can we still read a time where there is one? Checked once per run, the first time a page has none."""
+    global TT_READABLE
+    if TT_READABLE is None:
+        page = fetch(TT_CONTROL, delay=4)
+        TT_READABLE = bool(page and tt_page(page.text).get("hours"))
+        print(f"    TrueTrophies control page (Astro Bot): {'time found' if TT_READABLE else 'no time found'}")
+    return TT_READABLE
+
+
 def truetrophies(names: list[str], platforms: list[str]) -> dict | None:
-    answered = no_time = False
+    answered = False
+    digits = lambda v: re.findall(r"\d+", v)
+    plain = lambda n: " ".join(ROMAN.get(w, w) for w in re.sub(r"^marvels? ", "", norm(n).replace("marvel s ", "marvels ")).split())
+    wanted = {plain(search_name(n)) for n in names} | {plain(n) for n in names}
     for q in dict.fromkeys(search_name(n) for n in names):
         r = fetch(f"https://www.truetrophies.com/searchresults.aspx?search={quote_plus(q)}", delay=4)
         if not r:
@@ -210,7 +250,10 @@ def truetrophies(names: list[str], platforms: list[str]) -> dict | None:
         cands = []
         for g in games:
             base, plat = re.match(r"(.*?)(?:-(PS[345]|PS-Vita))?$", g).groups()
-            if same_game(base.replace("-", " "), names):
+            title = plain(re.sub(r"-(?:19|20)\d\d$", "", base).replace("-", " "))       # DOOM-2016 is DOOM
+            # same number in the name (Darksiders 2 isn't Darksiders 3)
+            if same_game(base.replace("-", " "), names) or title.replace(" ", "") in {w.replace(" ", "") for w in wanted} \
+                    or any(digits(title) == digits(w) and same_game(title, [w]) for w in wanted):
                 cands.append((0 if (plat or "PS5") in platforms or not plat else 1, g))
         if not cands:
             print(f"    TrueTrophies: no match for {q!r} among {len(games)} games listed ({', '.join(games[:3])})")
@@ -219,40 +262,13 @@ def truetrophies(names: list[str], platforms: list[str]) -> dict | None:
             page = fetch(url, delay=4)
             if not page:
                 continue
-            t = " ".join(text_of(page.text).split())
-            out = {}
-            m = re.search(r"(?i)Completion est\s*(\d+)\s*(?:-\s*(\d+))?\+?\s*hours", t)
-            if m:
-                lo, hi = int(m.group(1)), int(m.group(2)) if m.group(2) else None
-                out["hours"] = round((lo + hi) / 2) if hi else lo
-                out["hours_text"] = f"{lo}–{hi}" if hi and hi > lo else str(lo)
-            m = re.search(r"\bMissable (\d+)\b", t)
-            out["missable"] = int(m.group(1)) if m else 0
-            m = re.search(r"\bOnline (?:Game )?Mode (\d+)\b", t)
-            if m:
-                out["online"] = int(m.group(1))
-            if "Multiple Playthroughs Req" in t:
-                out["several_playthroughs"] = True
+            out = tt_page(page.text)
             if out.get("hours"):
                 return {**out, "url": url}
-            print(f"    TrueTrophies: {g} has no completion time ({len(t)} characters of text)")
-            no_time = True
-            if not getattr(truetrophies, "shown", False):        # diagnostic for the Monday log: did the time move elsewhere in the page?
-                truetrophies.shown = True
-                raw = re.sub(r"\s+", " ", page.text)
-                for m in list(re.finditer(r"(?i)hours|completion|missable|est\\.|walkthrough", raw))[:30]:
-                    print("    TTRAW", raw[max(0, m.start() - 110):m.end() + 110])
-                for path in ("", "/walkthrough"):
-                    q2 = fetch(f"https://www.truetrophies.com/game/{g}{path}", delay=4)
-                    t2 = " ".join(text_of(q2.text).split()) if q2 else ""
-                    print("    TTALT", path or "/", len(t2), [t2[max(0, m.start() - 80):m.end() + 80] for m in re.finditer(r"(?i)\bhours\b|completion|missable|difficulty", t2)][:6])
-    if no_time:
-        # Since December its pages come without the "Completion est" line (seen for Hollow Knight, which has one): that isn't
-        # "no guide". Three in a row and we leave the site alone until next week
-        truetrophies.bare = getattr(truetrophies, "bare", 0) + 1
-        if truetrophies.bare >= 3:
-            raise Blocked("its pages no longer show completion times")
-        raise Unsure("page without completion time")
+            if not tt_readable():
+                raise Blocked("completion times can't be read any more")
+            print(f"    TrueTrophies: {g} has no completion time yet")
+            return None
     if not answered:
         # Searches that list no game at all are what TrueTrophies serves while it throttles us:
         # don't record them as "no guide", or the game wouldn't be retried for a month
@@ -489,6 +505,8 @@ def main() -> None:
     # A site that ends up blocking us, or finds nothing at all, was already answering badly before that (Hollow Knight
     # "not found" on 21 Dec). Forget this run's misses so those games are tried next time, not in a month
     for key, entries in missed.items():
+        if key == "truetrophies" and TT_READABLE and stats[key]["found"]:
+            continue                          # times are readable, so a page without one is a real "no"
         if entries and (key in blocked or (len(entries) >= 5 and not stats[key]["found"])):
             for e in entries:
                 e["checked"].pop(key, None)
