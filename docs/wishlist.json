@@ -52,16 +52,11 @@
   "released": "2026-03-19",
   "url": "https://rawg.io/games/crimson-desert"
  },
- "exodus-3": {
+ "exodus": {
   "added": "2026-12-21T16:31:02Z",
-  "genres": [
-   "Action",
-   "RPG"
-  ],
-  "image": "https://media.rawg.io/media/games/f45/f45c92bc40edc102f93026ee489157bf.jpg",
   "name": "Exodus",
-  "released": "2026-02-27",
-  "url": "https://rawg.io/games/exodus-3"
+  "nameonly": true,
+  "released": "2027-04-07"
  },
  "fez": {
   "added": "2026-12-01T07:08:49Z",

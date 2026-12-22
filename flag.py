@@ -266,7 +266,7 @@ def apply_wish(body: str, created: str) -> str | None:
         _save(WISHLIST, wl)
         return (f"Removed {gone['name']} from your wishlist." if gone else "That game wasn't on your wishlist.") + " The dashboard updates in about a minute."
     pick = next((p for p in _load(RECS, {}).get("picks", []) + _load(RECS.parent / "upcoming.json", {}).get("upcoming", []) if p["slug"] == slug), None)
-    info = {k: pick.get(k) for k in ("name", "image", "metacritic", "released", "tba", "genres", "platforms", "length", "url") if pick.get(k) is not None} if pick else \
+    info = {k: pick.get(k) for k in ("name", "image", "metacritic", "released", "tba", "genres", "platforms", "length", "url", "nameonly") if pick.get(k) is not None} if pick else \
         {"name": name.group(1) if name else slug, "url": f"https://rawg.io/games/{slug}"}
     wl[slug] = {**info, "added": created}
     _save(WISHLIST, wl)

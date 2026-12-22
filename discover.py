@@ -208,16 +208,24 @@ def on_playstation(x: dict) -> bool:
     return bool(plats & set(PS)) or (not plats and "PlayStation" in parents)
 
 
-def wish_lookups(wishlist: dict, log: list[str]) -> dict:
+def wish_lookups(wishlist: dict, log: list[str], key: str = "", today: str = "") -> dict:
     """Name-only wishlist games ("pending": no info found when added) are searched again every week.
     Once RAWG knows one, it gets cover, release date, genres and Metacritic, and "found" (date) for the Monday push."""
     from flag import rawg_find
-    todo = [s for s, w in wishlist.items() if w.get("pending")]
+    # "nameonly": added from a showcase before RAWG knew the game. Only an unreleased game with the same name can be it
+    # ("Exodus" isn't the older game also called Exodus), so it goes through event_match, not the plain name search
+    shown = {x["slug"] for x in load(DOCS / "upcoming.json", {}).get("upcoming", []) if x.get("nameonly")}
+    strict = {s for s, w in wishlist.items() if w.get("nameonly") or (w.get("pending") and s in shown)}
+    todo = [s for s, w in wishlist.items() if w.get("pending") or s in strict]
     if not todo:
         return wishlist
     out, hits = {}, []
     for s, w in wishlist.items():
-        info = rawg_find(w["name"], w.get("year")) if w.get("pending") else {}
+        if s in strict:
+            x = event_match({"name": w["name"]}, key, today)
+            info = {k: v for k, v in summary(x).items() if v} if x else {}
+        else:
+            info = rawg_find(w["name"], w.get("year")) if w.get("pending") else {}
         if info and (info.get("slug") == s or info.get("slug") not in wishlist):   # a name-only entry usually already sits under the very slug RAWG uses
             new = info.pop("slug")
             out[new] = {**({"image": w["image"]} if w.get("image") else {}), **{k: v for k, v in info.items() if v is not None},
@@ -416,11 +424,11 @@ def main() -> None:
     upcoming = sorted(found.values(), key=lambda x: (bool(x["tba"] or not x["released"]), x["released"] or "9999", -x["added"]))
 
     # 3. Wishlist games added by name only: look for them again, and fill them in once they're known
-    wishlist = wish_lookups(wishlist, log)
+    wishlist = wish_lookups(wishlist, log, key, today)
 
     # 4. Details for everything shown on Discover
     det_out = {}
-    for slug in {*(p["slug"] for p in recs.get("picks", [])), *(s for s, w in wishlist.items() if not w.get("pending")), *(x["slug"] for x in upcoming)}:
+    for slug in {*(p["slug"] for p in recs.get("picks", [])), *(s for s, w in wishlist.items() if not w.get("pending") and not (w.get("nameonly") and s not in event_only)), *(x["slug"] for x in upcoming)}:
         d = event_only.get(slug) or details(slug, key, cache, today)
         if d:
             det_out[slug] = {k: v for k, v in d.items() if k != "developer_ids"}

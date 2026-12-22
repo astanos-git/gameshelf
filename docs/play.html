@@ -689,6 +689,7 @@ document.addEventListener("click", e => { const a = e.target.closest("[data-wadd
 function wishlist() {
   const owned = new Set(DATA.games.map(g => g.rawg_slug));
   const all = Object.entries(WISH).filter(([s, w]) => !owned.has(s) && pendingWish(s, w.name) !== "remove");
+  all.forEach(([s, w]) => { const yt = UPC.details?.[s]?.yt?.id; if (!w.image && yt) w.image = `https://i.ytimg.com/vi/${yt}/mqdefault.jpg`; });
   all.forEach(([s, w]) => ITEMS[s] = { ...w, ...ITEMS[s], slug: s });    // a weekly pick or coming-soon game keeps its richer entry
   const nOut = all.filter(([s, w]) => notOut(s, w)).length, split = nOut > 0 && nOut < all.length;
   const F = { all: ["All", all.length], out: ["Out now", all.length - nOut], soon: ["Not out yet", nOut] };
@@ -724,7 +725,7 @@ const SOON_CUT = 8;
 const vague = d => /-12-31$/.test(d || "");
 const dayOnly = d => new Date(d + "T00:00:00").toLocaleDateString(undefined, { day: "numeric", month: "short" });
 const starIcon = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9l-5.2 2.8 1-5.9L3.5 9.7l5.9-.8z"/></svg>`;
-const wishAddUrl = x => issueUrl(`Wishlist: add ${x.name}`, ["wish: add", ...(x.nameonly ? [] : [`slug: ${x.slug}`]), `name: ${x.name}`]);
+const wishAddUrl = x => issueUrl(`Wishlist: add ${x.name}`, ["wish: add", `slug: ${x.slug}`, `name: ${x.name}`]);
 function comingSoon() {
   const today = new Date().toISOString().slice(0, 10);
   const list = (UPC.upcoming || []).filter(x => !["down", "hide"].includes(FEEDBACK[x.slug]?.feedback) && !pendingHide(x.slug));
