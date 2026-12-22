@@ -200,7 +200,7 @@ def powerpyx(names: list[str]) -> dict | None:
 
 
 def truetrophies(names: list[str], platforms: list[str]) -> dict | None:
-    answered = False
+    answered = no_time = False
     for q in dict.fromkeys(search_name(n) for n in names):
         r = fetch(f"https://www.truetrophies.com/searchresults.aspx?search={quote_plus(q)}", delay=4)
         if not r:
@@ -236,7 +236,8 @@ def truetrophies(names: list[str], platforms: list[str]) -> dict | None:
             if out.get("hours"):
                 return {**out, "url": url}
             print(f"    TrueTrophies: {g} has no completion time ({len(t)} characters of text)")
-            if not getattr(truetrophies, "shown", False):        # diagnostic: what does such a page say?
+            no_time = True
+            if not getattr(truetrophies, "shown", False):        # diagnostic for the Monday log: did the time move elsewhere in the page?
                 truetrophies.shown = True
                 raw = re.sub(r"\s+", " ", page.text)
                 for m in list(re.finditer(r"(?i)hours|completion|missable|est\\.|walkthrough", raw))[:30]:
@@ -245,6 +246,13 @@ def truetrophies(names: list[str], platforms: list[str]) -> dict | None:
                     q2 = fetch(f"https://www.truetrophies.com/game/{g}{path}", delay=4)
                     t2 = " ".join(text_of(q2.text).split()) if q2 else ""
                     print("    TTALT", path or "/", len(t2), [t2[max(0, m.start() - 80):m.end() + 80] for m in re.finditer(r"(?i)\bhours\b|completion|missable|difficulty", t2)][:6])
+    if no_time:
+        # Since December its pages come without the "Completion est" line (seen for Hollow Knight, which has one): that isn't
+        # "no guide". Three in a row and we leave the site alone until next week
+        truetrophies.bare = getattr(truetrophies, "bare", 0) + 1
+        if truetrophies.bare >= 3:
+            raise Blocked("its pages no longer show completion times")
+        raise Unsure("page without completion time")
     if not answered:
         # Searches that list no game at all are what TrueTrophies serves while it throttles us:
         # don't record them as "no guide", or the game wouldn't be retried for a month
