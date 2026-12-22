@@ -238,9 +238,13 @@ def truetrophies(names: list[str], platforms: list[str]) -> dict | None:
             print(f"    TrueTrophies: {g} has no completion time ({len(t)} characters of text)")
             if not getattr(truetrophies, "shown", False):        # diagnostic: what does such a page say?
                 truetrophies.shown = True
-                print("    TTPAGE", t[:2600])
-                rb = S.get("https://www.truetrophies.com/robots.txt", timeout=25)
-                print("    TTROBOTS", rb.status_code, " | ".join(rb.text.split("\n"))[:2500])
+                raw = re.sub(r"\s+", " ", page.text)
+                for m in list(re.finditer(r"(?i)hours|completion|missable|est\\.|walkthrough", raw))[:30]:
+                    print("    TTRAW", raw[max(0, m.start() - 110):m.end() + 110])
+                for path in ("", "/walkthrough"):
+                    q2 = fetch(f"https://www.truetrophies.com/game/{g}{path}", delay=4)
+                    t2 = " ".join(text_of(q2.text).split()) if q2 else ""
+                    print("    TTALT", path or "/", len(t2), [t2[max(0, m.start() - 80):m.end() + 80] for m in re.finditer(r"(?i)\bhours\b|completion|missable|difficulty", t2)][:6])
     if not answered:
         # Searches that list no game at all are what TrueTrophies serves while it throttles us:
         # don't record them as "no guide", or the game wouldn't be retried for a month
