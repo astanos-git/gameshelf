@@ -538,51 +538,61 @@ def enrich(games: list[dict], key: str | None) -> None:
 ROMAN = {"ii": "2", "iii": "3", "iv": "4", "v": "5", "vi": "6", "vii": "7", "viii": "8"}
 
 
+def title_words(t: str) -> list[str]:
+    t = re.sub(r"\((19|20)\d\d\)$|\bvr$", "", search_name(t).replace("’", "'").replace("'", "").replace("&", " and ").strip(), flags=re.I)
+    return [ROMAN.get(w, w) for w in re.sub(r"[^a-z0-9]+", " ", norm(t)).split() if w not in ("the", "and")]
+
+
 def title_match(ours: str, theirs: str) -> float:
-    """1 for the same title, 0.88-1 for a near miss with the same numbers in it, 0 for another game."""
-    def words(t: str) -> str:
-        t = re.sub(r"\((19|20)\d\d\)$|\bvr$", "", search_name(t).replace("’", "'").replace("'", "").replace("&", " and ").strip(), flags=re.I)
-        return " ".join(ROMAN.get(w, w) for w in re.sub(r"[^a-z0-9]+", " ", norm(t)).split() if w not in ("the", "and"))
-    a, b = words(ours), words(theirs)
-    if not a or re.findall(r"\d+", a) != re.findall(r"\d+", b):
+    """1 for the same title (also with its parts swapped: "Hellblade II: Senua's Saga"), 0.88-1 for a near miss with the same
+    numbers in it, 0 for another game."""
+    a, b = title_words(ours), title_words(theirs)
+    if not a or [w for w in sorted(a) if w.isdigit()] != [w for w in sorted(b) if w.isdigit()] or \
+            sorted(re.findall(r"\d+", " ".join(a))) != sorted(re.findall(r"\d+", " ".join(b))):
         return 0
-    if a.replace(" ", "") == b.replace(" ", ""):
+    if "".join(a) == "".join(b) or (len(a) > 2 and sorted(a) == sorted(b)):
         return 1
-    ratio = difflib.SequenceMatcher(None, a, b).ratio()
+    ratio = difflib.SequenceMatcher(None, " ".join(a), " ".join(b)).ratio()
     return ratio if ratio >= .88 else 0
+
+
+RAWG_PLATFORMS = {"PS5": 187, "PS4": 18, "PS3": 16, "PSVITA": 19}
+EDITION = re.compile(r"\b(edition|bundle|deluxe|goty|demo|prologue|beta)\b", re.I)
 
 
 def pick_match(name: str, results: list[dict], platforms: list[str]) -> tuple[dict | None, list[dict]]:
     """Which RAWG result is our game, and the other possibilities when that isn't certain (the dashboard then asks you).
 
-    Same title wins; among those, one RAWG lists on PlayStation. Two real candidates (DOOM 1993 / 2016), an old game that never
-    came to PlayStation, or only a similar title: take the likeliest for now and ask.
+    Same title wins; among those, a game RAWG lists on our console. Two real candidates (DOOM 1993 / 2016), an old game that never
+    came to our console, or only a similar title: take the likeliest for now and ask.
     """
-    on_ps = lambda x: any("PlayStation" in p["platform"]["name"] or "PS Vita" in p["platform"]["name"] for p in x.get("platforms") or [])
+    ids = {RAWG_PLATFORMS[p] for p in platforms if p in RAWG_PLATFORMS} or set(RAWG_PLATFORMS.values())
+    here = lambda x: any(p["platform"]["id"] in ids for p in x.get("platforms") or [])
     year = lambda x: int((x.get("released") or "0")[:4])
-    seen, cands = set(), []
-    for x in results:
-        if x["slug"] not in seen:
-            seen.add(x["slug"])
-            cands.append((title_match(name, x["name"]), x))
-    today = datetime.now(timezone.utc).date().isoformat()
-    exact = [x for m, x in cands if m == 1]
-    here = [x for x in exact if on_ps(x)]
-    if here:
-        out = sorted(here, key=lambda x: ((x.get("released") or "9999") <= today, x.get("released") or ""), reverse=True)   # newest that is out
-        others = [x for x in out[1:] if (x.get("added") or 0) >= 50]        # RAWG has many empty duplicates: ignore those
-        return out[0], [out[0], *others] if others else []
-    if exact:          # RAWG often doesn't list the platforms of recent games
-        best = max(exact, key=lambda x: x.get("added") or 0)
-        others = [x for x in exact if x is not best and (x.get("added") or 0) >= max(20, .2 * (best.get("added") or 0))]
-        old = "PS3" not in platforms and 0 < year(best) < 2013
-        return best, [best, *others] if others or old else []
-    near = sorted(((m, x.get("added") or 0, x["slug"], x) for m, x in cands if m), reverse=True)
-    if near:
-        return near[0][3], [n[3] for n in near[:4]]
-    key = lambda t: norm(search_name(t))
-    like = [x for _, x in cands if difflib.SequenceMatcher(None, key(name), key(x["name"])).ratio() >= .6 or key(x["name"]).startswith(key(name) + " ")]
-    return None, sorted(like, key=lambda x: -(x.get("added") or 0))[:4]
+    added = lambda x: x.get("added") or 0
+    cands = list({x["slug"]: x for x in results}.values())
+    exact = [x for x in cands if title_match(name, x["name"]) == 1]
+    if not EDITION.search(name):          # "Nioh: Complete Edition" is still Nioh: the plain entry is the one we want
+        exact = [x for x in exact if not EDITION.search(x["name"])] or exact
+    if exact:
+        ours = [x for x in exact if here(x)] or exact
+        best = max(ours, key=added)
+        others = [x for x in ours if x is not best and added(x) >= max(20, .03 * added(best)) and abs(year(x) - year(best)) > 1]
+        old = not here(best) and "PS3" not in platforms and 0 < year(best) < 2013
+        return best, [best, *sorted(others, key=added, reverse=True)[:3]] if others or old else []
+    a = title_words(name)
+    def close(x: dict) -> float:
+        b = title_words(x["name"])
+        n = min(len(a), len(b))
+        longer = n >= 2 and a[:n] == b[:n]                # "Dying Light 2" / "Dying Light 2 Stay Human", "Hunt: Showdown" / "... 1896"
+        # a word more or less, wherever it is ("Resident Evil 9: Requiem")
+        inside = n >= 3 and (set(a) <= set(b) or set(b) <= set(a))
+        return max(title_match(name, x["name"]), .9 if longer and not EDITION.search(x["name"]) else 0, .89 if inside else 0,
+                   difflib.SequenceMatcher(None, " ".join(a), " ".join(b)).ratio())
+    near = sorted(((round(close(x), 2), here(x), added(x), x["slug"], x) for x in cands), key=lambda t: t[:4], reverse=True)
+    near = [t for t in near if t[0] >= .75][:4]
+    sure = [t for t in near if t[0] >= .88]
+    return (sure[0][4] if sure else None), [t[4] for t in near]
 
 
 def rawg_info(hit: dict) -> dict:
@@ -601,10 +611,15 @@ def rawg_lookup(name: str, slug: str | None, key: str, forced: bool, platforms: 
             r.raise_for_status()
             return rawg_info(r.json())
         results: list[dict] = []
-        # PlayStation games first, then everything (RAWG often lacks the platforms of recent games)
-        for extra in ({"search_precise": "true", "parent_platforms": 2}, {}):
-            r = requests.get("https://api.rawg.io/api/games", timeout=20, params={
-                "key": key, "search": search_name(name), "page_size": 10, **extra})
+        # our console first, then everything (RAWG often lacks the platforms of recent games)
+        console = ",".join(str(RAWG_PLATFORMS[p]) for p in platforms if p in RAWG_PLATFORMS) or "187,18"
+        q = search_name(name)
+        swapped = " ".join(reversed(re.split(r"\s*:\s*", q))) if ":" in q else ""       # "Legendary Edition: Mass Effect"
+        for search, extra in ((q, {"search_precise": "true", "platforms": console}), (q, {"platforms": console}), (q, {}),
+                              (re.sub(r"[^\w']+", " ", q), {}), (swapped, {})):
+            if not search:
+                continue
+            r = requests.get("https://api.rawg.io/api/games", timeout=20, params={"key": key, "search": search, "page_size": 12, **extra})
             r.raise_for_status()
             results += r.json().get("results", [])
             if any(title_match(name, x["name"]) == 1 for x in results):
@@ -624,7 +639,7 @@ def rawg_lookup(name: str, slug: str | None, key: str, forced: bool, platforms: 
 
 SEARCH_NOISE = re.compile(
     r"[™®©]|\((ps4|ps5)\)|\b(ps5|ps4) version\b|\b(ps4|ps5)( ?(&|and) ?(ps4|ps5))?\b|"
-    r"\b(digital )?(deluxe|standard|gold|ultimate|complete|definitive|game of the year|goty) edition\b",
+    r"\b(digital )?(deluxe|standard|gold|ultimate|complete|definitive|legacy|enhanced|game of the year|goty) edition\b",
     re.I)
 
 
