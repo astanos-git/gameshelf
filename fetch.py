@@ -471,6 +471,9 @@ def enrich(games: list[dict], key: str | None) -> None:
         info = cache.get(name)
         if name in overrides and (info or {}).get("slug") != overrides[name]:
             info = None  # override changed -> refetch
+        elif info is not None and not info.get("slug") and name not in overrides and \
+                (datetime.now(timezone.utc).date() - datetime.fromisoformat(info.get("tried", "2000-01-01")).date()).days > 30:
+            info = None  # not on RAWG last time
         if info is None and key:
             info = rawg_lookup(name, overrides.get(name, ""), key, name in overrides)
             cache[name] = info
@@ -486,6 +489,23 @@ def enrich(games: list[dict], key: str | None) -> None:
     print(f"RAWG: {looked_up} new lookups, {len(cache)} cached")
 
 
+ROMAN = {"ii": "2", "iii": "3", "iv": "4", "v": "5", "vi": "6", "vii": "7", "viii": "8"}
+
+
+def title_match(ours: str, theirs: str) -> float:
+    """1 for the same title, 0.88-1 for a near miss with the same numbers in it, 0 for another game."""
+    def words(t: str) -> str:
+        t = re.sub(r"\((19|20)\d\d\)$|\bvr$", "", search_name(t).replace("’", "'").replace("'", "").replace("&", " and ").strip(), flags=re.I)
+        return " ".join(ROMAN.get(w, w) for w in re.sub(r"[^a-z0-9]+", " ", norm(t)).split() if w not in ("the", "and"))
+    a, b = words(ours), words(theirs)
+    if not a or re.findall(r"\d+", a) != re.findall(r"\d+", b):
+        return 0
+    if a.replace(" ", "") == b.replace(" ", ""):
+        return 1
+    ratio = difflib.SequenceMatcher(None, a, b).ratio()
+    return ratio if ratio >= .88 else 0
+
+
 def rawg_lookup(name: str, slug: str | None, key: str, forced: bool) -> dict:
     """Return {'slug','metacritic','genres','released'}; {} means 'no match' (cached so we don't retry)."""
     try:
@@ -496,14 +516,20 @@ def rawg_lookup(name: str, slug: str | None, key: str, forced: bool) -> dict:
             r.raise_for_status()
             hit = r.json()
         else:
-            r = requests.get("https://api.rawg.io/api/games", timeout=20, params={
-                "key": key, "search": name, "search_precise": "true", "parent_platforms": 2, "page_size": 5})
-            r.raise_for_status()
-            results = r.json().get("results", [])
-            n = norm(name)
-            hit = next((x for x in results if norm(x["name"]) == n), results[0] if results else None)
+            # PlayStation games first, then everything (RAWG often lacks the platforms of recent games). Only a game with our
+            # title counts: the first result can be anything (F1 25 -> F1 2017, Silver Pines -> The Silver Case)
+            hit = None
+            for extra in ({"search_precise": "true", "parent_platforms": 2}, {}):
+                r = requests.get("https://api.rawg.io/api/games", timeout=20, params={
+                    "key": key, "search": search_name(name), "page_size": 8, **extra})
+                r.raise_for_status()
+                scored = [(title_match(name, x["name"]), -i, x) for i, x in enumerate(r.json().get("results", []))]
+                best = max(scored, default=(0, 0, None), key=lambda t: t[:2])
+                if best[0]:
+                    hit = best[2]
+                    break
             if not hit:
-                return {}
+                return {"tried": datetime.now(timezone.utc).date().isoformat()}      # tried again in a month
         return {
             "slug": hit.get("slug"),
             "metacritic": hit.get("metacritic"),
@@ -802,7 +828,9 @@ def wikipedia_lookup(name: str, year: str | None = None) -> dict:
     # Remakes share a name with the original: prefer the article for the release year, e.g. "(2024 video game)".
     title = next((t for t in exact if year and f"({year} video game)" in t), None) or next(iter(exact), None)
     if not title:
-        close = [(difflib.SequenceMatcher(None, clean_title(t), target).ratio(), t) for t in titles]
+        # same numbers: "Hello Neighbor" isn't the article about Hello Neighbor 2
+        close = [(difflib.SequenceMatcher(None, clean_title(t), target).ratio(), t) for t in titles if title_match(clean_title(t), query)
+                 or re.findall(r"\d+", clean_title(t)) == re.findall(r"\d+", target)]
         best = max(close, default=(0, None))
         title = best[1] if best[0] >= 0.85 else None
     if not title:
