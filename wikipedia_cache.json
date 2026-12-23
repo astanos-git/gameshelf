@@ -11,6 +11,11 @@
   "title": "A Plague Tale: Requiem",
   "v": 2
  },
+ "ARK: Survival Ascended": {
+  "checked": "2026-12-23",
+  "title": "Ark: Survival Ascended",
+  "v": 4
+ },
  "Alan Wake 2": {
   "checked": "2026-09-29",
   "score": 89,
@@ -120,6 +125,10 @@
  },
  "Bob l'éponge: The Cosmic Shake": {
   "checked": "2026-09-29",
+  "v": 4
+ },
+ "Bright Lights of Svetlov": {
+  "checked": "2026-12-23",
   "v": 4
  },
  "Bye Sweet Carole": {
@@ -263,11 +272,19 @@
   "checked": "2026-09-30",
   "v": 4
  },
+ "EA SPORTS™ FIFA 23": {
+  "checked": "2026-12-23",
+  "v": 4
+ },
  "EA SPORTS™ WRC": {
   "checked": "2026-09-29",
   "score": 80,
   "title": "EA Sports WRC",
   "v": 2
+ },
+ "EARTH DEFENSE FORCE:WORLD BROTHERS 2": {
+  "checked": "2026-12-23",
+  "v": 4
  },
  "ELDEN RING™": {
   "checked": "2026-09-30",
@@ -291,6 +308,12 @@
   "score": 75,
   "title": "Endling: Extinction is Forever",
   "v": 2
+ },
+ "F1® 25": {
+  "checked": "2026-12-23",
+  "score": 80,
+  "title": "F1 25",
+  "v": 4
  },
  "FIFA 23 Trophies": {
   "checked": "2026-09-30",
@@ -349,6 +372,11 @@
   "title": "Hitman 2 (2018 video game)",
   "v": 2
  },
+ "HOT WHEELS UNLEASHED™ 2 - Turbocharged": {
+  "checked": "2026-12-23",
+  "title": "Hot Wheels Unleashed 2: Turbocharged",
+  "v": 4
+ },
  "Hell is Us": {
   "checked": "2026-09-29",
   "score": 78,
@@ -357,6 +385,12 @@
  },
  "Hellblade II: Senua’s Saga": {
   "checked": "2026-12-01",
+  "v": 4
+ },
+ "Hello Neighbor 2": {
+  "checked": "2026-12-23",
+  "score": 59,
+  "title": "Hello Neighbor 2",
   "v": 4
  },
  "High On Life": {
@@ -392,6 +426,11 @@
   "score": 79,
   "title": "Horizon Call of the Mountain",
   "v": 2
+ },
+ "I Have No Mouth, and I Must Scream": {
+  "checked": "2026-12-23",
+  "title": "I Have No Mouth, and I Must Scream (video game)",
+  "v": 4
  },
  "INDIKA": {
   "checked": "2026-09-29",
@@ -522,6 +561,10 @@
   "title": "Mixtape (video game)",
   "v": 4
  },
+ "Monster Train 2": {
+  "checked": "2026-12-23",
+  "v": 4
+ },
  "Moss II VR": {
   "checked": "2026-12-01",
   "v": 4
@@ -615,6 +658,10 @@
   "checked": "2026-12-01",
   "v": 4
  },
+ "Rad TV": {
+  "checked": "2026-12-23",
+  "v": 4
+ },
  "Resident Evil Re:Verse": {
   "checked": "2026-12-01",
   "v": 4
@@ -670,10 +717,22 @@
   "title": "Star Wars Jedi: Survivor",
   "v": 2
  },
+ "Saints Row": {
+  "checked": "2026-12-23",
+  "score": 61,
+  "title": "Saints Row (2022 video game)",
+  "v": 4
+ },
  "Senua's Saga: Hellblade II": {
   "checked": "2026-09-30",
   "score": 81,
   "title": "Senua's Saga: Hellblade II",
+  "v": 4
+ },
+ "Silver Pines": {
+  "checked": "2026-12-23",
+  "score": 86,
+  "title": "Silver Pines",
   "v": 4
  },
  "Skul: The Hero Slayer": {
@@ -865,6 +924,10 @@
   "score": 84,
   "title": "Viewfinder (video game)",
   "v": 2
+ },
+ "WILL: Follow The Light": {
+  "checked": "2026-12-23",
+  "v": 4
  },
  "WUCHANG: Fallen Feathers": {
   "checked": "2026-09-29",

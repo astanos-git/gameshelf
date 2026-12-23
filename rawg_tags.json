@@ -894,6 +894,128 @@
    "oldman"
   ]
  ],
+ "ark-survival-ascended": [
+  [
+   "singleplayer",
+   "Singleplayer"
+  ],
+  [
+   "steam-achievements",
+   "Steam Achievements"
+  ],
+  [
+   "multiplayer",
+   "Multiplayer"
+  ],
+  [
+   "full-controller-support",
+   "Full controller support"
+  ],
+  [
+   "rpg",
+   "RPG"
+  ],
+  [
+   "co-op",
+   "Co-op"
+  ],
+  [
+   "open-world",
+   "Open World"
+  ],
+  [
+   "sci-fi",
+   "Sci-fi"
+  ],
+  [
+   "online-co-op",
+   "Online Co-Op"
+  ],
+  [
+   "fantasy",
+   "Fantasy"
+  ],
+  [
+   "sandbox",
+   "Sandbox"
+  ],
+  [
+   "survival",
+   "Survival"
+  ],
+  [
+   "split-screen",
+   "Split Screen"
+  ],
+  [
+   "early-access",
+   "Early Access"
+  ],
+  [
+   "pvp",
+   "PvP"
+  ],
+  [
+   "cross-platform-multiplayer",
+   "Cross-Platform Multiplayer"
+  ],
+  [
+   "includes-level-editor",
+   "Includes level editor"
+  ],
+  [
+   "character-customization",
+   "Character Customization"
+  ],
+  [
+   "crafting",
+   "Crafting"
+  ],
+  [
+   "building",
+   "Building"
+  ],
+  [
+   "online-pvp",
+   "Online PvP"
+  ],
+  [
+   "mmo",
+   "mmo"
+  ],
+  [
+   "base-building",
+   "Base Building"
+  ],
+  [
+   "pve",
+   "PvE"
+  ],
+  [
+   "remote-play-together",
+   "Remote Play Together"
+  ],
+  [
+   "sharedsplit-screen-co-op",
+   "Shared/Split Screen Co-op"
+  ],
+  [
+   "dinosaurs",
+   "Dinosaurs"
+  ],
+  [
+   "inventory-management",
+   "Inventory Management"
+  ],
+  [
+   "lan-co-op",
+   "LAN Co-op"
+  ],
+  [
+   "lan-pvp",
+   "LAN PvP"
+  ]
+ ],
  "ark-survival-evolved": [
   [
    "singleplayer",
@@ -1200,6 +1322,94 @@
   [
    "6dof",
    "6DOF"
+  ]
+ ],
+ "assassins-creed-ii": [
+  [
+   "assassin",
+   "Assassin"
+  ],
+  [
+   "hero",
+   "hero"
+  ],
+  [
+   "swords",
+   "Swords"
+  ]
+ ],
+ "assassins-creed-iii-2": [
+  [
+   "singleplayer",
+   "Singleplayer"
+  ],
+  [
+   "multiplayer",
+   "Multiplayer"
+  ],
+  [
+   "atmospheric",
+   "Atmospheric"
+  ],
+  [
+   "story-rich",
+   "Story Rich"
+  ],
+  [
+   "open-world",
+   "Open World"
+  ],
+  [
+   "third-person",
+   "Third Person"
+  ],
+  [
+   "partial-controller-support",
+   "Partial Controller Support"
+  ],
+  [
+   "sandbox",
+   "Sandbox"
+  ],
+  [
+   "stealth",
+   "Stealth"
+  ],
+  [
+   "action-adventure",
+   "Action-Adventure"
+  ],
+  [
+   "controller",
+   "Controller"
+  ],
+  [
+   "historical",
+   "Historical"
+  ],
+  [
+   "parkour",
+   "Parkour"
+  ],
+  [
+   "assassin",
+   "Assassin"
+  ],
+  [
+   "america",
+   "America"
+  ],
+  [
+   "alternate-history",
+   "Alternate History"
+  ],
+  [
+   "conspiracy",
+   "Conspiracy"
+  ],
+  [
+   "hunting",
+   "Hunting"
   ]
  ],
  "assassins-creed-iv-black-flag": [
@@ -1827,6 +2037,16 @@
    "Batman"
   ]
  ],
+ "batman-the-telltale-series": [
+  [
+   "point-click",
+   "Point & Click"
+  ],
+  [
+   "quick-time-events",
+   "Quick-Time Events"
+  ]
+ ],
  "batman-vengeance": [
   [
    "singleplayer",
@@ -2315,6 +2535,92 @@
    "ww2"
   ]
  ],
+ "before-your-eyes": [
+  [
+   "singleplayer",
+   "Singleplayer"
+  ],
+  [
+   "steam-achievements",
+   "Steam Achievements"
+  ],
+  [
+   "story-rich",
+   "Story Rich"
+  ],
+  [
+   "first-person",
+   "First-Person"
+  ],
+  [
+   "family-friendly",
+   "Family Friendly"
+  ],
+  [
+   "cute",
+   "Cute"
+  ],
+  [
+   "mystery",
+   "Mystery"
+  ],
+  [
+   "colorful",
+   "Colorful"
+  ],
+  [
+   "walking-simulator",
+   "Walking Simulator"
+  ],
+  [
+   "steam-trading-cards-2",
+   "Steam Trading Cards"
+  ],
+  [
+   "surreal",
+   "Surreal"
+  ],
+  [
+   "stylized",
+   "Stylized"
+  ],
+  [
+   "drama",
+   "Drama"
+  ],
+  [
+   "hand-drawn",
+   "Hand-drawn"
+  ],
+  [
+   "cartoony",
+   "Cartoony"
+  ],
+  [
+   "emotional",
+   "Emotional"
+  ],
+  [
+   "interactive-fiction",
+   "Interactive Fiction"
+  ],
+  [
+   "psychological",
+   "Psychological"
+  ],
+  [
+   "experimental",
+   "Experimental"
+  ],
+  [
+   "narrative",
+   "Narrative"
+  ],
+  [
+   "philosophical",
+   "philosophical"
+  ]
+ ],
  "beyond-two-souls": [
   [
    "singleplayer",
@@ -2483,6 +2789,7 @@
    "party"
   ]
  ],
+ "big-walk": [],
  "bioshock-infinite": [
   [
    "singleplayer",
@@ -3239,6 +3546,72 @@
   [
    "exclusive",
    "exclusive"
+  ]
+ ],
+ "bright-lights-of-svetlov": [
+  [
+   "singleplayer",
+   "Singleplayer"
+  ],
+  [
+   "atmospheric",
+   "Atmospheric"
+  ],
+  [
+   "story-rich",
+   "Story Rich"
+  ],
+  [
+   "first-person",
+   "First-Person"
+  ],
+  [
+   "horror",
+   "Horror"
+  ],
+  [
+   "fps",
+   "FPS"
+  ],
+  [
+   "exploration",
+   "Exploration"
+  ],
+  [
+   "mystery",
+   "Mystery"
+  ],
+  [
+   "realistic",
+   "Realistic"
+  ],
+  [
+   "walking-simulator",
+   "Walking Simulator"
+  ],
+  [
+   "linear",
+   "Linear"
+  ],
+  [
+   "drama",
+   "Drama"
+  ],
+  [
+   "narration",
+   "Narration"
+  ],
+  [
+   "emotional",
+   "Emotional"
+  ],
+  [
+   "1980s",
+   "1980s"
+  ],
+  [
+   "immersive-sim-2",
+   "Immersive Sim"
   ]
  ],
  "bright-memory-infinite-guang-ming-ji-yi-wu-xian": [
@@ -4447,6 +4820,100 @@
   [
    "paranormal",
    "paranormal"
+  ]
+ ],
+ "core-keeper": [
+  [
+   "singleplayer",
+   "Singleplayer"
+  ],
+  [
+   "multiplayer",
+   "Multiplayer"
+  ],
+  [
+   "full-controller-support",
+   "Full controller support"
+  ],
+  [
+   "steam-cloud",
+   "Steam Cloud"
+  ],
+  [
+   "atmospheric",
+   "Atmospheric"
+  ],
+  [
+   "co-op",
+   "Co-op"
+  ],
+  [
+   "2d",
+   "2D"
+  ],
+  [
+   "online-co-op",
+   "Online Co-Op"
+  ],
+  [
+   "exploration",
+   "Exploration"
+  ],
+  [
+   "sandbox",
+   "Sandbox"
+  ],
+  [
+   "survival",
+   "Survival"
+  ],
+  [
+   "pixel-graphics",
+   "Pixel Graphics"
+  ],
+  [
+   "early-access",
+   "Early Access"
+  ],
+  [
+   "mystery",
+   "Mystery"
+  ],
+  [
+   "crafting",
+   "Crafting"
+  ],
+  [
+   "building",
+   "Building"
+  ],
+  [
+   "relaxing",
+   "Relaxing"
+  ],
+  [
+   "dungeon-crawler",
+   "Dungeon Crawler"
+  ],
+  [
+   "procedural-generation",
+   "Procedural Generation"
+  ],
+  [
+   "mining",
+   "Mining"
+  ],
+  [
+   "farming-sim-2",
+   "Farming Sim"
+  ],
+  [
+   "cooking",
+   "cooking"
+  ],
+  [
+   "kulinariia",
+   "\u041a\u0443\u043b\u0438\u043d\u0430\u0440\u0438\u044f"
   ]
  ],
  "crash-bandicoot-4-its-about-time": [
@@ -5814,6 +6281,84 @@
    "Silent Protagonist"
   ]
  ],
+ "dead-space-2": [
+  [
+   "singleplayer",
+   "Singleplayer"
+  ],
+  [
+   "multiplayer",
+   "Multiplayer"
+  ],
+  [
+   "atmospheric",
+   "Atmospheric"
+  ],
+  [
+   "co-op",
+   "Co-op"
+  ],
+  [
+   "story-rich",
+   "Story Rich"
+  ],
+  [
+   "cooperative",
+   "cooperative"
+  ],
+  [
+   "third-person",
+   "Third Person"
+  ],
+  [
+   "sci-fi",
+   "Sci-fi"
+  ],
+  [
+   "partial-controller-support",
+   "Partial Controller Support"
+  ],
+  [
+   "horror",
+   "Horror"
+  ],
+  [
+   "gore",
+   "Gore"
+  ],
+  [
+   "survival",
+   "Survival"
+  ],
+  [
+   "third-person-shooter",
+   "Third-Person Shooter"
+  ],
+  [
+   "space",
+   "Space"
+  ],
+  [
+   "survival-horror",
+   "Survival Horror"
+  ],
+  [
+   "futuristic",
+   "Futuristic"
+  ],
+  [
+   "aliens",
+   "Aliens"
+  ],
+  [
+   "3d-vision",
+   "3D Vision"
+  ],
+  [
+   "blood",
+   "Blood"
+  ]
+ ],
  "dead-space-5": [
   [
    "singleplayer",
@@ -5894,6 +6439,100 @@
   [
    "remeik",
    "\u0420\u0435\u043c\u0435\u0439\u043a"
+  ]
+ ],
+ "death-stranding": [
+  [
+   "singleplayer",
+   "Singleplayer"
+  ],
+  [
+   "atmospheric",
+   "Atmospheric"
+  ],
+  [
+   "great-soundtrack",
+   "Great Soundtrack"
+  ],
+  [
+   "story-rich",
+   "Story Rich"
+  ],
+  [
+   "open-world",
+   "Open World"
+  ],
+  [
+   "third-person",
+   "Third Person"
+  ],
+  [
+   "sci-fi",
+   "Sci-fi"
+  ],
+  [
+   "partial-controller-support",
+   "Partial Controller Support"
+  ],
+  [
+   "horror",
+   "Horror"
+  ],
+  [
+   "exploration",
+   "Exploration"
+  ],
+  [
+   "survival",
+   "Survival"
+  ],
+  [
+   "stealth",
+   "Stealth"
+  ],
+  [
+   "action-adventure",
+   "Action-Adventure"
+  ],
+  [
+   "nudity",
+   "Nudity"
+  ],
+  [
+   "post-apocalyptic",
+   "Post-apocalyptic"
+  ],
+  [
+   "cinematic",
+   "Cinematic"
+  ],
+  [
+   "aliens",
+   "Aliens"
+  ],
+  [
+   "memes",
+   "Memes"
+  ],
+  [
+   "walking-simulator",
+   "Walking Simulator"
+  ],
+  [
+   "3rd-person-perspective",
+   "3rd-Person Perspective"
+  ],
+  [
+   "drama",
+   "Drama"
+  ],
+  [
+   "heist",
+   "Heist"
+  ],
+  [
+   "masterpiece",
+   "Masterpiece"
   ]
  ],
  "death-stranding-2": [],
@@ -6137,6 +6776,92 @@
   [
    "mining",
    "Mining"
+  ]
+ ],
+ "despelote": [
+  [
+   "singleplayer",
+   "Singleplayer"
+  ],
+  [
+   "full-controller-support",
+   "Full controller support"
+  ],
+  [
+   "story-rich",
+   "Story Rich"
+  ],
+  [
+   "first-person",
+   "First-Person"
+  ],
+  [
+   "funny",
+   "Funny"
+  ],
+  [
+   "exploration",
+   "Exploration"
+  ],
+  [
+   "sandbox",
+   "Sandbox"
+  ],
+  [
+   "3d",
+   "3D"
+  ],
+  [
+   "cinematic",
+   "Cinematic"
+  ],
+  [
+   "walking-simulator",
+   "Walking Simulator"
+  ],
+  [
+   "stylized",
+   "Stylized"
+  ],
+  [
+   "hand-drawn",
+   "Hand-drawn"
+  ],
+  [
+   "comic-book",
+   "Comic Book"
+  ],
+  [
+   "family-sharing",
+   "Family Sharing"
+  ],
+  [
+   "emotional",
+   "Emotional"
+  ],
+  [
+   "interactive-fiction",
+   "Interactive Fiction"
+  ],
+  [
+   "immersive-sim-2",
+   "Immersive Sim"
+  ],
+  [
+   "conversation",
+   "Conversation"
+  ],
+  [
+   "foreign",
+   "Foreign"
+  ],
+  [
+   "sport-2",
+   "\u0421\u043f\u043e\u0440\u0442"
+  ],
+  [
+   "football-soccer-2",
+   "Football (Soccer)"
   ]
  ],
  "destiny-2": [
@@ -7127,6 +7852,88 @@
    "glitch"
   ]
  ],
+ "doom": [
+  [
+   "singleplayer",
+   "Singleplayer"
+  ],
+  [
+   "multiplayer",
+   "Multiplayer"
+  ],
+  [
+   "atmospheric",
+   "Atmospheric"
+  ],
+  [
+   "great-soundtrack",
+   "Great Soundtrack"
+  ],
+  [
+   "co-op",
+   "Co-op"
+  ],
+  [
+   "cooperative",
+   "cooperative"
+  ],
+  [
+   "first-person",
+   "First-Person"
+  ],
+  [
+   "sci-fi",
+   "Sci-fi"
+  ],
+  [
+   "partial-controller-support",
+   "Partial Controller Support"
+  ],
+  [
+   "horror",
+   "Horror"
+  ],
+  [
+   "fps",
+   "FPS"
+  ],
+  [
+   "gore",
+   "Gore"
+  ],
+  [
+   "difficult",
+   "Difficult"
+  ],
+  [
+   "classic",
+   "Classic"
+  ],
+  [
+   "zombies",
+   "Zombies"
+  ],
+  [
+   "memes",
+   "Memes"
+  ],
+  [
+   "fast-paced",
+   "Fast-Paced"
+  ],
+  [
+   "remake",
+   "Remake"
+  ],
+  [
+   "blood",
+   "Blood"
+  ],
+  [
+   "demons",
+   "Demons"
+  ]
+ ],
  "doom-2": [
   [
    "singleplayer",
@@ -7609,6 +8416,60 @@
   [
    "hdr-available",
    "HDR available"
+  ]
+ ],
+ "dreams": [
+  [
+   "atmospheric",
+   "Atmospheric"
+  ],
+  [
+   "exploration",
+   "Exploration"
+  ],
+  [
+   "sandbox",
+   "Sandbox"
+  ],
+  [
+   "action-adventure",
+   "Action-Adventure"
+  ],
+  [
+   "controller",
+   "Controller"
+  ],
+  [
+   "exclusive",
+   "exclusive"
+  ],
+  [
+   "family-friendly",
+   "Family Friendly"
+  ],
+  [
+   "cute",
+   "Cute"
+  ],
+  [
+   "cinematic",
+   "Cinematic"
+  ],
+  [
+   "true-exclusive",
+   "true exclusive"
+  ],
+  [
+   "music",
+   "Music"
+  ],
+  [
+   "keyboard",
+   "keyboard"
+  ],
+  [
+   "kidsfamily",
+   "Kids/Family"
   ]
  ],
  "dredge": [
@@ -8226,6 +9087,88 @@
   [
    "japan",
    "japan"
+  ]
+ ],
+ "earth-defense-force-world-brothers-2": [
+  [
+   "singleplayer",
+   "Singleplayer"
+  ],
+  [
+   "steam-achievements",
+   "Steam Achievements"
+  ],
+  [
+   "multiplayer",
+   "Multiplayer"
+  ],
+  [
+   "steam-cloud",
+   "Steam Cloud"
+  ],
+  [
+   "co-op",
+   "Co-op"
+  ],
+  [
+   "cooperative",
+   "cooperative"
+  ],
+  [
+   "sci-fi",
+   "Sci-fi"
+  ],
+  [
+   "partial-controller-support",
+   "Partial Controller Support"
+  ],
+  [
+   "online-co-op",
+   "Online Co-Op"
+  ],
+  [
+   "third-person-shooter",
+   "Third-Person Shooter"
+  ],
+  [
+   "cute",
+   "Cute"
+  ],
+  [
+   "3d",
+   "3D"
+  ],
+  [
+   "team-based",
+   "Team-Based"
+  ],
+  [
+   "aliens",
+   "Aliens"
+  ],
+  [
+   "steam-trading-cards-2",
+   "Steam Trading Cards"
+  ],
+  [
+   "pve",
+   "PvE"
+  ],
+  [
+   "family-sharing",
+   "Family Sharing"
+  ],
+  [
+   "remote-play-together",
+   "Remote Play Together"
+  ],
+  [
+   "parody",
+   "Parody"
+  ],
+  [
+   "voxel",
+   "Voxel"
   ]
  ],
  "earth-defense-forceworld-brothers": [
@@ -9170,6 +10113,104 @@
    "Driving"
   ]
  ],
+ "f1-25": [
+  [
+   "singleplayer",
+   "Singleplayer"
+  ],
+  [
+   "steam-achievements",
+   "Steam Achievements"
+  ],
+  [
+   "multiplayer",
+   "Multiplayer"
+  ],
+  [
+   "full-controller-support",
+   "Full controller support"
+  ],
+  [
+   "steam-cloud",
+   "Steam Cloud"
+  ],
+  [
+   "co-op",
+   "Co-op"
+  ],
+  [
+   "cooperative",
+   "cooperative"
+  ],
+  [
+   "online-co-op",
+   "Online Co-Op"
+  ],
+  [
+   "split-screen",
+   "Split Screen"
+  ],
+  [
+   "steam-workshop",
+   "Steam Workshop"
+  ],
+  [
+   "pvp",
+   "PvP"
+  ],
+  [
+   "cross-platform-multiplayer",
+   "Cross-Platform Multiplayer"
+  ],
+  [
+   "in-app-purchases",
+   "In-App Purchases"
+  ],
+  [
+   "vr",
+   "VR"
+  ],
+  [
+   "online-pvp",
+   "Online PvP"
+  ],
+  [
+   "driving",
+   "Driving"
+  ],
+  [
+   "family-sharing",
+   "Family Sharing"
+  ],
+  [
+   "sharedsplit-screen-pvp",
+   "Shared/Split Screen PvP"
+  ],
+  [
+   "hdr-available",
+   "HDR available"
+  ],
+  [
+   "automobile-sim",
+   "Automobile Sim"
+  ],
+  [
+   "lan-co-op",
+   "LAN Co-op"
+  ],
+  [
+   "lan-pvp",
+   "LAN PvP"
+  ],
+  [
+   "vr-supported-2",
+   "VR Supported"
+  ],
+  [
+   "sport-2",
+   "\u0421\u043f\u043e\u0440\u0442"
+  ]
+ ],
  "fallout-4": [
   [
    "singleplayer",
@@ -9562,6 +10603,7 @@
    "technology"
   ]
  ],
+ "fifa-23-2": [],
  "final-fantasy-vii-rebirth": [
   [
    "singleplayer",
@@ -11146,6 +12188,16 @@
    "role-playing"
   ]
  ],
+ "grime": [
+  [
+   "singleplayer",
+   "Singleplayer"
+  ],
+  [
+   "rpg",
+   "RPG"
+  ]
+ ],
  "gris": [
   [
    "singleplayer",
@@ -11774,6 +12826,64 @@
    "Heist"
   ]
  ],
+ "hitman-2": [
+  [
+   "singleplayer",
+   "Singleplayer"
+  ],
+  [
+   "multiplayer",
+   "Multiplayer"
+  ],
+  [
+   "great-soundtrack",
+   "Great Soundtrack"
+  ],
+  [
+   "co-op",
+   "Co-op"
+  ],
+  [
+   "open-world",
+   "Open World"
+  ],
+  [
+   "cooperative",
+   "cooperative"
+  ],
+  [
+   "third-person",
+   "Third Person"
+  ],
+  [
+   "gore",
+   "Gore"
+  ],
+  [
+   "sandbox",
+   "Sandbox"
+  ],
+  [
+   "violent",
+   "Violent"
+  ],
+  [
+   "stealth",
+   "Stealth"
+  ],
+  [
+   "nudity",
+   "Nudity"
+  ],
+  [
+   "3rd-person-perspective",
+   "3rd-Person Perspective"
+  ],
+  [
+   "assassin",
+   "Assassin"
+  ]
+ ],
  "hitman-2-prologue": [
   [
    "demo",
@@ -12277,6 +13387,108 @@
    "4 Player Local"
   ]
  ],
+ "horizon-zero-dawn": [
+  [
+   "singleplayer",
+   "Singleplayer"
+  ],
+  [
+   "atmospheric",
+   "Atmospheric"
+  ],
+  [
+   "great-soundtrack",
+   "Great Soundtrack"
+  ],
+  [
+   "rpg",
+   "RPG"
+  ],
+  [
+   "story-rich",
+   "Story Rich"
+  ],
+  [
+   "open-world",
+   "Open World"
+  ],
+  [
+   "third-person",
+   "Third Person"
+  ],
+  [
+   "sci-fi",
+   "Sci-fi"
+  ],
+  [
+   "exploration",
+   "Exploration"
+  ],
+  [
+   "female-protagonist",
+   "Female Protagonist"
+  ],
+  [
+   "stealth",
+   "Stealth"
+  ],
+  [
+   "action-rpg",
+   "Action RPG"
+  ],
+  [
+   "role-playing",
+   "role-playing"
+  ],
+  [
+   "exclusive",
+   "exclusive"
+  ],
+  [
+   "post-apocalyptic",
+   "Post-apocalyptic"
+  ],
+  [
+   "cinematic",
+   "Cinematic"
+  ],
+  [
+   "futuristic",
+   "Futuristic"
+  ],
+  [
+   "robots",
+   "Robots"
+  ],
+  [
+   "3rd-person-perspective",
+   "3rd-Person Perspective"
+  ],
+  [
+   "drama",
+   "Drama"
+  ],
+  [
+   "lore-rich",
+   "Lore-Rich"
+  ],
+  [
+   "3rd-person",
+   "3rd-person"
+  ],
+  [
+   "experience",
+   "Experience"
+  ],
+  [
+   "open-world-2",
+   "open-world"
+  ],
+  [
+   "atmosphere",
+   "atmosphere"
+  ]
+ ],
  "horizon-zero-dawn-2": [
   [
    "singleplayer",
@@ -12539,6 +13751,84 @@
    "drift"
   ]
  ],
+ "hot-wheels-unleashed-2-turbocharged": [
+  [
+   "singleplayer",
+   "Singleplayer"
+  ],
+  [
+   "steam-achievements",
+   "Steam Achievements"
+  ],
+  [
+   "multiplayer",
+   "Multiplayer"
+  ],
+  [
+   "steam-cloud",
+   "Steam Cloud"
+  ],
+  [
+   "third-person",
+   "Third Person"
+  ],
+  [
+   "partial-controller-support",
+   "Partial Controller Support"
+  ],
+  [
+   "funny",
+   "Funny"
+  ],
+  [
+   "split-screen",
+   "Split Screen"
+  ],
+  [
+   "controller",
+   "Controller"
+  ],
+  [
+   "local-multiplayer",
+   "Local Multiplayer"
+  ],
+  [
+   "pvp",
+   "PvP"
+  ],
+  [
+   "family-friendly",
+   "Family Friendly"
+  ],
+  [
+   "online-pvp",
+   "Online PvP"
+  ],
+  [
+   "steam-trading-cards-2",
+   "Steam Trading Cards"
+  ],
+  [
+   "driving",
+   "Driving"
+  ],
+  [
+   "sharedsplit-screen-pvp",
+   "Shared/Split Screen PvP"
+  ],
+  [
+   "motorbike",
+   "motorbike"
+  ],
+  [
+   "bikes",
+   "Bikes"
+  ],
+  [
+   "baiki",
+   "\u0411\u0430\u0439\u043a\u0438"
+  ]
+ ],
  "hunt-showdown": [
   [
    "cooperative",
@@ -12567,6 +13857,88 @@
   [
    "early-access",
    "Early Access"
+  ]
+ ],
+ "i-have-no-mouth-and-i-must-scream-2": [
+  [
+   "singleplayer",
+   "Singleplayer"
+  ],
+  [
+   "atmospheric",
+   "Atmospheric"
+  ],
+  [
+   "steam-trading-cards",
+   "steam-trading-cards"
+  ],
+  [
+   "story-rich",
+   "Story Rich"
+  ],
+  [
+   "2d",
+   "2D"
+  ],
+  [
+   "sci-fi",
+   "Sci-fi"
+  ],
+  [
+   "horror",
+   "Horror"
+  ],
+  [
+   "classic",
+   "Classic"
+  ],
+  [
+   "female-protagonist",
+   "Female Protagonist"
+  ],
+  [
+   "dark",
+   "Dark"
+  ],
+  [
+   "retro",
+   "Retro"
+  ],
+  [
+   "point-click",
+   "Point & Click"
+  ],
+  [
+   "post-apocalyptic",
+   "Post-apocalyptic"
+  ],
+  [
+   "mature",
+   "Mature"
+  ],
+  [
+   "cyberpunk",
+   "Cyberpunk"
+  ],
+  [
+   "surreal",
+   "Surreal"
+  ],
+  [
+   "1990s",
+   "1990's"
+  ],
+  [
+   "drama",
+   "Drama"
+  ],
+  [
+   "cult-classic",
+   "Cult Classic"
+  ],
+  [
+   "based-on-a-novel",
+   "Based On A Novel"
   ]
  ],
  "iconoclasts": [
@@ -13983,6 +15355,12 @@
    "LGBTQ+"
   ]
  ],
+ "knowledge-is-power": [
+  [
+   "exclusive",
+   "exclusive"
+  ]
+ ],
  "knowledge-is-power-decades": [
   [
    "exclusive",
@@ -14173,6 +15551,88 @@
    "Combat Racing"
   ]
  ],
+ "lego-builders-journey": [
+  [
+   "singleplayer",
+   "Singleplayer"
+  ],
+  [
+   "steam-achievements",
+   "Steam Achievements"
+  ],
+  [
+   "full-controller-support",
+   "Full controller support"
+  ],
+  [
+   "steam-cloud",
+   "Steam Cloud"
+  ],
+  [
+   "atmospheric",
+   "Atmospheric"
+  ],
+  [
+   "story-rich",
+   "Story Rich"
+  ],
+  [
+   "family-friendly",
+   "Family Friendly"
+  ],
+  [
+   "short",
+   "Short"
+  ],
+  [
+   "colorful",
+   "Colorful"
+  ],
+  [
+   "isometric",
+   "Isometric"
+  ],
+  [
+   "building",
+   "Building"
+  ],
+  [
+   "relaxing",
+   "Relaxing"
+  ],
+  [
+   "linear",
+   "Linear"
+  ],
+  [
+   "stylized",
+   "Stylized"
+  ],
+  [
+   "emotional",
+   "Emotional"
+  ],
+  [
+   "minimalist",
+   "Minimalist"
+  ],
+  [
+   "abstract",
+   "Abstract"
+  ],
+  [
+   "lego",
+   "LEGO"
+  ],
+  [
+   "narrative",
+   "Narrative"
+  ],
+  [
+   "philosophical",
+   "philosophical"
+  ]
+ ],
  "lego-dc-super-villains": [
   [
    "singleplayer",
@@ -14273,6 +15733,96 @@
   [
    "lego",
    "LEGO"
+  ]
+ ],
+ "lego-harry-potter-collection": [
+  [
+   "singleplayer",
+   "Singleplayer"
+  ],
+  [
+   "steam-achievements",
+   "Steam Achievements"
+  ],
+  [
+   "multiplayer",
+   "Multiplayer"
+  ],
+  [
+   "full-controller-support",
+   "Full controller support"
+  ],
+  [
+   "steam-cloud",
+   "Steam Cloud"
+  ],
+  [
+   "co-op",
+   "Co-op"
+  ],
+  [
+   "cooperative",
+   "cooperative"
+  ],
+  [
+   "split-screen",
+   "Split Screen"
+  ],
+  [
+   "local-co-op",
+   "Local Co-Op"
+  ],
+  [
+   "action-adventure",
+   "Action-Adventure"
+  ],
+  [
+   "local-multiplayer",
+   "Local Multiplayer"
+  ],
+  [
+   "family-friendly",
+   "Family Friendly"
+  ],
+  [
+   "3d",
+   "3D"
+  ],
+  [
+   "online",
+   "online"
+  ],
+  [
+   "3d-platformer",
+   "3D Platformer"
+  ],
+  [
+   "family-sharing",
+   "Family Sharing"
+  ],
+  [
+   "remote-play-together",
+   "Remote Play Together"
+  ],
+  [
+   "sharedsplit-screen-co-op",
+   "Shared/Split Screen Co-op"
+  ],
+  [
+   "lego",
+   "LEGO"
+  ],
+  [
+   "collection",
+   "collection"
+  ],
+  [
+   "bundle",
+   "bundle"
+  ],
+  [
+   "brick",
+   "brick"
   ]
  ],
  "lego-horizon-adventures": [
@@ -16424,6 +17974,100 @@
    "jam"
   ]
  ],
+ "monster-train-2": [
+  [
+   "singleplayer",
+   "Singleplayer"
+  ],
+  [
+   "steam-achievements",
+   "Steam Achievements"
+  ],
+  [
+   "multiplayer",
+   "Multiplayer"
+  ],
+  [
+   "full-controller-support",
+   "Full controller support"
+  ],
+  [
+   "steam-cloud",
+   "Steam Cloud"
+  ],
+  [
+   "fantasy",
+   "Fantasy"
+  ],
+  [
+   "difficult",
+   "Difficult"
+  ],
+  [
+   "pvp",
+   "PvP"
+  ],
+  [
+   "replay-value",
+   "Replay Value"
+  ],
+  [
+   "choices-matter",
+   "Choices Matter"
+  ],
+  [
+   "colorful",
+   "Colorful"
+  ],
+  [
+   "roguelike",
+   "Roguelike"
+  ],
+  [
+   "magic",
+   "Magic"
+  ],
+  [
+   "turn-based-strategy",
+   "Turn-Based Strategy"
+  ],
+  [
+   "steam-trading-cards-2",
+   "Steam Trading Cards"
+  ],
+  [
+   "procedural-generation",
+   "Procedural Generation"
+  ],
+  [
+   "turn-based-tactics",
+   "Turn-Based Tactics"
+  ],
+  [
+   "demons",
+   "Demons"
+  ],
+  [
+   "family-sharing",
+   "Family Sharing"
+  ],
+  [
+   "card-game",
+   "Card Game"
+  ],
+  [
+   "deckbuilding",
+   "deckbuilding"
+  ],
+  [
+   "trains",
+   "Trains"
+  ],
+  [
+   "roguelike-deckbuilder",
+   "Roguelike Deckbuilder"
+  ]
+ ],
  "mortal-kombat-x": [
   [
    "singleplayer",
@@ -16550,6 +18194,60 @@
   [
    "souls-like",
    "Souls-like"
+  ]
+ ],
+ "moss": [
+  [
+   "singleplayer",
+   "Singleplayer"
+  ],
+  [
+   "steam-achievements",
+   "Steam Achievements"
+  ],
+  [
+   "first-person",
+   "First-Person"
+  ],
+  [
+   "third-person",
+   "Third Person"
+  ],
+  [
+   "fantasy",
+   "Fantasy"
+  ],
+  [
+   "female-protagonist",
+   "Female Protagonist"
+  ],
+  [
+   "cute",
+   "Cute"
+  ],
+  [
+   "magic",
+   "Magic"
+  ],
+  [
+   "vr",
+   "VR"
+  ],
+  [
+   "3d-platformer",
+   "3D Platformer"
+  ],
+  [
+   "puzzle-platformer",
+   "Puzzle-Platformer"
+  ],
+  [
+   "steamvr-collectibles",
+   "SteamVR Collectibles"
+  ],
+  [
+   "unreal-engine",
+   "Unreal Engine"
   ]
  ],
  "moss-book-ii": [
@@ -17202,6 +18900,72 @@
   [
    "street-racing-2",
    "street racing"
+  ]
+ ],
+ "need-for-speed-unbound": [
+  [
+   "singleplayer",
+   "Singleplayer"
+  ],
+  [
+   "steam-achievements",
+   "Steam Achievements"
+  ],
+  [
+   "multiplayer",
+   "Multiplayer"
+  ],
+  [
+   "full-controller-support",
+   "Full controller support"
+  ],
+  [
+   "atmospheric",
+   "Atmospheric"
+  ],
+  [
+   "open-world",
+   "Open World"
+  ],
+  [
+   "online-co-op",
+   "Online Co-Op"
+  ],
+  [
+   "split-screen",
+   "Split Screen"
+  ],
+  [
+   "controller",
+   "Controller"
+  ],
+  [
+   "pvp",
+   "PvP"
+  ],
+  [
+   "anime",
+   "Anime"
+  ],
+  [
+   "cross-platform-multiplayer",
+   "Cross-Platform Multiplayer"
+  ],
+  [
+   "character-customization",
+   "Character Customization"
+  ],
+  [
+   "driving",
+   "Driving"
+  ],
+  [
+   "music",
+   "Music"
+  ],
+  [
+   "immersive",
+   "immersive"
   ]
  ],
  "neva-2": [
@@ -18545,6 +20309,68 @@
    "transportation"
   ]
  ],
+ "pepper-grinder": [
+  [
+   "singleplayer",
+   "Singleplayer"
+  ],
+  [
+   "steam-achievements",
+   "Steam Achievements"
+  ],
+  [
+   "full-controller-support",
+   "Full controller support"
+  ],
+  [
+   "steam-cloud",
+   "Steam Cloud"
+  ],
+  [
+   "2d",
+   "2D"
+  ],
+  [
+   "female-protagonist",
+   "Female Protagonist"
+  ],
+  [
+   "action-adventure",
+   "Action-Adventure"
+  ],
+  [
+   "pixel-graphics",
+   "Pixel Graphics"
+  ],
+  [
+   "controller",
+   "Controller"
+  ],
+  [
+   "colorful",
+   "Colorful"
+  ],
+  [
+   "combat",
+   "combat"
+  ],
+  [
+   "family-sharing",
+   "Family Sharing"
+  ],
+  [
+   "protagonistka",
+   "\u041f\u0440\u043e\u0442\u0430\u0433\u043e\u043d\u0438\u0441\u0442\u043a\u0430"
+  ],
+  [
+   "2d-platformer-3",
+   "2D Platformer"
+  ],
+  [
+   "2d-platformer-4",
+   "2D-\u043f\u043b\u0430\u0442\u0444\u043e\u0440\u043c\u0435\u0440"
+  ]
+ ],
  "persona-5": [
   [
    "singleplayer",
@@ -18950,6 +20776,20 @@
   [
    "steam-leaderboards",
    "Steam Leaderboards"
+  ]
+ ],
+ "ratchet-clank": [
+  [
+   "action-adventure",
+   "Action-Adventure"
+  ],
+  [
+   "exclusive",
+   "exclusive"
+  ],
+  [
+   "true-exclusive",
+   "true exclusive"
   ]
  ],
  "ratchet-clank-collection": [
@@ -20105,6 +21945,24 @@
    "knight"
   ]
  ],
+ "saints-row-2022": [
+  [
+   "singleplayer",
+   "Singleplayer"
+  ],
+  [
+   "co-op",
+   "Co-op"
+  ],
+  [
+   "controller-support",
+   "controller support"
+  ],
+  [
+   "co-op-campaign",
+   "Co-op Campaign"
+  ]
+ ],
  "saints-row-the-third": [
   [
    "singleplayer",
@@ -20921,6 +22779,81 @@
   ]
  ],
  "silent-hill-the-short-message": [],
+ "silver-pines": [],
+ "skul-the-hero-slayer": [
+  [
+   "singleplayer",
+   "Singleplayer"
+  ],
+  [
+   "multiplayer",
+   "Multiplayer"
+  ],
+  [
+   "full-controller-support",
+   "Full controller support"
+  ],
+  [
+   "steam-cloud",
+   "Steam Cloud"
+  ],
+  [
+   "story-rich",
+   "Story Rich"
+  ],
+  [
+   "2d",
+   "2D"
+  ],
+  [
+   "fantasy",
+   "Fantasy"
+  ],
+  [
+   "difficult",
+   "Difficult"
+  ],
+  [
+   "action-adventure",
+   "Action-Adventure"
+  ],
+  [
+   "pixel-graphics",
+   "Pixel Graphics"
+  ],
+  [
+   "early-access",
+   "Early Access"
+  ],
+  [
+   "hack-and-slash",
+   "Hack and Slash"
+  ],
+  [
+   "cute",
+   "Cute"
+  ],
+  [
+   "side-scroller",
+   "Side Scroller"
+  ],
+  [
+   "roguelite",
+   "Roguelite"
+  ],
+  [
+   "beautiful",
+   "Beautiful"
+  ],
+  [
+   "action-roguelike-2",
+   "Action Roguelike"
+  ],
+  [
+   "villain-protagonist",
+   "Villain Protagonist"
+  ]
+ ],
  "sniper-elite-4": [
   [
    "singleplayer",
@@ -21177,6 +23110,88 @@
   [
    "underwater",
    "Underwater"
+  ]
+ ],
+ "song-in-the-smoke": [
+  [
+   "singleplayer",
+   "Singleplayer"
+  ],
+  [
+   "steam-achievements",
+   "Steam Achievements"
+  ],
+  [
+   "steam-cloud",
+   "Steam Cloud"
+  ],
+  [
+   "atmospheric",
+   "Atmospheric"
+  ],
+  [
+   "open-world",
+   "Open World"
+  ],
+  [
+   "first-person",
+   "First-Person"
+  ],
+  [
+   "horror",
+   "Horror"
+  ],
+  [
+   "fantasy",
+   "Fantasy"
+  ],
+  [
+   "exploration",
+   "Exploration"
+  ],
+  [
+   "survival",
+   "Survival"
+  ],
+  [
+   "action-adventure",
+   "Action-Adventure"
+  ],
+  [
+   "3d",
+   "3D"
+  ],
+  [
+   "dark-fantasy",
+   "Dark Fantasy"
+  ],
+  [
+   "crafting",
+   "Crafting"
+  ],
+  [
+   "cinematic",
+   "Cinematic"
+  ],
+  [
+   "vr",
+   "VR"
+  ],
+  [
+   "linear",
+   "Linear"
+  ],
+  [
+   "immersive-sim-2",
+   "Immersive Sim"
+  ],
+  [
+   "nature",
+   "nature"
+  ],
+  [
+   "inventory-management",
+   "Inventory Management"
   ]
  ],
  "sonic-colors-ultimate": [
@@ -21457,6 +23472,108 @@
   [
    "deti",
    "\u0414\u0435\u0442\u0438"
+  ]
+ ],
+ "star-wars-battlefront": [
+  [
+   "singleplayer",
+   "Singleplayer"
+  ],
+  [
+   "steam-achievements",
+   "Steam Achievements"
+  ],
+  [
+   "multiplayer",
+   "Multiplayer"
+  ],
+  [
+   "full-controller-support",
+   "Full controller support"
+  ],
+  [
+   "co-op",
+   "Co-op"
+  ],
+  [
+   "cooperative",
+   "cooperative"
+  ],
+  [
+   "first-person",
+   "First-Person"
+  ],
+  [
+   "third-person",
+   "Third Person"
+  ],
+  [
+   "sci-fi",
+   "Sci-fi"
+  ],
+  [
+   "online-co-op",
+   "Online Co-Op"
+  ],
+  [
+   "split-screen",
+   "Split Screen"
+  ],
+  [
+   "third-person-shooter",
+   "Third-Person Shooter"
+  ],
+  [
+   "pvp",
+   "PvP"
+  ],
+  [
+   "space",
+   "Space"
+  ],
+  [
+   "combat",
+   "combat"
+  ],
+  [
+   "aliens",
+   "Aliens"
+  ],
+  [
+   "online-pvp",
+   "Online PvP"
+  ],
+  [
+   "steam-trading-cards-2",
+   "Steam Trading Cards"
+  ],
+  [
+   "epic",
+   "Epic"
+  ],
+  [
+   "star-wars",
+   "Star Wars"
+  ],
+  [
+   "work",
+   "work"
+  ],
+  [
+   "vehicular-combat-2",
+   "Vehicular Combat"
+  ],
+  [
+   "planets",
+   "planets"
+  ],
+  [
+   "army",
+   "army"
+  ],
+  [
+   "laser",
+   "laser"
   ]
  ],
  "star-wars-battlefront-2": [
@@ -22936,6 +25053,48 @@
    "2D-\u0444\u0430\u0439\u0442\u0438\u043d\u0433"
   ]
  ],
+ "tenebris-somnia-demo": [
+  [
+   "horror",
+   "Horror"
+  ],
+  [
+   "survival",
+   "Survival"
+  ],
+  [
+   "retro",
+   "Retro"
+  ],
+  [
+   "puzzles",
+   "puzzles"
+  ],
+  [
+   "secrets",
+   "secrets"
+  ],
+  [
+   "aventure",
+   "Aventure"
+  ],
+  [
+   "demo",
+   "demo"
+  ],
+  [
+   "creatures",
+   "creatures"
+  ],
+  [
+   "points",
+   "points"
+  ],
+  [
+   "effects",
+   "effects"
+  ]
+ ],
  "the-alters": [
   [
    "singleplayer",
@@ -23252,6 +25411,92 @@
   [
    "pve",
    "PvE"
+  ]
+ ],
+ "the-case-of-the-golden-idol": [
+  [
+   "singleplayer",
+   "Singleplayer"
+  ],
+  [
+   "steam-achievements",
+   "Steam Achievements"
+  ],
+  [
+   "full-controller-support",
+   "Full controller support"
+  ],
+  [
+   "steam-cloud",
+   "Steam Cloud"
+  ],
+  [
+   "atmospheric",
+   "Atmospheric"
+  ],
+  [
+   "story-rich",
+   "Story Rich"
+  ],
+  [
+   "2d",
+   "2D"
+  ],
+  [
+   "exploration",
+   "Exploration"
+  ],
+  [
+   "pixel-graphics",
+   "Pixel Graphics"
+  ],
+  [
+   "dark",
+   "Dark"
+  ],
+  [
+   "point-click",
+   "Point & Click"
+  ],
+  [
+   "mystery",
+   "Mystery"
+  ],
+  [
+   "choices-matter",
+   "Choices Matter"
+  ],
+  [
+   "historical",
+   "Historical"
+  ],
+  [
+   "crime",
+   "Crime"
+  ],
+  [
+   "detective",
+   "Detective"
+  ],
+  [
+   "interactive-fiction",
+   "Interactive Fiction"
+  ],
+  [
+   "thriller",
+   "Thriller"
+  ],
+  [
+   "conspiracy",
+   "Conspiracy"
+  ],
+  [
+   "investigation",
+   "Investigation"
+  ],
+  [
+   "narrative",
+   "Narrative"
   ]
  ],
  "the-dark-pictures-anthology-house-of-ashes": [
@@ -23948,6 +26193,12 @@
    "Drama"
   ]
  ],
+ "the-last-of-us": [
+  [
+   "exclusive",
+   "exclusive"
+  ]
+ ],
  "the-last-of-us-part-2": [
   [
    "singleplayer",
@@ -23996,6 +26247,44 @@
   [
    "role-playing-game",
    "Role Playing Game"
+  ]
+ ],
+ "the-last-of-us-remastered": [
+  [
+   "multiplayer",
+   "Multiplayer"
+  ],
+  [
+   "atmospheric",
+   "Atmospheric"
+  ],
+  [
+   "survival",
+   "Survival"
+  ],
+  [
+   "stealth",
+   "Stealth"
+  ],
+  [
+   "action-adventure",
+   "Action-Adventure"
+  ],
+  [
+   "action-rpg",
+   "Action RPG"
+  ],
+  [
+   "zombies",
+   "Zombies"
+  ],
+  [
+   "exclusive",
+   "exclusive"
+  ],
+  [
+   "3rd-person-perspective",
+   "3rd-Person Perspective"
   ]
  ],
  "the-midnight-walk": [
@@ -26537,6 +28826,16 @@
    "wolly"
   ]
  ],
+ "until-dawn": [
+  [
+   "horror",
+   "Horror"
+  ],
+  [
+   "exclusive",
+   "exclusive"
+  ]
+ ],
  "until-dawn-2": [
   [
    "singleplayer",
@@ -27221,6 +29520,118 @@
    "first person mod"
   ]
  ],
+ "weird-west": [
+  [
+   "singleplayer",
+   "Singleplayer"
+  ],
+  [
+   "steam-achievements",
+   "Steam Achievements"
+  ],
+  [
+   "full-controller-support",
+   "Full controller support"
+  ],
+  [
+   "rpg",
+   "RPG"
+  ],
+  [
+   "violent",
+   "Violent"
+  ],
+  [
+   "immersive-sim-2",
+   "Immersive Sim"
+  ],
+  [
+   "western",
+   "Western"
+  ]
+ ],
+ "well-dweller": [
+  [
+   "dark",
+   "Dark"
+  ],
+  [
+   "combat",
+   "combat"
+  ],
+  [
+   "metroidvania",
+   "Metroidvania"
+  ],
+  [
+   "battle",
+   "battle"
+  ],
+  [
+   "puzzles",
+   "puzzles"
+  ],
+  [
+   "explore",
+   "explore"
+  ],
+  [
+   "secrets",
+   "secrets"
+  ],
+  [
+   "night",
+   "night"
+  ],
+  [
+   "match",
+   "match"
+  ],
+  [
+   "light",
+   "light"
+  ],
+  [
+   "map",
+   "map"
+  ],
+  [
+   "bird",
+   "bird"
+  ],
+  [
+   "characters",
+   "characters"
+  ],
+  [
+   "find",
+   "find"
+  ],
+  [
+   "kingdom",
+   "kingdom"
+  ],
+  [
+   "landscape",
+   "landscape"
+  ],
+  [
+   "kill",
+   "kill"
+  ],
+  [
+   "creature",
+   "creature"
+  ],
+  [
+   "fairy",
+   "fairy"
+  ],
+  [
+   "hunter",
+   "hunter"
+  ]
+ ],
  "what-remains-of-edith-finch": [
   [
    "singleplayer",
@@ -27291,6 +29702,7 @@
    "Visual Novel"
   ]
  ],
+ "will-follow-the-light": [],
  "wipeout-omega-collection": [
   [
    "exclusive",
@@ -27615,6 +30027,56 @@
   [
    "worm",
    "worm"
+  ]
+ ],
+ "wrc": [
+  [
+   "singleplayer",
+   "Singleplayer"
+  ],
+  [
+   "steam-achievements",
+   "Steam Achievements"
+  ],
+  [
+   "multiplayer",
+   "Multiplayer"
+  ],
+  [
+   "full-controller-support",
+   "Full controller support"
+  ],
+  [
+   "steam-cloud",
+   "Steam Cloud"
+  ],
+  [
+   "early-access",
+   "Early Access"
+  ],
+  [
+   "pvp",
+   "PvP"
+  ],
+  [
+   "cross-platform-multiplayer",
+   "Cross-Platform Multiplayer"
+  ],
+  [
+   "vr",
+   "VR"
+  ],
+  [
+   "online-pvp",
+   "Online PvP"
+  ],
+  [
+   "offroad",
+   "Offroad"
+  ],
+  [
+   "automobile-sim",
+   "Automobile Sim"
   ]
  ],
  "wuchang-fallen-feathers": [

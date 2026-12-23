@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T03:19:23+00:00",
+ "generated_at": "2026-12-23T06:15:46+00:00",
  "login": {
   "fingerprint": "948aa65a52cc",
   "since": "2026-12-01T06:54:16+00:00",
@@ -259,13 +259,13 @@
    "status": "unplayed",
    "last_activity": null,
    "hours_by_year": {},
-   "metacritic": 81,
+   "metacritic": null,
    "genres": [
-    "Action"
+    "Adventure"
    ],
-   "released": "2016-02-09",
-   "rawg_slug": "dying-light-the-following",
-   "metacritic_source": "rawg",
+   "released": "2026-05-07",
+   "rawg_slug": "will-follow-the-light",
+   "metacritic_source": null,
    "series": [],
    "developers": [],
    "publishers": [],
@@ -307,25 +307,14 @@
    "last_activity": null,
    "hours_by_year": {},
    "metacritic": null,
-   "genres": [
-    "Strategy"
-   ],
-   "released": "2014-09-23",
-   "rawg_slug": "castlestorm-definitive-edition",
+   "genres": [],
+   "released": null,
+   "rawg_slug": null,
    "metacritic_source": null,
    "series": [],
    "developers": [],
    "publishers": [],
-   "tags": [
-    [
-     "windows",
-     "windows"
-    ],
-    [
-     "zen",
-     "zen"
-    ]
-   ],
+   "tags": [],
    "hltb": null,
    "first_trophy_at": null,
    "platinum_at": null,
@@ -529,53 +518,64 @@
    "status": "unplayed",
    "last_activity": null,
    "hours_by_year": {},
-   "metacritic": 65,
+   "metacritic": null,
    "genres": [
-    "Indie",
-    "Action"
+    "Indie"
    ],
-   "released": "2021-11-12",
-   "rawg_slug": "bright-memory-infinite-guang-ming-ji-yi-wu-xian",
-   "metacritic_source": "rawg",
+   "released": "2021-09-14",
+   "rawg_slug": "bright-lights-of-svetlov",
+   "metacritic_source": null,
    "series": [],
-   "developers": [
-    "FYQD-Studio"
-   ],
-   "publishers": [
-    "Playism"
-   ],
+   "developers": [],
+   "publishers": [],
    "tags": [
     [
-     "sci-fi",
-     "Sci-fi"
+     "atmospheric",
+     "Atmospheric"
+    ],
+    [
+     "story-rich",
+     "Story Rich"
+    ],
+    [
+     "horror",
+     "Horror"
     ],
     [
      "fps",
      "FPS"
     ],
     [
-     "gore",
-     "Gore"
+     "exploration",
+     "Exploration"
     ],
     [
-     "female-protagonist",
-     "Female Protagonist"
+     "mystery",
+     "Mystery"
     ],
     [
-     "violent",
-     "Violent"
+     "realistic",
+     "Realistic"
     ],
     [
-     "anime",
-     "Anime"
+     "walking-simulator",
+     "Walking Simulator"
     ],
     [
-     "hack-and-slash",
-     "Hack and Slash"
+     "linear",
+     "Linear"
     ],
     [
-     "souls-like",
-     "Souls-like"
+     "drama",
+     "Drama"
+    ],
+    [
+     "narration",
+     "Narration"
+    ],
+    [
+     "emotional",
+     "Emotional"
     ]
    ],
    "hltb": null,
@@ -908,14 +908,27 @@
    "last_activity": null,
    "hours_by_year": {},
    "metacritic": 81,
-   "genres": [],
-   "released": null,
-   "rawg_slug": null,
+   "genres": [
+    "Action",
+    "RPG",
+    "Indie"
+   ],
+   "released": "2021-08-02",
+   "rawg_slug": "grime",
    "metacritic_source": "wikipedia",
    "series": [],
-   "developers": [],
-   "publishers": [],
-   "tags": [],
+   "developers": [
+    "Clover Bite"
+   ],
+   "publishers": [
+    "Akupara Games"
+   ],
+   "tags": [
+    [
+     "rpg",
+     "RPG"
+    ]
+   ],
    "hltb": null,
    "first_trophy_at": null,
    "platinum_at": null,
@@ -1152,70 +1165,17 @@
    "status": "unplayed",
    "last_activity": null,
    "hours_by_year": {},
-   "metacritic": 67,
+   "metacritic": 86,
    "genres": [
-    "Adventure"
+    "Action"
    ],
-   "released": "2016-10-06",
-   "rawg_slug": "the-silver-case",
-   "metacritic_source": "rawg",
+   "released": "2026-10-08",
+   "rawg_slug": "silver-pines",
+   "metacritic_source": "wikipedia",
    "series": [],
-   "developers": [
-    "Grasshopper Manufacture"
-   ],
-   "publishers": [
-    "ASCII Corporation"
-   ],
-   "tags": [
-    [
-     "atmospheric",
-     "Atmospheric"
-    ],
-    [
-     "story-rich",
-     "Story Rich"
-    ],
-    [
-     "horror",
-     "Horror"
-    ],
-    [
-     "funny",
-     "Funny"
-    ],
-    [
-     "exploration",
-     "Exploration"
-    ],
-    [
-     "dark",
-     "Dark"
-    ],
-    [
-     "anime",
-     "Anime"
-    ],
-    [
-     "controller-support",
-     "controller support"
-    ],
-    [
-     "mystery",
-     "Mystery"
-    ],
-    [
-     "cinematic",
-     "Cinematic"
-    ],
-    [
-     "visual-novel",
-     "Visual Novel"
-    ],
-    [
-     "detective",
-     "Detective"
-    ]
-   ],
+   "developers": [],
+   "publishers": [],
+   "tags": [],
    "hltb": null,
    "first_trophy_at": null,
    "platinum_at": null,
@@ -1382,12 +1342,12 @@
    "hours_by_year": {},
    "metacritic": 84,
    "genres": [
-    "Indie",
     "Adventure",
+    "Indie",
     "Puzzle"
    ],
-   "released": "2024-11-12",
-   "rawg_slug": "the-rise-of-the-golden-idol",
+   "released": "2022-10-13",
+   "rawg_slug": "the-case-of-the-golden-idol",
    "metacritic_source": "wikipedia",
    "series": [
     "The Golden Idol"
@@ -1442,8 +1402,8 @@
      "Detective"
     ],
     [
-     "family-sharing",
-     "Family Sharing"
+     "interactive-fiction",
+     "Interactive Fiction"
     ]
    ],
    "hltb": null,
@@ -1482,67 +1442,61 @@
    "last_activity": null,
    "hours_by_year": {},
    "metacritic": 88,
-   "genres": [
-    "Indie",
-    "Adventure",
-    "Action"
-   ],
-   "released": "2024-05-09",
-   "rawg_slug": "animal-well",
+   "genres": [],
+   "released": "2026-09-21",
+   "rawg_slug": "well-dweller",
    "metacritic_source": "wikipedia",
    "series": [],
    "developers": [],
-   "publishers": [
-    "Bigmode"
-   ],
+   "publishers": [],
    "tags": [
     [
-     "atmospheric",
-     "Atmospheric"
+     "dark",
+     "Dark"
     ],
     [
-     "horror",
-     "Horror"
-    ],
-    [
-     "exploration",
-     "Exploration"
-    ],
-    [
-     "pixel-graphics",
-     "Pixel Graphics"
-    ],
-    [
-     "retro",
-     "Retro"
-    ],
-    [
-     "cute",
-     "Cute"
-    ],
-    [
-     "mystery",
-     "Mystery"
+     "combat",
+     "combat"
     ],
     [
      "metroidvania",
      "Metroidvania"
     ],
     [
-     "relaxing",
-     "Relaxing"
+     "battle",
+     "battle"
     ],
     [
-     "surreal",
-     "Surreal"
+     "puzzles",
+     "puzzles"
     ],
     [
-     "puzzle-platformer-2",
-     "Puzzle Platformer"
+     "explore",
+     "explore"
     ],
     [
-     "nonlinear",
-     "Nonlinear"
+     "secrets",
+     "secrets"
+    ],
+    [
+     "night",
+     "night"
+    ],
+    [
+     "match",
+     "match"
+    ],
+    [
+     "light",
+     "light"
+    ],
+    [
+     "map",
+     "map"
+    ],
+    [
+     "bird",
+     "bird"
     ]
    ],
    "hltb": null,
@@ -1645,14 +1599,57 @@
     "2026": 8.2
    },
    "metacritic": 79,
-   "genres": [],
-   "released": null,
-   "rawg_slug": null,
+   "genres": [
+    "Action"
+   ],
+   "released": "2026-10-15",
+   "rawg_slug": "tenebris-somnia-demo",
    "metacritic_source": "wikipedia",
    "series": [],
    "developers": [],
    "publishers": [],
-   "tags": [],
+   "tags": [
+    [
+     "horror",
+     "Horror"
+    ],
+    [
+     "survival",
+     "Survival"
+    ],
+    [
+     "retro",
+     "Retro"
+    ],
+    [
+     "puzzles",
+     "puzzles"
+    ],
+    [
+     "secrets",
+     "secrets"
+    ],
+    [
+     "aventure",
+     "Aventure"
+    ],
+    [
+     "demo",
+     "demo"
+    ],
+    [
+     "creatures",
+     "creatures"
+    ],
+    [
+     "points",
+     "points"
+    ],
+    [
+     "effects",
+     "effects"
+    ]
+   ],
    "hltb": {
     "main": 7.06,
     "extra": 8.12,
@@ -3171,59 +3168,63 @@
    "hours_by_year": {},
    "metacritic": null,
    "genres": [
-    "Racing",
-    "Arcade"
+    "Strategy",
+    "Indie"
    ],
-   "released": "2007-11-13",
-   "rawg_slug": "monster-jam",
+   "released": "2025-05-21",
+   "rawg_slug": "monster-train-2",
    "metacritic_source": null,
    "series": [],
    "developers": [],
    "publishers": [],
    "tags": [
     [
-     "battle",
-     "battle"
+     "fantasy",
+     "Fantasy"
     ],
     [
-     "destruction",
-     "Destruction"
+     "difficult",
+     "Difficult"
     ],
     [
-     "friends",
-     "friends"
+     "replay-value",
+     "Replay Value"
     ],
     [
-     "race",
-     "race"
+     "choices-matter",
+     "Choices Matter"
     ],
     [
-     "destroy",
-     "destroy"
+     "colorful",
+     "Colorful"
     ],
     [
-     "environment",
-     "environment"
+     "roguelike",
+     "Roguelike"
     ],
     [
-     "cars",
-     "cars"
+     "magic",
+     "Magic"
     ],
     [
-     "school",
-     "school"
+     "turn-based-strategy",
+     "Turn-Based Strategy"
     ],
     [
-     "metal",
-     "metal"
+     "steam-trading-cards-2",
+     "Steam Trading Cards"
     ],
     [
-     "blue",
-     "blue"
+     "procedural-generation",
+     "Procedural Generation"
     ],
     [
-     "jam",
-     "jam"
+     "turn-based-tactics",
+     "Turn-Based Tactics"
+    ],
+    [
+     "demons",
+     "Demons"
     ]
    ],
    "hltb": {
@@ -3544,22 +3545,20 @@
    "hours_by_year": {
     "2026": 2.4
    },
-   "metacritic": 88,
+   "metacritic": null,
    "genres": [
-    "Shooter",
-    "Action"
+    "Adventure",
+    "Puzzle"
    ],
-   "released": "2016-10-21",
-   "rawg_slug": "battlefield-1",
-   "metacritic_source": "rawg",
-   "series": [
-    "Battlefield"
-   ],
+   "released": "1995-10-31",
+   "rawg_slug": "i-have-no-mouth-and-i-must-scream-2",
+   "metacritic_source": null,
+   "series": [],
    "developers": [
-    "DICE"
+    "The Dreamers Guild"
    ],
    "publishers": [
-    "Electronic Arts"
+    "Cyberdreams"
    ],
    "tags": [
     [
@@ -3567,48 +3566,48 @@
      "Atmospheric"
     ],
     [
-     "open-world",
-     "Open World"
+     "story-rich",
+     "Story Rich"
     ],
     [
-     "fps",
-     "FPS"
+     "sci-fi",
+     "Sci-fi"
     ],
     [
-     "gore",
-     "Gore"
+     "horror",
+     "Horror"
     ],
     [
-     "violent",
-     "Violent"
+     "female-protagonist",
+     "Female Protagonist"
     ],
     [
-     "war",
-     "War"
+     "dark",
+     "Dark"
+    ],
+    [
+     "retro",
+     "Retro"
+    ],
+    [
+     "point-click",
+     "Point & Click"
+    ],
+    [
+     "post-apocalyptic",
+     "Post-apocalyptic"
     ],
     [
      "mature",
      "Mature"
     ],
     [
-     "physics",
-     "Physics"
+     "cyberpunk",
+     "Cyberpunk"
     ],
     [
-     "historical",
-     "Historical"
-    ],
-    [
-     "military",
-     "Military"
-    ],
-    [
-     "story",
-     "Story"
-    ],
-    [
-     "steam-trading-cards-2",
-     "Steam Trading Cards"
+     "surreal",
+     "Surreal"
     ]
    ],
    "hltb": {
@@ -4256,65 +4255,56 @@
    "status": "unplayed",
    "last_activity": null,
    "hours_by_year": {},
-   "metacritic": 74,
+   "metacritic": null,
    "genres": [
-    "Shooter",
     "Action"
    ],
-   "released": "2021-05-27",
-   "rawg_slug": "earth-defense-forceworld-brothers",
-   "metacritic_source": "rawg",
+   "released": "2024-09-26",
+   "rawg_slug": "earth-defense-force-world-brothers-2",
+   "metacritic_source": null,
    "series": [],
    "developers": [],
    "publishers": [],
    "tags": [
     [
-     "dark",
-     "Dark"
+     "cooperative",
+     "cooperative"
     ],
     [
-     "online",
-     "online"
+     "sci-fi",
+     "Sci-fi"
     ],
     [
-     "battle",
-     "battle"
+     "third-person-shooter",
+     "Third-Person Shooter"
     ],
     [
-     "character",
-     "character"
+     "cute",
+     "Cute"
     ],
     [
-     "fight",
-     "fight"
+     "team-based",
+     "Team-Based"
     ],
     [
-     "weapons",
-     "weapons"
+     "aliens",
+     "Aliens"
     ],
     [
-     "history",
-     "history"
+     "steam-trading-cards-2",
+     "Steam Trading Cards"
     ],
     [
-     "planet",
-     "planet"
+     "family-sharing",
+     "Family Sharing"
     ],
     [
-     "defense",
-     "defense"
+     "parody",
+     "Parody"
     ],
     [
-     "food",
-     "food"
-    ],
-    [
-     "square",
-     "square"
-    ],
-    [
-     "colors",
-     "colors"
+     "voxel",
+     "Voxel"
     ]
    ],
    "hltb": {
@@ -4426,33 +4416,22 @@
    "status": "unplayed",
    "last_activity": null,
    "hours_by_year": {},
-   "metacritic": 89,
+   "metacritic": 80,
    "genres": [
-    "Racing",
-    "Sports"
+    "Simulation",
+    "Sports",
+    "Racing"
    ],
-   "released": "2017-08-24",
-   "rawg_slug": "f1-2017",
-   "metacritic_source": "rawg",
-   "series": [
-    "F1"
-   ],
-   "developers": [
-    "Codemasters",
-    "Feral Interactive"
-   ],
-   "publishers": [
-    "Codemasters",
-    "Feral Interactive"
-   ],
+   "released": "2025-05-30",
+   "rawg_slug": "f1-25",
+   "metacritic_source": "wikipedia",
+   "series": [],
+   "developers": [],
+   "publishers": [],
    "tags": [
     [
      "cooperative",
      "cooperative"
-    ],
-    [
-     "realistic",
-     "Realistic"
     ],
     [
      "vr",
@@ -4461,6 +4440,34 @@
     [
      "driving",
      "Driving"
+    ],
+    [
+     "family-sharing",
+     "Family Sharing"
+    ],
+    [
+     "sharedsplit-screen-pvp",
+     "Shared/Split Screen PvP"
+    ],
+    [
+     "automobile-sim",
+     "Automobile Sim"
+    ],
+    [
+     "lan-co-op",
+     "LAN Co-op"
+    ],
+    [
+     "lan-pvp",
+     "LAN PvP"
+    ],
+    [
+     "vr-supported-2",
+     "VR Supported"
+    ],
+    [
+     "sport-2",
+     "Спорт"
     ]
    ],
    "hltb": {
@@ -5496,39 +5503,15 @@
    "hours_by_year": {},
    "metacritic": 75,
    "genres": [
-    "Casual",
-    "Action"
+    "Adventure"
    ],
-   "released": "2018-12-14",
-   "rawg_slug": "big-crown-showdown",
+   "released": "2026-08-04",
+   "rawg_slug": "big-walk",
    "metacritic_source": "wikipedia",
    "series": [],
    "developers": [],
-   "publishers": [
-    "Fireshine Games"
-   ],
-   "tags": [
-    [
-     "funny",
-     "Funny"
-    ],
-    [
-     "family-friendly",
-     "Family Friendly"
-    ],
-    [
-     "colorful",
-     "Colorful"
-    ],
-    [
-     "3d-platformer",
-     "3D Platformer"
-    ],
-    [
-     "party",
-     "party"
-    ]
-   ],
+   "publishers": [],
+   "tags": [],
    "hltb": {
     "main": 11.82,
     "extra": 13.84,
@@ -9179,62 +9162,68 @@
    "hours_by_year": {},
    "metacritic": null,
    "genres": [
+    "Action",
     "Adventure",
     "RPG",
     "Casual",
-    "Strategy",
     "Indie"
    ],
-   "released": "2015-03-02",
-   "rawg_slug": "runestone-keeper",
+   "released": "2024-08-26",
+   "rawg_slug": "core-keeper",
    "metacritic_source": null,
    "series": [],
    "developers": [],
-   "publishers": [],
+   "publishers": [
+    "Fireshine Games"
+   ],
    "tags": [
     [
-     "rpg",
-     "RPG"
+     "atmospheric",
+     "Atmospheric"
     ],
     [
-     "fantasy",
-     "Fantasy"
+     "exploration",
+     "Exploration"
+    ],
+    [
+     "sandbox",
+     "Sandbox"
+    ],
+    [
+     "survival",
+     "Survival"
     ],
     [
      "pixel-graphics",
      "Pixel Graphics"
     ],
     [
-     "role-playing",
-     "role-playing"
+     "mystery",
+     "Mystery"
     ],
     [
-     "point-click",
-     "Point & Click"
+     "crafting",
+     "Crafting"
     ],
     [
-     "turn-based",
-     "Turn-Based"
+     "building",
+     "Building"
     ],
     [
-     "roguelike",
-     "Roguelike"
-    ],
-    [
-     "roguelite",
-     "Roguelite"
+     "relaxing",
+     "Relaxing"
     ],
     [
      "dungeon-crawler",
      "Dungeon Crawler"
     ],
     [
-     "strategy-rpg",
-     "Strategy RPG"
+     "procedural-generation",
+     "Procedural Generation"
     ],
     [
-     "pixel-art",
-     "pixel-art"
+     "mining",
+     "Mining"
     ]
    ],
    "hltb": {
@@ -9278,49 +9267,51 @@
    "status": "unplayed",
    "last_activity": null,
    "hours_by_year": {},
-   "metacritic": 66,
+   "metacritic": 77,
    "genres": [
     "Racing",
     "Arcade"
    ],
-   "released": "2015-11-03",
-   "rawg_slug": "need-for-speed",
-   "metacritic_source": "rawg",
-   "series": [],
-   "developers": [],
-   "publishers": [],
+   "released": "2022-11-29",
+   "rawg_slug": "need-for-speed-unbound",
+   "metacritic_source": "wikidata",
+   "series": [
+    "Need for Speed"
+   ],
+   "developers": [
+    "Criterion Games"
+   ],
+   "publishers": [
+    "Electronic Arts"
+   ],
    "tags": [
+    [
+     "atmospheric",
+     "Atmospheric"
+    ],
     [
      "open-world",
      "Open World"
     ],
     [
-     "cooperative",
-     "cooperative"
+     "anime",
+     "Anime"
     ],
     [
-     "top-down",
-     "Top-Down"
-    ],
-    [
-     "steam-trading-cards-2",
-     "Steam Trading Cards"
+     "character-customization",
+     "Character Customization"
     ],
     [
      "driving",
      "Driving"
     ],
     [
-     "destruction",
-     "Destruction"
+     "music",
+     "Music"
     ],
     [
-     "movie",
-     "Movie"
-    ],
-    [
-     "street-racing-2",
-     "street racing"
+     "immersive",
+     "immersive"
     ]
    ],
    "hltb": {
@@ -9739,14 +9730,67 @@
     "2025": 2.1
    },
    "metacritic": null,
-   "genres": [],
-   "released": null,
-   "rawg_slug": null,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sports"
+   ],
+   "released": "2025-05-01",
+   "rawg_slug": "despelote",
    "metacritic_source": null,
    "series": [],
    "developers": [],
    "publishers": [],
-   "tags": [],
+   "tags": [
+    [
+     "story-rich",
+     "Story Rich"
+    ],
+    [
+     "funny",
+     "Funny"
+    ],
+    [
+     "exploration",
+     "Exploration"
+    ],
+    [
+     "sandbox",
+     "Sandbox"
+    ],
+    [
+     "cinematic",
+     "Cinematic"
+    ],
+    [
+     "walking-simulator",
+     "Walking Simulator"
+    ],
+    [
+     "stylized",
+     "Stylized"
+    ],
+    [
+     "hand-drawn",
+     "Hand-drawn"
+    ],
+    [
+     "comic-book",
+     "Comic Book"
+    ],
+    [
+     "family-sharing",
+     "Family Sharing"
+    ],
+    [
+     "emotional",
+     "Emotional"
+    ],
+    [
+     "interactive-fiction",
+     "Interactive Fiction"
+    ]
+   ],
    "hltb": {
     "main": 1.9,
     "extra": 2.04,
@@ -10025,14 +10069,57 @@
    "last_activity": null,
    "hours_by_year": {},
    "metacritic": 78,
-   "genres": [],
-   "released": null,
-   "rawg_slug": null,
+   "genres": [
+    "Action",
+    "Indie",
+    "Platformer"
+   ],
+   "released": "2024-03-28",
+   "rawg_slug": "pepper-grinder",
    "metacritic_source": "wikipedia",
    "series": [],
    "developers": [],
-   "publishers": [],
-   "tags": [],
+   "publishers": [
+    "Devolver Digital"
+   ],
+   "tags": [
+    [
+     "female-protagonist",
+     "Female Protagonist"
+    ],
+    [
+     "action-adventure",
+     "Action-Adventure"
+    ],
+    [
+     "pixel-graphics",
+     "Pixel Graphics"
+    ],
+    [
+     "colorful",
+     "Colorful"
+    ],
+    [
+     "combat",
+     "combat"
+    ],
+    [
+     "family-sharing",
+     "Family Sharing"
+    ],
+    [
+     "protagonistka",
+     "Протагонистка"
+    ],
+    [
+     "2d-platformer-3",
+     "2D Platformer"
+    ],
+    [
+     "2d-platformer-4",
+     "2D-платформер"
+    ]
+   ],
    "hltb": {
     "main": 3.61,
     "extra": 4.32,
@@ -11852,32 +11939,32 @@
    "hours_by_year": {},
    "metacritic": 80,
    "genres": [
-    "Arcade",
-    "Fighting",
-    "Sports"
+    "Simulation",
+    "Sports",
+    "Racing"
    ],
-   "released": "2010-08-10",
-   "rawg_slug": "ea-sports-mma",
+   "released": "2023-11-02",
+   "rawg_slug": "wrc",
    "metacritic_source": "wikipedia",
    "series": [],
-   "developers": [],
-   "publishers": [],
+   "developers": [
+    "Codemasters"
+   ],
+   "publishers": [
+    "Electronic Arts"
+   ],
    "tags": [
     [
-     "combat",
-     "combat"
+     "vr",
+     "VR"
     ],
     [
-     "battle",
-     "battle"
+     "offroad",
+     "Offroad"
     ],
     [
-     "soccer",
-     "Soccer"
-    ],
-    [
-     "japan",
-     "japan"
+     "automobile-sim",
+     "Automobile Sim"
     ]
    ],
    "hltb": {
@@ -14450,21 +14537,20 @@
    "status": "unplayed",
    "last_activity": null,
    "hours_by_year": {},
-   "metacritic": 70,
+   "metacritic": null,
    "genres": [
-    "Adventure",
     "Action",
+    "Adventure",
     "RPG",
-    "Indie",
-    "Massively Multiplayer"
+    "Massively Multiplayer",
+    "Indie"
    ],
-   "released": "2015-06-02",
-   "rawg_slug": "ark-survival-evolved",
-   "metacritic_source": "rawg",
+   "released": "2023-10-25",
+   "rawg_slug": "ark-survival-ascended",
+   "metacritic_source": null,
    "series": [],
    "developers": [
-    "Studio Wildcard",
-    "Virtual Basement LLC"
+    "Studio Wildcard"
    ],
    "publishers": [
     "Studio Wildcard"
@@ -14479,12 +14565,12 @@
      "Open World"
     ],
     [
-     "cooperative",
-     "cooperative"
-    ],
-    [
      "sci-fi",
      "Sci-fi"
+    ],
+    [
+     "fantasy",
+     "Fantasy"
     ],
     [
      "sandbox",
@@ -14495,8 +14581,8 @@
      "Survival"
     ],
     [
-     "role-playing",
-     "role-playing"
+     "character-customization",
+     "Character Customization"
     ],
     [
      "crafting",
@@ -14507,16 +14593,16 @@
      "Building"
     ],
     [
-     "vr",
-     "VR"
+     "base-building",
+     "Base Building"
     ],
     [
-     "valve-anti-cheat-enabled",
-     "Valve Anti-Cheat enabled"
+     "sharedsplit-screen-co-op",
+     "Shared/Split Screen Co-op"
     ],
     [
-     "mmorpg",
-     "MMORPG"
+     "dinosaurs",
+     "Dinosaurs"
     ]
    ],
    "hltb": {
@@ -14797,13 +14883,16 @@
    "status": "unplayed",
    "last_activity": "2025-04-13T14:35:22+00:00",
    "hours_by_year": {},
-   "metacritic": 74,
+   "metacritic": null,
    "genres": [
+    "Action",
+    "Adventure",
+    "Sports",
     "Racing"
    ],
-   "released": "2021-09-27",
-   "rawg_slug": "hot-wheels-unleashed",
-   "metacritic_source": "rawg",
+   "released": "2023-10-19",
+   "rawg_slug": "hot-wheels-unleashed-2-turbocharged",
+   "metacritic_source": null,
    "series": [
     "Hot Wheels"
    ],
@@ -14815,20 +14904,8 @@
    ],
    "tags": [
     [
-     "cooperative",
-     "cooperative"
-    ],
-    [
      "funny",
      "Funny"
-    ],
-    [
-     "gore",
-     "Gore"
-    ],
-    [
-     "violent",
-     "Violent"
     ],
     [
      "family-friendly",
@@ -14843,24 +14920,20 @@
      "Driving"
     ],
     [
-     "online",
-     "online"
+     "sharedsplit-screen-pvp",
+     "Shared/Split Screen PvP"
     ],
     [
-     "world-war-ii",
-     "World War II"
+     "motorbike",
+     "motorbike"
     ],
     [
-     "level-editor",
-     "Level Editor"
+     "bikes",
+     "Bikes"
     ],
     [
-     "offline",
-     "offline"
-    ],
-    [
-     "race",
-     "race"
+     "baiki",
+     "Байки"
     ]
    ],
    "hltb": {
@@ -17851,20 +17924,14 @@
    "hours_by_year": {
     "2024": 0.2
    },
-   "metacritic": 67,
-   "genres": [
-    "Indie",
-    "Adventure",
-    "Action"
-   ],
-   "released": "2018-02-19",
-   "rawg_slug": "rad-rodgers",
-   "metacritic_source": "rawg",
+   "metacritic": null,
+   "genres": [],
+   "released": null,
+   "rawg_slug": null,
+   "metacritic_source": null,
    "series": [],
    "developers": [],
-   "publishers": [
-    "THQ Nordic Mobile"
-   ],
+   "publishers": [],
    "tags": [],
    "hltb": null,
    "first_trophy_at": null,
@@ -19209,20 +19276,69 @@
    "status": "unplayed",
    "last_activity": null,
    "hours_by_year": {},
-   "metacritic": null,
+   "metacritic": 80,
    "genres": [
-    "Arcade"
+    "Action",
+    "Indie"
    ],
-   "released": "2008-06-26",
-   "rawg_slug": "guitar-hero-aerosmith",
-   "metacritic_source": null,
+   "released": "2021-01-21",
+   "rawg_slug": "skul-the-hero-slayer",
+   "metacritic_source": "rawg",
    "series": [],
-   "developers": [],
-   "publishers": [],
+   "developers": [
+    "SouthPAW Games"
+   ],
+   "publishers": [
+    "Neowiz"
+   ],
    "tags": [
     [
-     "rhythm",
-     "Rhythm"
+     "story-rich",
+     "Story Rich"
+    ],
+    [
+     "fantasy",
+     "Fantasy"
+    ],
+    [
+     "difficult",
+     "Difficult"
+    ],
+    [
+     "action-adventure",
+     "Action-Adventure"
+    ],
+    [
+     "pixel-graphics",
+     "Pixel Graphics"
+    ],
+    [
+     "hack-and-slash",
+     "Hack and Slash"
+    ],
+    [
+     "cute",
+     "Cute"
+    ],
+    [
+     "side-scroller",
+     "Side Scroller"
+    ],
+    [
+     "roguelite",
+     "Roguelite"
+    ],
+    [
+     "beautiful",
+     "Beautiful"
+    ],
+    [
+     "action-roguelike-2",
+     "Action Roguelike"
+    ],
+    [
+     "villain-protagonist",
+     "Villain Protagonist"
     ]
    ],
    "hltb": {
@@ -20096,7 +20212,7 @@
    "status": "unplayed",
    "last_activity": null,
    "hours_by_year": {},
-   "metacritic": 38,
+   "metacritic": 59,
    "genres": [
     "Indie",
     "Strategy",
@@ -21229,8 +21345,8 @@
    "rawg_slug": "lego-2k-drive",
    "metacritic_source": "wikipedia",
    "series": [
-    "2K Drive",
-    "Lego"
+    "Lego",
+    "2K Drive"
    ],
    "developers": [
     "Visual Concepts"
@@ -21768,38 +21884,24 @@
     "2022": 3.6,
     "2023": 6.3
    },
-   "metacritic": 79,
+   "metacritic": null,
    "genres": [
+    "Simulation",
     "Sports"
    ],
-   "released": "2015-09-22",
-   "rawg_slug": "ea-sports-fifa-16",
-   "metacritic_source": "rawg",
+   "released": "2022-09-27",
+   "rawg_slug": "fifa-23-2",
+   "metacritic_source": null,
    "series": [],
    "developers": [
-    "EA Vancouver"
+    "EA Vancouver",
+    "EA Romania"
    ],
    "publishers": [
+    "Electronic Arts",
     "EA Sports"
    ],
-   "tags": [
-    [
-     "online",
-     "online"
-    ],
-    [
-     "football",
-     "Football"
-    ],
-    [
-     "soccer",
-     "Soccer"
-    ],
-    [
-     "reality-based",
-     "reality-based"
-    ]
-   ],
+   "tags": [],
    "hltb": {
     "main": 94.82,
     "extra": 99.04,
@@ -21866,24 +21968,38 @@
    "status": "unplayed",
    "last_activity": null,
    "hours_by_year": {},
-   "metacritic": 76,
+   "metacritic": 77,
    "genres": [
-    "Strategy"
+    "Action",
+    "Adventure",
+    "RPG",
+    "Simulation",
+    "Indie"
    ],
-   "released": "2014-09-23",
-   "rawg_slug": "castlestorm-definitive-edition",
-   "metacritic_source": "wikipedia",
+   "released": "2022-03-31",
+   "rawg_slug": "weird-west",
+   "metacritic_source": "rawg",
    "series": [],
    "developers": [],
-   "publishers": [],
+   "publishers": [
+    "Devolver Digital"
+   ],
    "tags": [
     [
-     "windows",
-     "windows"
+     "rpg",
+     "RPG"
     ],
     [
-     "zen",
-     "zen"
+     "violent",
+     "Violent"
+    ],
+    [
+     "immersive-sim-2",
+     "Immersive Sim"
+    ],
+    [
+     "western",
+     "Western"
     ]
    ],
    "hltb": {
@@ -22092,67 +22208,27 @@
    "status": "unplayed",
    "last_activity": null,
    "hours_by_year": {},
-   "metacritic": 84,
+   "metacritic": 61,
    "genres": [
-    "Adventure",
-    "Action"
+    "Action",
+    "Adventure"
    ],
-   "released": "2011-11-15",
-   "rawg_slug": "saints-row-the-third",
-   "metacritic_source": "rawg",
+   "released": "2022-08-23",
+   "rawg_slug": "saints-row-2022",
+   "metacritic_source": "wikipedia",
    "series": [],
    "developers": [],
    "publishers": [
-    "THQ"
+    "Deep Silver"
    ],
    "tags": [
     [
-     "rpg",
-     "RPG"
+     "controller-support",
+     "controller support"
     ],
     [
-     "open-world",
-     "Open World"
-    ],
-    [
-     "cooperative",
-     "cooperative"
-    ],
-    [
-     "funny",
-     "Funny"
-    ],
-    [
-     "sandbox",
-     "Sandbox"
-    ],
-    [
-     "female-protagonist",
-     "Female Protagonist"
-    ],
-    [
-     "comedy",
-     "Comedy"
-    ],
-    [
-     "third-person-shooter",
-     "Third-Person Shooter"
-    ],
-    [
-     "zombies",
-     "Zombies"
-    ],
-    [
-     "character-customization",
-     "Character Customization"
-    ],
-    [
-     "crime",
-     "Crime"
-    ],
-    [
-     "satire",
-     "Satire"
+     "co-op-campaign",
+     "Co-op Campaign"
     ]
    ],
    "hltb": {
@@ -22354,47 +22430,56 @@
    "hours_by_year": {},
    "metacritic": 89,
    "genres": [
-    "Platformer",
-    "Adventure"
+    "Action",
+    "Adventure",
+    "Puzzle"
    ],
-   "released": "1995-02-11",
-   "rawg_slug": "nights-into-dreams",
-   "metacritic_source": "wikipedia",
-   "series": [
-    "Nights"
-   ],
-   "developers": [
-    "Sonic Team"
-   ],
+   "released": "2020-02-14",
+   "rawg_slug": "dreams",
+   "metacritic_source": "rawg",
+   "series": [],
+   "developers": [],
    "publishers": [],
    "tags": [
     [
-     "female-protagonist",
-     "Female Protagonist"
+     "atmospheric",
+     "Atmospheric"
     ],
     [
-     "retro",
-     "Retro"
+     "exploration",
+     "Exploration"
     ],
     [
-     "colorful",
-     "Colorful"
+     "sandbox",
+     "Sandbox"
     ],
     [
-     "surreal",
-     "Surreal"
+     "action-adventure",
+     "Action-Adventure"
     ],
     [
-     "25d",
-     "2.5D"
+     "family-friendly",
+     "Family Friendly"
     ],
     [
-     "flight",
-     "Flight"
+     "cute",
+     "Cute"
     ],
     [
-     "score-attack",
-     "Score Attack"
+     "cinematic",
+     "Cinematic"
+    ],
+    [
+     "music",
+     "Music"
+    ],
+    [
+     "keyboard",
+     "keyboard"
+    ],
+    [
+     "kidsfamily",
+     "Kids/Family"
     ]
    ],
    "hltb": {
@@ -22995,14 +23080,16 @@
    "status": "unplayed",
    "last_activity": null,
    "hours_by_year": {},
-   "metacritic": 85,
+   "metacritic": 84,
    "genres": [
+    "Action",
     "Adventure",
-    "Action"
+    "Indie",
+    "Platformer"
    ],
-   "released": "2022-03-31",
-   "rawg_slug": "moss-book-ii",
-   "metacritic_source": "wikipedia",
+   "released": "2018-02-27",
+   "rawg_slug": "moss",
+   "metacritic_source": "rawg",
    "series": [
     "Moss"
    ],
@@ -23014,14 +23101,6 @@
    ],
    "tags": [
     [
-     "atmospheric",
-     "Atmospheric"
-    ],
-    [
-     "story-rich",
-     "Story Rich"
-    ],
-    [
      "fantasy",
      "Fantasy"
     ],
@@ -23030,36 +23109,32 @@
      "Female Protagonist"
     ],
     [
-     "action-adventure",
-     "Action-Adventure"
-    ],
-    [
-     "family-friendly",
-     "Family Friendly"
-    ],
-    [
      "cute",
      "Cute"
     ],
     [
-     "cinematic",
-     "Cinematic"
-    ],
-    [
-     "combat",
-     "combat"
+     "magic",
+     "Magic"
     ],
     [
      "vr",
      "VR"
     ],
     [
-     "narration",
-     "Narration"
+     "3d-platformer",
+     "3D Platformer"
     ],
     [
-     "protagonistka",
-     "Протагонистка"
+     "puzzle-platformer",
+     "Puzzle-Platformer"
+    ],
+    [
+     "steamvr-collectibles",
+     "SteamVR Collectibles"
+    ],
+    [
+     "unreal-engine",
+     "Unreal Engine"
     ]
    ],
    "hltb": {
@@ -23565,68 +23640,67 @@
    },
    "metacritic": 77,
    "genres": [
-    "Shooter",
     "Adventure",
-    "Action",
-    "Casual",
-    "Simulation",
-    "Indie",
-    "Massively Multiplayer"
+    "Indie"
    ],
-   "released": "2023-12-07",
-   "rawg_slug": "the-day-before-2",
-   "metacritic_source": "wikipedia",
+   "released": "2021-04-07",
+   "rawg_slug": "before-your-eyes",
+   "metacritic_source": "wikidata",
    "series": [],
-   "developers": [],
-   "publishers": [],
+   "developers": [
+    "GoodbyeWorld Games"
+   ],
+   "publishers": [
+    "Skybound Games"
+   ],
    "tags": [
     [
-     "open-world",
-     "Open World"
+     "story-rich",
+     "Story Rich"
     ],
     [
-     "cooperative",
-     "cooperative"
-    ],
-    [
-     "female-protagonist",
-     "Female Protagonist"
-    ],
-    [
-     "survival",
-     "Survival"
-    ],
-    [
-     "third-person-shooter",
-     "Third-Person Shooter"
-    ],
-    [
-     "zombies",
-     "Zombies"
-    ],
-    [
-     "post-apocalyptic",
-     "Post-apocalyptic"
+     "family-friendly",
+     "Family Friendly"
     ],
     [
      "cute",
      "Cute"
     ],
     [
-     "combat",
-     "combat"
+     "mystery",
+     "Mystery"
+    ],
+    [
+     "colorful",
+     "Colorful"
     ],
     [
      "walking-simulator",
      "Walking Simulator"
     ],
     [
-     "base-building",
-     "Base Building"
+     "steam-trading-cards-2",
+     "Steam Trading Cards"
     ],
     [
-     "loot",
-     "Loot"
+     "surreal",
+     "Surreal"
+    ],
+    [
+     "stylized",
+     "Stylized"
+    ],
+    [
+     "drama",
+     "Drama"
+    ],
+    [
+     "hand-drawn",
+     "Hand-drawn"
+    ],
+    [
+     "cartoony",
+     "Cartoony"
     ]
    ],
    "hltb": {
@@ -23911,20 +23985,73 @@
    "status": "unplayed",
    "last_activity": null,
    "hours_by_year": {},
-   "metacritic": 77,
+   "metacritic": 78,
    "genres": [
-    "Adventure"
+    "Adventure",
+    "Casual",
+    "Indie",
+    "Puzzle"
    ],
-   "released": "2023-12-07",
-   "rawg_slug": "lego-fortnite",
-   "metacritic_source": "wikipedia",
-   "series": [],
-   "developers": [],
-   "publishers": [],
+   "released": "2019-12-19",
+   "rawg_slug": "lego-builders-journey",
+   "metacritic_source": "rawg",
+   "series": [
+    "Lego"
+   ],
+   "developers": [
+    "Light Brick Studio"
+   ],
+   "publishers": [
+    "The Lego Group"
+   ],
    "tags": [
     [
-     "survival",
-     "Survival"
+     "atmospheric",
+     "Atmospheric"
+    ],
+    [
+     "story-rich",
+     "Story Rich"
+    ],
+    [
+     "family-friendly",
+     "Family Friendly"
+    ],
+    [
+     "short",
+     "Short"
+    ],
+    [
+     "colorful",
+     "Colorful"
+    ],
+    [
+     "isometric",
+     "Isometric"
+    ],
+    [
+     "building",
+     "Building"
+    ],
+    [
+     "relaxing",
+     "Relaxing"
+    ],
+    [
+     "linear",
+     "Linear"
+    ],
+    [
+     "stylized",
+     "Stylized"
+    ],
+    [
+     "emotional",
+     "Emotional"
+    ],
+    [
+     "minimalist",
+     "Minimalist"
     ]
    ],
    "hltb": {
@@ -25069,61 +25196,64 @@
    "status": "unplayed",
    "last_activity": "2023-04-14T15:46:07+00:00",
    "hours_by_year": {},
-   "metacritic": 79,
+   "metacritic": 73,
    "genres": [
-    "Family",
-    "Platformer",
+    "Action",
     "Adventure",
-    "Action"
+    "Casual"
    ],
-   "released": "2010-06-03",
-   "rawg_slug": "lego-harry-potter",
+   "released": "2016-10-18",
+   "rawg_slug": "lego-harry-potter-collection",
    "metacritic_source": "rawg",
    "series": [
     "Lego Harry Potter"
    ],
-   "developers": [
-    "Traveller's Tales"
-   ],
-   "publishers": [
-    "Warner Bros. Games"
-   ],
+   "developers": [],
+   "publishers": [],
    "tags": [
-    [
-     "open-world",
-     "Open World"
-    ],
     [
      "cooperative",
      "cooperative"
     ],
     [
-     "fantasy",
-     "Fantasy"
-    ],
-    [
-     "funny",
-     "Funny"
-    ],
-    [
-     "comedy",
-     "Comedy"
+     "action-adventure",
+     "Action-Adventure"
     ],
     [
      "family-friendly",
      "Family Friendly"
     ],
     [
-     "controller-support",
-     "controller support"
+     "online",
+     "online"
     ],
     [
-     "magic",
-     "Magic"
+     "3d-platformer",
+     "3D Platformer"
+    ],
+    [
+     "family-sharing",
+     "Family Sharing"
+    ],
+    [
+     "sharedsplit-screen-co-op",
+     "Shared/Split Screen Co-op"
     ],
     [
      "lego",
      "LEGO"
+    ],
+    [
+     "collection",
+     "collection"
+    ],
+    [
+     "bundle",
+     "bundle"
+    ],
+    [
+     "brick",
+     "brick"
     ]
    ],
    "hltb": {
@@ -25655,25 +25785,32 @@
    },
    "metacritic": null,
    "genres": [
-    "Indie",
-    "Adventure",
     "Action",
-    "RPG"
+    "Adventure",
+    "Simulation"
    ],
-   "released": "2024-09-16",
-   "rawg_slug": "enotria-the-last-song",
+   "released": null,
+   "rawg_slug": "song-in-the-smoke",
    "metacritic_source": null,
    "series": [],
-   "developers": [],
-   "publishers": [],
+   "developers": [
+    "17-BIT"
+   ],
+   "publishers": [
+    "17-BIT"
+   ],
    "tags": [
     [
      "atmospheric",
      "Atmospheric"
     ],
     [
-     "rpg",
-     "RPG"
+     "open-world",
+     "Open World"
+    ],
+    [
+     "horror",
+     "Horror"
     ],
     [
      "fantasy",
@@ -25684,36 +25821,32 @@
      "Exploration"
     ],
     [
-     "difficult",
-     "Difficult"
+     "survival",
+     "Survival"
     ],
     [
-     "violent",
-     "Violent"
-    ],
-    [
-     "action-rpg",
-     "Action RPG"
+     "action-adventure",
+     "Action-Adventure"
     ],
     [
      "dark-fantasy",
      "Dark Fantasy"
     ],
     [
-     "realistic",
-     "Realistic"
+     "crafting",
+     "Crafting"
     ],
     [
      "cinematic",
      "Cinematic"
     ],
     [
-     "combat",
-     "combat"
+     "vr",
+     "VR"
     ],
     [
-     "medieval",
-     "Medieval"
+     "linear",
+     "Linear"
     ]
    ],
    "hltb": {
@@ -32291,21 +32424,57 @@
    "status": "unplayed",
    "last_activity": null,
    "hours_by_year": {},
-   "metacritic": 82,
+   "metacritic": 83,
    "genres": [
-    "Adventure",
-    "Action"
+    "Action",
+    "Shooter"
    ],
    "released": "2018-11-13",
-   "rawg_slug": "hitman-2-prologue",
-   "metacritic_source": "wikipedia",
-   "series": [],
+   "rawg_slug": "hitman-2",
+   "metacritic_source": "rawg",
+   "series": [
+    "Hitman"
+   ],
    "developers": [],
-   "publishers": [],
+   "publishers": [
+    "Warner Bros. Games"
+   ],
    "tags": [
     [
-     "demo",
-     "demo"
+     "open-world",
+     "Open World"
+    ],
+    [
+     "cooperative",
+     "cooperative"
+    ],
+    [
+     "gore",
+     "Gore"
+    ],
+    [
+     "sandbox",
+     "Sandbox"
+    ],
+    [
+     "violent",
+     "Violent"
+    ],
+    [
+     "stealth",
+     "Stealth"
+    ],
+    [
+     "nudity",
+     "Nudity"
+    ],
+    [
+     "3rd-person-perspective",
+     "3rd-Person Perspective"
+    ],
+    [
+     "assassin",
+     "Assassin"
     ]
    ],
    "hltb": {
@@ -35627,75 +35796,14 @@
     "2020": 0.1
    },
    "metacritic": null,
-   "genres": [
-    "Adventure",
-    "Casual",
-    "Strategy",
-    "Simulation",
-    "Indie"
-   ],
-   "released": "2021-10-19",
-   "rawg_slug": "youtubers-life-2",
+   "genres": [],
+   "released": null,
+   "rawg_slug": null,
    "metacritic_source": null,
-   "series": [
-    "Youtubers Life"
-   ],
-   "developers": [
-    "U-Play Online"
-   ],
-   "publishers": [
-    "Raiser Games"
-   ],
-   "tags": [
-    [
-     "atmospheric",
-     "Atmospheric"
-    ],
-    [
-     "open-world",
-     "Open World"
-    ],
-    [
-     "funny",
-     "Funny"
-    ],
-    [
-     "sandbox",
-     "Sandbox"
-    ],
-    [
-     "female-protagonist",
-     "Female Protagonist"
-    ],
-    [
-     "comedy",
-     "Comedy"
-    ],
-    [
-     "character-customization",
-     "Character Customization"
-    ],
-    [
-     "family-friendly",
-     "Family Friendly"
-    ],
-    [
-     "cute",
-     "Cute"
-    ],
-    [
-     "memes",
-     "Memes"
-    ],
-    [
-     "management",
-     "Management"
-    ],
-    [
-     "relaxing",
-     "Relaxing"
-    ]
-   ],
+   "series": [],
+   "developers": [],
+   "publishers": [],
+   "tags": [],
    "hltb": {
     "main": 11.85,
     "extra": 21.69,
@@ -36041,14 +36149,13 @@
    "hours_by_year": {
     "2020": 26.9
    },
-   "metacritic": 93,
+   "metacritic": 95,
    "genres": [
-    "Shooter",
-    "Adventure",
-    "Action"
+    "Action",
+    "Adventure"
    ],
-   "released": "2020-06-19",
-   "rawg_slug": "the-last-of-us-part-2",
+   "released": "2014-07-29",
+   "rawg_slug": "the-last-of-us-remastered",
    "metacritic_source": "rawg",
    "series": [],
    "developers": [
@@ -36067,10 +36174,6 @@
      "Survival"
     ],
     [
-     "violent",
-     "Violent"
-    ],
-    [
      "stealth",
      "Stealth"
     ],
@@ -36079,24 +36182,16 @@
      "Action-Adventure"
     ],
     [
+     "action-rpg",
+     "Action RPG"
+    ],
+    [
+     "zombies",
+     "Zombies"
+    ],
+    [
      "3rd-person-perspective",
      "3rd-Person Perspective"
-    ],
-    [
-     "blood",
-     "Blood"
-    ],
-    [
-     "america",
-     "America"
-    ],
-    [
-     "lgbtq-2",
-     "LGBTQ+"
-    ],
-    [
-     "role-playing-game",
-     "Role Playing Game"
     ]
    ],
    "hltb": {
@@ -36619,18 +36714,23 @@
    "hours_by_year": {
     "2020": 55.1
    },
-   "metacritic": 85,
+   "metacritic": 84,
    "genres": [
-    "Adventure",
-    "Action"
+    "Action",
+    "Adventure"
    ],
-   "released": "2021-09-24",
-   "rawg_slug": "death-stranding-directors-cut",
-   "metacritic_source": "wikipedia",
-   "series": [],
-   "developers": [],
+   "released": "2019-11-08",
+   "rawg_slug": "death-stranding",
+   "metacritic_source": "rawg",
+   "series": [
+    "Death Stranding"
+   ],
+   "developers": [
+    "Guerrilla Games"
+   ],
    "publishers": [
-    "Sony Interactive Entertainment"
+    "Sony Interactive Entertainment",
+    "505 Games"
    ],
    "tags": [
     [
@@ -36658,6 +36758,10 @@
      "Exploration"
     ],
     [
+     "survival",
+     "Survival"
+    ],
+    [
      "stealth",
      "Stealth"
     ],
@@ -36666,8 +36770,8 @@
      "Action-Adventure"
     ],
     [
-     "third-person-shooter",
-     "Third-Person Shooter"
+     "nudity",
+     "Nudity"
     ],
     [
      "post-apocalyptic",
@@ -36676,10 +36780,6 @@
     [
      "cinematic",
      "Cinematic"
-    ],
-    [
-     "combat",
-     "combat"
     ]
    ],
    "hltb": {
@@ -38118,18 +38218,73 @@
    "status": "unplayed",
    "last_activity": null,
    "hours_by_year": {},
-   "metacritic": null,
+   "metacritic": 94,
    "genres": [
-    "Shooter",
-    "Action"
+    "Action",
+    "Shooter"
    ],
-   "released": "2013-07-30",
-   "rawg_slug": "bioshock-infinite-clash-in-the-clouds",
-   "metacritic_source": null,
+   "released": "2013-03-26",
+   "rawg_slug": "bioshock-infinite",
+   "metacritic_source": "rawg",
    "series": [],
-   "developers": [],
-   "publishers": [],
-   "tags": [],
+   "developers": [
+    "2K",
+    "Aspyr",
+    "Irrational Games"
+   ],
+   "publishers": [
+    "2K"
+   ],
+   "tags": [
+    [
+     "atmospheric",
+     "Atmospheric"
+    ],
+    [
+     "rpg",
+     "RPG"
+    ],
+    [
+     "story-rich",
+     "Story Rich"
+    ],
+    [
+     "sci-fi",
+     "Sci-fi"
+    ],
+    [
+     "fps",
+     "FPS"
+    ],
+    [
+     "fantasy",
+     "Fantasy"
+    ],
+    [
+     "gore",
+     "Gore"
+    ],
+    [
+     "dystopian",
+     "Dystopian"
+    ],
+    [
+     "linear",
+     "Linear"
+    ],
+    [
+     "steampunk",
+     "Steampunk"
+    ],
+    [
+     "alternate-history",
+     "Alternate History"
+    ],
+    [
+     "time-travel",
+     "Time Travel"
+    ]
+   ],
    "hltb": null,
    "first_trophy_at": null,
    "platinum_at": null,
@@ -42042,18 +42197,16 @@
    "status": "unplayed",
    "last_activity": null,
    "hours_by_year": {},
-   "metacritic": null,
+   "metacritic": 71,
    "genres": [
-    "Strategy"
+    "Family"
    ],
-   "released": "2018-11-05",
-   "rawg_slug": "knowledge-is-power-decades",
-   "metacritic_source": null,
+   "released": "2017-10-20",
+   "rawg_slug": "knowledge-is-power",
+   "metacritic_source": "rawg",
    "series": [],
    "developers": [],
-   "publishers": [
-    "Sony Interactive Entertainment"
-   ],
+   "publishers": [],
    "tags": [],
    "hltb": {
     "main": 1.41,
@@ -42929,18 +43082,23 @@
     "2017": 35.1,
     "2018": 43.2
    },
-   "metacritic": 83,
+   "metacritic": 89,
    "genres": [
-    "Adventure",
     "Action",
     "RPG"
    ],
-   "released": "2017-11-07",
-   "rawg_slug": "horizon-zero-dawn-the-frozen-wilds",
+   "released": "2017-02-28",
+   "rawg_slug": "horizon-zero-dawn",
    "metacritic_source": "rawg",
    "series": [],
-   "developers": [],
-   "publishers": [],
+   "developers": [
+    "Sony Interactive Entertainment",
+    "Guerrilla Games"
+   ],
+   "publishers": [
+    "Sony Interactive Entertainment",
+    "PlayStation PC LLC"
+   ],
    "tags": [
     [
      "atmospheric",
@@ -42949,6 +43107,10 @@
     [
      "rpg",
      "RPG"
+    ],
+    [
+     "story-rich",
+     "Story Rich"
     ],
     [
      "open-world",
@@ -42967,12 +43129,16 @@
      "Female Protagonist"
     ],
     [
-     "action-adventure",
-     "Action-Adventure"
+     "stealth",
+     "Stealth"
     ],
     [
      "action-rpg",
      "Action RPG"
+    ],
+    [
+     "role-playing",
+     "role-playing"
     ],
     [
      "post-apocalyptic",
@@ -42981,14 +43147,6 @@
     [
      "cinematic",
      "Cinematic"
-    ],
-    [
-     "futuristic",
-     "Futuristic"
-    ],
-    [
-     "3rd-person-perspective",
-     "3rd-Person Perspective"
     ]
    ],
    "hltb": {
@@ -43728,53 +43886,22 @@
     "2017": 1.4,
     "2018": 1.1
    },
-   "metacritic": 88,
+   "metacritic": 85,
    "genres": [
-    "Arcade",
-    "Action"
+    "Action",
+    "Shooter",
+    "Adventure"
    ],
-   "released": "2012-06-27",
-   "rawg_slug": "ratchet-clank-collection",
-   "metacritic_source": "wikipedia",
+   "released": "2016-04-12",
+   "rawg_slug": "ratchet-clank",
+   "metacritic_source": "rawg",
    "series": [],
    "developers": [],
    "publishers": [],
    "tags": [
     [
-     "space",
-     "Space"
-    ],
-    [
-     "battle",
-     "battle"
-    ],
-    [
-     "epic",
-     "Epic"
-    ],
-    [
-     "collection",
-     "collection"
-    ],
-    [
-     "planets",
-     "planets"
-    ],
-    [
-     "galaxy",
-     "galaxy"
-    ],
-    [
-     "evil",
-     "evil"
-    ],
-    [
-     "rocket",
-     "rocket"
-    ],
-    [
-     "smash",
-     "smash"
+     "action-adventure",
+     "Action-Adventure"
     ]
    ],
    "hltb": {
@@ -45402,18 +45529,30 @@
    "status": "unplayed",
    "last_activity": null,
    "hours_by_year": {},
-   "metacritic": null,
+   "metacritic": 79,
    "genres": [
-    "Shooter",
-    "Action"
+    "Adventure"
    ],
-   "released": "2001-10-15",
-   "rawg_slug": "batman-vengeance",
-   "metacritic_source": null,
+   "released": "2016-08-02",
+   "rawg_slug": "batman-the-telltale-series",
+   "metacritic_source": "rawg",
    "series": [],
-   "developers": [],
-   "publishers": [],
-   "tags": [],
+   "developers": [
+    "Telltale Games"
+   ],
+   "publishers": [
+    "Telltale Games"
+   ],
+   "tags": [
+    [
+     "point-click",
+     "Point & Click"
+    ],
+    [
+     "quick-time-events",
+     "Quick-Time Events"
+    ]
+   ],
    "hltb": {
     "url": "https://howlongtobeat.com/game/116335"
    },
@@ -45659,65 +45798,19 @@
    },
    "metacritic": 79,
    "genres": [
-    "Adventure",
-    "Action"
+    "Action",
+    "Adventure"
    ],
-   "released": "2024-10-04",
-   "rawg_slug": "until-dawn-2",
-   "metacritic_source": "wikipedia",
+   "released": "2015-08-25",
+   "rawg_slug": "until-dawn",
+   "metacritic_source": "rawg",
    "series": [],
    "developers": [],
-   "publishers": [
-    "Sony Interactive Entertainment"
-   ],
+   "publishers": [],
    "tags": [
-    [
-     "atmospheric",
-     "Atmospheric"
-    ],
-    [
-     "story-rich",
-     "Story Rich"
-    ],
     [
      "horror",
      "Horror"
-    ],
-    [
-     "gore",
-     "Gore"
-    ],
-    [
-     "exploration",
-     "Exploration"
-    ],
-    [
-     "dark",
-     "Dark"
-    ],
-    [
-     "mystery",
-     "Mystery"
-    ],
-    [
-     "choices-matter",
-     "Choices Matter"
-    ],
-    [
-     "cinematic",
-     "Cinematic"
-    ],
-    [
-     "multiple-endings",
-     "Multiple Endings"
-    ],
-    [
-     "drama",
-     "Drama"
-    ],
-    [
-     "perma-death",
-     "Perma Death"
     ]
    ],
    "hltb": {
@@ -47294,18 +47387,32 @@
    "hours_by_year": {
     "2017": 21.6
    },
-   "metacritic": 83,
+   "metacritic": 85,
    "genres": [
-    "Shooter",
-    "Action"
+    "Action",
+    "Shooter"
    ],
-   "released": "1993-12-10",
-   "rawg_slug": "doom-2",
+   "released": "2016-05-12",
+   "rawg_slug": "doom",
    "metacritic_source": "rawg",
-   "series": [],
-   "developers": [],
-   "publishers": [],
+   "series": [
+    "Doom"
+   ],
+   "developers": [
+    "Bethesda Game Studios"
+   ],
+   "publishers": [
+    "Bethesda Softworks"
+   ],
    "tags": [
+    [
+     "atmospheric",
+     "Atmospheric"
+    ],
+    [
+     "cooperative",
+     "cooperative"
+    ],
     [
      "sci-fi",
      "Sci-fi"
@@ -47323,36 +47430,28 @@
      "Gore"
     ],
     [
-     "violent",
-     "Violent"
+     "difficult",
+     "Difficult"
     ],
     [
-     "mature",
-     "Mature"
+     "zombies",
+     "Zombies"
     ],
     [
-     "1990s",
-     "1990's"
+     "memes",
+     "Memes"
+    ],
+    [
+     "fast-paced",
+     "Fast-Paced"
+    ],
+    [
+     "blood",
+     "Blood"
     ],
     [
      "demons",
      "Demons"
-    ],
-    [
-     "mars",
-     "Mars"
-    ],
-    [
-     "hell",
-     "hell"
-    ],
-    [
-     "violence",
-     "violence"
-    ],
-    [
-     "automap",
-     "automap"
     ]
    ],
    "hltb": {
@@ -48653,20 +48752,71 @@
     "2016": 8.4,
     "2017": 4.9
    },
-   "metacritic": 89,
+   "metacritic": 88,
    "genres": [
+    "Action",
     "Shooter"
    ],
-   "released": "2017-08-21",
-   "rawg_slug": "battlefield-1-revolution",
-   "metacritic_source": "wikipedia",
-   "series": [],
-   "developers": [],
-   "publishers": [],
+   "released": "2016-10-21",
+   "rawg_slug": "battlefield-1",
+   "metacritic_source": "rawg",
+   "series": [
+    "Battlefield"
+   ],
+   "developers": [
+    "DICE"
+   ],
+   "publishers": [
+    "Electronic Arts"
+   ],
    "tags": [
     [
-     "bundle",
-     "bundle"
+     "atmospheric",
+     "Atmospheric"
+    ],
+    [
+     "open-world",
+     "Open World"
+    ],
+    [
+     "fps",
+     "FPS"
+    ],
+    [
+     "gore",
+     "Gore"
+    ],
+    [
+     "violent",
+     "Violent"
+    ],
+    [
+     "war",
+     "War"
+    ],
+    [
+     "mature",
+     "Mature"
+    ],
+    [
+     "physics",
+     "Physics"
+    ],
+    [
+     "historical",
+     "Historical"
+    ],
+    [
+     "military",
+     "Military"
+    ],
+    [
+     "story",
+     "Story"
+    ],
+    [
+     "steam-trading-cards-2",
+     "Steam Trading Cards"
     ]
    ],
    "hltb": {
@@ -51554,24 +51704,30 @@
    "status": "started",
    "last_activity": "2015-10-16T22:40:25+00:00",
    "hours_by_year": {},
-   "metacritic": 76,
+   "metacritic": 73,
    "genres": [
+    "Action",
     "Shooter",
-    "Action"
+    "Adventure",
+    "Strategy"
    ],
-   "released": "2004-09-20",
-   "rawg_slug": "star-wars-battlefront-3",
+   "released": "2015-11-17",
+   "rawg_slug": "star-wars-battlefront",
    "metacritic_source": "rawg",
    "series": [
     "Star Wars: Battlefront"
    ],
    "developers": [
-    "Pandemic Studios"
+    "DICE"
    ],
    "publishers": [
-    "Lucasfilm Games"
+    "Electronic Arts"
    ],
    "tags": [
+    [
+     "cooperative",
+     "cooperative"
+    ],
     [
      "sci-fi",
      "Sci-fi"
@@ -51581,8 +51737,40 @@
      "Third-Person Shooter"
     ],
     [
+     "space",
+     "Space"
+    ],
+    [
+     "combat",
+     "combat"
+    ],
+    [
+     "aliens",
+     "Aliens"
+    ],
+    [
+     "steam-trading-cards-2",
+     "Steam Trading Cards"
+    ],
+    [
+     "epic",
+     "Epic"
+    ],
+    [
      "star-wars",
      "Star Wars"
+    ],
+    [
+     "work",
+     "work"
+    ],
+    [
+     "vehicular-combat-2",
+     "Vehicular Combat"
+    ],
+    [
+     "planets",
+     "planets"
     ]
    ],
    "hltb": {
@@ -51838,59 +52026,14 @@
    "last_activity": "2015-04-19T10:35:42+00:00",
    "hours_by_year": {},
    "metacritic": null,
-   "genres": [
-    "Casual",
-    "Strategy",
-    "Arcade",
-    "Simulation",
-    "Indie"
-   ],
-   "released": "2014-09-03",
-   "rawg_slug": "kitty-powers-matchmaker",
+   "genres": [],
+   "released": null,
+   "rawg_slug": null,
    "metacritic_source": null,
    "series": [],
    "developers": [],
-   "publishers": [
-    "Mastertronic Group"
-   ],
-   "tags": [
-    [
-     "funny",
-     "Funny"
-    ],
-    [
-     "female-protagonist",
-     "Female Protagonist"
-    ],
-    [
-     "comedy",
-     "Comedy"
-    ],
-    [
-     "cute",
-     "Cute"
-    ],
-    [
-     "memes",
-     "Memes"
-    ],
-    [
-     "illuminati",
-     "Illuminati"
-    ],
-    [
-     "romance",
-     "Romance"
-    ],
-    [
-     "dating-sim",
-     "Dating Sim"
-    ],
-    [
-     "lgbtq-2",
-     "LGBTQ+"
-    ]
-   ],
+   "publishers": [],
+   "tags": [],
    "hltb": {
     "url": "https://howlongtobeat.com/game/63011"
    },
@@ -56152,14 +56295,13 @@
    "status": "started",
    "last_activity": "2013-07-06T14:28:43+00:00",
    "hours_by_year": {},
-   "metacritic": 93,
+   "metacritic": 95,
    "genres": [
-    "Shooter",
-    "Adventure",
-    "Action"
+    "Action",
+    "Adventure"
    ],
-   "released": "2020-06-19",
-   "rawg_slug": "the-last-of-us-part-2",
+   "released": "2013-06-14",
+   "rawg_slug": "the-last-of-us",
    "metacritic_source": "rawg",
    "series": [],
    "developers": [
@@ -56168,48 +56310,7 @@
    "publishers": [
     "Sony Interactive Entertainment"
    ],
-   "tags": [
-    [
-     "atmospheric",
-     "Atmospheric"
-    ],
-    [
-     "survival",
-     "Survival"
-    ],
-    [
-     "violent",
-     "Violent"
-    ],
-    [
-     "stealth",
-     "Stealth"
-    ],
-    [
-     "action-adventure",
-     "Action-Adventure"
-    ],
-    [
-     "3rd-person-perspective",
-     "3rd-Person Perspective"
-    ],
-    [
-     "blood",
-     "Blood"
-    ],
-    [
-     "america",
-     "America"
-    ],
-    [
-     "lgbtq-2",
-     "LGBTQ+"
-    ],
-    [
-     "role-playing-game",
-     "Role Playing Game"
-    ]
-   ],
+   "tags": [],
    "hltb": {
     "main": 15.28,
     "extra": 17.58,
@@ -56585,13 +56686,13 @@
    "status": "started",
    "last_activity": "2013-02-10T02:52:22+00:00",
    "hours_by_year": {},
-   "metacritic": 86,
+   "metacritic": 87,
    "genres": [
-    "Shooter",
-    "Action"
+    "Action",
+    "Shooter"
    ],
-   "released": "2008-10-13",
-   "rawg_slug": "dead-space",
+   "released": "2011-01-25",
+   "rawg_slug": "dead-space-2",
    "metacritic_source": "rawg",
    "series": [
     "Dead Space"
@@ -56608,12 +56709,12 @@
      "Atmospheric"
     ],
     [
-     "rpg",
-     "RPG"
-    ],
-    [
      "story-rich",
      "Story Rich"
+    ],
+    [
+     "cooperative",
+     "cooperative"
     ],
     [
      "sci-fi",
@@ -56636,20 +56737,20 @@
      "Third-Person Shooter"
     ],
     [
-     "dark",
-     "Dark"
-    ],
-    [
      "space",
      "Space"
     ],
     [
-     "zombies",
-     "Zombies"
-    ],
-    [
      "survival-horror",
      "Survival Horror"
+    ],
+    [
+     "futuristic",
+     "Futuristic"
+    ],
+    [
+     "aliens",
+     "Aliens"
     ]
    ],
    "hltb": {
@@ -57055,52 +57156,66 @@
    "genres": [
     "Action"
    ],
-   "released": "2007-11-13",
-   "rawg_slug": "assassins-creed",
+   "released": "2012-10-30",
+   "rawg_slug": "assassins-creed-iii-2",
    "metacritic_source": "rawg",
    "series": [],
-   "developers": [],
-   "publishers": [],
+   "developers": [
+    "Ubisoft Romania",
+    "Ubisoft Annecy",
+    "Ubisoft Quebec"
+   ],
+   "publishers": [
+    "Akella"
+   ],
    "tags": [
+    [
+     "atmospheric",
+     "Atmospheric"
+    ],
+    [
+     "story-rich",
+     "Story Rich"
+    ],
+    [
+     "open-world",
+     "Open World"
+    ],
+    [
+     "sandbox",
+     "Sandbox"
+    ],
     [
      "stealth",
      "Stealth"
     ],
     [
-     "space",
-     "Space"
+     "action-adventure",
+     "Action-Adventure"
+    ],
+    [
+     "historical",
+     "Historical"
+    ],
+    [
+     "parkour",
+     "Parkour"
     ],
     [
      "assassin",
      "Assassin"
     ],
     [
-     "character",
-     "character"
+     "america",
+     "America"
     ],
     [
-     "city",
-     "city"
+     "alternate-history",
+     "Alternate History"
     ],
     [
-     "investigation",
-     "Investigation"
-    ],
-    [
-     "future",
-     "future"
-    ],
-    [
-     "single-player-only",
-     "Single player only"
-    ],
-    [
-     "treasure",
-     "treasure"
-    ],
-    [
-     "office",
-     "office"
+     "conspiracy",
+     "Conspiracy"
     ]
    ],
    "hltb": {
@@ -58819,56 +58934,28 @@
    "status": "completed",
    "last_activity": "2012-05-01T16:49:11+00:00",
    "hours_by_year": {},
-   "metacritic": 80,
+   "metacritic": 89,
    "genres": [
     "Action"
    ],
-   "released": "2007-11-13",
-   "rawg_slug": "assassins-creed",
+   "released": "2009-11-17",
+   "rawg_slug": "assassins-creed-ii",
    "metacritic_source": "rawg",
    "series": [],
    "developers": [],
    "publishers": [],
    "tags": [
     [
-     "stealth",
-     "Stealth"
-    ],
-    [
-     "space",
-     "Space"
-    ],
-    [
      "assassin",
      "Assassin"
     ],
     [
-     "character",
-     "character"
+     "hero",
+     "hero"
     ],
     [
-     "city",
-     "city"
-    ],
-    [
-     "investigation",
-     "Investigation"
-    ],
-    [
-     "future",
-     "future"
-    ],
-    [
-     "single-player-only",
-     "Single player only"
-    ],
-    [
-     "treasure",
-     "treasure"
-    ],
-    [
-     "office",
-     "office"
+     "swords",
+     "Swords"
     ]
    ],
    "hltb": {

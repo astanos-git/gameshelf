@@ -65,15 +65,15 @@
  },
  "ARK: Survival Ascended": {
   "genres": [
-   "Adventure",
    "Action",
+   "Adventure",
    "RPG",
-   "Indie",
-   "Massively Multiplayer"
+   "Massively Multiplayer",
+   "Indie"
   ],
-  "metacritic": 70,
-  "released": "2015-06-02",
-  "slug": "ark-survival-evolved"
+  "metacritic": null,
+  "released": "2023-10-25",
+  "slug": "ark-survival-ascended"
  },
  "ARK: Survival Evolved": {
   "genres": [
@@ -213,9 +213,9 @@
   "genres": [
    "Action"
   ],
-  "metacritic": 80,
-  "released": "2007-11-13",
-  "slug": "assassins-creed"
+  "metacritic": 89,
+  "released": "2009-11-17",
+  "slug": "assassins-creed-ii"
  },
  "Assassin's Creed Odyssey": {
   "genres": [
@@ -240,8 +240,8 @@
    "Action"
   ],
   "metacritic": 80,
-  "released": "2007-11-13",
-  "slug": "assassins-creed"
+  "released": "2012-10-30",
+  "slug": "assassins-creed-iii-2"
  },
  "Assassin's Creed® IV Black Flag": {
   "genres": [
@@ -318,12 +318,11 @@
  },
  "Batman": {
   "genres": [
-   "Shooter",
-   "Action"
+   "Adventure"
   ],
-  "metacritic": null,
-  "released": "2001-10-15",
-  "slug": "batman-vengeance"
+  "metacritic": 79,
+  "released": "2016-08-02",
+  "slug": "batman-the-telltale-series"
  },
  "Batman: Arkham City™": {
   "genres": [
@@ -335,11 +334,12 @@
  },
  "Battlefield™ 1": {
   "genres": [
+   "Action",
    "Shooter"
   ],
-  "metacritic": null,
-  "released": "2017-08-21",
-  "slug": "battlefield-1-revolution"
+  "metacritic": 88,
+  "released": "2016-10-21",
+  "slug": "battlefield-1"
  },
  "Battlefield™ 2042": {
   "genres": [
@@ -374,17 +374,12 @@
  },
  "Before Your Eyes": {
   "genres": [
-   "Shooter",
    "Adventure",
-   "Action",
-   "Casual",
-   "Simulation",
-   "Indie",
-   "Massively Multiplayer"
+   "Indie"
   ],
   "metacritic": null,
-  "released": "2023-12-07",
-  "slug": "the-day-before-2"
+  "released": "2021-04-07",
+  "slug": "before-your-eyes"
  },
  "Beyond: Two Souls™": {
   "genres": [
@@ -397,12 +392,11 @@
  },
  "Big Walk": {
   "genres": [
-   "Casual",
-   "Action"
+   "Adventure"
   ],
   "metacritic": null,
-  "released": "2018-12-14",
-  "slug": "big-crown-showdown"
+  "released": "2026-08-04",
+  "slug": "big-walk"
  },
  "BioShock : Legacy Collection": {
   "genres": [
@@ -424,12 +418,12 @@
  },
  "BioShock Infinite : Legacy Edition": {
   "genres": [
-   "Shooter",
-   "Action"
+   "Action",
+   "Shooter"
   ],
-  "metacritic": null,
-  "released": "2013-07-30",
-  "slug": "bioshock-infinite-clash-in-the-clouds"
+  "metacritic": 94,
+  "released": "2013-03-26",
+  "slug": "bioshock-infinite"
  },
  "BioShock Infinite: The Complete Edition": {
   "genres": [
@@ -543,12 +537,11 @@
  },
  "Bright Lights of Svetlov": {
   "genres": [
-   "Indie",
-   "Action"
+   "Indie"
   ],
-  "metacritic": 65,
-  "released": "2021-11-12",
-  "slug": "bright-memory-infinite-guang-ming-ji-yi-wu-xian"
+  "metacritic": null,
+  "released": "2021-09-14",
+  "slug": "bright-lights-of-svetlov"
  },
  "Burly Men At Sea": {
   "genres": [
@@ -707,15 +700,15 @@
  },
  "Core Keeper": {
   "genres": [
+   "Action",
    "Adventure",
    "RPG",
    "Casual",
-   "Strategy",
    "Indie"
   ],
   "metacritic": null,
-  "released": "2015-03-02",
-  "slug": "runestone-keeper"
+  "released": "2024-08-26",
+  "slug": "core-keeper"
  },
  "Crash Bandicoot™ 4: It’s About Time": {
   "genres": [
@@ -802,12 +795,12 @@
  },
  "DEATH STRANDING™": {
   "genres": [
-   "Adventure",
-   "Action"
+   "Action",
+   "Adventure"
   ],
-  "metacritic": null,
-  "released": "2021-09-24",
-  "slug": "death-stranding-directors-cut"
+  "metacritic": 84,
+  "released": "2019-11-08",
+  "slug": "death-stranding"
  },
  "DEATHLOOP": {
   "genres": [
@@ -838,12 +831,12 @@
  },
  "DOOM": {
   "genres": [
-   "Shooter",
-   "Action"
+   "Action",
+   "Shooter"
   ],
-  "metacritic": 83,
-  "released": "1993-12-10",
-  "slug": "doom-2"
+  "metacritic": 85,
+  "released": "2016-05-12",
+  "slug": "doom"
  },
  "DOOM®": {
   "genres": [
@@ -981,12 +974,12 @@
  },
  "Dead Space™ 2": {
   "genres": [
-   "Shooter",
-   "Action"
+   "Action",
+   "Shooter"
   ],
-  "metacritic": 86,
-  "released": "2008-10-13",
-  "slug": "dead-space"
+  "metacritic": 87,
+  "released": "2011-01-25",
+  "slug": "dead-space-2"
  },
  "Dead by Daylight": {
   "genres": [
@@ -1146,12 +1139,13 @@
  },
  "Dreams™": {
   "genres": [
-   "Platformer",
-   "Adventure"
+   "Action",
+   "Adventure",
+   "Puzzle"
   ],
-  "metacritic": null,
-  "released": "1995-02-11",
-  "slug": "nights-into-dreams"
+  "metacritic": 89,
+  "released": "2020-02-14",
+  "slug": "dreams"
  },
  "Dying Light 2": {
   "genres": [
@@ -1202,30 +1196,30 @@
  },
  "EA SPORTS™ FIFA 23": {
   "genres": [
-   "Sports"
-  ],
-  "metacritic": 79,
-  "released": "2015-09-22",
-  "slug": "ea-sports-fifa-16"
- },
- "EA SPORTS™ WRC": {
-  "genres": [
-   "Arcade",
-   "Fighting",
+   "Simulation",
    "Sports"
   ],
   "metacritic": null,
-  "released": "2010-08-10",
-  "slug": "ea-sports-mma"
+  "released": "2022-09-27",
+  "slug": "fifa-23-2"
+ },
+ "EA SPORTS™ WRC": {
+  "genres": [
+   "Simulation",
+   "Sports",
+   "Racing"
+  ],
+  "metacritic": null,
+  "released": "2023-11-02",
+  "slug": "wrc"
  },
  "EARTH DEFENSE FORCE:WORLD BROTHERS 2": {
   "genres": [
-   "Shooter",
    "Action"
   ],
-  "metacritic": 74,
-  "released": "2021-05-27",
-  "slug": "earth-defense-forceworld-brothers"
+  "metacritic": null,
+  "released": "2024-09-26",
+  "slug": "earth-defense-force-world-brothers-2"
  },
  "ELDEN RING": {
   "genres": [
@@ -1348,12 +1342,13 @@
  },
  "F1® 25": {
   "genres": [
-   "Racing",
-   "Sports"
+   "Simulation",
+   "Sports",
+   "Racing"
   ],
-  "metacritic": 89,
-  "released": "2017-08-24",
-  "slug": "f1-2017"
+  "metacritic": null,
+  "released": "2025-05-30",
+  "slug": "f1-25"
  },
  "FIFA 12": {
   "genres": [
@@ -1517,7 +1512,16 @@
   "released": "2017-01-20",
   "slug": "gravity-rush-2"
  },
- "GRIME": {},
+ "GRIME": {
+  "genres": [
+   "Action",
+   "RPG",
+   "Indie"
+  ],
+  "metacritic": null,
+  "released": "2021-08-02",
+  "slug": "grime"
+ },
  "GRIS": {
   "genres": [
    "Indie",
@@ -1709,12 +1713,12 @@
  },
  "HITMAN™ 2": {
   "genres": [
-   "Adventure",
-   "Action"
+   "Action",
+   "Shooter"
   ],
-  "metacritic": null,
+  "metacritic": 83,
   "released": "2018-11-13",
-  "slug": "hitman-2-prologue"
+  "slug": "hitman-2"
  },
  "HOA": {
   "genres": [
@@ -1729,11 +1733,14 @@
  },
  "HOT WHEELS UNLEASHED™ 2 - Turbocharged": {
   "genres": [
+   "Action",
+   "Adventure",
+   "Sports",
    "Racing"
   ],
-  "metacritic": 74,
-  "released": "2021-09-27",
-  "slug": "hot-wheels-unleashed"
+  "metacritic": null,
+  "released": "2023-10-19",
+  "slug": "hot-wheels-unleashed-2-turbocharged"
  },
  "HUNT: SHOWDOWN 1896": {
   "genres": [
@@ -1928,22 +1935,21 @@
  },
  "Horizon Zero Dawn™": {
   "genres": [
-   "Adventure",
    "Action",
    "RPG"
   ],
-  "metacritic": 83,
-  "released": "2017-11-07",
-  "slug": "horizon-zero-dawn-the-frozen-wilds"
+  "metacritic": 89,
+  "released": "2017-02-28",
+  "slug": "horizon-zero-dawn"
  },
  "I Have No Mouth, and I Must Scream": {
   "genres": [
-   "Shooter",
-   "Action"
+   "Adventure",
+   "Puzzle"
   ],
-  "metacritic": 88,
-  "released": "2016-10-21",
-  "slug": "battlefield-1"
+  "metacritic": null,
+  "released": "1995-10-31",
+  "slug": "i-have-no-mouth-and-i-must-scream-2"
  },
  "INDIKA": {
   "genres": [
@@ -2165,11 +2171,11 @@
  },
  "Knowledge is Power™": {
   "genres": [
-   "Strategy"
+   "Family"
   ],
-  "metacritic": null,
-  "released": "2018-11-05",
-  "slug": "knowledge-is-power-decades"
+  "metacritic": 71,
+  "released": "2017-10-20",
+  "slug": "knowledge-is-power"
  },
  "L.A. Noire": {
   "genres": [
@@ -2182,14 +2188,13 @@
  },
  "LEGO®  Harry Potter™ Collection": {
   "genres": [
-   "Family",
-   "Platformer",
+   "Action",
    "Adventure",
-   "Action"
+   "Casual"
   ],
-  "metacritic": 79,
-  "released": "2010-06-03",
-  "slug": "lego-harry-potter"
+  "metacritic": 73,
+  "released": "2016-10-18",
+  "slug": "lego-harry-potter-collection"
  },
  "LEGO® 2K Drive": {
   "genres": [
@@ -2202,11 +2207,14 @@
  },
  "LEGO® Builder's Journey": {
   "genres": [
-   "Adventure"
+   "Adventure",
+   "Casual",
+   "Indie",
+   "Puzzle"
   ],
-  "metacritic": null,
-  "released": "2023-12-07",
-  "slug": "lego-fortnite"
+  "metacritic": 78,
+  "released": "2019-12-19",
+  "slug": "lego-builders-journey"
  },
  "LEGO® DC Super-Vilains": {
   "genres": [
@@ -2305,14 +2313,7 @@
   "released": "2022-04-05",
   "slug": "lego-star-wars-the-sywalker-saga"
  },
- "LISA: Definitive Edition": {
-  "genres": [
-   "Strategy"
-  ],
-  "metacritic": null,
-  "released": "2014-09-23",
-  "slug": "castlestorm-definitive-edition"
- },
+ "LISA: Definitive Edition": {},
  "La Terre du Milieu™: L'Ombre de la Guerre™": {
   "genres": [
    "Indie",
@@ -2609,12 +2610,12 @@
  },
  "Monster Train 2": {
   "genres": [
-   "Racing",
-   "Arcade"
+   "Strategy",
+   "Indie"
   ],
   "metacritic": null,
-  "released": "2007-11-13",
-  "slug": "monster-jam"
+  "released": "2025-05-21",
+  "slug": "monster-train-2"
  },
  "Mortal Kombat X": {
   "genres": [
@@ -2645,12 +2646,14 @@
  },
  "Moss VR": {
   "genres": [
+   "Action",
    "Adventure",
-   "Action"
+   "Indie",
+   "Platformer"
   ],
-  "metacritic": null,
-  "released": "2022-03-31",
-  "slug": "moss-book-ii"
+  "metacritic": 84,
+  "released": "2018-02-27",
+  "slug": "moss"
  },
  "Mutazione": {
   "genres": [
@@ -2723,9 +2726,9 @@
    "Racing",
    "Arcade"
   ],
-  "metacritic": 66,
-  "released": "2015-11-03",
-  "slug": "need-for-speed"
+  "metacritic": null,
+  "released": "2022-11-29",
+  "slug": "need-for-speed-unbound"
  },
  "Netflix": {},
  "Neva": {
@@ -2953,7 +2956,16 @@
   "released": "2024-02-21",
   "slug": "pacific-drive"
  },
- "Pepper Grinder": {},
+ "Pepper Grinder": {
+  "genres": [
+   "Action",
+   "Indie",
+   "Platformer"
+  ],
+  "metacritic": null,
+  "released": "2024-03-28",
+  "slug": "pepper-grinder"
+ },
  "Persona 5": {
   "genres": [
    "Adventure",
@@ -2974,18 +2986,7 @@
   "released": "2020-02-20",
   "slug": "persona-5-strikers"
  },
- "Powers": {
-  "genres": [
-   "Casual",
-   "Strategy",
-   "Arcade",
-   "Simulation",
-   "Indie"
-  ],
-  "metacritic": null,
-  "released": "2014-09-03",
-  "slug": "kitty-powers-matchmaker"
- },
+ "Powers": {},
  "Predator: Hunting Grounds": {
   "genres": [
    "Shooter",
@@ -3015,24 +3016,16 @@
   "released": "2017-01-23",
   "slug": "resident-evil-7-biohazard"
  },
- "Rad TV": {
-  "genres": [
-   "Indie",
-   "Adventure",
-   "Action"
-  ],
-  "metacritic": 67,
-  "released": "2018-02-19",
-  "slug": "rad-rodgers"
- },
+ "Rad TV": {},
  "Ratchet & Clank™": {
   "genres": [
-   "Arcade",
-   "Action"
+   "Action",
+   "Shooter",
+   "Adventure"
   ],
-  "metacritic": null,
-  "released": "2012-06-27",
-  "slug": "ratchet-clank-collection"
+  "metacritic": 85,
+  "released": "2016-04-12",
+  "slug": "ratchet-clank"
  },
  "Rayman Legends": {
   "genres": [
@@ -3130,7 +3123,9 @@
   "released": "2015-11-10",
   "slug": "rise-of-the-tomb-raider"
  },
- "Rivage": {},
+ "Rivage": {
+  "tried": "2026-12-23"
+ },
  "Roblox": {
   "genres": [
    "Racing",
@@ -3269,12 +3264,14 @@
  },
  "STAR WARS™ Battlefront™": {
   "genres": [
+   "Action",
    "Shooter",
-   "Action"
+   "Adventure",
+   "Strategy"
   ],
-  "metacritic": 76,
-  "released": "2004-09-20",
-  "slug": "star-wars-battlefront-3"
+  "metacritic": 73,
+  "released": "2015-11-17",
+  "slug": "star-wars-battlefront"
  },
  "STAR WARS™ Battlefront™ II": {
   "genres": [
@@ -3356,12 +3353,12 @@
  },
  "Saints Row": {
   "genres": [
-   "Adventure",
-   "Action"
+   "Action",
+   "Adventure"
   ],
-  "metacritic": 84,
-  "released": "2011-11-15",
-  "slug": "saints-row-the-third"
+  "metacritic": null,
+  "released": "2022-08-23",
+  "slug": "saints-row-2022"
  },
  "Salt and Sanctuary": {
   "genres": [
@@ -3430,19 +3427,20 @@
  },
  "Silver Pines": {
   "genres": [
-   "Adventure"
+   "Action"
   ],
-  "metacritic": 67,
-  "released": "2016-10-06",
-  "slug": "the-silver-case"
+  "metacritic": null,
+  "released": "2026-10-08",
+  "slug": "silver-pines"
  },
  "Skul: The Hero Slayer": {
   "genres": [
-   "Arcade"
+   "Action",
+   "Indie"
   ],
-  "metacritic": null,
-  "released": "2008-06-26",
-  "slug": "guitar-hero-aerosmith"
+  "metacritic": 80,
+  "released": "2021-01-21",
+  "slug": "skul-the-hero-slayer"
  },
  "Sniper Elite 4": {
   "genres": [
@@ -3475,14 +3473,13 @@
  },
  "Song in the Smoke Rekindled": {
   "genres": [
-   "Indie",
-   "Adventure",
    "Action",
-   "RPG"
+   "Adventure",
+   "Simulation"
   ],
   "metacritic": null,
-  "released": "2024-09-16",
-  "slug": "enotria-the-last-song"
+  "released": null,
+  "slug": "song-in-the-smoke"
  },
  "Song in the Smoke: Rekindled": {
   "genres": [
@@ -3690,7 +3687,14 @@
   "released": "2022-08-30",
   "slug": "teenage-mutant-ninja-turtles-the-cowabunga-collect"
  },
- "Tenebris Somnia": {},
+ "Tenebris Somnia": {
+  "genres": [
+   "Action"
+  ],
+  "metacritic": null,
+  "released": "2026-10-15",
+  "slug": "tenebris-somnia-demo"
+ },
  "The Alters": {
   "genres": [
    "Adventure"
@@ -3721,13 +3725,13 @@
  },
  "The Case of the Golden Idol": {
   "genres": [
-   "Indie",
    "Adventure",
+   "Indie",
    "Puzzle"
   ],
   "metacritic": null,
-  "released": "2024-11-12",
-  "slug": "the-rise-of-the-golden-idol"
+  "released": "2022-10-13",
+  "slug": "the-case-of-the-golden-idol"
  },
  "The Dark Pictures Anthology: House of Ashes": {
   "genres": [
@@ -3815,13 +3819,12 @@
  },
  "The Last of Us™": {
   "genres": [
-   "Shooter",
-   "Adventure",
-   "Action"
+   "Action",
+   "Adventure"
   ],
-  "metacritic": 93,
-  "released": "2020-06-19",
-  "slug": "the-last-of-us-part-2"
+  "metacritic": 95,
+  "released": "2013-06-14",
+  "slug": "the-last-of-us"
  },
  "The Last of Us™ Part II": {
   "genres": [
@@ -3835,13 +3838,12 @@
  },
  "The Last of Us™ Remastered": {
   "genres": [
-   "Shooter",
-   "Adventure",
-   "Action"
+   "Action",
+   "Adventure"
   ],
-  "metacritic": 93,
-  "released": "2020-06-19",
-  "slug": "the-last-of-us-part-2"
+  "metacritic": 95,
+  "released": "2014-07-29",
+  "slug": "the-last-of-us-remastered"
  },
  "The Midnight Walk": {
   "genres": [
@@ -4217,12 +4219,12 @@
  },
  "Until Dawn™": {
   "genres": [
-   "Adventure",
-   "Action"
+   "Action",
+   "Adventure"
   ],
-  "metacritic": null,
-  "released": "2024-10-04",
-  "slug": "until-dawn-2"
+  "metacritic": 79,
+  "released": "2015-08-25",
+  "slug": "until-dawn"
  },
  "Until Then": {
   "genres": [
@@ -4316,11 +4318,11 @@
  },
  "WILL: Follow The Light": {
   "genres": [
-   "Action"
+   "Adventure"
   ],
-  "metacritic": 81,
-  "released": "2016-02-09",
-  "slug": "dying-light-the-following"
+  "metacritic": null,
+  "released": "2026-05-07",
+  "slug": "will-follow-the-light"
  },
  "WIPEOUT™ OMEGA COLLECTION": {
   "genres": [
@@ -4342,21 +4344,21 @@
  },
  "Weird West: Definitive Edition": {
   "genres": [
-   "Strategy"
+   "Action",
+   "Adventure",
+   "RPG",
+   "Simulation",
+   "Indie"
   ],
-  "metacritic": null,
-  "released": "2014-09-23",
-  "slug": "castlestorm-definitive-edition"
+  "metacritic": 77,
+  "released": "2022-03-31",
+  "slug": "weird-west"
  },
  "Well Dweller": {
-  "genres": [
-   "Indie",
-   "Adventure",
-   "Action"
-  ],
+  "genres": [],
   "metacritic": null,
-  "released": "2024-05-09",
-  "slug": "animal-well"
+  "released": "2026-09-21",
+  "slug": "well-dweller"
  },
  "What Remains of Edith Finch": {
   "genres": [
@@ -4448,18 +4450,7 @@
   "released": "2020-01-16",
   "slug": "yakuza-7"
  },
- "YouTube": {
-  "genres": [
-   "Adventure",
-   "Casual",
-   "Strategy",
-   "Simulation",
-   "Indie"
-  ],
-  "metacritic": null,
-  "released": "2021-10-19",
-  "slug": "youtubers-life-2"
- },
+ "YouTube": {},
  "Zombie Army 4: Dead War": {
   "genres": [
    "Shooter",
@@ -4470,7 +4461,16 @@
   "released": "2020-02-04",
   "slug": "zombie-army-dead-war-4"
  },
- "despelote": {},
+ "despelote": {
+  "genres": [
+   "Action",
+   "Adventure",
+   "Sports"
+  ],
+  "metacritic": null,
+  "released": "2025-05-01",
+  "slug": "despelote"
+ },
  "flOw trophy set": {
   "genres": [
    "Racing",

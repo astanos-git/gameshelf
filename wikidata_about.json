@@ -104,13 +104,6 @@
   "publishers": [],
   "series": []
  },
- "animal-well": {
-  "developers": [],
-  "publishers": [
-   "Bigmode"
-  ],
-  "series": []
- },
  "another-world-20th": {
   "developers": [
    "Éric Chahi",
@@ -128,6 +121,15 @@
    "Piccolo Studio"
   ],
   "publishers": [],
+  "series": []
+ },
+ "ark-survival-ascended": {
+  "developers": [
+   "Studio Wildcard"
+  ],
+  "publishers": [
+   "Studio Wildcard"
+  ],
   "series": []
  },
  "ark-survival-evolved": {
@@ -150,6 +152,22 @@
    "Jairzinho"
   ],
   "publishers": [],
+  "series": []
+ },
+ "assassins-creed-ii": {
+  "developers": [],
+  "publishers": [],
+  "series": []
+ },
+ "assassins-creed-iii-2": {
+  "developers": [
+   "Ubisoft Romania",
+   "Ubisoft Annecy",
+   "Ubisoft Quebec"
+  ],
+  "publishers": [
+   "Akella"
+  ],
   "series": []
  },
  "assassins-creed-iv-black-flag": {
@@ -230,6 +248,15 @@
   ],
   "series": []
  },
+ "batman-the-telltale-series": {
+  "developers": [
+   "Telltale Games"
+  ],
+  "publishers": [
+   "Telltale Games"
+  ],
+  "series": []
+ },
  "battlefield-1": {
   "developers": [
    "DICE"
@@ -280,19 +307,21 @@
    "Battlefield"
   ]
  },
+ "before-your-eyes": {
+  "developers": [
+   "GoodbyeWorld Games"
+  ],
+  "publishers": [
+   "Skybound Games"
+  ],
+  "series": []
+ },
  "beyond-two-souls": {
   "developers": [
    "Quantic Dream"
   ],
   "publishers": [
    "Sony Interactive Entertainment"
-  ],
-  "series": []
- },
- "big-crown-showdown": {
-  "developers": [],
-  "publishers": [
-   "Fireshine Games"
   ],
   "series": []
  },
@@ -369,13 +398,9 @@
    "Borderlands"
   ]
  },
- "bright-memory-infinite-guang-ming-ji-yi-wu-xian": {
-  "developers": [
-   "FYQD-Studio"
-  ],
-  "publishers": [
-   "Playism"
-  ],
+ "bright-lights-of-svetlov": {
+  "developers": [],
+  "publishers": [],
   "series": []
  },
  "burly-men-at-sea": {
@@ -463,6 +488,13 @@
   "developers": [],
   "publishers": [
    "505 Games"
+  ],
+  "series": []
+ },
+ "core-keeper": {
+  "developers": [],
+  "publishers": [
+   "Fireshine Games"
   ],
   "series": []
  },
@@ -633,6 +665,17 @@
    "Dead Space"
   ]
  },
+ "dead-space-2": {
+  "developers": [
+   "Visceral Games"
+  ],
+  "publishers": [
+   "Electronic Arts"
+  ],
+  "series": [
+   "Dead Space"
+  ]
+ },
  "dead-space-5": {
   "developers": [
    "Motive Studio"
@@ -644,12 +687,17 @@
    "Dead Space"
   ]
  },
- "death-stranding-directors-cut": {
-  "developers": [],
-  "publishers": [
-   "Sony Interactive Entertainment"
+ "death-stranding": {
+  "developers": [
+   "Guerrilla Games"
   ],
-  "series": []
+  "publishers": [
+   "Sony Interactive Entertainment",
+   "505 Games"
+  ],
+  "series": [
+   "Death Stranding"
+  ]
  },
  "deathloop-2": {
   "developers": [
@@ -755,6 +803,17 @@
    "Dishonored"
   ]
  },
+ "doom": {
+  "developers": [
+   "Bethesda Game Studios"
+  ],
+  "publishers": [
+   "Bethesda Softworks"
+  ],
+  "series": [
+   "Doom"
+  ]
+ },
  "dragon-ball-the-breakers": {
   "developers": [
    "Dimps"
@@ -812,15 +871,6 @@
   ],
   "publishers": [
    "Electronic Arts"
-  ],
-  "series": []
- },
- "ea-sports-fifa-16": {
-  "developers": [
-   "EA Vancouver"
-  ],
-  "publishers": [
-   "EA Sports"
   ],
   "series": []
  },
@@ -894,19 +944,6 @@
   ],
   "series": []
  },
- "f1-2017": {
-  "developers": [
-   "Codemasters",
-   "Feral Interactive"
-  ],
-  "publishers": [
-   "Codemasters",
-   "Feral Interactive"
-  ],
-  "series": [
-   "F1"
-  ]
- },
  "fallout-4": {
   "developers": [
    "Bethesda Game Studios"
@@ -930,6 +967,17 @@
    "EA Vancouver"
   ],
   "publishers": [
+   "EA Sports"
+  ],
+  "series": []
+ },
+ "fifa-23-2": {
+  "developers": [
+   "EA Vancouver",
+   "EA Romania"
+  ],
+  "publishers": [
+   "Electronic Arts",
    "EA Sports"
   ],
   "series": []
@@ -1137,6 +1185,15 @@
   ],
   "series": []
  },
+ "grime": {
+  "developers": [
+   "Clover Bite"
+  ],
+  "publishers": [
+   "Akupara Games"
+  ],
+  "series": []
+ },
  "gris": {
   "developers": [
    "Nomada Studio"
@@ -1187,6 +1244,15 @@
   "publishers": [
    "Square Enix",
    "Feral Interactive",
+   "Warner Bros. Games"
+  ],
+  "series": [
+   "Hitman"
+  ]
+ },
+ "hitman-2": {
+  "developers": [],
+  "publishers": [
    "Warner Bros. Games"
   ],
   "series": [
@@ -1252,6 +1318,17 @@
    "Horizon Chase"
   ]
  },
+ "horizon-zero-dawn": {
+  "developers": [
+   "Sony Interactive Entertainment",
+   "Guerrilla Games"
+  ],
+  "publishers": [
+   "Sony Interactive Entertainment",
+   "PlayStation PC LLC"
+  ],
+  "series": []
+ },
  "horizon-zero-dawn-2": {
   "developers": [
    "Sony Interactive Entertainment",
@@ -1262,7 +1339,7 @@
   ],
   "series": []
  },
- "hot-wheels-unleashed": {
+ "hot-wheels-unleashed-2-turbocharged": {
   "developers": [
    "Milestone S.r.l."
   ],
@@ -1276,6 +1353,15 @@
  "hunt-showdown": {
   "developers": [],
   "publishers": [],
+  "series": []
+ },
+ "i-have-no-mouth-and-i-must-scream-2": {
+  "developers": [
+   "The Dreamers Guild"
+  ],
+  "publishers": [
+   "Cyberdreams"
+  ],
   "series": []
  },
  "iconoclasts": {
@@ -1395,20 +1481,6 @@
    "King's Quest"
   ]
  },
- "kitty-powers-matchmaker": {
-  "developers": [],
-  "publishers": [
-   "Mastertronic Group"
-  ],
-  "series": []
- },
- "knowledge-is-power-decades": {
-  "developers": [],
-  "publishers": [
-   "Sony Interactive Entertainment"
-  ],
-  "series": []
- },
  "la-noire": {
   "developers": [
    "Team Bondi"
@@ -1426,7 +1498,18 @@
    "2K"
   ],
   "series": [
-   "2K Drive",
+   "Lego",
+   "2K Drive"
+  ]
+ },
+ "lego-builders-journey": {
+  "developers": [
+   "Light Brick Studio"
+  ],
+  "publishers": [
+   "The Lego Group"
+  ],
+  "series": [
    "Lego"
   ]
  },
@@ -1439,13 +1522,9 @@
    "Lego Batman"
   ]
  },
- "lego-harry-potter": {
-  "developers": [
-   "Traveller's Tales"
-  ],
-  "publishers": [
-   "Warner Bros. Games"
-  ],
+ "lego-harry-potter-collection": {
+  "developers": [],
+  "publishers": [],
   "series": [
    "Lego Harry Potter"
   ]
@@ -1695,6 +1774,17 @@
   ],
   "series": []
  },
+ "moss": {
+  "developers": [
+   "Polyarc"
+  ],
+  "publishers": [
+   "Polyarc"
+  ],
+  "series": [
+   "Moss"
+  ]
+ },
  "moss-book-ii": {
   "developers": [
    "Polyarc"
@@ -1785,6 +1875,17 @@
    "Need for Speed"
   ]
  },
+ "need-for-speed-unbound": {
+  "developers": [
+   "Criterion Games"
+  ],
+  "publishers": [
+   "Electronic Arts"
+  ],
+  "series": [
+   "Need for Speed"
+  ]
+ },
  "neva-2": {
   "developers": [
    "Nomada Studio"
@@ -1836,15 +1937,6 @@
    "Finji"
   ],
   "series": []
- },
- "nights-into-dreams": {
-  "developers": [
-   "Sonic Team"
-  ],
-  "publishers": [],
-  "series": [
-   "Nights"
-  ]
  },
  "nine-sols": {
   "developers": [
@@ -1948,6 +2040,13 @@
   "publishers": [],
   "series": []
  },
+ "pepper-grinder": {
+  "developers": [],
+  "publishers": [
+   "Devolver Digital"
+  ],
+  "series": []
+ },
  "persona-5-strikers": {
   "developers": [
    "Omega Force"
@@ -1997,13 +2096,6 @@
   "series": [
    "Psychonauts"
   ]
- },
- "rad-rodgers": {
-  "developers": [],
-  "publishers": [
-   "THQ Nordic Mobile"
-  ],
-  "series": []
  },
  "rayman-legends": {
   "developers": [],
@@ -2104,11 +2196,6 @@
   ],
   "series": []
  },
- "runestone-keeper": {
-  "developers": [],
-  "publishers": [],
-  "series": []
- },
  "sable": {
   "developers": [
    "Shedworks"
@@ -2129,10 +2216,10 @@
    "LittleBigPlanet"
   ]
  },
- "saints-row-the-third": {
+ "saints-row-2022": {
   "developers": [],
   "publishers": [
-   "THQ"
+   "Deep Silver"
   ],
   "series": []
  },
@@ -2235,6 +2322,15 @@
    "Silent Hill"
   ]
  },
+ "skul-the-hero-slayer": {
+  "developers": [
+   "SouthPAW Games"
+  ],
+  "publishers": [
+   "Neowiz"
+  ],
+  "series": []
+ },
  "sniper-elite-4": {
   "developers": [
    "Rebellion Developments"
@@ -2252,6 +2348,15 @@
   ],
   "publishers": [
    "Frictional Games"
+  ],
+  "series": []
+ },
+ "song-in-the-smoke": {
+  "developers": [
+   "17-BIT"
+  ],
+  "publishers": [
+   "17-BIT"
   ],
   "series": []
  },
@@ -2286,11 +2391,9 @@
    "SpongeBob SquarePants video games"
   ]
  },
- "star-wars-battlefront-2": {
+ "star-wars-battlefront": {
   "developers": [
-   "DICE",
-   "Criterion Games",
-   "Motive Studio"
+   "DICE"
   ],
   "publishers": [
    "Electronic Arts"
@@ -2299,12 +2402,14 @@
    "Star Wars: Battlefront"
   ]
  },
- "star-wars-battlefront-3": {
+ "star-wars-battlefront-2": {
   "developers": [
-   "Pandemic Studios"
+   "DICE",
+   "Criterion Games",
+   "Motive Studio"
   ],
   "publishers": [
-   "Lucasfilm Games"
+   "Electronic Arts"
   ],
   "series": [
    "Star Wars: Battlefront"
@@ -2458,6 +2563,15 @@
   "publishers": [],
   "series": []
  },
+ "the-case-of-the-golden-idol": {
+  "developers": [],
+  "publishers": [
+   "Playstack"
+  ],
+  "series": [
+   "The Golden Idol"
+  ]
+ },
  "the-dark-pictures-anthology-house-of-ashes": {
   "developers": [],
   "publishers": [
@@ -2497,7 +2611,25 @@
   ],
   "series": []
  },
+ "the-last-of-us": {
+  "developers": [
+   "Naughty Dog"
+  ],
+  "publishers": [
+   "Sony Interactive Entertainment"
+  ],
+  "series": []
+ },
  "the-last-of-us-part-2": {
+  "developers": [
+   "Naughty Dog"
+  ],
+  "publishers": [
+   "Sony Interactive Entertainment"
+  ],
+  "series": []
+ },
+ "the-last-of-us-remastered": {
   "developers": [
    "Naughty Dog"
   ],
@@ -2548,15 +2680,6 @@
   "series": [
    "The Room"
   ]
- },
- "the-silver-case": {
-  "developers": [
-   "Grasshopper Manufacture"
-  ],
-  "publishers": [
-   "ASCII Corporation"
-  ],
-  "series": []
  },
  "the-texas-chain-saw-massacre": {
   "developers": [
@@ -2771,13 +2894,6 @@
   ],
   "series": []
  },
- "until-dawn-2": {
-  "developers": [],
-  "publishers": [
-   "Sony Interactive Entertainment"
-  ],
-  "series": []
- },
  "until-then": {
   "developers": [],
   "publishers": [
@@ -2847,6 +2963,13 @@
    "Watch Dogs"
   ]
  },
+ "weird-west": {
+  "developers": [],
+  "publishers": [
+   "Devolver Digital"
+  ],
+  "series": []
+ },
  "what-remains-of-edith-finch": {
   "developers": [
    "Giant Sparrow"
@@ -2889,6 +3012,15 @@
   ],
   "series": []
  },
+ "wrc": {
+  "developers": [
+   "Codemasters"
+  ],
+  "publishers": [
+   "Electronic Arts"
+  ],
+  "series": []
+ },
  "wuchang-fallen-feathers": {
   "developers": [
    "Leenzee"
@@ -2925,17 +3057,6 @@
   "publishers": [],
   "series": [
    "Yakuza"
-  ]
- },
- "youtubers-life-2": {
-  "developers": [
-   "U-Play Online"
-  ],
-  "publishers": [
-   "Raiser Games"
-  ],
-  "series": [
-   "Youtubers Life"
   ]
  },
  "zombie-army-dead-war-4": {
