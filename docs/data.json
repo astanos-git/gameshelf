@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T17:07:53+00:00",
+ "generated_at": "2026-12-23T17:10:43+00:00",
  "login": {
   "fingerprint": "948aa65a52cc",
   "since": "2026-12-01T06:54:16+00:00",
@@ -9396,9 +9396,7 @@
     "Sony Interactive Entertainment"
    ],
    "tags": [],
-   "hltb": {
-    "url": "https://howlongtobeat.com/game/182443"
-   },
+   "hltb": null,
    "plat_rate": 13.6,
    "rare_missing": 1,
    "first_trophy_at": "2025-02-11T12:17:57+00:00",
@@ -46433,7 +46431,14 @@
     ]
    ],
    "hltb": {
-    "url": "https://howlongtobeat.com/game/116335"
+    "main": 10,
+    "est": "7–13",
+    "src": [
+     "https://purenintendo.com/review-batman-telltale-series-nintendo-switch/",
+     "https://www.neowin.net/reviews/batman---the-telltale-series-review-we-have-a-winner/",
+     "https://www.gamesradar.com/batman-the-telltale-series-review"
+    ],
+    "note": "Batman: The Telltale Series, all five episodes"
    },
    "first_trophy_at": null,
    "platinum_at": null,
@@ -52985,9 +52990,7 @@
    "developers": [],
    "publishers": [],
    "tags": [],
-   "hltb": {
-    "url": "https://howlongtobeat.com/game/63011"
-   },
+   "hltb": null,
    "first_trophy_at": null,
    "platinum_at": null,
    "dlc": [],
