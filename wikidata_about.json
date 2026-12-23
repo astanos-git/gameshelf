@@ -1,7 +1,11 @@
 {
  "007-first-light": {
-  "developers": [],
-  "publishers": [],
+  "developers": [
+   "IO Interactive"
+  ],
+  "publishers": [
+   "IO Interactive"
+  ],
   "series": [
    "James Bond"
   ]
@@ -13,7 +17,9 @@
   "publishers": [
    "Focus Entertainment"
   ],
-  "series": []
+  "series": [
+   "A Plague Tale"
+  ]
  },
  "a-plague-tale-requiem": {
   "developers": [
@@ -22,7 +28,9 @@
   "publishers": [
    "Focus Entertainment"
   ],
-  "series": []
+  "series": [
+   "A Plague Tale"
+  ]
  },
  "absolver": {
   "developers": [
@@ -55,15 +63,23 @@
   "series": []
  },
  "alan-wake-2": {
-  "developers": [],
-  "publishers": [],
+  "developers": [
+   "Remedy Entertainment"
+  ],
+  "publishers": [
+   "Epic Games"
+  ],
   "series": [
    "Alan Wake"
   ]
  },
  "alan-wake-remastered": {
-  "developers": [],
-  "publishers": [],
+  "developers": [
+   "Remedy Entertainment"
+  ],
+  "publishers": [
+   "Epic Games"
+  ],
   "series": [
    "Alan Wake"
   ]
@@ -100,8 +116,12 @@
   ]
  },
  "among-us": {
-  "developers": [],
-  "publishers": [],
+  "developers": [
+   "InnerSloth"
+  ],
+  "publishers": [
+   "InnerSloth"
+  ],
   "series": []
  },
  "another-world-20th": {
@@ -120,7 +140,9 @@
   "developers": [
    "Piccolo Studio"
   ],
-  "publishers": [],
+  "publishers": [
+   "Techland"
+  ],
   "series": []
  },
  "ark-survival-ascended": {
@@ -143,83 +165,142 @@
   "series": []
  },
  "assassins-creed-brotherhood-2": {
-  "developers": [],
-  "publishers": [],
-  "series": []
+  "developers": [
+   "Ubisoft Montreal"
+  ],
+  "publishers": [
+   "Ubisoft"
+  ],
+  "series": [
+   "Assassin's Creed"
+  ]
  },
  "assassins-creed-freedom-cry": {
   "developers": [
-   "Jairzinho"
+   "Jairzinho",
+   "Ubisoft Montreal"
   ],
-  "publishers": [],
-  "series": []
+  "publishers": [
+   "Ubisoft"
+  ],
+  "series": [
+   "Assassin's Creed"
+  ]
  },
  "assassins-creed-ii": {
-  "developers": [],
-  "publishers": [],
-  "series": []
+  "developers": [
+   "Ubisoft Montreal"
+  ],
+  "publishers": [
+   "Ubisoft"
+  ],
+  "series": [
+   "Assassin's Creed"
+  ]
  },
  "assassins-creed-iii-2": {
   "developers": [
    "Ubisoft Romania",
+   "Ubisoft Montreal",
+   "Ubisoft Barcelona",
    "Ubisoft Annecy",
-   "Ubisoft Quebec"
+   "Ubisoft Quebec",
+   "Ubisoft Singapore"
   ],
   "publishers": [
+   "Ubisoft",
    "Akella"
   ],
-  "series": []
+  "series": [
+   "Assassin's Creed"
+  ]
  },
  "assassins-creed-iv-black-flag": {
   "developers": [
    "Ubisoft Romania",
    "Ubisoft Kyiv",
+   "Ubisoft Montreal",
+   "Ubisoft Montpellier",
    "Ubisoft Annecy",
    "Ubisoft Quebec"
   ],
-  "publishers": [],
-  "series": []
+  "publishers": [
+   "Ubisoft"
+  ],
+  "series": [
+   "Assassin's Creed"
+  ]
  },
  "assassins-creed-odyssey": {
   "developers": [
    "Ubisoft Quebec"
   ],
-  "publishers": [],
-  "series": []
+  "publishers": [
+   "Ubisoft"
+  ],
+  "series": [
+   "Assassin's Creed"
+  ]
  },
  "assassins-creed-origins": {
   "developers": [
    "Ubisoft Romania",
    "Ubisoft Kyiv",
    "Ubisoft Shanghai",
-   "Ubisoft Chengdu"
+   "Ubisoft Montreal",
+   "Ubisoft Chengdu",
+   "Ubisoft Singapore"
   ],
-  "publishers": [],
-  "series": []
+  "publishers": [
+   "Ubisoft"
+  ],
+  "series": [
+   "Assassin's Creed"
+  ]
  },
  "assassins-creed-revelations": {
-  "developers": [],
-  "publishers": [],
-  "series": []
+  "developers": [
+   "Ubisoft Montreal"
+  ],
+  "publishers": [
+   "Ubisoft"
+  ],
+  "series": [
+   "Assassin's Creed"
+  ]
  },
  "assassins-creed-rogue-2": {
   "developers": [
    "Ubisoft Sofia"
   ],
-  "publishers": [],
-  "series": []
+  "publishers": [
+   "Ubisoft"
+  ],
+  "series": [
+   "Assassin's Creed"
+  ]
  },
  "assassins-creed-unity-2": {
-  "developers": [],
-  "publishers": [],
-  "series": []
+  "developers": [
+   "Ubisoft Montreal"
+  ],
+  "publishers": [
+   "Ubisoft"
+  ],
+  "series": [
+   "Assassin's Creed"
+  ]
  },
  "astro-bot": {
-  "developers": [],
+  "developers": [
+   "Team Asobi"
+  ],
   "publishers": [
    "Sony Interactive Entertainment"
   ],
-  "series": []
+  "series": [
+   "Astro Bot"
+  ]
  },
  "axiom-verge-2": {
   "developers": [
@@ -246,7 +327,9 @@
   "publishers": [
    "Warner Bros. Games"
   ],
-  "series": []
+  "series": [
+   "Batman: Arkham"
+  ]
  },
  "batman-the-telltale-series": {
   "developers": [
@@ -334,7 +417,9 @@
   "publishers": [
    "2K"
   ],
-  "series": []
+  "series": [
+   "BioShock"
+  ]
  },
  "bioshock-the-collection": {
   "developers": [
@@ -343,7 +428,9 @@
   "publishers": [
    "2K"
   ],
-  "series": []
+  "series": [
+   "BioShock"
+  ]
  },
  "black-desert-online": {
   "developers": [
@@ -366,19 +453,27 @@
   ]
  },
  "blasphemous": {
-  "developers": [],
+  "developers": [
+   "The Game Kitchen"
+  ],
   "publishers": [
    "Team17",
    "Selecta Visión"
   ],
-  "series": []
+  "series": [
+   "Blasphemous"
+  ]
  },
  "blasphemous-2": {
-  "developers": [],
+  "developers": [
+   "The Game Kitchen"
+  ],
   "publishers": [
    "Team17"
   ],
-  "series": []
+  "series": [
+   "Blasphemous"
+  ]
  },
  "bo-path-of-the-teal-lotus": {
   "developers": [],
@@ -436,8 +531,12 @@
   "series": []
  },
  "child-of-light": {
-  "developers": [],
-  "publishers": [],
+  "developers": [
+   "Ubisoft Montreal"
+  ],
+  "publishers": [
+   "Ubisoft"
+  ],
   "series": []
  },
  "chivalry-2": {
@@ -453,7 +552,9 @@
   "developers": [
    "Sandfall Interactive"
   ],
-  "publishers": [],
+  "publishers": [
+   "Kepler Interactive"
+  ],
   "series": []
  },
  "claire": {
@@ -465,15 +566,21 @@
   "developers": [
    "Geometric Interactive"
   ],
-  "publishers": [],
+  "publishers": [
+   "Annapurna Interactive"
+  ],
   "series": []
  },
  "cod-black-ops-iii": {
   "developers": [
    "Treyarch"
   ],
-  "publishers": [],
-  "series": []
+  "publishers": [
+   "Activision"
+  ],
+  "series": [
+   "Call of Duty"
+  ]
  },
  "conan-exiles": {
   "developers": [
@@ -485,11 +592,15 @@
   "series": []
  },
  "control": {
-  "developers": [],
+  "developers": [
+   "Remedy Entertainment"
+  ],
   "publishers": [
    "505 Games"
   ],
-  "series": []
+  "series": [
+   "Control"
+  ]
  },
  "core-keeper": {
   "developers": [],
@@ -502,7 +613,9 @@
   "developers": [
    "Toys for Bob"
   ],
-  "publishers": [],
+  "publishers": [
+   "Activision"
+  ],
   "series": [
    "Crash Bandicoot"
   ]
@@ -522,6 +635,7 @@
   ],
   "publishers": [
    "Deck13 Interactive",
+   "WhisperGames",
    "Dangen Entertainment",
    "Inin Games"
   ],
@@ -548,7 +662,9 @@
    "CD Projekt",
    "Spike Chunsoft"
   ],
-  "series": []
+  "series": [
+   "Cyberpunk"
+  ]
  },
  "dark-souls": {
   "developers": [
@@ -633,12 +749,17 @@
   "publishers": [
    "Bohemia Interactive"
   ],
-  "series": []
+  "series": [
+   "DayZ"
+  ]
  },
  "dead-by-daylight": {
-  "developers": [],
+  "developers": [
+   "Behaviour Interactive"
+  ],
   "publishers": [
    "505 Games",
+   "Behaviour Interactive",
    "Starbreeze Studios"
   ],
   "series": []
@@ -689,7 +810,8 @@
  },
  "death-stranding": {
   "developers": [
-   "Guerrilla Games"
+   "Guerrilla Games",
+   "Kojima Productions"
   ],
   "publishers": [
    "Sony Interactive Entertainment",
@@ -748,7 +870,9 @@
    "Square Enix",
    "Feral Interactive"
   ],
-  "series": []
+  "series": [
+   "Deus Ex"
+  ]
  },
  "devil-may-cry-5": {
   "developers": [
@@ -757,11 +881,14 @@
   "publishers": [
    "Capcom"
   ],
-  "series": []
+  "series": [
+   "Devil May Cry"
+  ]
  },
  "diablo-iv": {
   "developers": [
-   "Blizzard Entertainment"
+   "Blizzard Entertainment",
+   "Blizzard Albany"
   ],
   "publishers": [
    "Activision Blizzard"
@@ -805,6 +932,7 @@
  },
  "doom": {
   "developers": [
+   "id Software",
    "Bethesda Game Studios"
   ],
   "publishers": [
@@ -844,7 +972,9 @@
   "publishers": [
    "Capcom"
   ],
-  "series": []
+  "series": [
+   "Dragon's Dogma"
+  ]
  },
  "dredge": {
   "developers": [
@@ -853,13 +983,18 @@
   "publishers": [
    "Team17"
   ],
-  "series": []
+  "series": [
+   "Dredge"
+  ]
  },
  "dying-light-2": {
-  "developers": [],
+  "developers": [
+   "Techland"
+  ],
   "publishers": [
    "Square Enix",
-   "Deep Silver"
+   "Deep Silver",
+   "Techland"
   ],
   "series": [
    "Dying Light"
@@ -872,7 +1007,9 @@
   "publishers": [
    "Electronic Arts"
   ],
-  "series": []
+  "series": [
+   "EA Sports FC"
+  ]
  },
  "elden-ring": {
   "developers": [
@@ -933,7 +1070,9 @@
    "Saber Interactive",
    "Boss Team Games"
   ],
-  "series": []
+  "series": [
+   "Evil Dead"
+  ]
  },
  "evil-west": {
   "developers": [
@@ -951,7 +1090,9 @@
   "publishers": [
    "Bethesda Softworks"
   ],
-  "series": []
+  "series": [
+   "Fallout"
+  ]
  },
  "fallout-76": {
   "developers": [
@@ -960,7 +1101,9 @@
   "publishers": [
    "Bethesda Softworks"
   ],
-  "series": []
+  "series": [
+   "Fallout"
+  ]
  },
  "fifa-15": {
   "developers": [
@@ -969,7 +1112,9 @@
   "publishers": [
    "EA Sports"
   ],
-  "series": []
+  "series": [
+   "FIFA"
+  ]
  },
  "fifa-23-2": {
   "developers": [
@@ -980,7 +1125,9 @@
    "Electronic Arts",
    "EA Sports"
   ],
-  "series": []
+  "series": [
+   "FIFA"
+  ]
  },
  "final-fantasy-vii-remake": {
   "developers": [
@@ -992,6 +1139,7 @@
   ],
   "series": [
    "Compilation of Final Fantasy VII",
+   "Final Fantasy",
    "Final Fantasy VII Remake"
   ]
  },
@@ -1010,7 +1158,10 @@
   "series": []
  },
  "flower": {
-  "developers": [],
+  "developers": [
+   "thatgamecompany",
+   "Bluepoint Games"
+  ],
   "publishers": [
    "Sony Interactive Entertainment"
   ],
@@ -1018,14 +1169,21 @@
  },
  "for-honor": {
   "developers": [
+   "Ubisoft Montreal",
    "Ubisoft Blue Byte"
   ],
-  "publishers": [],
+  "publishers": [
+   "Ubisoft"
+  ],
   "series": []
  },
  "fornite-battle-royale": {
-  "developers": [],
-  "publishers": [],
+  "developers": [
+   "Epic Games"
+  ],
+  "publishers": [
+   "Epic Games"
+  ],
   "series": []
  },
  "friday-the-13th-the-game": {
@@ -1052,6 +1210,7 @@
    "Cyanide"
   ],
   "publishers": [
+   "Atlus",
    "Focus Entertainment"
   ],
   "series": [
@@ -1068,7 +1227,9 @@
   "series": []
  },
  "ghost-of-tsushima": {
-  "developers": [],
+  "developers": [
+   "Sucker Punch Productions"
+  ],
   "publishers": [
    "Sony Interactive Entertainment"
   ],
@@ -1117,7 +1278,9 @@
   "publishers": [
    "Coffee Stain Publishing"
   ],
-  "series": []
+  "series": [
+   "Goat Simulator"
+  ]
  },
  "goat-simulator-3": {
   "developers": [
@@ -1127,7 +1290,9 @@
   "publishers": [
    "Coffee Stain Publishing"
   ],
-  "series": []
+  "series": [
+   "Goat Simulator"
+  ]
  },
  "god-of-war-2": {
   "developers": [
@@ -1138,7 +1303,9 @@
    "Sony Interactive Entertainment",
    "PlayStation PC LLC"
   ],
-  "series": []
+  "series": [
+   "God of War"
+  ]
  },
  "god-of-war-ragnarok": {
   "developers": [
@@ -1148,7 +1315,9 @@
   "publishers": [
    "Sony Interactive Entertainment"
   ],
-  "series": []
+  "series": [
+   "God of War"
+  ]
  },
  "godfall": {
   "developers": [
@@ -1160,17 +1329,27 @@
   "series": []
  },
  "gran-turismo-7": {
-  "developers": [],
+  "developers": [
+   "Polyphony Digital"
+  ],
   "publishers": [
    "Sony Interactive Entertainment"
   ],
-  "series": []
+  "series": [
+   "Gran Turismo"
+  ]
  },
  "grand-theft-auto-v": {
   "developers": [
+   "Rockstar North",
+   "Rockstar San Diego",
+   "Rockstar New England",
+   "Rockstar Leeds",
+   "Rockstar Toronto",
    "Rockstar London"
   ],
   "publishers": [
+   "Rockstar Games",
    "Take-Two Interactive",
    "Softclub"
   ],
@@ -1179,11 +1358,15 @@
   ]
  },
  "greedfall": {
-  "developers": [],
+  "developers": [
+   "Spiders"
+  ],
   "publishers": [
    "Focus Entertainment"
   ],
-  "series": []
+  "series": [
+   "GreedFall"
+  ]
  },
  "grime": {
   "developers": [
@@ -1225,22 +1408,37 @@
   "publishers": [
    "Ninja Theory"
   ],
-  "series": []
+  "series": [
+   "Hellblade"
+  ]
  },
  "hello-neighbor-2-2": {
-  "developers": [],
-  "publishers": [],
-  "series": []
+  "developers": [
+   "tinyBuild"
+  ],
+  "publishers": [
+   "tinyBuild"
+  ],
+  "series": [
+   "Hello Neighbor"
+  ]
  },
  "high-on-life": {
-  "developers": [],
-  "publishers": [
-   "Xbox Game Studios"
+  "developers": [
+   "Squanch Games"
   ],
-  "series": []
+  "publishers": [
+   "Xbox Game Studios",
+   "Squanch Games"
+  ],
+  "series": [
+   "High on Life"
+  ]
  },
  "hitman": {
-  "developers": [],
+  "developers": [
+   "IO Interactive"
+  ],
   "publishers": [
    "Square Enix",
    "Feral Interactive",
@@ -1251,7 +1449,9 @@
   ]
  },
  "hitman-2": {
-  "developers": [],
+  "developers": [
+   "IO Interactive"
+  ],
   "publishers": [
    "Warner Bros. Games"
   ],
@@ -1261,6 +1461,7 @@
  },
  "hitman-absolution": {
   "developers": [
+   "IO Interactive",
    "Feral Interactive",
    "Nixxes Software"
   ],
@@ -1285,7 +1486,9 @@
   "publishers": [
    "Team Cherry"
   ],
-  "series": []
+  "series": [
+   "Hollow Knight"
+  ]
  },
  "hollow-knight-silksong": {
   "developers": [
@@ -1294,7 +1497,9 @@
   "publishers": [
    "Team Cherry"
   ],
-  "series": []
+  "series": [
+   "Hollow Knight"
+  ]
  },
  "horizon-call-of-the-mountain": {
   "developers": [
@@ -1305,7 +1510,9 @@
   "publishers": [
    "Sony Interactive Entertainment"
   ],
-  "series": []
+  "series": [
+   "Horizon"
+  ]
  },
  "horizon-chase-turbo": {
   "developers": [
@@ -1327,7 +1534,9 @@
    "Sony Interactive Entertainment",
    "PlayStation PC LLC"
   ],
-  "series": []
+  "series": [
+   "Horizon"
+  ]
  },
  "horizon-zero-dawn-2": {
   "developers": [
@@ -1337,7 +1546,9 @@
   "publishers": [
    "Sony Interactive Entertainment"
   ],
-  "series": []
+  "series": [
+   "Horizon"
+  ]
  },
  "hot-wheels-unleashed-2-turbocharged": {
   "developers": [
@@ -1351,8 +1562,12 @@
   ]
  },
  "hunt-showdown": {
-  "developers": [],
-  "publishers": [],
+  "developers": [
+   "Crytek"
+  ],
+  "publishers": [
+   "Crytek"
+  ],
   "series": []
  },
  "i-have-no-mouth-and-i-must-scream-2": {
@@ -1379,7 +1594,9 @@
   "series": []
  },
  "indiana-jones-and-the-great-circle": {
-  "developers": [],
+  "developers": [
+   "MachineGames"
+  ],
   "publishers": [
    "Bethesda Softworks"
   ],
@@ -1388,14 +1605,18 @@
   ]
  },
  "indika": {
-  "developers": [],
+  "developers": [
+   "Odd Meter"
+  ],
   "publishers": [
    "11 Bit Studios"
   ],
   "series": []
  },
  "inscryption": {
-  "developers": [],
+  "developers": [
+   "Daniel Mullins Games"
+  ],
   "publishers": [
    "Devolver Digital"
   ],
@@ -1411,11 +1632,15 @@
   "series": []
  },
  "it-takes-two-2": {
-  "developers": [],
+  "developers": [
+   "Hazelight Studios"
+  ],
   "publishers": [
    "Electronic Arts"
   ],
-  "series": []
+  "series": [
+   "It Takes Two"
+  ]
  },
  "jedi-the-fallen-order": {
   "developers": [
@@ -1432,9 +1657,12 @@
   ]
  },
  "journey": {
-  "developers": [],
+  "developers": [
+   "thatgamecompany"
+  ],
   "publishers": [
-   "Sony Interactive Entertainment"
+   "Sony Interactive Entertainment",
+   "Annapurna Interactive"
   ],
   "series": []
  },
@@ -1445,7 +1673,9 @@
   "publishers": [
    "Frontier Developments"
   ],
-  "series": []
+  "series": [
+   "Jurassic World Evolution"
+  ]
  },
  "jusant": {
   "developers": [
@@ -1463,7 +1693,9 @@
   "publishers": [
    "Square Enix"
   ],
-  "series": []
+  "series": [
+   "Just Cause"
+  ]
  },
  "kena-bridge-of-spirits": {
   "developers": [
@@ -1472,11 +1704,17 @@
   "publishers": [
    "Ember Lab"
   ],
-  "series": []
+  "series": [
+   "Kena"
+  ]
  },
  "kings-quest": {
-  "developers": [],
-  "publishers": [],
+  "developers": [
+   "Sierra Entertainment"
+  ],
+  "publishers": [
+   "Sierra Entertainment"
+  ],
   "series": [
    "King's Quest"
   ]
@@ -1485,7 +1723,9 @@
   "developers": [
    "Team Bondi"
   ],
-  "publishers": [],
+  "publishers": [
+   "Rockstar Games"
+  ],
   "series": [
    "L.A. Noire"
   ]
@@ -1606,8 +1846,12 @@
   ]
  },
  "lisa": {
-  "developers": [],
-  "publishers": [],
+  "developers": [
+   "Serenity Forge"
+  ],
+  "publishers": [
+   "Serenity Forge"
+  ],
   "series": []
  },
  "little-nightmares": {
@@ -1618,7 +1862,9 @@
    "Bandai Namco Holdings",
    "Bandai Namco Entertainment"
   ],
-  "series": []
+  "series": [
+   "Little Nightmares"
+  ]
  },
  "little-nightmares-ii": {
   "developers": [
@@ -1627,7 +1873,9 @@
   "publishers": [
    "Bandai Namco Entertainment"
   ],
-  "series": []
+  "series": [
+   "Little Nightmares"
+  ]
  },
  "mad-max": {
   "developers": [
@@ -1639,32 +1887,46 @@
   "series": []
  },
  "mafia": {
-  "developers": [],
+  "developers": [
+   "2K Czech"
+  ],
   "publishers": [
    "2K"
   ],
-  "series": []
+  "series": [
+   "Mafia"
+  ]
  },
  "mafia-ii-definitive-edition": {
-  "developers": [],
+  "developers": [
+   "Hangar 13"
+  ],
   "publishers": [
    "2K"
   ],
-  "series": []
+  "series": [
+   "Mafia"
+  ]
  },
  "mafia-trilogy": {
   "developers": [],
   "publishers": [
    "2K"
   ],
-  "series": []
+  "series": [
+   "Mafia"
+  ]
  },
  "man-of-medan": {
-  "developers": [],
+  "developers": [
+   "Supermassive Games"
+  ],
   "publishers": [
    "Bandai Namco Entertainment"
   ],
-  "series": []
+  "series": [
+   "The Dark Pictures Anthology"
+  ]
  },
  "marvels-spider-man": {
   "developers": [
@@ -1709,10 +1971,14 @@
   "publishers": [
    "Electronic Arts"
   ],
-  "series": []
+  "series": [
+   "Mass Effect"
+  ]
  },
  "metal-gear-solid-v-the-phantom-pain": {
-  "developers": [],
+  "developers": [
+   "Kojima Productions"
+  ],
   "publishers": [
    "Konami"
   ],
@@ -1757,7 +2023,9 @@
   "publishers": [
    "Capcom"
   ],
-  "series": []
+  "series": [
+   "Monster Hunter"
+  ]
  },
  "mortal-kombat-x": {
   "developers": [
@@ -1777,7 +2045,9 @@
   "publishers": [
    "Playstack"
   ],
-  "series": []
+  "series": [
+   "Mortal Shell"
+  ]
  },
  "moss": {
   "developers": [
@@ -1923,10 +2193,14 @@
   "publishers": [
    "Maximum Games"
   ],
-  "series": []
+  "series": [
+   "Nickelodeon Super Brawl"
+  ]
  },
  "nierautomata": {
-  "developers": [],
+  "developers": [
+   "PlatinumGames"
+  ],
   "publishers": [
    "Square Enix"
   ],
@@ -1959,7 +2233,9 @@
   "publishers": [
    "Sony Interactive Entertainment"
   ],
-  "series": []
+  "series": [
+   "Nioh"
+  ]
  },
  "no-mans-sky": {
   "developers": [
@@ -2012,7 +2288,9 @@
   "developers": [
    "Mobius Digital"
   ],
-  "publishers": [],
+  "publishers": [
+   "Annapurna Interactive"
+  ],
   "series": []
  },
  "outlast-2": {
@@ -2042,7 +2320,9 @@
   "developers": [
    "Ironwood Studios"
   ],
-  "publishers": [],
+  "publishers": [
+   "Kepler Interactive"
+  ],
   "series": []
  },
  "pepper-grinder": {
@@ -2054,9 +2334,12 @@
  },
  "persona-5-strikers": {
   "developers": [
-   "Omega Force"
+   "Omega Force",
+   "P-Studio"
   ],
-  "publishers": [],
+  "publishers": [
+   "Atlus"
+  ],
   "series": [
    "Persona",
    "Persona 5",
@@ -2103,16 +2386,26 @@
   ]
  },
  "rayman-legends": {
-  "developers": [],
-  "publishers": [],
+  "developers": [
+   "Ubisoft Montpellier"
+  ],
+  "publishers": [
+   "Ubisoft"
+  ],
   "series": [
    "Rayman"
   ]
  },
  "red-dead-redemption-2": {
-  "developers": [],
-  "publishers": [],
-  "series": []
+  "developers": [
+   "Rockstar San Diego"
+  ],
+  "publishers": [
+   "Rockstar Games"
+  ],
+  "series": [
+   "Red Dead"
+  ]
  },
  "remnant-from-the-ashes": {
   "developers": [
@@ -2130,7 +2423,9 @@
   "publishers": [
    "Capcom"
   ],
-  "series": []
+  "series": [
+   "Resident Evil"
+  ]
  },
  "resident-evil-9-requiem": {
   "developers": [
@@ -2139,7 +2434,9 @@
   "publishers": [
    "Capcom"
   ],
-  "series": []
+  "series": [
+   "Resident Evil"
+  ]
  },
  "resident-evil-village": {
   "developers": [
@@ -2148,7 +2445,9 @@
   "publishers": [
    "Capcom"
   ],
-  "series": []
+  "series": [
+   "Resident Evil"
+  ]
  },
  "reverse-4": {
   "developers": [
@@ -2157,7 +2456,9 @@
   "publishers": [
    "Capcom"
   ],
-  "series": []
+  "series": [
+   "Resident Evil"
+  ]
  },
  "rez-infinite": {
   "developers": [
@@ -2173,7 +2474,8 @@
  },
  "rime": {
   "developers": [
-   "Tantalus Media"
+   "Tantalus Media",
+   "Tequila Works"
   ],
   "publishers": [
    "Sony Interactive Entertainment"
@@ -2195,7 +2497,9 @@
   ]
  },
  "robocop-rogue-city": {
-  "developers": [],
+  "developers": [
+   "Teyon"
+  ],
   "publishers": [
    "Nacon"
   ],
@@ -2222,11 +2526,15 @@
   ]
  },
  "saints-row-2022": {
-  "developers": [],
+  "developers": [
+   "Volition"
+  ],
   "publishers": [
    "Deep Silver"
   ],
-  "series": []
+  "series": [
+   "Saints Row"
+  ]
  },
  "salt-and-sanctuary": {
   "developers": [
@@ -2244,7 +2552,9 @@
   "publishers": [
    "Xbox Game Studios"
   ],
-  "series": []
+  "series": [
+   "Hellblade"
+  ]
  },
  "shadow-of-mordor": {
   "developers": [
@@ -2282,9 +2592,15 @@
   "series": []
  },
  "shinobi-art-of-vengeance": {
-  "developers": [],
-  "publishers": [],
-  "series": []
+  "developers": [
+   "Lizardcube"
+  ],
+  "publishers": [
+   "Sega"
+  ],
+  "series": [
+   "Shinobi"
+  ]
  },
  "sifu": {
   "developers": [
@@ -2369,7 +2685,9 @@
   "developers": [
    "Blind Squirrel Entertainment"
   ],
-  "publishers": [],
+  "publishers": [
+   "Sega"
+  ],
   "series": [
    "Sonic the Hedgehog"
   ]
@@ -2379,6 +2697,7 @@
    "Sonic Team"
   ],
   "publishers": [
+   "Sega",
    "Softclub"
   ],
   "series": [
@@ -2455,7 +2774,9 @@
   "developers": [
    "Ubisoft Annecy"
   ],
-  "publishers": [],
+  "publishers": [
+   "Ubisoft"
+  ],
   "series": []
  },
  "stranded-deep": {
@@ -2469,7 +2790,9 @@
   "developers": [
    "BlueTwelve Studio"
   ],
-  "publishers": [],
+  "publishers": [
+   "Annapurna Interactive"
+  ],
   "series": []
  },
  "street-fighter-v": {
@@ -2480,14 +2803,22 @@
   "publishers": [
    "Capcom"
   ],
-  "series": []
+  "series": [
+   "Street Fighter"
+  ]
  },
  "streets-of-rage-4": {
   "developers": [
+   "Dotemu",
+   "Lizardcube",
    "Guard Crush Games"
   ],
-  "publishers": [],
-  "series": []
+  "publishers": [
+   "Dotemu"
+  ],
+  "series": [
+   "Streets of Rage"
+  ]
  },
  "subnautica-below-zero": {
   "developers": [
@@ -2507,7 +2838,9 @@
   "publishers": [
    "Warner Bros. Games"
   ],
-  "series": []
+  "series": [
+   "Batman: Arkham"
+  ]
  },
  "superhot": {
   "developers": [
@@ -2538,13 +2871,17 @@
   "developers": [
    "Sumo Digital"
   ],
-  "publishers": [],
+  "publishers": [
+   "Sega"
+  ],
   "series": [
    "Sonic the Hedgehog"
   ]
  },
  "teenage-mutant-ninja-turtles-the-cowabunga-collect": {
-  "developers": [],
+  "developers": [
+   "Digital Eclipse"
+  ],
   "publishers": [
    "Konami",
    "Nickelodeon",
@@ -2565,7 +2902,9 @@
   "developers": [
    "Beethoven and Dinosaur"
   ],
-  "publishers": [],
+  "publishers": [
+   "Annapurna Interactive"
+  ],
   "series": []
  },
  "the-case-of-the-golden-idol": {
@@ -2578,25 +2917,37 @@
   ]
  },
  "the-dark-pictures-anthology-house-of-ashes": {
-  "developers": [],
+  "developers": [
+   "Supermassive Games"
+  ],
   "publishers": [
    "Bandai Namco Entertainment"
   ],
-  "series": []
+  "series": [
+   "The Dark Pictures Anthology"
+  ]
  },
  "the-dark-pictures-anthology-little-hope": {
-  "developers": [],
+  "developers": [
+   "Supermassive Games"
+  ],
   "publishers": [
    "Bandai Namco Entertainment"
   ],
-  "series": []
+  "series": [
+   "The Dark Pictures Anthology"
+  ]
  },
  "the-dark-pictures-anthology-the-devil-in-me": {
-  "developers": [],
+  "developers": [
+   "Supermassive Games"
+  ],
   "publishers": [
    "Bandai Namco Entertainment"
   ],
-  "series": []
+  "series": [
+   "The Dark Pictures Anthology"
+  ]
  },
  "the-evil-within": {
   "developers": [
@@ -2623,7 +2974,9 @@
   "publishers": [
    "Sony Interactive Entertainment"
   ],
-  "series": []
+  "series": [
+   "The Last of Us"
+  ]
  },
  "the-last-of-us-part-2": {
   "developers": [
@@ -2632,7 +2985,9 @@
   "publishers": [
    "Sony Interactive Entertainment"
   ],
-  "series": []
+  "series": [
+   "The Last of Us"
+  ]
  },
  "the-last-of-us-remastered": {
   "developers": [
@@ -2641,13 +2996,17 @@
   "publishers": [
    "Sony Interactive Entertainment"
   ],
-  "series": []
+  "series": [
+   "The Last of Us"
+  ]
  },
  "the-pathless": {
   "developers": [
    "Giant Squid"
   ],
-  "publishers": [],
+  "publishers": [
+   "Annapurna Interactive"
+  ],
   "series": []
  },
  "the-persistence": {
@@ -2701,7 +3060,8 @@
    "Giant Sparrow"
   ],
   "publishers": [
-   "Sony Interactive Entertainment"
+   "Sony Interactive Entertainment",
+   "Annapurna Interactive"
   ],
   "series": []
  },
@@ -2799,9 +3159,12 @@
   "developers": [
    "Red Storm Entertainment",
    "Ubisoft Reflections",
+   "Massive Entertainment",
    "Ubisoft Annecy"
   ],
-  "publishers": [],
+  "publishers": [
+   "Ubisoft"
+  ],
   "series": []
  },
  "tomb-raider": {
@@ -2834,8 +3197,12 @@
   "developers": [
    "Nadeo"
   ],
-  "publishers": [],
-  "series": []
+  "publishers": [
+   "Ubisoft"
+  ],
+  "series": [
+   "Trackmania"
+  ]
  },
  "trek-to-yomi": {
   "developers": [
@@ -2850,8 +3217,12 @@
   "developers": [
    "RedLynx"
   ],
-  "publishers": [],
-  "series": []
+  "publishers": [
+   "Ubisoft"
+  ],
+  "series": [
+   "Trials"
+  ]
  },
  "tunic": {
   "developers": [
@@ -2864,7 +3235,9 @@
  },
  "ultros": {
   "developers": [],
-  "publishers": [],
+  "publishers": [
+   "Kepler Interactive"
+  ],
   "series": []
  },
  "uncanny-valley": {
@@ -2932,8 +3305,12 @@
   "series": []
  },
  "valiant-hearts-the-great-war": {
-  "developers": [],
-  "publishers": [],
+  "developers": [
+   "Ubisoft Montpellier"
+  ],
+  "publishers": [
+   "Ubisoft"
+  ],
   "series": [
    "Valiant Hearts"
   ]
@@ -2948,8 +3325,12 @@
   "series": []
  },
  "vanquish": {
-  "developers": [],
-  "publishers": [],
+  "developers": [
+   "PlatinumGames"
+  ],
+  "publishers": [
+   "Sega"
+  ],
   "series": []
  },
  "visage": {
@@ -2962,8 +3343,12 @@
   "series": []
  },
  "watch-dogs": {
-  "developers": [],
-  "publishers": [],
+  "developers": [
+   "Ubisoft Montreal"
+  ],
+  "publishers": [
+   "Ubisoft"
+  ],
   "series": [
    "Watch Dogs"
   ]
@@ -2979,7 +3364,9 @@
   "developers": [
    "Giant Sparrow"
   ],
-  "publishers": [],
+  "publishers": [
+   "Annapurna Interactive"
+  ],
   "series": []
  },
  "wobbly-life": {
@@ -2993,7 +3380,9 @@
   "series": []
  },
  "wolfenstein-2-the-new-colossus": {
-  "developers": [],
+  "developers": [
+   "MachineGames"
+  ],
   "publishers": [
    "Bethesda Softworks"
   ],
@@ -3006,7 +3395,9 @@
    "Team17"
   ],
   "publishers": [],
-  "series": []
+  "series": [
+   "Worms"
+  ]
  },
  "worms-rumble": {
   "developers": [
@@ -3015,7 +3406,9 @@
   "publishers": [
    "Team17"
   ],
-  "series": []
+  "series": [
+   "Worms"
+  ]
  },
  "wrc": {
   "developers": [
@@ -3024,7 +3417,9 @@
   "publishers": [
    "Electronic Arts"
   ],
-  "series": []
+  "series": [
+   "World Rally Championship"
+  ]
  },
  "wuchang-fallen-feathers": {
   "developers": [
@@ -3052,14 +3447,20 @@
   "developers": [
    "Ryu ga Gotoku Studio"
   ],
-  "publishers": [],
+  "publishers": [
+   "Sega"
+  ],
   "series": [
    "Yakuza"
   ]
  },
  "yakuza-kiwami": {
-  "developers": [],
-  "publishers": [],
+  "developers": [
+   "Sega"
+  ],
+  "publishers": [
+   "Sega"
+  ],
   "series": [
    "Yakuza"
   ]

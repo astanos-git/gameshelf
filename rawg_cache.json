@@ -1,5 +1,6 @@
 {
  "007 First Light": {
+  "checked": "2026-12-23",
   "genres": [
    "Action"
   ],
@@ -391,6 +392,7 @@
   "slug": "beyond-two-souls"
  },
  "Big Walk": {
+  "checked": "2026-12-23",
   "genres": [
    "Adventure"
   ],
@@ -596,6 +598,7 @@
   "slug": "cocoon-2"
  },
  "Cairn": {
+  "checked": "2026-12-23",
   "genres": [
    "Adventure"
   ],
@@ -916,11 +919,12 @@
   "slug": "darksiders-iii"
  },
  "Darwin's Paradox!": {
+  "checked": "2026-12-23",
   "genres": [
-   "Platformer",
-   "Adventure",
    "Action",
-   "Puzzle"
+   "Adventure",
+   "Puzzle",
+   "Platformer"
   ],
   "metacritic": null,
   "released": "2026-04-02",
@@ -2420,6 +2424,7 @@
   "slug": "metal-gear-solid-v-the-phantom-pain"
  },
  "MIO: Memories in Orbit": {
+  "checked": "2026-12-23",
   "genres": [
    "Platformer"
   ],
@@ -2428,9 +2433,10 @@
   "slug": "mio-memories-in-orbit"
  },
  "MOUSE: P.I. For Hire": {
+  "checked": "2026-12-23",
   "genres": [
-   "Indie",
-   "Action"
+   "Action",
+   "Indie"
   ],
   "metacritic": null,
   "released": "2026-04-15",
@@ -2600,6 +2606,7 @@
   "slug": "minecraft-legends"
  },
  "Mixtape": {
+  "checked": "2026-12-23",
   "genres": [
    "Adventure"
   ],
@@ -2946,6 +2953,7 @@
   "slug": "pga-tour-2k21"
  },
  "PRAGMATA": {
+  "checked": "2026-12-23",
   "genres": [
    "Action"
   ],
@@ -3089,6 +3097,7 @@
   "slug": "reverse-4"
  },
  "Resident Evil Requiem": {
+  "checked": "2026-12-23",
   "genres": [
    "Action"
   ],
@@ -3131,6 +3140,9 @@
   "metacritic": 86,
   "released": "2015-11-10",
   "slug": "rise-of-the-tomb-raider"
+ },
+ "Rivage": {
+  "tried": "2026-12-23"
  },
  "Roblox": {
   "genres": [
@@ -3431,6 +3443,15 @@
   "released": "2022-02-08",
   "slug": "sifu"
  },
+ "Silver Pines": {
+  "checked": "2026-12-23",
+  "genres": [
+   "Action"
+  ],
+  "metacritic": null,
+  "released": "2026-10-08",
+  "slug": "silver-pines"
+ },
  "Skul: The Hero Slayer": {
   "genres": [
    "Action",
@@ -3470,6 +3491,7 @@
   "slug": "valiant-hearts-the-great-war"
  },
  "Song in the Smoke Rekindled": {
+  "checked": "2026-12-23",
   "genres": [
    "Action",
    "Adventure",
@@ -3519,6 +3541,7 @@
  },
  "Spotify": {},
  "Star Wars: Tales from the Galaxy's Edge - Enhanced Edition": {
+  "checked": "2026-12-23",
   "genres": [
    "Action"
   ],
@@ -3686,6 +3709,7 @@
   "slug": "teenage-mutant-ninja-turtles-the-cowabunga-collect"
  },
  "Tenebris Somnia": {
+  "checked": "2026-12-23",
   "genres": [
    "Action"
   ],
@@ -4315,6 +4339,7 @@
   "slug": "watch-dogs"
  },
  "WILL: Follow The Light": {
+  "checked": "2026-12-23",
   "genres": [
    "Adventure"
   ],
@@ -4353,6 +4378,7 @@
   "slug": "weird-west"
  },
  "Well Dweller": {
+  "checked": "2026-12-23",
   "genres": [],
   "metacritic": null,
   "released": "2026-09-21",

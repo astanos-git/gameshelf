@@ -90,10 +90,11 @@
   "v": 2
  },
  "Big Walk": {
-  "checked": "2026-09-29",
-  "score": 75,
+  "checked": "2026-12-23",
+  "score": 91,
   "title": "Big Walk",
-  "v": 2
+  "v": 4,
+  "year": "2026"
  },
  "BioShock Infinite : Legacy Edition": {
   "checked": "2026-12-10",
@@ -672,6 +673,11 @@
   "title": "Resident Evil Requiem",
   "v": 4
  },
+ "Rivage": {
+  "checked": "2026-12-23",
+  "v": 4,
+  "year": null
+ },
  "Roblox": {
   "checked": "2026-12-01",
   "title": "Roblox",
@@ -724,6 +730,13 @@
   "score": 81,
   "title": "Senua's Saga: Hellblade II",
   "v": 4
+ },
+ "Silver Pines": {
+  "checked": "2026-12-23",
+  "score": 86,
+  "title": "Silver Pines",
+  "v": 4,
+  "year": "2026"
  },
  "Skul: The Hero Slayer": {
   "checked": "2026-12-01",
