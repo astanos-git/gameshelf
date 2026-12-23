@@ -1,3 +1,4 @@
 psnawp==3.0.3
 requests>=2.31
 howlongtobeatpy==1.0.24
+pillow

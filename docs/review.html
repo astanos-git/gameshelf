@@ -183,21 +183,25 @@ function delta(now, before) {
 }
 
 /* The year's poster. Covers: most played first (by hours, then trophies when PSN gives no hours) */
+const posterGames = s => [...new Set([...s.byHours.filter(g => s.hoursOf(g) > 0), ...s.byTrophies])].filter(g => g.image);
+const posterLine = (s, goty) => `${year === THIS_YEAR ? "Your year so far" : "Your year"}: ${s.played.length} game${s.played.length > 1 ? "s" : ""}${goty ? `. ${s.hoursOf(goty) > 0 ? "Most played" : "Most trophies"}: ${goty.name}` : ""}.`;
+const platMonths = s => { const n = Array(12).fill(0); for (const p of s.platList) n[new Date(p.at).getMonth()]++; return n; };
+const thirdStat = s => s.hours >= 1 ? [fmt(s.hours), "Hours (est.)"] : [String(s.finished.length), "Finished"];
 function poster(s, prev, goty) {
-  const rank = [...new Set([goty, ...s.byHours.filter(g => s.hoursOf(g) > 0), ...s.byTrophies])].filter(g => g?.image);
+  const rank = posterGames(s);
   const n = rank.length >= 7 ? 7 : rank.length >= 3 ? 3 : 0;
   const wall = n ? `<div class="wall w${n}">${rank.slice(0, n).map(g => `<a href="index.html?game=${encodeURIComponent("g:" + g.name)}" aria-label="${esc(g.name)}"><img src="${esc(g.image)}" alt="" onerror="this.remove()"></a>`).join("")}</div>` : "";
   const now = year === THIS_YEAR ? new Date().getMonth() : 11, max = Math.max(...s.months), best = s.months.indexOf(max);
-  const plats = Array(12).fill(0); for (const p of s.platList) plats[new Date(p.at).getMonth()]++;
+  const plats = platMonths(s), [n3, l3] = thirdStat(s);
   const bars = max ? `<ol class="mbars" aria-label="Trophies per month">${s.months.map((v, i) => `<li style="--m:${i}" class="${[plats[i] && "plat", i === best && "top", i > now && "later"].filter(Boolean).join(" ")}" aria-label="${MONTHS[i]}: ${i > now ? "to come" : `${v} trophies${plats[i] ? `, ${plats[i]} platinum${plats[i] > 1 ? "s" : ""}` : ""}`}">
       <span class="col">${plats[i] ? platIcon(14) : ""}${i === best ? `<span class="n num">${v}</span>` : ""}<i style="height:${v ? Math.max(4, Math.round(v / max * 52)) : 2}px"></i></span><span aria-hidden="true">${MONTHS[i][0]}</span></li>`).join("")}</ol>
       <p class="key">Trophies per month${s.platList.length ? " (cup = platinum)" : ""}</p>` : "";
   return `<section class="hero">${wall}<div class="hero-in">
-      <div><h1>${year}</h1><p class="line">${year === THIS_YEAR ? "Your year so far" : "Your year"}: ${s.played.length} game${s.played.length > 1 ? "s" : ""}${goty ? `. ${s.hoursOf(goty) > 0 ? "Most played" : "Most trophies"}: ${esc(goty.name)}` : ""}.</p></div>
+      <div><h1>${year}</h1><p class="line">${esc(posterLine(s, goty))}</p></div>
       <div class="big3">
         <div><b class="num">${fmt(s.trophies)}</b><span>Trophies</span>${delta(s.trophies, prev.trophies)}</div>
         <div><b class="num">${s.plats}</b><span>Platinum${s.plats === 1 ? "" : "s"}</span>${delta(s.plats, prev.plats)}</div>
-        ${s.hours >= 1 ? `<div><b class="num">${fmt(s.hours)}</b><span>Hours (est.)</span>${delta(s.hours, prev.hours)}</div>` : `<div><b class="num">${s.finished.length}</b><span>Finished</span></div>`}
+        <div><b class="num">${n3}</b><span>${l3}</span>${s.hours >= 1 ? delta(s.hours, prev.hours) : ""}</div>
       </div>${bars}</div></section>`;
 }
 
@@ -211,7 +215,6 @@ function render() {
   const topGenre = Object.entries(s.genres).sort((a, b) => b[1] - a[1])[0];
   const busiest = s.days.reduce((a, b) => (b[1] > (a?.[1] || 0) ? b : a), null);
   const who = persona(s);
-  const line = `${s.played.length} games, ${fmt(s.trophies)} trophies${s.plats ? ` and ${s.plats} platinum${s.plats > 1 ? "s" : ""}` : ""}. ${goty ? `${s.hoursOf(goty) > 0 ? "Most played" : "Most trophies"}: ${goty.name}.` : ""}`;
   const cards = [
     s.byTrophies[0] && ["Most trophies", s.byTrophies[0].name, `${s.trophiesOf(s.byTrophies[0])} trophies`],
     s.rare && ["Rarest trophy", s.rare.n, `${s.rare.game} · ${s.rare.r}% of players`],
@@ -223,7 +226,8 @@ function render() {
     who && [who[0], "", who[1]],
     ["Started · finished", `${s.started} · ${s.finished.length}`, "new games started · games finished"],
   ].filter(Boolean);
-  SHARE = { year, s, goty, line, cards: cards.filter(c => c[1]).slice(0, 4) };
+  SHARE = { year, s, goty };
+  const mine = SHARE; (window.requestIdleCallback || setTimeout)(() => { if (SHARE === mine) mine.art ||= shareArt(mine); });   // ready before you tap Share (iPhone only allows sharing right after a tap)
   $("page").innerHTML = `
     ${poster(s, prev, goty)}
     <div class="share-row"><button class="btn primary" id="shareBtn">Share as image</button><span class="note" id="shareNote"></span></div>
@@ -238,46 +242,51 @@ function render() {
     ${goalsBlock(s)}`;
 }
 
-/* ---------- Share as image: a 1080×1350 card drawn on a canvas, sent to the share sheet (or downloaded) ---------- */
-let SHARE = null;
-
-function loadImg(url) {
-  return new Promise(res => { if (!url) return res(null); const im = new Image(); im.crossOrigin = "anonymous";
-    const t = setTimeout(() => res(null), 4000); im.onload = () => { clearTimeout(t); res(im); }; im.onerror = () => { clearTimeout(t); res(null); }; im.src = url; });
+/* ---------- Share as image: the poster above, drawn on a canvas (1080 wide) and sent to the share sheet, or downloaded.
+   Covers come from covers/ (small copies made by covers.py): PlayStation's own images can't be exported from a web page. ---------- */
+let SHARE = null, COVERS = null;
+const loadImg = url => new Promise(res => { const im = new Image(), t = setTimeout(() => res(null), 6000);
+  im.onload = () => { clearTimeout(t); res(im); }; im.onerror = () => { clearTimeout(t); res(null); }; im.src = url; });
+async function shareArt({ s }) {
+  try { COVERS ||= await (await fetch("covers.json", { cache: "no-cache" })).json(); } catch { COVERS = null; }
+  const names = posterGames(s).map(g => COVERS?.[g.name]).filter(Boolean).slice(0, 7);
+  const cup = "data:image/svg+xml," + encodeURIComponent(platIcon(64).replace("<svg", '<svg xmlns="http://www.w3.org/2000/svg"'));
+  const [cupImg, ...covers] = await Promise.all([loadImg(cup), ...names.map(f => loadImg(`covers/${f}`))]);
+  return { cupImg, covers: covers.filter(Boolean) };
 }
-function drawCard(cover) {
-  const { year, s, goty, line, cards } = SHARE, W = 1080, H = 1350, c = document.createElement("canvas"); c.width = W; c.height = H;
-  const x = c.getContext("2d"), D = '"Barlow Condensed", "Arial Narrow", sans-serif', Bd = '"IBM Plex Sans", system-ui, sans-serif', P = 80;
-  x.fillStyle = "#10204a"; x.fillRect(0, 0, W, H);
-  x.strokeStyle = "rgba(93,143,201,.35)"; x.lineWidth = 70; x.beginPath(); x.arc(W - 40, 60, 260, 0, Math.PI * 2); x.stroke();
-  x.fillStyle = "#a9b6d6"; x.font = `600 30px ${Bd}`; x.letterSpacing = "6px";
-  x.fillText((year === THIS_YEAR ? "MY YEAR SO FAR ON PLAYSTATION" : "MY YEAR ON PLAYSTATION"), P, 120); x.letterSpacing = "0px";
-  x.fillStyle = "#f2f5fb"; x.font = `800 300px ${D}`; x.fillText(year, P - 8, 400);
-  x.font = `400 38px ${Bd}`; wrap(x, line, W - 2 * P, 3).forEach((l, i) => x.fillText(l, P, 480 + i * 52));
-  const stats = [[fmt(s.trophies), "TROPHIES"], [String(s.plats), "PLATINUMS"], [fmt(s.hours), "HOURS (EST.)"]];
-  stats.forEach(([v, l], i) => { const sx = P + i * 320; x.fillStyle = "#f2f5fb"; x.font = `700 120px ${D}`; x.fillText(v, sx, 720);
-    x.fillStyle = "#a9b6d6"; x.font = `600 24px ${Bd}`; x.letterSpacing = "4px"; x.fillText(l, sx, 760); x.letterSpacing = "0px"; });
-  if (goty) {
-    const gy = 820, gh = 230; x.fillStyle = "rgba(255,255,255,.08)"; x.beginPath(); x.roundRect(P, gy, W - 2 * P, gh, 24); x.fill();
-    let tx = P + 36;
-    if (cover) { x.save(); x.beginPath(); x.roundRect(P + 30, gy + 30, 170, 170, 16); x.clip(); x.drawImage(cover, P + 30, gy + 30, 170, 170); x.restore(); tx = P + 230; }
-    x.fillStyle = "#8fb8ea"; x.font = `600 24px ${Bd}`; x.letterSpacing = "4px"; x.fillText("GAME OF THE YEAR", tx, gy + 62); x.letterSpacing = "0px";
-    x.fillStyle = "#f2f5fb"; x.font = `700 64px ${D}`; const nl = wrap(x, goty.name, W - P - tx - 30, 2); nl.forEach((l, i) => x.fillText(l, tx, gy + 128 + i * 62));
-    x.fillStyle = "#a9b6d6"; x.font = `400 28px ${Bd}`; x.fillText(`~${fmt(s.hoursOf(goty))} h · ${s.trophiesOf(goty)} trophies`, tx, gy + (nl.length > 1 ? 210 : 172));
-  }
-  cards.forEach(([l, b, sub], i) => { const cx = P + (i % 2) * ((W - 2 * P) / 2 + 10), cy = 1105 + Math.floor(i / 2) * 92;
-    x.fillStyle = "#a9b6d6"; x.font = `600 20px ${Bd}`; x.letterSpacing = "3px"; x.fillText(l.toUpperCase(), cx, cy); x.letterSpacing = "0px";
-    x.fillStyle = "#f2f5fb"; x.font = `600 40px ${D}`; x.fillText(wrap(x, b, (W - 2 * P) / 2 - 30, 1)[0], cx, cy + 46); });
-  x.fillStyle = "#a9b6d6"; x.font = `400 24px ${Bd}`; x.fillText(`${DATA.profile?.online_id || ""} · Game Shelf`, P, H - 36);
+function drawCard({ covers, cupImg }) {
+  const { year, s, goty } = SHARE, W = 1080, P = 64, U = W / 6, D = '"Barlow Condensed", "Arial Narrow", sans-serif', Bd = '"IBM Plex Sans", system-ui, sans-serif';
+  // cells of the cover wall in sixths of the width: x, y, size
+  const cells = covers.length >= 7 ? [[0, 0, 3], [3, 0, 2], [5, 0, 1], [5, 1, 1], [3, 2, 1], [4, 2, 1], [5, 2, 1]] : covers.length >= 3 ? [[0, 0, 2], [2, 0, 2], [4, 0, 2]] : [];
+  const wallH = cells.length ? (cells.length === 7 ? 3 : 2) * U : 200, H = wallH + 810, c = document.createElement("canvas"); c.width = W; c.height = H;
+  const x = c.getContext("2d"), bg = "#10204a", fg = "#f2f5fb", muted = "#a9b6d6";
+  x.fillStyle = bg; x.fillRect(0, 0, W, H);
+  cells.forEach(([cx, cy, n], i) => { const im = covers[i], z = n * U - 5, m = Math.min(im.width, im.height);
+    x.drawImage(im, (im.width - m) / 2, (im.height - m) / 2, m, m, cx * U + (cx ? 5 : 0), cy * U + (cy ? 5 : 0), z + (cx ? 0 : 5), z + (cy ? 0 : 5)); });
+  if (cells.length) { const f = x.createLinearGradient(0, wallH * .45, 0, wallH); f.addColorStop(0, "rgba(16,32,74,0)"); f.addColorStop(.55, "rgba(16,32,74,.7)"); f.addColorStop(1, bg); x.fillStyle = f; x.fillRect(0, wallH * .45, W, wallH * .55 + 2); }
+  let y = wallH + 130;
+  x.fillStyle = fg; x.font = `800 390px ${D}`; x.fillText(year, P - 10, y);
+  x.font = `400 42px ${Bd}`; const mine = posterLine(s, goty).replace(/^Your/, "My"), lines = wrap(x, mine, W - 2 * P, 2);
+  lines.forEach((l, i) => x.fillText(l, P, y + 84 + i * 56));
+  y += 295;
+  [[fmt(s.trophies), "Trophies"], [String(s.plats), `Platinum${s.plats === 1 ? "" : "s"}`], thirdStat(s)].forEach(([v, l], i) => { const sx = P + i * 326;
+    x.fillStyle = fg; x.font = `700 124px ${D}`; x.fillText(v, sx, y); x.fillStyle = muted; x.font = `400 34px ${Bd}`; x.fillText(l, sx, y + 48); });
+  const max = Math.max(...s.months), best = s.months.indexOf(max), plats = platMonths(s), now = year === THIS_YEAR ? new Date().getMonth() : 11, base = H - 134, gap = 14, bw = (W - 2 * P - 11 * gap) / 12;
+  if (max) s.months.forEach((v, i) => { const bx = P + i * (bw + gap), h = i > now || !v ? 5 : Math.max(12, v / max * 118); let ty = base - h - 12;
+    x.fillStyle = plats[i] ? "#8fb8ea" : i > now ? "rgba(242,245,251,.15)" : "rgba(242,245,251,.3)"; x.beginPath(); x.roundRect(bx, base - h, bw, h, Math.min(10, h / 2)); x.fill();
+    x.textAlign = "center";
+    if (i === best) { x.fillStyle = fg; x.font = `600 38px ${D}`; x.fillText(v, bx + bw / 2, ty); ty -= 36; }
+    if (plats[i] && cupImg) x.drawImage(cupImg, bx + bw / 2 - 19, ty - 32, 38, 38);
+    x.fillStyle = i === best ? fg : muted; x.font = `${i === best ? 600 : 400} 30px ${Bd}`; x.fillText(MONTHS[i][0], bx + bw / 2, base + 42); x.textAlign = "left"; });
+  x.fillStyle = muted; x.font = `400 28px ${Bd}`; x.fillText(max ? `Trophies per month${s.platList.length ? " (cup = platinum)" : ""}` : "", P, H - 34);
+  x.textAlign = "right"; x.fillText([DATA.profile?.online_id, "Game Shelf"].filter(Boolean).join(" · "), W - P, H - 34); x.textAlign = "left";
   return c;
 }
 async function shareImage() {
   if (!SHARE) return;
   const btn = $("shareBtn"), note = $("shareNote"); btn.disabled = true; note.textContent = "Preparing…";
-  try { await Promise.all(['800 300px "Barlow Condensed"', '700 64px "Barlow Condensed"', '400 38px "IBM Plex Sans"', '600 30px "IBM Plex Sans"'].map(f => document.fonts.load(f))); } catch {}
-  let canvas = drawCard(await loadImg(SHARE.goty?.image)), blob;
-  try { blob = await new Promise(r => canvas.toBlob(r, "image/png")); } catch { blob = null; }
-  if (!blob) { canvas = drawCard(null); blob = await new Promise(r => canvas.toBlob(r, "image/png")); }   // cover blocked by the image server
+  try { await Promise.all(['800 390px "Barlow Condensed"', '700 124px "Barlow Condensed"', '600 38px "Barlow Condensed"', '400 42px "IBM Plex Sans"', '600 30px "IBM Plex Sans"'].map(f => document.fonts.load(f))); } catch {}
+  const canvas = drawCard(await (SHARE.art ||= shareArt(SHARE))), blob = await new Promise(r => canvas.toBlob(r, "image/png"));
   const file = new File([blob], `game-shelf-${SHARE.year}.png`, { type: "image/png" });
   note.textContent = "";
   try {

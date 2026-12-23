@@ -71,6 +71,8 @@ When PlayStation's servers refuse a request (it happens now and then), the refre
 
 The Metacritic score in a game's sheet links to its Metacritic page (`mclinks.py`, page ids from Wikidata, matched on the title). When there's no sure match, it opens Metacritic's search for the name.
 
+The year poster on Review shows the most played games of the year; **Share as image** draws the same poster. It uses small cover copies in `docs/covers/` (made by `covers.py` at each refresh), because PlayStation's image server doesn't allow exporting its pictures from a web page.
+
 Wikidata (Metacritic gaps, series and studios) is asked once a week, or when your library changes, instead of on every refresh.
 
 

@@ -78,6 +78,11 @@ jobs:
           PY
           )
           if [ -n "$names" ]; then echo "Just started, no guide info yet: $names"; python difficulty.py --only "$names" --minutes 3; fi
+      - name: Cover copies for the year posters
+        if: steps.need.outputs.go == 'yes'
+        continue-on-error: true
+        timeout-minutes: 4
+        run: python covers.py
       - name: Metacritic pages
         if: steps.need.outputs.go == 'yes'
         continue-on-error: true
