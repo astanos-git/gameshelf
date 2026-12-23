@@ -21,24 +21,41 @@
 .wrapped-link b { display: block; font: 700 22px var(--display); }
 .wrapped-link small { color: rgba(244,246,252,.78); font-size: 13px; }
 .wl-play { width: 44px; height: 44px; border-radius: 50%; background: #f4f6fc; color: #2a1b6e; display: grid; place-items: center; font-size: 16px; padding-left: 3px; }
-/* Layout: tabs → year chips → poster hero (giant year + headline numbers) → game of the year → cards grid → platinums */
+/* Layout: tabs → year chips → poster (covers, giant year, totals, months) → game of the year → cards grid → platinums */
 .years { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; }
 h3 { font-family: var(--display); }
 
-/* The poster: the one bold moment on the page */
-.hero { background: var(--hero); color: var(--hero-fg); border-radius: 18px; padding: 22px 20px 20px; display: grid; gap: 14px; overflow: hidden; position: relative; }
-.hero::after { content: ""; position: absolute; right: -40px; top: -40px; width: 220px; height: 220px; border-radius: 50%;
-  border: 22px solid color-mix(in srgb, var(--plat) 35%, transparent); pointer-events: none; }
-.hero .kicker { font: 600 13px var(--body); color: var(--hero-muted); }
-.hero h1 { font-size: clamp(88px, 26vw, 168px); line-height: .82; font-weight: 800; letter-spacing: -.01em; }
-.hero .line { font-size: 17px; max-width: 34ch; color: var(--hero-fg); position: relative; z-index: 1; }
-.big4 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px 16px; position: relative; z-index: 1; }
-.big4 div { display: grid; min-width: 0; }
-.big4 b { font: 700 38px/1 var(--display); }
-.big4 span { font-size: 12.5px; color: var(--hero-muted); }
-.big4 em { font: 500 12px var(--mono); font-style: normal; }
-.big4 em.up { color: #8fe39b; } .big4 em.down { color: #ffb0a4; }
-@media (max-width: 480px) { .big4 { grid-template-columns: 1fr 1fr; } }
+/* The poster: the year's covers sized by time played, the year standing on them, three totals, trophies month by month */
+.hero { background: var(--hero); color: var(--hero-fg); border-radius: 18px; overflow: hidden; }
+.wall { display: grid; grid-template-columns: repeat(6, 1fr); gap: 2px; position: relative; }
+.wall::after { content: ""; position: absolute; inset: 45% 0 -1px; background: linear-gradient(to bottom, transparent, color-mix(in srgb, var(--hero) 70%, transparent) 55%, var(--hero)); pointer-events: none; }
+.wall a { display: block; aspect-ratio: 1; min-width: 0; overflow: hidden; background: rgba(255,255,255,.08); }
+.wall a:focus-visible { outline: 3px solid var(--hero-fg); outline-offset: -3px; }
+.wall img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.wall.w7 a:nth-child(1) { grid-column: span 3; grid-row: span 3; } .wall.w7 a:nth-child(2) { grid-column: span 2; grid-row: span 2; }
+.wall.w3 a { grid-column: span 2; }
+.hero-in { padding: 20px; display: grid; gap: 20px; }
+.wall + .hero-in { margin-top: -78px; position: relative; pointer-events: none; }
+.hero h1 { font-size: clamp(104px, 32vw, 176px); line-height: .8; font-weight: 800; letter-spacing: -.015em; }
+.hero .line { font-size: 17px; line-height: 1.4; max-width: 34ch; margin: 14px 0 0; text-wrap: pretty; }
+.big3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.big3 div { display: grid; min-width: 0; align-content: start; gap: 2px; }
+.big3 b { font: 700 40px/1 var(--display); }
+.big3 span { font-size: 13px; color: var(--hero-muted); }
+.big3 em { font: 500 12px var(--body); }
+.big3 em.up { color: #8fe39b; } .big3 em.down { color: #ffb0a4; }
+.mbars { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(12, 1fr); gap: 4px; }
+.mbars li { display: grid; grid-template-rows: 88px auto; gap: 6px; text-align: center; font-size: 12px; color: var(--hero-muted); min-width: 0; }
+.mbars .col { display: flex; flex-direction: column; justify-content: flex-end; align-items: center; gap: 3px; }
+.mbars i { display: block; width: 100%; border-radius: 4px; background: color-mix(in srgb, var(--hero-fg) 30%, transparent); transform-origin: bottom; }
+.mbars .plat i { background: #8fb8ea; }
+.mbars .top { color: var(--hero-fg); font-weight: 600; }
+.mbars .n { font: 600 14px/1 var(--display); color: var(--hero-fg); }
+.mbars svg { display: block; width: 14px; height: 14px; }
+.mbars .later i { height: 2px !important; opacity: .5; }
+.hero .key { margin: -10px 0 0; font-size: 13px; color: var(--hero-muted); }
+@media (prefers-reduced-motion: no-preference) { .mbars i { animation: rise .5s cubic-bezier(.2,.7,.2,1) backwards; animation-delay: calc(var(--m) * 25ms); } @keyframes rise { from { transform: scaleY(0); } } }
+@media (min-width: 640px) { .wall { max-height: 420px; overflow: hidden; } }
 
 .goty { background: var(--surface); border-radius: var(--radius); padding: 14px; display: grid; grid-template-columns: 120px 1fr; gap: 16px; align-items: center; }
 .goty .cover { width: 120px; height: 120px; border-radius: 12px; font-size: 32px; }
@@ -161,7 +178,27 @@ const THIS_YEAR = String(new Date().getFullYear());
 function delta(now, before) {
   if (!before || year === THIS_YEAR) return "";   // a year still in progress can't be compared fairly
   const p = Math.round(100 * (now - before) / before);
+  if (p > 999) return "";
   return p === 0 ? `<em>same as last year</em>` : `<em class="${p > 0 ? "up" : "down"}">${p > 0 ? "+" : ""}${p}% vs ${+year - 1}</em>`;
+}
+
+/* The year's poster. Covers: most played first (by hours, then trophies when PSN gives no hours) */
+function poster(s, prev, goty) {
+  const rank = [...new Set([goty, ...s.byHours.filter(g => s.hoursOf(g) > 0), ...s.byTrophies])].filter(g => g?.image);
+  const n = rank.length >= 7 ? 7 : rank.length >= 3 ? 3 : 0;
+  const wall = n ? `<div class="wall w${n}">${rank.slice(0, n).map(g => `<a href="index.html?game=${encodeURIComponent("g:" + g.name)}" aria-label="${esc(g.name)}"><img src="${esc(g.image)}" alt="" onerror="this.remove()"></a>`).join("")}</div>` : "";
+  const now = year === THIS_YEAR ? new Date().getMonth() : 11, max = Math.max(...s.months), best = s.months.indexOf(max);
+  const plats = Array(12).fill(0); for (const p of s.platList) plats[new Date(p.at).getMonth()]++;
+  const bars = max ? `<ol class="mbars" aria-label="Trophies per month">${s.months.map((v, i) => `<li style="--m:${i}" class="${[plats[i] && "plat", i === best && "top", i > now && "later"].filter(Boolean).join(" ")}" aria-label="${MONTHS[i]}: ${i > now ? "to come" : `${v} trophies${plats[i] ? `, ${plats[i]} platinum${plats[i] > 1 ? "s" : ""}` : ""}`}">
+      <span class="col">${plats[i] ? platIcon(14) : ""}${i === best ? `<span class="n num">${v}</span>` : ""}<i style="height:${v ? Math.max(4, Math.round(v / max * 52)) : 2}px"></i></span><span aria-hidden="true">${MONTHS[i][0]}</span></li>`).join("")}</ol>
+      <p class="key">Trophies per month${s.platList.length ? " (cup = platinum)" : ""}</p>` : "";
+  return `<section class="hero">${wall}<div class="hero-in">
+      <div><h1>${year}</h1><p class="line">${year === THIS_YEAR ? "Your year so far" : "Your year"}: ${s.played.length} game${s.played.length > 1 ? "s" : ""}${goty ? `. ${s.hoursOf(goty) > 0 ? "Most played" : "Most trophies"}: ${esc(goty.name)}` : ""}.</p></div>
+      <div class="big3">
+        <div><b class="num">${fmt(s.trophies)}</b><span>Trophies</span>${delta(s.trophies, prev.trophies)}</div>
+        <div><b class="num">${s.plats}</b><span>Platinum${s.plats === 1 ? "" : "s"}</span>${delta(s.plats, prev.plats)}</div>
+        ${s.hours >= 1 ? `<div><b class="num">${fmt(s.hours)}</b><span>Hours (est.)</span>${delta(s.hours, prev.hours)}</div>` : `<div><b class="num">${s.finished.length}</b><span>Finished</span></div>`}
+      </div>${bars}</div></section>`;
 }
 
 function render() {
@@ -174,7 +211,7 @@ function render() {
   const topGenre = Object.entries(s.genres).sort((a, b) => b[1] - a[1])[0];
   const busiest = s.days.reduce((a, b) => (b[1] > (a?.[1] || 0) ? b : a), null);
   const who = persona(s);
-  const line = `${s.played.length} games, ${fmt(s.trophies)} trophies${s.plats ? ` and ${s.plats} platinum${s.plats > 1 ? "s" : ""}` : ""}. ${goty ? `Most of it spent in ${goty.name}.` : ""}`;
+  const line = `${s.played.length} games, ${fmt(s.trophies)} trophies${s.plats ? ` and ${s.plats} platinum${s.plats > 1 ? "s" : ""}` : ""}. ${goty ? `${s.hoursOf(goty) > 0 ? "Most played" : "Most trophies"}: ${goty.name}.` : ""}`;
   const cards = [
     s.byTrophies[0] && ["Most trophies", s.byTrophies[0].name, `${s.trophiesOf(s.byTrophies[0])} trophies`],
     s.rare && ["Rarest trophy", s.rare.n, `${s.rare.game} · ${s.rare.r}% of players`],
@@ -188,16 +225,7 @@ function render() {
   ].filter(Boolean);
   SHARE = { year, s, goty, line, cards: cards.filter(c => c[1]).slice(0, 4) };
   $("page").innerHTML = `
-    <section class="hero">
-      <span class="kicker">${year === THIS_YEAR ? "Your year so far on PlayStation" : "Your year on PlayStation"}</span>
-      <h1>${year}</h1>
-      <p class="line">${esc(line)}</p>
-      <div class="big4">
-        <div><b class="num">${fmt(s.trophies)}</b><span>Trophies</span>${delta(s.trophies, prev.trophies)}</div>
-        <div><b class="num">${s.plats}</b><span>Platinums</span>${delta(s.plats, prev.plats)}</div>
-        <div><b class="num">${fmt(s.hours)}</b><span>Hours (est.)</span>${delta(s.hours, prev.hours)}</div>
-      </div>
-    </section>
+    ${poster(s, prev, goty)}
     <div class="share-row"><button class="btn primary" id="shareBtn">Share as image</button><span class="note" id="shareNote"></span></div>
     ${goty ? `<section class="goty"><span class="cover">${pic(goty.image, goty.name)}</span>
       <div><span class="eyebrow">Your game of the year</span><h2>${esc(goty.name)}</h2>
