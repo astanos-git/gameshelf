@@ -214,6 +214,7 @@
      "r": 3.3,
      "h": null,
      "p": "14/25",
+     "d": "Collect all Shellphones.",
      "pct": 56
     },
     {
@@ -222,6 +223,7 @@
      "r": 3.1,
      "h": null,
      "p": "7/15",
+     "d": "Collect the complete story of the Murkle.",
      "pct": 47
     },
     {
@@ -230,6 +232,7 @@
      "r": 3.2,
      "h": null,
      "p": "8/21",
+     "d": "Collect all clay figurines.",
      "pct": 38
     }
    ]
@@ -2521,6 +2524,7 @@
      "r": 5.4,
      "h": true,
      "p": "12/13",
+     "d": null,
      "pct": 92
     },
     {
@@ -2529,6 +2533,7 @@
      "r": 3.1,
      "h": true,
      "p": "16/19",
+     "d": null,
      "pct": 84
     },
     {
@@ -2537,6 +2542,7 @@
      "r": 14.5,
      "h": true,
      "p": "8/11",
+     "d": null,
      "pct": 73
     }
    ]
@@ -3071,6 +3077,7 @@
      "r": 4.5,
      "h": null,
      "p": "21/25",
+     "d": "Kill 25 Airborne Rangers",
      "pct": 84
     },
     {
@@ -3079,6 +3086,7 @@
      "r": 2.8,
      "h": null,
      "p": "2/4",
+     "d": "Find 80% of the hidden locations in the Investigations Sector",
      "pct": 50
     },
     {
@@ -3087,6 +3095,7 @@
      "r": 4.4,
      "h": null,
      "p": "22/50",
+     "d": "Kill 50 enemies with Surge",
      "pct": 44
     }
    ]
@@ -4974,6 +4983,7 @@
      "r": 23.5,
      "h": true,
      "p": "7/8",
+     "d": null,
      "pct": 88
     },
     {
@@ -4982,6 +4992,7 @@
      "r": 7.8,
      "h": true,
      "p": "21/32",
+     "d": null,
      "pct": 66
     },
     {
@@ -4990,6 +5001,7 @@
      "r": 22.8,
      "h": null,
      "p": "22/34",
+     "d": "Find all kodama",
      "pct": 65
     }
    ]
@@ -5629,6 +5641,7 @@
      "r": 2.4,
      "h": true,
      "p": "1/5",
+     "d": null,
      "pct": 20
     }
    ]
@@ -9087,6 +9100,7 @@
      "r": 9.3,
      "h": null,
      "p": "12/18",
+     "d": "Collect all the Lorestangir.",
      "pct": 67
     },
     {
@@ -9095,6 +9109,7 @@
      "r": 8.5,
      "h": null,
      "p": "4/17",
+     "d": "Reveal secret paths behind hidden faces.",
      "pct": 24
     }
    ]
@@ -9962,6 +9977,7 @@
      "r": 8.9,
      "h": null,
      "p": "20/25",
+     "d": "Acquire all Glyphs of each Lymbic Sphere",
      "pct": 80
     },
     {
@@ -9970,6 +9986,7 @@
      "r": 11.7,
      "h": null,
      "p": "8/10",
+     "d": "Acquire 10 Relics",
      "pct": 80
     },
     {
@@ -9978,6 +9995,7 @@
      "r": 3.7,
      "h": null,
      "p": "19/43",
+     "d": "Resolve all Mysteries",
      "pct": 44
     }
    ]
@@ -14480,6 +14498,7 @@
      "r": 8.4,
      "h": null,
      "p": "12/13",
+     "d": "Find all Nursery Rhyme dolls",
      "pct": 92
     },
     {
@@ -14488,6 +14507,7 @@
      "r": 7.6,
      "h": null,
      "p": "32/43",
+     "d": "Find all Cult Stashes and Lunch Boxes",
      "pct": 74
     },
     {
@@ -14496,6 +14516,7 @@
      "r": 7.4,
      "h": null,
      "p": "8/14",
+     "d": "Find all the Charms",
      "pct": 57
     }
    ]
@@ -17027,6 +17048,7 @@
      "r": 11.3,
      "h": null,
      "p": "11/50",
+     "d": "Discovered 50 locations.",
      "pct": 22
     },
     {
@@ -17035,6 +17057,7 @@
      "r": 8.3,
      "h": null,
      "p": "7/50",
+     "d": "Earned the affections of 50 people.",
      "pct": 14
     },
     {
@@ -17043,6 +17066,7 @@
      "r": 9.6,
      "h": null,
      "p": "9/80",
+     "d": "Collected 80 Seeker's Tokens.",
      "pct": 11
     }
    ]
@@ -17681,6 +17705,7 @@
      "r": 28.6,
      "h": true,
      "p": "1/5",
+     "d": null,
      "pct": 20
     },
     {
@@ -17689,6 +17714,7 @@
      "r": 45.4,
      "h": true,
      "p": "1/10",
+     "d": null,
      "pct": 10
     }
    ]
@@ -18100,6 +18126,7 @@
      "r": 3.9,
      "h": null,
      "p": "9/10",
+     "d": "Open all the secret chests",
      "pct": 90
     },
     {
@@ -18108,6 +18135,7 @@
      "r": 5.2,
      "h": null,
      "p": "6/7",
+     "d": "Find all feathers",
      "pct": 86
     },
     {
@@ -18116,6 +18144,7 @@
      "r": 6.7,
      "h": null,
      "p": "4/5",
+     "d": "Find all flowers",
      "pct": 80
     }
    ]
@@ -19540,6 +19569,7 @@
      "r": 2.5,
      "h": null,
      "p": "570/603",
+     "d": "Complete all collections",
      "pct": 95
     },
     {
@@ -19548,6 +19578,7 @@
      "r": 3.7,
      "h": null,
      "p": "33/36",
+     "d": "Spend all Talent Points",
      "pct": 92
     },
     {
@@ -19556,6 +19587,7 @@
      "r": 4.3,
      "h": null,
      "p": "9/12",
+     "d": "Breed every type of beast",
      "pct": 75
     }
    ]
@@ -20419,6 +20451,7 @@
      "r": 2.3,
      "h": null,
      "p": "3/6",
+     "d": "Completed all Legendary Climbs",
      "pct": 50
     },
     {
@@ -20427,6 +20460,7 @@
      "r": 0.6,
      "h": null,
      "p": "41/111",
+     "d": "Shot all Warning Beacons in Horizon Call of the Mountain",
      "pct": 37
     },
     {
@@ -20435,6 +20469,7 @@
      "r": 0.6,
      "h": null,
      "p": "7/20",
+     "d": "Found all Lore Collectibles in Horizon Call of the Mountain",
      "pct": 35
     }
    ]
@@ -20661,6 +20696,7 @@
      "r": 7.0,
      "h": null,
      "p": "171/200",
+     "d": "Defeat a total of 200 Visitors using Quick Purge.",
      "pct": 86
     },
     {
@@ -20669,6 +20705,7 @@
      "r": 7.0,
      "h": null,
      "p": "718850/1000000",
+     "d": "Spend a total of 1,000,000 meika.",
      "pct": 72
     },
     {
@@ -20677,6 +20714,7 @@
      "r": 13.4,
      "h": null,
      "p": "28/50",
+     "d": "Defeat a total of 50 Visitors using the bow.",
      "pct": 56
     }
    ]
@@ -21198,6 +21236,7 @@
      "r": 36.3,
      "h": null,
      "p": "5/30",
+     "d": "Climbing and going across the environment allows you to control the flow of the fight.",
      "pct": 17
     },
     {
@@ -21206,6 +21245,7 @@
      "r": 35.1,
      "h": null,
      "p": "3/30",
+     "d": "Anything can be a weapon, so keep using your environment to your advantage. All is fair in such fights! (Ignored in training mode.)",
      "pct": 10
     }
    ]
@@ -25265,6 +25305,7 @@
      "r": 3.0,
      "h": null,
      "p": "8/9",
+     "d": "Find all of Gerald's secret spots.",
      "pct": 89
     },
     {
@@ -25273,6 +25314,7 @@
      "r": 4.5,
      "h": null,
      "p": "41/50",
+     "d": "Earn Gold on the scoreboard in 50 different levels!",
      "pct": 82
     },
     {
@@ -25281,6 +25323,7 @@
      "r": 0.9,
      "h": null,
      "p": "6/8",
+     "d": "Find and pick up every fish, paintbrush and cocktail umbrella on your journey.",
      "pct": 75
     }
    ]

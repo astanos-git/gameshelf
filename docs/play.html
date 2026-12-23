@@ -37,6 +37,7 @@ section { display: grid; gap: 10px; }
 .prog { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; font-size: 13px; color: var(--muted); }
 .prog .bar { flex: 1 0 100%; height: 5px; background: var(--line); border-radius: 3px; overflow: hidden; }
 .prog .bar i { display: block; height: 100%; background: var(--plat); }
+.what { font-size: 13px; color: var(--muted); }
 .easy { display: grid; gap: 3px; font-size: 13px; margin-top: 2px; }
 .easy span { display: flex; gap: 6px; align-items: baseline; }
 .easy .r { font-family: var(--mono); color: var(--muted); margin-left: auto; }
@@ -302,7 +303,7 @@ select.mini { background: var(--surface); border: 1px solid var(--line); border-
       <h2 class="sec">Almost there</h2>
       <ol class="list compact" id="doing"></ol>
       <button class="more" id="doingMore" hidden></button>
-      <details class="how"><summary>How this works</summary><p>Trophies you've started that count towards a number (41 of 50 collectibles, 171 of 200 kills), most advanced first. PlayStation only tracks this for some PS5 trophies, so many trophies and all PS4 games have no counter. Updated with each data refresh.</p></details>
+      <details class="how"><summary>How this works</summary><p>Trophies you've started that count towards a number, most advanced first. The numbers are what that one trophy asks for (41 of 50 collectibles, 171 of 200 kills), not the game's trophies. PlayStation only tracks this for some PS5 trophies, so many trophies and all PS4 games have no counter. Updated with each data refresh.</p></details>
     </section>
     <section class="block">
       <h2 class="sec">Next platinum: how hard?</h2>
@@ -414,7 +415,8 @@ function almostThere() {                             // single trophies with a c
   $("doing").innerHTML = rows.map(({ x, t }) => { const [done, of] = String(t.p).split("/");
     return `<li class="item tap" data-g="${esc(x.name)}"><span class="cover">${pic(x.image, x.name)}</span>
       <span class="main"><span class="name"><span class="dot d-${t.t}"></span> ${t.h ? "Hidden trophy" : esc(t.n)}</span>
-        <span class="prog"><span class="bar"><i style="width:${t.pct}%"></i></span><span class="num">${esc(done)} of ${esc(of)}</span></span>
+        ${t.d ? `<span class="what">${esc(t.d)}</span>` : ""}
+        <span class="prog"><span class="bar"><i style="width:${t.pct}%"></i></span><span class="num">${esc(done)} of ${esc(of)} for this trophy</span></span>
         <span class="meta"><span>${esc(x.name)}</span>${t.r != null ? `<span>${t.r}% have it</span>` : ""}</span></span>
       <span class="left num">${t.pct}%</span></li>`; }).join("");
 }

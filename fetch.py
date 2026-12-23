@@ -1187,7 +1187,7 @@ def build_insights(games: list[dict]) -> dict:
         g["missing_n"] = missing_n
         g["base"] = base
         g["easy"] = [{k: t.get(k) for k in ("n", "t", "r", "h", "p")} for t in best_missing]
-        g["doing"] = [{**{k: t.get(k) for k in ("n", "t", "r", "h", "p")}, "pct": pct} for pct, t in doing]   # trophies you've started, most advanced first
+        g["doing"] = [{**{k: t.get(k) for k in ("n", "t", "r", "h", "p")}, "d": None if t.get("h") else t.get("d"), "pct": pct} for pct, t in doing]   # trophies you've started, most advanced first
 
     earned.sort(key=lambda x: x[0])
     days: dict[str, int] = {}
