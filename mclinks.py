@@ -55,7 +55,8 @@ def ours() -> list[dict]:
     """Games with a score: library, wishlist, picks and coming soon."""
     load = lambda f: json.loads((DOCS / f).read_text()) if (DOCS / f).exists() else {}
     wiki = json.loads((ROOT / "wikipedia_cache.json").read_text()) if (ROOT / "wikipedia_cache.json").exists() else {}
-    out = [{"name": g["name"], "slug": g.get("rawg_slug"), "year": (g.get("released") or "")[:4], "platforms": g.get("platforms"), "wiki": wiki.get(g["name"], {}).get("title")
+    fixed = json.loads((ROOT / "overrides.json").read_text()) if (ROOT / "overrides.json").exists() else {}
+    out = [{"name": g["name"], "slug": g.get("rawg_slug"), "year": (g.get("released") or "")[:4], "platforms": g.get("platforms"), "sure": bool(fixed.get(g["name"])), "wiki": wiki.get(g["name"], {}).get("title")
             if g.get("metacritic_source") == "wikipedia" else None, "lib": True} for g in load("data.json").get("games", []) if g.get("metacritic")]
     up = load("upcoming.json")
     rest = {**{k: v for k, v in load("wishlist.json").items() if isinstance(v, dict)}, **{g["slug"]: g for g in up.get("upcoming", [])},
@@ -73,7 +74,9 @@ def match(g: dict, by_key: dict, by_rawg: dict) -> str | None:
             difflib.SequenceMatcher(None, l, k).ratio() >= .85 for k in want for l in map(key, it["labels"]))]
     wy = re.search(r"\((\d{4}) video game\)", g.get("wiki") or "")
     year = int(wy.group(1)) if wy else int(g["year"]) if g["year"] else None
-    if both and not wy:
+    if g.get("sure") and linked:       # you (or we) checked this RAWG match by hand: overrides.json
+        pool = linked
+    elif both and not wy:
         pool = both
     elif len(same) > 1:       # several games share the title (God of War, Dead Space): the year decides, or nothing does
         pool = [it for it in same if year in it["years"]]
