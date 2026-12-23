@@ -1,0 +1,11 @@
+name: RAWG candidates (one-off)
+on: workflow_dispatch
+permissions: { contents: read }
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests && python tools/rawg_candidates.py
+        env: { RAWG_API_KEY: "${{ secrets.RAWG_API_KEY }}" }
