@@ -519,7 +519,7 @@ def enrich(games: list[dict], key: str | None) -> None:
             again += 1
             time.sleep(0.25)
         if info is None and key:
-            info = rawg_lookup(name, overrides.get(name, ""), key, name in overrides, g["platforms"])
+            info = rawg_lookup(name, overrides.get(name, ""), key, name in overrides, g["platforms"], min(filter(None, [g.get("first_played"), g.get("last_trophy"), g.get("last_played")]), default=None))
             if info is not None:
                 cache[name] = info
             looked_up += 1
@@ -560,7 +560,7 @@ RAWG_PLATFORMS = {"PS5": 187, "PS4": 18, "PS3": 16, "PSVITA": 19}
 EDITION = re.compile(r"\b(edition|bundle|deluxe|goty|demo|prologue|beta)\b", re.I)
 
 
-def pick_match(name: str, results: list[dict], platforms: list[str]) -> tuple[dict | None, list[dict]]:
+def pick_match(name: str, results: list[dict], platforms: list[str], played: str | None = None) -> tuple[dict | None, list[dict]]:
     """Which RAWG result is our game, and the other possibilities when that isn't certain (the dashboard then asks you).
 
     Same title wins; among those, a game RAWG lists on our console. Two real candidates (DOOM 1993 / 2016), an old game that never
@@ -570,7 +570,8 @@ def pick_match(name: str, results: list[dict], platforms: list[str]) -> tuple[di
     here = lambda x: any(p["platform"]["id"] in ids for p in x.get("platforms") or [])
     year = lambda x: int((x.get("released") or "0")[:4])
     added = lambda x: x.get("added") or 0
-    cands = list({x["slug"]: x for x in results}.values())
+    cands = [x for x in {x["slug"]: x for x in results}.values()
+             if not (played and x.get("released") and x["released"][:4] > played[:4])]      # you can't have played it before it came out
     exact = [x for x in cands if title_match(name, x["name"]) == 1]
     if not EDITION.search(name):          # "Nioh: Complete Edition" is still Nioh: the plain entry is the one we want
         exact = [x for x in exact if not EDITION.search(x["name"])] or exact
@@ -590,8 +591,10 @@ def pick_match(name: str, results: list[dict], platforms: list[str]) -> tuple[di
         return max(title_match(name, x["name"]), .9 if longer and not EDITION.search(x["name"]) else 0, .89 if inside else 0,
                    difflib.SequenceMatcher(None, " ".join(a), " ".join(b)).ratio())
     near = sorted(((round(close(x), 2), here(x), added(x), x["slug"], x) for x in cands), key=lambda t: t[:4], reverse=True)
-    near = [t for t in near if t[0] >= .75][:4]
-    sure = [t for t in near if t[0] >= .88]
+    near = [t for t in near if t[0] >= .8][:4]
+    # a different number is another game until you say so (Dying Light / Dying Light 2); a year like 1896 isn't one
+    digits = lambda ws: sorted(d for d in re.findall(r"\d+", " ".join(ws)) if len(d) < 4)
+    sure = [t for t in near if t[0] >= .88 and digits(title_words(t[4]["name"])) == digits(a)]
     return (sure[0][4] if sure else None), [t[4] for t in near]
 
 
@@ -600,7 +603,7 @@ def rawg_info(hit: dict) -> dict:
             "released": hit.get("released"), "checked": datetime.now(timezone.utc).date().isoformat()}
 
 
-def rawg_lookup(name: str, slug: str | None, key: str, forced: bool, platforms: list[str] = ()) -> dict | None:
+def rawg_lookup(name: str, slug: str | None, key: str, forced: bool, platforms: list[str] = (), played: str | None = None) -> dict | None:
     """{'slug','metacritic','genres','released','checked'}, plus 'ask' (the possible games) when the match isn't certain.
     Without a slug: no match, tried again in a month. None: RAWG didn't answer, tried again next run."""
     try:
@@ -624,7 +627,7 @@ def rawg_lookup(name: str, slug: str | None, key: str, forced: bool, platforms: 
             results += r.json().get("results", [])
             if any(title_match(name, x["name"]) == 1 for x in results):
                 break
-        hit, ask = pick_match(name, results, list(platforms))
+        hit, ask = pick_match(name, results, list(platforms), played)
         info = rawg_info(hit) if hit else {"tried": datetime.now(timezone.utc).date().isoformat()}
         if ask:
             info["ask"] = [{"slug": x["slug"], "name": x["name"], "year": (x.get("released") or "")[:4],

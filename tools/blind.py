@@ -7,7 +7,7 @@ new=sorted(rest,key=lambda g:g['acquired'] or '',reverse=True)[:25];more=random.
 for lab,L in(("FIXED",fixed),("NEW",new),("OTHER",more)):
     ok=ask=0;bad=[]
     for g in L:
-        r=f.rawg_lookup(g['name'],"",K,False,g['platforms']) or {};time.sleep(.2)
+        r=f.rawg_lookup(g['name'],"",K,False,g['platforms'],min(filter(None,[g.get('first_played'),g.get('last_trophy'),g.get('last_played')]),default=None)) or {};time.sleep(.2)
         good=r.get('slug')==g['rawg_slug'];a=[x['slug']+' '+x['year'] for x in r.get('ask',[])]
         ok+=good;ask+=bool(a)
         if not good or a: bad.append((good,g['name'],'want',g['rawg_slug'],'got',r.get('slug'),r.get('released'),'ask',a))
