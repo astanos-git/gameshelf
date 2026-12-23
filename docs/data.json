@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T17:10:43+00:00",
+ "generated_at": "2026-12-23T17:50:01+00:00",
  "login": {
   "fingerprint": "948aa65a52cc",
   "since": "2026-12-01T06:54:16+00:00",
@@ -567,13 +567,11 @@
     ]
    ],
    "hltb": {
-    "main": 14,
-    "est": "12–15",
-    "src": [
-     "https://insider-gaming.com/how-long-to-beat-cairn/",
-     "https://primagames.com/tips/cairn-average-playtime-explained",
-     "https://www.inkl.com/news/cairn-review-the-mountain-calls"
-    ]
+    "main": 10.5,
+    "extra": 15.2,
+    "complete": 20.3,
+    "players": 5,
+    "url": "https://www.igdb.com/games/cairn--3"
    },
    "first_trophy_at": null,
    "platinum_at": null,
@@ -783,13 +781,11 @@
    ],
    "tags": [],
    "hltb": {
-    "main": 18,
-    "est": "15–20",
-    "src": [
-     "https://www.videogameschronicle.com/guide/how-long-to-beat-007-first-light-chapter-list/",
-     "https://beebom.com/how-long-to-beat-007-first-light/amp/",
-     "https://blast.tv/gaming/news/007-first-light-list-of-all-chapters-and-how-long-to-beat"
-    ]
+    "main": 14.0,
+    "extra": 16.9,
+    "complete": 25.0,
+    "players": 13,
+    "url": "https://www.igdb.com/games/007-first-light"
    },
    "first_trophy_at": null,
    "platinum_at": null,
@@ -900,13 +896,11 @@
    "publishers": [],
    "tags": [],
    "hltb": {
-    "main": 3.5,
-    "est": "3–5",
-    "src": [
-     "https://gameinformer.com/review/mixtape/a-night-of-greatest-hits",
-     "https://insider-gaming.com/mixtape-game-length/",
-     "https://xboxplay.games/mixtape/how-long-to-beat-in-mixtape-72935"
-    ]
+    "main": 3.0,
+    "extra": 3.7,
+    "complete": 4.3,
+    "players": 8,
+    "url": "https://www.igdb.com/games/mixtape--1"
    },
    "first_trophy_at": null,
    "platinum_at": null,
@@ -961,13 +955,11 @@
    ],
    "tags": [],
    "hltb": {
-    "main": 12,
-    "est": "9–15",
-    "src": [
-     "https://www.gamesradar.com/games/resident-evil/resident-evil-requiem-how-long-length-time",
-     "https://www.pcgamesn.com/resident-evil-requiem/how-long-length",
-     "https://techwiser.com/how-long-to-beat-resident-evil-requiem/"
-    ]
+    "main": 7.6,
+    "extra": 13.1,
+    "complete": 29.8,
+    "players": 39,
+    "url": "https://www.igdb.com/games/resident-evil-requiem"
    },
    "first_trophy_at": null,
    "platinum_at": null,
@@ -1087,13 +1079,11 @@
     ]
    ],
    "hltb": {
-    "main": 13,
-    "est": "12–15",
-    "src": [
-     "https://www.gog.com/en/game/grime",
-     "https://www.dekudeals.com/items/grime",
-     "https://metroidvaniareview.com/grime/"
-    ]
+    "main": 13.5,
+    "extra": 17.3,
+    "complete": 43.5,
+    "players": 3,
+    "url": "https://www.igdb.com/games/grime"
    },
    "first_trophy_at": null,
    "platinum_at": null,
@@ -1307,13 +1297,11 @@
     ]
    ],
    "hltb": {
-    "main": 13,
-    "est": "12–16",
-    "src": [
-     "https://www.cbr.com/inscryption-how-long-to-beat/",
-     "https://delayedrespawnse.com/games/inscryption/",
-     "https://gamersunchained.com/game/inscryption"
-    ]
+    "main": 10.0,
+    "extra": 15.8,
+    "complete": 20.0,
+    "players": 6,
+    "url": "https://www.igdb.com/games/inscryption"
    },
    "first_trophy_at": null,
    "platinum_at": null,
@@ -1451,11 +1439,10 @@
     ]
    ],
    "hltb": {
-    "main": 6,
-    "est": "5–7",
-    "src": [
-     "https://cubiq.ru/gametime/shady-part-of-me/"
-    ]
+    "main": 5.0,
+    "extra": 6.0,
+    "players": 3,
+    "url": "https://www.igdb.com/games/shady-part-of-me"
    },
    "first_trophy_at": null,
    "platinum_at": null,
@@ -1616,12 +1603,11 @@
     ]
    ],
    "hltb": {
-    "main": 6,
-    "est": "4–7",
-    "src": [
-     "https://www.gog.com/en/game/the_case_of_the_golden_idol",
-     "https://dekudeals.com/app/1677770"
-    ]
+    "main": 6.2,
+    "extra": 7.0,
+    "complete": 10.8,
+    "players": 7,
+    "url": "https://www.igdb.com/games/the-case-of-the-golden-idol"
    },
    "first_trophy_at": null,
    "platinum_at": null,
@@ -1717,12 +1703,11 @@
     ]
    ],
    "hltb": {
-    "main": 12,
-    "est": "10–15",
-    "src": [
-     "https://meowdb.com/db/well-dweller/how-long-to-beat",
-     "https://gametyrant.com/news/how-long-is-well-dweller"
-    ]
+    "main": 8.0,
+    "extra": 9.0,
+    "complete": 10.3,
+    "players": 3,
+    "url": "https://www.igdb.com/games/well-dweller"
    },
    "first_trophy_at": null,
    "platinum_at": null,
@@ -2146,13 +2131,11 @@
     ]
    ],
    "hltb": {
-    "main": 18,
-    "est": "15–20",
-    "src": [
-     "https://www.techradar.com/gaming/cronos-the-new-dawn-developers-reveal-that-it-will-take-around-18-hours-to-beat",
-     "https://nerdschalk.com/how-long-does-cronos-the-new-dawn-last/",
-     "https://gametyrant.com/news/how-long-is-cronos-the-new-dawn"
-    ]
+    "main": 11.7,
+    "extra": 17.1,
+    "complete": 30.8,
+    "players": 11,
+    "url": "https://www.igdb.com/games/cronos-the-new-dawn"
    },
    "first_trophy_at": null,
    "platinum_at": null,
@@ -2205,13 +2188,11 @@
    ],
    "tags": [],
    "hltb": {
-    "main": 11,
-    "est": "10–12",
-    "src": [
-     "https://fandomwire.com/how-long-to-beat-pragmata-game-length-explained/",
-     "https://games.gg/pragmata/guides/how-long-to-beat-pragmata/",
-     "https://nerdschalk.com/how-long-is-pragmata-main-story-100-completion-time-and-replay-length/"
-    ]
+    "main": 9.8,
+    "extra": 14.0,
+    "complete": 24.0,
+    "players": 13,
+    "url": "https://www.igdb.com/games/pragmata"
    },
    "first_trophy_at": null,
    "platinum_at": null,
@@ -2311,12 +2292,11 @@
     ]
    ],
    "hltb": {
-    "main": 6,
-    "est": "4–7",
-    "src": [
-     "https://www.videogamer.com/guides/nobody-wants-to-die-how-long-is",
-     "https://www.epicdope.com/how-long-does-it-take-to-beat-nobody-wants-to-die-easy-guide"
-    ]
+    "main": 5.0,
+    "extra": 5.8,
+    "complete": 8.5,
+    "players": 6,
+    "url": "https://www.igdb.com/games/nobody-wants-to-die"
    },
    "first_trophy_at": null,
    "platinum_at": null,
@@ -9396,7 +9376,13 @@
     "Sony Interactive Entertainment"
    ],
    "tags": [],
-   "hltb": null,
+   "hltb": {
+    "main": 2.0,
+    "extra": 15.8,
+    "complete": 19.6,
+    "players": 13,
+    "url": "https://www.igdb.com/games/astro-bot"
+   },
    "plat_rate": 13.6,
    "rare_missing": 1,
    "first_trophy_at": "2025-02-11T12:17:57+00:00",
