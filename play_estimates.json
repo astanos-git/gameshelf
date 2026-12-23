@@ -182,5 +182,33 @@
    "https://www.gamepressure.com/bioshock/how-long-does-it-take-to-complete/z4cf83"
   ],
   "note": "BioShock and BioShock 2 together"
+ },
+ "Silver Pines": {
+  "hours": 13,
+  "range": "12–15",
+  "sources": [
+   "https://www.gamesurf.it/en/reviews/game/silver-pines-review-getting-lost-is-part-of-the-journey",
+   "https://www.ggclue.com/silver-pines/how-long-is-silver-pines/",
+   "https://gamecritics.com/darren-forman/silver-pines-review/"
+  ]
+ },
+ "EARTH DEFENSE FORCE:WORLD BROTHERS 2": {
+  "hours": 20,
+  "range": "15–30",
+  "sources": [
+   "https://ge-tama.jp/wordpress/archives/66125",
+   "https://www.pastime-log.com/entry/dejiboku_edf_2",
+   "https://game-shinden.com/edf-world-brothers-2-review/"
+  ]
+ },
+ "Batman": {
+  "hours": 10,
+  "range": "7–13",
+  "sources": [
+   "https://purenintendo.com/review-batman-telltale-series-nintendo-switch/",
+   "https://www.neowin.net/reviews/batman---the-telltale-series-review-we-have-a-winner/",
+   "https://www.gamesradar.com/batman-the-telltale-series-review"
+  ],
+  "note": "Batman: The Telltale Series, all five episodes"
  }
 }
