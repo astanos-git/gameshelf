@@ -319,6 +319,14 @@
   "tba": true,
   "url": "https://rawg.io/games/the-witcher-4"
  },
+ "the-witcher-iv": {
+  "added": "2026-12-23T21:02:38Z",
+  "genres": [],
+  "name": "The Witcher IV",
+  "nameonly": true,
+  "platforms": [],
+  "tba": true
+ },
  "wolverine-2022": {
   "added": "2026-12-20T23:00:42Z",
   "found": "2026-12-20",
