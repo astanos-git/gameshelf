@@ -288,6 +288,23 @@
   "released": "2026-09-03",
   "url": "https://rawg.io/games/the-blood-of-dawnwalker"
  },
+ "the-darkside-detective": {
+  "added": "2026-12-23T15:15:14Z",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Casual"
+  ],
+  "image": "https://media.rawg.io/media/screenshots/8ae/8ae1bb87afe9f3f117d6502a438bbc35.jpg",
+  "length": 3,
+  "metacritic": 73,
+  "name": "The Darkside Detective",
+  "platforms": [
+   "PS4"
+  ],
+  "released": "2017-07-26",
+  "url": "https://rawg.io/games/the-darkside-detective"
+ },
  "the-witcher-4": {
   "added": "2026-10-25T20:58:54Z",
   "genres": [
