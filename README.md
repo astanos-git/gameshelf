@@ -79,7 +79,7 @@ Wikidata (Metacritic gaps, series and studios) is asked once a week, or when you
 
 
 ### Library
-- **Each row:** status, hours played, "~N h to beat" (HowLongToBeat Main + Extras) and "~N h to complete" (its Completionist time, otherwise the trophy guides' time), the platinum estimate from trophy guides (🏆 3/10 · 120 h, green/amber/red), trophy progress, your rating (outlined badge) and the Metacritic score (filled badge).
+- **Each row:** status, hours played, "~N h to beat" (HowLongToBeat Main + Extras) and "~N h to complete" (the longer of its Completionist time and the trophy guides' time), the platinum estimate from trophy guides (🏆 3/10 · 120 h, green/amber/red), trophy progress, your rating (outlined badge) and the Metacritic score (filled badge).
 - **Filters:** Backlog, In progress, Beaten, Completed, Dropped, **🏆 Easy platinum** (rated 3.5/10 or less, not finished) and **To rate** (finished games without your rating). Sort by recent activity, Metacritic, hours, progress, trophies left, time to beat, **easiest** or **shortest platinum**, or name.
 - **Rows and filters:** games are grouped by status (long groups show 8 games until **Show all**). A row shows playtime, time to beat, and trophy progress or a score (outlined = your rating, plain = Metacritic). **Search and filter** opens search, status filters, sorting and Select. The strip on top of every page (`profile.js`) shows your PSN avatar, name, level and trophies; level progress and the login countdown are on Stats only.
 - **Game sheet** (tap a game, here or on Play next): slides up over the page (`sheet.js`); close it with ✕, a swipe down or the back gesture. Its address (`?game=g:<name>` or `?game=d:<slug>`) opens it directly. Library games:
