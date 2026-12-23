@@ -569,7 +569,7 @@ function ratingsVsCritics(y) {
 /* ---------- 6. Your pace vs HowLongToBeat ---------- */
 function pace(y) {
   const rows = DATA.games.map(x => {
-    const fin = finishedAt(x); if (!fin || !(x.hours > 0) || !x.hltb || x.hltb.est) return null;     // estimates cover the main story only
+    const fin = finishedAt(x); if (!fin || !(x.hours > 0) || !x.hltb || x.hltb.est || x.hltb.players) return null;     // HowLongToBeat times only
     if (y !== "all" && yearOf(fin) !== y) return null;
     const full = !!x.platinum_at || x.status === "completed";
     const ref = full ? (x.hltb.complete || x.hltb.extra) : beatTime(x);
@@ -610,7 +610,7 @@ function backlog(y) {
     <details class="fold"><summary>Year by year</summary><div class="tblwrap"><table class="tbl"><thead><tr><th>Year</th><th>Bought</th><th>Started</th><th>Done</th><th>Net</th></tr></thead><tbody>
     ${rows.map(([yr, v]) => { const net = v.bought - v.finished; return `<tr class="${yr === y ? "sel" : ""}"><td>${yr}</td><td class="num">${v.bought}</td><td class="num">${v.started}</td><td class="num">${v.finished}</td><td class="num ${net > 0 ? "up" : net < 0 ? "down" : ""}">${net > 0 ? "+" : ""}${net}</td></tr>`; }).join("")}
     </tbody></table></div></details>
-    ${how(`Hours use HowLongToBeat Main + Extras${todo.length > withTime.length ? `; ${todo.length - withTime.length} backlog game${todo.length - withTime.length === 1 ? " has" : "s have"} no time and ${todo.length - withTime.length === 1 ? "isn't" : "aren't"} counted` : ""}. Bought: PS4/PS5 digital purchases. Done: platinum, 100%, or marked Beaten. Net: bought minus done (more games in than out). The chart counts, at the end of each month, games you owned and hadn't started yet (a Beaten or Dropped flag counts as started); the dashed line continues your trend of the last 12 months.`)}`;
+    ${how(`Hours use the time to beat with extras (HowLongToBeat or IGDB)${todo.length > withTime.length ? `; ${todo.length - withTime.length} backlog game${todo.length - withTime.length === 1 ? " has" : "s have"} no time and ${todo.length - withTime.length === 1 ? "isn't" : "aren't"} counted` : ""}. Bought: PS4/PS5 digital purchases. Done: platinum, 100%, or marked Beaten. Net: bought minus done (more games in than out). The chart counts, at the end of each month, games you owned and hadn't started yet (a Beaten or Dropped flag counts as started); the dashed line continues your trend of the last 12 months.`)}`;
   backlogTrend(y, eff);
 }
 

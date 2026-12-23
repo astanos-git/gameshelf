@@ -24,6 +24,7 @@ ROOT = Path(__file__).parent
 OUT = ROOT / "docs" / "data.json"
 CACHE = ROOT / "rawg_cache.json"          # remembers RAWG lookups between runs
 TROPHY_CACHE = ROOT / "trophy_dates.json" # when each trophy was earned, per trophy list
+IGDB_CACHE = ROOT / "igdb_cache.json"     # IGDB times to beat, for the games without a HowLongToBeat time
 HLTB_CACHE = ROOT / "hltb_cache.json"     # remembers HowLongToBeat lookups
 TROPHY_BUDGET_S = 35 * 60                 # max time per run spent on trophy dates
 OVERRIDES = ROOT / "overrides.json"       # manual fixes: {"PSN name": "rawg-slug" or null}
@@ -654,23 +655,108 @@ def search_name(name: str) -> str:
     return re.sub(r"\s+", " ", s).strip(" -–:")
 
 
+IGDB_PLATFORMS = {167: 187, 48: 18, 9: 16, 46: 19}      # IGDB's console ids -> RAWG's, so pick_match works for both
+
+
+def igdb_session(ident: str, secret: str) -> requests.Session:
+    r = requests.post("https://id.twitch.tv/oauth2/token", timeout=20,
+                      data={"client_id": ident, "client_secret": secret, "grant_type": "client_credentials"})
+    r.raise_for_status()
+    s = requests.Session()
+    s.headers.update({"Client-ID": ident, "Authorization": "Bearer " + r.json()["access_token"]})
+    return s
+
+
+def igdb_ask(s: requests.Session, endpoint: str, query: str) -> list[dict]:
+    for attempt in range(4):
+        time.sleep(.27)              # at most 4 requests a second
+        r = s.post(f"https://api.igdb.com/v4/{endpoint}", data=query.encode(), timeout=30)
+        if r.status_code != 429:
+            break
+        time.sleep(2)
+    r.raise_for_status()
+    return r.json()
+
+
+def igdb_match(s: requests.Session, g: dict, name: str) -> dict | None:
+    """Our game on IGDB, or None when it isn't there or isn't certain."""
+    def shape(x: dict) -> dict:
+        t = x.get("first_release_date")
+        return {"slug": x["slug"], "name": x["name"], "id": x["id"], "added": x.get("total_rating_count") or 0,
+                "released": datetime.fromtimestamp(t, timezone.utc).date().isoformat() if t else None,
+                "platforms": [{"platform": {"id": IGDB_PLATFORMS.get(p, 0)}} for p in x.get("platforms", [])]}
+    q = re.sub(r'["\\;]', " ", search_name(name)).strip()
+    year = int((g.get("released") or "0")[:4])        # RAWG's, already checked: tells games with the same name apart
+    for search in dict.fromkeys((q, " ".join(re.sub(r"[^\w']+", " ", q).split()))):
+        hits = [shape(x) for x in igdb_ask(s, "games", f'search "{search}"; fields name,slug,first_release_date,platforms,total_rating_count; limit 30;')]
+        same = [x for x in hits if year and x["released"] and abs(int(x["released"][:4]) - year) <= 1]
+        best, options = pick_match(name, same or hits, g["platforms"], g.get("first_played"))
+        if best and (same or not options):
+            return best
+    return None
+
+
+def igdb_times(t: dict) -> dict | None:
+    """IGDB's hastily / normally / completely are the main story / with extras / everything. Only believed when at least 3 players
+    gave them and they make sense together (Battlefield 6: 182 h, but 65 h for everything)."""
+    hours = lambda k: round(t[k] / 3600, 1) if t.get(k) else None
+    main, extra, full = hours("hastily"), hours("normally"), hours("completely")
+    known = [v for v in (main, extra, full) if v]
+    if (t.get("count") or 0) < 3 or not (main or extra) or any(a > b * 1.05 for a, b in zip(known, known[1:])) or (extra or main) > 300:
+        return None
+    if full and full > 10 * (extra or main):          # Visage: 679 h
+        full = None
+    return {k: v for k, v in (("main", main), ("extra", extra), ("complete", full)) if v} | {"players": t["count"]}
+
+
+def igdb_lookup(games: list[dict], names: dict[str, str]) -> dict:
+    """IGDB's times for these games ({name: {main, extra, complete, players, url}}). New games at once, the rest again every week."""
+    cache = json.loads(IGDB_CACHE.read_text()) if IGDB_CACHE.exists() else {}
+    today = datetime.now(timezone.utc).date()
+    due = [g for g in games if (today - datetime.fromisoformat((cache.get(g["name"]) or {}).get("checked", "2000-01-01")).date()).days >= 7]
+    ident, secret = (os.environ.get(k, "").strip() for k in ("IGDB_CLIENT_ID", "IGDB_CLIENT_SECRET"))
+    if due and ident and secret:
+        try:
+            s = igdb_session(ident, secret)
+            hits = {g["name"]: igdb_match(s, g, names.get(g["name"], g["name"])) for g in due[:100]}
+            ids = sorted({h["id"] for h in hits.values() if h})
+            rows = igdb_ask(s, "game_time_to_beats", f"fields *; where game_id = ({','.join(map(str, ids))}); limit 500;") if ids else []
+            times = {t["game_id"]: igdb_times(t) for t in rows}
+            for name, h in hits.items():
+                found = times.get(h["id"]) if h else None
+                cache[name] = {"checked": today.isoformat()} | ({"slug": h["slug"]} if h else {}) | (found or {})
+            IGDB_CACHE.write_text(json.dumps(cache, indent=1, sort_keys=True, ensure_ascii=False))
+            print(f"IGDB: {len(hits)} looked up, {sum(1 for h in hits.values() if h)} matched, {sum(1 for h in hits.values() if h and times.get(h['id']))} with a usable time")
+        except Exception as e:       # never block a refresh: the saved times stay
+            print(f"::warning::IGDB times skipped: {short_error(e)}")
+    return {n: {k: v for k, v in c.items() if k in ("main", "extra", "complete", "players")} | {"url": f"https://www.igdb.com/games/{c['slug']}"}
+            for n, c in cache.items() if c.get("players")}
+
+
 def enrich_hltb(games: list[dict]) -> None:
-    """Add the HowLongToBeat times (hours) we already have. No new lookups: since December 2026 the site refuses them, and its
-    robots.txt forbids automated use. Games without a time show the trophy guides' time instead (difficulty.json)."""
+    """Time to beat, from the first that has it: the HowLongToBeat times we already have (no new lookups: since December 2026 the site
+    refuses them, and its robots.txt forbids automated use), IGDB (its official API), then play_estimates.json (looked up on several
+    sites). Games without any show the trophy guides' time instead (difficulty.json)."""
     cache = json.loads(HLTB_CACHE.read_text()) if HLTB_CACHE.exists() else {}
     overrides = {loose(k): v for k, v in ((json.loads(OVERRIDES.read_text()) if OVERRIDES.exists() else {}).get("hltb", {})).items()}
     f = ROOT / "play_estimates.json"
     estimates = json.loads(f.read_text()) if f.exists() else {}
-    n = 0
+    hidden = lambda g: loose(g["name"]) in overrides and not overrides[loose(g["name"])]      # you said "none": the time was wrong
     for g in games:
-        hidden = loose(g["name"]) in overrides and not overrides[loose(g["name"])]      # you said "none": the time was wrong
-        info = {} if hidden else next((cache[k] for k in (g["name"], *g.get("aliases", [])) if any((cache.get(k) or {}).get(t) for t in ("main", "extra", "complete"))), {})   # a page without any time says nothing (and was often another game)
+        info = {} if hidden(g) else next((cache[k] for k in (g["name"], *g.get("aliases", [])) if any((cache.get(k) or {}).get(t) for t in ("main", "extra", "complete"))), {})   # a page without any time says nothing (and was often another game)
         g["hltb"] = {k: info[k] for k in ("main", "extra", "complete", "url") if info.get(k)} or None
-        est = None if hidden or g["hltb"] else estimates.get(g["name"])
-        if est:         # looked up by hand on several sites (play_estimates.json): main story, always shown as an estimate
+    # an estimate with a note is about something special (a bundle, one series among several with that name): it stays
+    need = [g for g in games if not g["hltb"] and not hidden(g) and not (estimates.get(g["name"]) or {}).get("note")
+            and (g.get("trophies_total") or g["status"] == "unplayed")]           # apps have no trophies
+    igdb = igdb_lookup(need, {g["name"]: overrides[loose(g["name"])] for g in need if overrides.get(loose(g["name"]))})
+    for g in need:
+        g["hltb"] = igdb.get(g["name"])
+    for g in games:
+        est = None if hidden(g) or g["hltb"] else estimates.get(g["name"])
+        if est:         # main story only, always shown as an estimate
             g["hltb"] = {"main": est["hours"], "est": est["range"], "src": est["sources"], **({"note": est["note"]} if est.get("note") else {})}
-        n += bool(g["hltb"])
-    print(f"HowLongToBeat: {n} of {len(games)} games have a time ({sum(1 for g in games if (g["hltb"] or {}).get("est"))} estimates)")
+    count = lambda k: sum(1 for g in games if (g["hltb"] or {}).get(k))
+    print(f"Time to beat: {sum(1 for g in games if g['hltb'])} of {len(games)} games ({count('players')} from IGDB, {count('est')} estimates)")
 
 
 IGNORED_TAGS = {  # technical or too generic to describe taste
@@ -1220,7 +1306,7 @@ def main() -> None:
     fill_metacritic(games, previous.get("games", [])); lap("Metacritic gaps")
     add_about(games); lap("series and studios")
     enrich_tags(games, os.environ.get("RAWG_API_KEY", "").strip() or None); lap("RAWG tags")
-    enrich_hltb(games); lap("HowLongToBeat")
+    enrich_hltb(games); lap("time to beat")
     games.sort(key=lambda g: g["last_activity"] or g["acquired"] or "", reverse=True)
     try:
         insights = build_insights(games)

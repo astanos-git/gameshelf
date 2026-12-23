@@ -29,7 +29,7 @@ const GP = (() => {
     const beat = x.hltb?.extra || x.hltb?.main; if (!beat) return null;
     const left = beat - x.hours, rate = api.pace(x);
     if (rate == null) return null;
-    if (left <= 0) return { text: x.hltb.est ? "Past the estimated length" : "Past the usual length (HowLongToBeat Main + Extras)", short: "past usual length" };
+    if (left <= 0) return { text: x.hltb.est || x.hltb.players ? "Past the estimated length" : "Past the usual length (HowLongToBeat Main + Extras)", short: "past usual length" };
     if (rate < 0.5) return { text: "Not played in the last few weeks, so no finish date", short: "" };
     const d = new Date(Date.now() + (left / rate) * 7 * 864e5);
     const when = d.toLocaleDateString(undefined, { day: "numeric", month: "short", ...(d.getFullYear() !== new Date().getFullYear() ? { year: "numeric" } : {}) });
@@ -48,7 +48,7 @@ const GP = (() => {
     if (!e?.combined?.difficulty && !e?.combined?.hours) {
       // no trophy guide yet: estimate from data we already have, and say so
       if (!x.defined?.platinum) return "";
-      const est = [x.hltb?.complete ? `~${Math.round(x.hltb.complete)} h for 100% (HowLongToBeat)` : "",
+      const est = [x.hltb?.complete ? `~${Math.round(x.hltb.complete)} h for 100% (${x.hltb.players ? "IGDB" : "HowLongToBeat"})` : "",
         x.plat_rate != null ? `${x.plat_rate}% of players have the platinum` : ""].filter(Boolean);
       return `<div class="pdiff"><span>${est.length ? `No trophy guide yet · estimate: ${est.join(" · ")}` : "No trophy guide yet"}</span>
         <span class="pdiff-src"><a href="${psthcUrl(x.name)}" target="_blank" rel="noopener">PSTHC guide</a></span></div>`;
@@ -141,8 +141,9 @@ const GP = (() => {
       <div class="sh-big">${na ? "Not tracked" : `${(x.hours || 0).toLocaleString()} h <small>played</small>`}</div>
       ${beat && x.hours && !done ? bar(100 * x.hours / beat) : ""}
       ${fc ? `<p class="note">${esc(fc.text)}</p>` : ""}
-      ${times.length ? `<dl class="sh-times">${times.map(([k, v]) => `<div><dt>${k}</dt><dd>${H.est && k === "Main story" ? "~" : ""}${fmtH(v)}</dd></div>`).join("")}</dl>` : ""}
+      ${times.length ? `<dl class="sh-times">${times.map(([k, v]) => `<div><dt>${k}</dt><dd>${(H.est && k === "Main story") || (H.players && v === H[{ "Main story": "main", "With extras": "extra" }[k] || "complete"]) ? "~" : ""}${fmtH(v)}</dd></div>`).join("")}</dl>` : ""}
       ${H.est ? `<p class="note">${byGuides ? "Complete is the trophy guides' time. " : ""}Main story is an estimate (${esc(H.est)} h${H.note ? `, ${esc(H.note)}` : ""}) from ${H.src.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(new URL(u).hostname.replace(/^www\./, ""))}</a>`).join(", ")}</p>`
+        : H.players ? `<p class="note">Estimates from ${H.players} players on <a href="${esc(H.url)}" target="_blank" rel="noopener">IGDB</a>${byGuides ? ", complete from trophy guides" : ""}</p>`
         : H.url ? `<p class="note">From <a href="${esc(H.url)}" target="_blank" rel="noopener">HowLongToBeat</a>${byGuides ? ", complete from trophy guides" : ""}</p>` : ""}</div>`;
   }
   function trophies(x) {
@@ -282,7 +283,7 @@ const GP = (() => {
      written to overrides.json; the trophy guide is re-read straight away, the rest at the next data refresh. */
   const FIX = {
     guide: ["Trophy guide (difficulty)", "Paste the PowerPyx guide address, or type none if there is no guide.", "https://www.powerpyx.com/…-trophy-guide-roadmap/", "url"],
-    hltb: ["Time to beat (HowLongToBeat)", "Type none to hide a wrong time. New times can't be looked up any more.", "none", "text"],
+    hltb: ["Time to beat", "Type none to hide a wrong time.", "none", "text"],
     rawg: ["Game match (genres, Metacritic, release)", "Paste the game's rawg.io address, or type none.", "https://rawg.io/games/…", "url"],
     metacritic: ["Metacritic score", "The score from metacritic.com (0–100).", "e.g. 87", "number"],
     name: ["Name shown", "The name to show on the dashboard.", "Name", "text"],
