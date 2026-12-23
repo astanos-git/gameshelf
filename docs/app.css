@@ -418,3 +418,11 @@ ol.list, ul.list, .top ol { list-style: none; margin: 0; padding: 0; display: gr
 .hcover img { width: 100%; height: 100%; object-fit: cover; }
 .hrank { position: absolute; top: 5px; left: 5px; background: rgba(11, 18, 32, .84); color: #fff; font: 600 14px/1 var(--display); border-radius: 7px; padding: 4px 7px; }
 .hname { font-size: 13px; line-height: 1.25; overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+
+/* "Which game is it?" (gamepanel.js) and its reminder at the top of the Library */
+.ask { background: color-mix(in srgb, var(--accent) 9%, transparent); border-radius: var(--radius); padding: 14px; }
+.ask-opts { display: grid; gap: 8px; margin-top: 10px; }
+.ask-opt { display: grid; gap: 2px; min-height: 44px; align-content: center; padding: 9px 12px; border-radius: 12px; background: var(--surface); color: var(--fg); text-decoration: none; border: 1px solid var(--line); }
+.ask-opt b { font-weight: 600; } .ask-opt span { font-size: 13px; color: var(--muted); }
+.askbar { display: flex; width: 100%; justify-content: space-between; gap: 12px; align-items: center; text-align: left; margin: 0 0 14px; padding: 12px 14px; border: 0; border-radius: var(--radius); background: color-mix(in srgb, var(--accent) 12%, transparent); color: var(--fg); font: 500 15px var(--body); cursor: pointer; }
+.askbar[hidden] { display: none; } .askbar b { color: var(--accent); font-weight: 600; white-space: nowrap; }

@@ -1,0 +1,11 @@
+name: Matching test (one-off)
+on: workflow_dispatch
+permissions: { contents: read }
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q -r requirements.txt && python tools/blind.py
+        env: { RAWG_API_KEY: "${{ secrets.RAWG_API_KEY }}" }

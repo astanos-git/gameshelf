@@ -498,7 +498,9 @@ def build_games(raw: dict) -> list[dict]:
 def enrich(games: list[dict], key: str | None) -> None:
     cache = json.loads(CACHE.read_text()) if CACHE.exists() else {}
     overrides = json.loads(OVERRIDES.read_text()) if OVERRIDES.exists() else {}
-    looked_up = 0
+    looked_up = again = 0
+    today = datetime.now(timezone.utc).date()
+    age = lambda d: (today - datetime.fromisoformat(d or "2000-01-01").date()).days
 
     for g in games:
         name = g["name"]
@@ -506,11 +508,20 @@ def enrich(games: list[dict], key: str | None) -> None:
         if name in overrides and (info or {}).get("slug") != overrides[name]:
             info = None  # override changed -> refetch
         elif info is not None and not info.get("slug") and name not in overrides and \
-                (datetime.now(timezone.utc).date() - datetime.fromisoformat(info.get("tried", "2000-01-01")).date()).days > 30:
+                age(info.get("tried")) > 30:
             info = None  # not on RAWG last time
+        elif info and info.get("slug") and key and age(info.get("checked")) > 14 and (
+                not info.get("genres") or not info.get("released") or (not info.get("metacritic") and age(info["released"]) < 400)):
+            # a new release: RAWG fills in genres, date and score over the first months
+            fresher = rawg_lookup(name, info["slug"], key, True)
+            if fresher:
+                info = cache[name] = {**fresher, **({"ask": info["ask"]} if info.get("ask") else {})}
+            again += 1
+            time.sleep(0.25)
         if info is None and key:
-            info = rawg_lookup(name, overrides.get(name, ""), key, name in overrides)
-            cache[name] = info
+            info = rawg_lookup(name, overrides.get(name, ""), key, name in overrides, g["platforms"])
+            if info is not None:
+                cache[name] = info
             looked_up += 1
             time.sleep(0.25)
         info = info or {}
@@ -518,9 +529,10 @@ def enrich(games: list[dict], key: str | None) -> None:
         g["genres"] = info.get("genres", [])
         g["released"] = info.get("released")
         g["rawg_slug"] = info.get("slug")
+        g["ask"] = info.get("ask") if name not in overrides else None
 
     CACHE.write_text(json.dumps(cache, indent=1, sort_keys=True, ensure_ascii=False))
-    print(f"RAWG: {looked_up} new lookups, {len(cache)} cached")
+    print(f"RAWG: {looked_up} new lookups, {again} recent releases read again, {len(cache)} cached")
 
 
 ROMAN = {"ii": "2", "iii": "3", "iv": "4", "v": "5", "vi": "6", "vii": "7", "viii": "8"}
@@ -540,38 +552,71 @@ def title_match(ours: str, theirs: str) -> float:
     return ratio if ratio >= .88 else 0
 
 
-def rawg_lookup(name: str, slug: str | None, key: str, forced: bool) -> dict:
-    """Return {'slug','metacritic','genres','released'}; {} means 'no match' (cached so we don't retry)."""
+def pick_match(name: str, results: list[dict], platforms: list[str]) -> tuple[dict | None, list[dict]]:
+    """Which RAWG result is our game, and the other possibilities when that isn't certain (the dashboard then asks you).
+
+    Same title wins; among those, one RAWG lists on PlayStation. Two real candidates (DOOM 1993 / 2016), an old game that never
+    came to PlayStation, or only a similar title: take the likeliest for now and ask.
+    """
+    on_ps = lambda x: any("PlayStation" in p["platform"]["name"] or "PS Vita" in p["platform"]["name"] for p in x.get("platforms") or [])
+    year = lambda x: int((x.get("released") or "0")[:4])
+    seen, cands = set(), []
+    for x in results:
+        if x["slug"] not in seen:
+            seen.add(x["slug"])
+            cands.append((title_match(name, x["name"]), x))
+    today = datetime.now(timezone.utc).date().isoformat()
+    exact = [x for m, x in cands if m == 1]
+    here = [x for x in exact if on_ps(x)]
+    if here:
+        out = sorted(here, key=lambda x: ((x.get("released") or "9999") <= today, x.get("released") or ""), reverse=True)   # newest that is out
+        others = [x for x in out[1:] if (x.get("added") or 0) >= 50]        # RAWG has many empty duplicates: ignore those
+        return out[0], [out[0], *others] if others else []
+    if exact:          # RAWG often doesn't list the platforms of recent games
+        best = max(exact, key=lambda x: x.get("added") or 0)
+        others = [x for x in exact if x is not best and (x.get("added") or 0) >= max(20, .2 * (best.get("added") or 0))]
+        old = "PS3" not in platforms and 0 < year(best) < 2013
+        return best, [best, *others] if others or old else []
+    near = sorted(((m, x.get("added") or 0, x["slug"], x) for m, x in cands if m), reverse=True)
+    if near:
+        return near[0][3], [n[3] for n in near[:4]]
+    key = lambda t: norm(search_name(t))
+    like = [x for _, x in cands if difflib.SequenceMatcher(None, key(name), key(x["name"])).ratio() >= .6 or key(x["name"]).startswith(key(name) + " ")]
+    return None, sorted(like, key=lambda x: -(x.get("added") or 0))[:4]
+
+
+def rawg_info(hit: dict) -> dict:
+    return {"slug": hit.get("slug"), "metacritic": hit.get("metacritic"), "genres": [x["name"] for x in hit.get("genres") or []],
+            "released": hit.get("released"), "checked": datetime.now(timezone.utc).date().isoformat()}
+
+
+def rawg_lookup(name: str, slug: str | None, key: str, forced: bool, platforms: list[str] = ()) -> dict | None:
+    """{'slug','metacritic','genres','released','checked'}, plus 'ask' (the possible games) when the match isn't certain.
+    Without a slug: no match, tried again in a month. None: RAWG didn't answer, tried again next run."""
     try:
         if forced:
             if not slug:
                 return {}  # override set to null: deliberately no match
             r = requests.get(f"https://api.rawg.io/api/games/{slug}", params={"key": key}, timeout=20)
             r.raise_for_status()
-            hit = r.json()
-        else:
-            # PlayStation games first, then everything (RAWG often lacks the platforms of recent games). Only a game with our
-            # title counts: the first result can be anything (F1 25 -> F1 2017, Silver Pines -> The Silver Case)
-            hit = None
-            for extra in ({"search_precise": "true", "parent_platforms": 2}, {}):
-                r = requests.get("https://api.rawg.io/api/games", timeout=20, params={
-                    "key": key, "search": search_name(name), "page_size": 8, **extra})
-                r.raise_for_status()
-                scored = [(title_match(name, x["name"]), -i, x) for i, x in enumerate(r.json().get("results", []))]
-                best = max(scored, default=(0, 0, None), key=lambda t: t[:2])
-                if best[0]:
-                    hit = best[2]
-                    break
-            if not hit:
-                return {"tried": datetime.now(timezone.utc).date().isoformat()}      # tried again in a month
-        return {
-            "slug": hit.get("slug"),
-            "metacritic": hit.get("metacritic"),
-            "genres": [x["name"] for x in hit.get("genres") or []],
-            "released": hit.get("released"),
-        }
+            return rawg_info(r.json())
+        results: list[dict] = []
+        # PlayStation games first, then everything (RAWG often lacks the platforms of recent games)
+        for extra in ({"search_precise": "true", "parent_platforms": 2}, {}):
+            r = requests.get("https://api.rawg.io/api/games", timeout=20, params={
+                "key": key, "search": search_name(name), "page_size": 10, **extra})
+            r.raise_for_status()
+            results += r.json().get("results", [])
+            if any(title_match(name, x["name"]) == 1 for x in results):
+                break
+        hit, ask = pick_match(name, results, list(platforms))
+        info = rawg_info(hit) if hit else {"tried": datetime.now(timezone.utc).date().isoformat()}
+        if ask:
+            info["ask"] = [{"slug": x["slug"], "name": x["name"], "year": (x.get("released") or "")[:4],
+                            "platforms": [p["platform"]["name"] for p in x.get("platforms") or []][:6]} for x in ask]
+        return info
     except Exception as e:
-        print(f"  RAWG failed for {name!r}: {e}")
+        print(f"  RAWG failed for {name!r}: {str(e).split('?')[0]}")
         return None  # not cached -> retried next run
 
 
@@ -820,6 +865,8 @@ def wikipedia_lookup(name: str, year: str | None = None) -> dict:
     data = wiki_get({"action": "query", "list": "search", "srsearch": f"{query} video game", "srlimit": 6})
     target = norm(query)
     titles = [h["title"] for h in data.get("query", {}).get("search", [])]
+    other_year = lambda t: (m := re.search(r"\((\d{4}) video game\)$", t)) and year and abs(int(m.group(1)) - int(year)) > 1
+    titles = [t for t in titles if not other_year(t)]         # "Saints Row (2022 video game)" isn't the 2006 one
     exact = [t for t in titles if clean_title(t) == target]
     # Remakes share a name with the original: prefer the article for the release year, e.g. "(2024 video game)".
     title = next((t for t in exact if year and f"({year} video game)" in t), None) or next(iter(exact), None)
@@ -847,11 +894,18 @@ def enrich_wikipedia(games: list[dict]) -> None:
         info = cache.get(g["name"])
         stale = info is not None and not info.get("score") and (info.get("v", 1) < WIKI_VERSION or
             (today - datetime.fromisoformat(info.get("checked", "2000-01-01")).date()).days > WIKI_RETRY_DAYS)
+        year = (g.get("released") or "")[:4] or None
+        if info and info.get("score") and g.get("released"):
+            seen = datetime.fromisoformat(info.get("checked", "2000-01-01")).date()
+            # a score read in a game's first months still moves; and a corrected match can be another year's game
+            early = (seen - datetime.fromisoformat(g["released"]).date()).days < 180 and (today - seen).days > WIKI_RETRY_DAYS
+            stale = early or bool(info.get("year") and info["year"] != year)
         if (info is None or stale) and failures < 8:
             try:
-                info = {**wikipedia_lookup(g["name"], (g.get("released") or "")[:4] or None),
-                        "checked": today.isoformat(), "v": WIKI_VERSION}
-                cache[g["name"]] = info
+                new = {**wikipedia_lookup(g["name"], year), "checked": today.isoformat(), "v": WIKI_VERSION, "year": year}
+                if info and info.get("score") and not new.get("score") and info.get("year", year) == year:
+                    new = {**info, "checked": today.isoformat()}       # the article is being edited: keep the score we had
+                info = cache[g["name"]] = new
                 looked_up += 1
                 failures = 0
             except Exception as e:
@@ -914,7 +968,7 @@ def fetch_about(slugs: list[str]) -> dict:
     query = f"""SELECT ?rawg ?seriesLabel ?devLabel ?pubLabel WHERE {{
       VALUES ?rawg {{ {values} }} ?g wdt:P9968 ?rawg .
       OPTIONAL {{ ?g wdt:P179 ?series }} OPTIONAL {{ ?g wdt:P178 ?dev }} OPTIONAL {{ ?g wdt:P123 ?pub }}
-      SERVICE wikibase:label {{ bd:serviceParam wikibase:language "en" }} }}"""
+      SERVICE wikibase:label {{ bd:serviceParam wikibase:language "en,mul" }} }}"""
     try:
         r = requests.post(WIKIDATA_SPARQL, data={"query": query, "format": "json"}, timeout=90,
                           headers={"User-Agent": "GameShelf/1.0 (https://github.com/astanos-git/gameshelf)",
@@ -923,8 +977,8 @@ def fetch_about(slugs: list[str]) -> dict:
         about: dict[str, dict[str, list[str]]] = {}
         for b in r.json()["results"]["bindings"]:
             a = about.setdefault(b["rawg"]["value"], {"series": [], "developers": [], "publishers": []})
-            for key, field in (("seriesLabel", "series"), ("devLabel", "developers"), ("pubLabel", "publishers")):
-                v = b.get(key, {}).get("value")
+            for label, field in (("seriesLabel", "series"), ("devLabel", "developers"), ("pubLabel", "publishers")):
+                v = b.get(label, {}).get("value")
                 if v and not re.fullmatch(r"Q\d+", v) and v not in a[field]:   # skip items without an English label
                     a[field].append(v)
         ABOUT_CACHE.write_text(json.dumps(about, sort_keys=True, ensure_ascii=False, indent=1))
@@ -1097,6 +1151,18 @@ def prune_queue(before: list[dict], games: list[dict]) -> None:
         print(f"::notice::Started, so removed from Up next: {', '.join(gone)}")
 
 
+def report_new(before: list[dict], games: list[dict]) -> None:
+    """One line per new game in the run's log: what was found, what's missing, and whether the match needs you."""
+    known = {n for g in before for n in (g["name"], *g.get("aliases", []))}
+    for g in games if before else []:
+        if g["name"] in known or any(a in known for a in g.get("aliases", [])):
+            continue
+        parts = {"game match": g["rawg_slug"], "genres": g["genres"], "release date": g["released"], "Metacritic": g["metacritic"],
+                 "studio": g["developers"], "time to beat": g["hltb"]}
+        print(f"::notice::New game: {g['name']} -> {g['rawg_slug'] or 'no match'} ({(g['released'] or '?')[:4]}) · missing: "
+              + (", ".join(k for k, v in parts.items() if not v) or "nothing") + (" · match uncertain, asked on the dashboard" if g.get("ask") else ""))
+
+
 def main() -> None:
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
     previous = json.loads(OUT.read_text()) if OUT.exists() else {}
@@ -1159,6 +1225,7 @@ def main() -> None:
         "insights": insights,
     }, indent=1, ensure_ascii=False))
     print(f"Wrote {len(games)} games to {OUT.name}; token in use since {since[:10]}"); lap("done")
+    report_new(previous.get("games", []), games)
     try:
         prune_queue(previous.get("games", []), games)
     except Exception as e:  # never block a refresh

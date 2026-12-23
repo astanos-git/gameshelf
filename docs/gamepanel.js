@@ -188,7 +188,7 @@ const GP = (() => {
       <div class="sh-body">
         <div class="sh-acts"><button class="sh-btn" type="button" data-unfold="status" aria-expanded="false">${STATUS[st] || "Status"} ${chev}</button>${second}</div>
         <div class="sh-box" data-box="status" hidden>${actionsBar(x)}</div><div class="sh-box" data-box="rate" hidden>${ratingBar(x)}</div>
-        ${playtime(x)}${trophies(x)}${easiest(x)}${trophyList(x)}
+        ${askBox(x)}${playtime(x)}${trophies(x)}${easiest(x)}${trophyList(x)}
         ${diff ? `<div class="sh-sec"><h3>${x.platinum || x.base_status === "completed" ? "Platinum guide" : "Going for the platinum"}</h3>${diff}</div>` : ""}
         <dl class="sh-rows">${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>
         ${x.rawg_slug ? `<span class="links"><a href="https://rawg.io/games/${esc(x.rawg_slug)}" target="_blank" rel="noopener">Game page on RAWG</a></span>` : ""}
@@ -295,6 +295,20 @@ const GP = (() => {
         <input class="fx-val" type="url" placeholder="${FIX.guide[2]}" aria-label="Correct value">
         <span class="fx-act"><a class="fx-save off" target="_blank" rel="noopener" href="#">Save fix</a><a class="fx-reset" target="_blank" rel="noopener" href="${fixUrl(x.name, "guide", "auto")}">Back to automatic</a></span></div></details>`;
   }
+  /* "Which game is it?": the match with RAWG wasn't certain (fetch.py, pick_match), so genres, score and date may be another game's.
+     Your answer is saved like any other change; until the next refresh we remember here that you answered. */
+  const answered = () => { try { return JSON.parse(localStorage.getItem("shelf-asked") || "{}"); } catch { return {}; } };
+  api.needsYou = x => !!(x.ask?.length && repoUrl() && !answered()[x.name]);
+  function askBox(x) {
+    if (!api.needsYou(x)) return "";
+    const opt = (v, t, sub) => `<a class="ask-opt" data-ask="${esc(x.name)}" target="_blank" rel="noopener" href="${fixUrl(x.name, "rawg", v)}"><b>${esc(t)}</b>${sub ? `<span>${esc(sub)}</span>` : ""}</a>`;
+    return `<div class="sh-sec ask"><h3>Which game is it?</h3><p class="note">${x.rawg_slug ? "I found more than one possibility, so the score, genres and date may be wrong until you choose." : "I couldn't find this title for certain."}</p>
+      <div class="ask-opts">${x.ask.map(a => opt(a.slug, a.name, [a.year, (a.platforms || []).slice(0, 4).join(", ")].filter(Boolean).join(" · ")) ).join("")}${opt("none", "None of these", "")}</div></div>`;
+  }
+  document.addEventListener("click", e => { const a = e.target.closest("[data-ask]"); if (!a) return;
+    try { localStorage.setItem("shelf-asked", JSON.stringify({ ...answered(), [a.dataset.ask]: 1 })); } catch {}
+    a.closest(".ask").innerHTML = `<h3>Which game is it?</h3><p class="note">Thanks: ${esc(a.querySelector("b").textContent)}. Send your changes, and it applies at the next refresh.</p>`;
+    document.dispatchEvent(new CustomEvent("shelf-answered")); });
   const fixUrl = (name, what, value) => issue(`Fix ${name}: ${FIX[what][0].toLowerCase()}`, [`fix: ${what}`, `game: ${name}`, `value: ${value}`]);
   function syncFix(box) {
     const what = box.querySelector(".fx-what").value, inp = box.querySelector(".fx-val"), [, hint, ph, type] = FIX[what];

@@ -121,6 +121,12 @@ def apply_fix(body: str) -> str | None:
         put("hltb", name, "" if none else value)
     elif what == "rawg":
         put(None, name, None if none else value)
+        if g and g.pop("ask", None):                      # you answered "which game is it?": stop asking
+            d = _load(DATA, {})
+            for x in d.get("games", []):
+                if x["name"] == name:
+                    x["ask"] = None
+            DATA.write_text(json.dumps(d, indent=1, ensure_ascii=False))
     elif what == "metacritic":
         put("metacritic", name, value)
     elif what == "name":

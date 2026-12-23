@@ -117,6 +117,7 @@ body.selecting .wrap { padding-bottom: 170px; }
   </div>
   <p class="updated"><span id="updated"></span><a class="refresh" id="refresh" target="_blank" rel="noopener" hidden>Refresh</a></p>
 
+  <button class="askbar" id="askbar" type="button" hidden></button>
   <div class="list" id="list"></div>
 </main>
 <div class="selbar" id="selbar" hidden><div class="selbar-in" id="selbarIn"></div>
@@ -305,7 +306,15 @@ function row(x, flat) {
       <span class="cover">${pic(x.image, x.name)}${sel ? '<span class="check"></span>' : ""}</span>
       <span class="main"><span class="name">${esc(x.name)}</span>${bits ? `<span class="meta">${bits}</span>` : ""}${showBar ? `<span class="bar"><i style="width:${pct ?? 0}%"></i></span>` : ""}</span>${end}</button></article>`;
 }
+// games whose match isn't certain: one tap opens the first one's sheet with the options
+function renderAsk() {
+  const q = DATA.games.filter(GP.needsYou), b = $("askbar"); b.hidden = !q.length; if (!q.length) return;
+  b.innerHTML = `<span>${q.length === 1 ? `Which game is ${esc(q[0].name)}?` : `${q.length} games to identify, starting with ${esc(q[0].name)}`}</span><b>Choose</b>`; b.dataset.g = q[0].name;
+}
+document.addEventListener("shelf-answered", renderAsk);
+document.addEventListener("click", e => { const b = e.target.closest("#askbar"); if (!b) return; const x = DATA.games.find(g => g.name === b.dataset.g); if (x) Sheet.open("g:" + x.name, GP.panel(x), x.name); });
 function renderList() {
+  renderAsk();
   const rows = visibleRows();
   renderSelBar();
   const on = filtered() || state.selecting;

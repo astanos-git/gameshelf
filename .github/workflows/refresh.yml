@@ -55,12 +55,12 @@ jobs:
           PSN_NPSSO: ${{ secrets.PSN_NPSSO }}
           RAWG_API_KEY: ${{ secrets.RAWG_API_KEY }}
         run: python -u fetch.py
-      # A game that just moved from backlog to started, and has no platinum guide info yet: look it up now
-      # (normally only the Monday job does, and a miss waits 30 days). Skipped in a second when there's none.
-      - name: Guide info for games you just started
+      # A game you just added, or just moved from backlog to started, that has no platinum guide info yet: look it up now
+      # instead of waiting for Monday (or, after a miss, 30 days). Skipped in a second when there's none.
+      - name: Guide info for new games and games you just started
         if: steps.need.outputs.go == 'yes'
         continue-on-error: true
-        timeout-minutes: 4
+        timeout-minutes: 11
         run: |
           names=$(python - <<'PY'
           import json, subprocess
@@ -74,10 +74,13 @@ jobs:
                      if g.get("status") != "unplayed" and (old.get(g["name"]) or {}).get("status", "unplayed") == "unplayed"
                      and (g.get("defined") or {}).get("platinum")
                      and (dif.get(g["name"]) or {}).get("combined", {}).get("difficulty") is None]
-          print("||".join(started))
+          # never looked up at all; what doesn't fit in the time limit goes next time. Apps have no trophies but are "played"
+          added = [g["name"] for g in new if g["name"] not in dif and g["name"] not in started
+                   and (g.get("trophies_total") or g.get("status") == "unplayed")] if old else []
+          print("||".join(started + added[:25]))
           PY
           )
-          if [ -n "$names" ]; then echo "Just started, no guide info yet: $names"; python difficulty.py --only "$names" --minutes 3; fi
+          if [ -n "$names" ]; then echo "No guide info yet: $names"; python difficulty.py --only "$names" --minutes 9; fi
       - name: Cover copies for the year posters
         if: steps.need.outputs.go == 'yes'
         continue-on-error: true
