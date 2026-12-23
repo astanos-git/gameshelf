@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T16:57:42+00:00",
+ "generated_at": "2026-12-23T17:07:53+00:00",
  "login": {
   "fingerprint": "948aa65a52cc",
   "since": "2026-12-01T06:54:16+00:00",
@@ -1361,7 +1361,15 @@
    "developers": [],
    "publishers": [],
    "tags": [],
-   "hltb": null,
+   "hltb": {
+    "main": 13,
+    "est": "12–15",
+    "src": [
+     "https://www.gamesurf.it/en/reviews/game/silver-pines-review-getting-lost-is-part-of-the-journey",
+     "https://www.ggclue.com/silver-pines/how-long-is-silver-pines/",
+     "https://gamecritics.com/darren-forman/silver-pines-review/"
+    ]
+   },
    "first_trophy_at": null,
    "platinum_at": null,
    "dlc": [],
