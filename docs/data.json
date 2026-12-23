@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T22:27:35+00:00",
+ "generated_at": "2026-12-23T03:19:23+00:00",
  "login": {
   "fingerprint": "948aa65a52cc",
   "since": "2026-12-01T06:54:16+00:00",
@@ -65,39 +65,39 @@
    ],
    "rare": [
     {
-     "n": "The Tale Of The Loathsome Molgrim",
-     "t": "gold",
-     "r": 18.8,
      "at": "2026-12-22T21:40:28+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49116_00/45e2b8d4-f6ba-4678-b6eb-5eecfd064325.png"
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49116_00/45e2b8d4-f6ba-4678-b6eb-5eecfd064325.png",
+     "n": "The Tale Of The Loathsome Molgrim",
+     "r": 18.8,
+     "t": "gold"
     },
     {
-     "n": "Mind Over Body",
-     "t": "bronze",
-     "r": 21.7,
      "at": "2026-12-22T20:32:53+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49116_00/d8d126c8-4b69-4f6f-af90-c75fcc0e197b.png"
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49116_00/d8d126c8-4b69-4f6f-af90-c75fcc0e197b.png",
+     "n": "Mind Over Body",
+     "r": 21.7,
+     "t": "bronze"
     },
     {
-     "n": "The Tale Of The Burnt One",
-     "t": "silver",
-     "r": 41.7,
      "at": "2026-12-21T10:42:48+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49116_00/33f495bb-4710-46e7-82a6-94d53476e83b.png"
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49116_00/33f495bb-4710-46e7-82a6-94d53476e83b.png",
+     "n": "The Tale Of The Burnt One",
+     "r": 41.7,
+     "t": "silver"
     },
     {
-     "n": "Shadow Work",
-     "t": "bronze",
-     "r": 48.6,
      "at": "2026-12-21T10:36:34+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49116_00/1011ff24-cb36-4d16-a611-86fd357d46d6.png"
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49116_00/1011ff24-cb36-4d16-a611-86fd357d46d6.png",
+     "n": "Shadow Work",
+     "r": 48.6,
+     "t": "bronze"
     },
     {
-     "n": "Fire Walk",
-     "t": "bronze",
-     "r": 55.9,
      "at": "2026-12-21T10:01:48+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49116_00/84b92713-4611-421f-9d94-072fb52ab8f8.png"
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49116_00/84b92713-4611-421f-9d94-072fb52ab8f8.png",
+     "n": "Fire Walk",
+     "r": 55.9,
+     "t": "bronze"
     }
    ],
    "aliases": [],
@@ -19605,9 +19605,7 @@
    "rawg_slug": "gran-turismo-7",
    "metacritic_source": "rawg",
    "series": [],
-   "developers": [
-    "Polyphony Digital"
-   ],
+   "developers": [],
    "publishers": [
     "Sony Interactive Entertainment"
    ],
