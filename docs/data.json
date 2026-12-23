@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T19:56:56+00:00",
+ "generated_at": "2026-12-23T23:35:02+00:00",
  "login": {
   "fingerprint": "948aa65a52cc",
   "since": "2026-12-01T06:54:16+00:00",
@@ -10,11 +10,11 @@
   "account_id": "5030476681465522602",
   "avatar": "http://static-resource.np.community.playstation.net/avatar/WWS_E/E0030.png",
   "trophy_level": 335,
-  "level_progress": 35,
+  "level_progress": 55,
   "earned": {
    "bronze": 2827,
    "silver": 669,
-   "gold": 242,
+   "gold": 244,
    "platinum": 25
   }
  },
@@ -29,12 +29,12 @@
    "acquired": "2025-12-22T10:54:27Z",
    "hours": 2.9,
    "first_played": "2026-12-21T09:29:35.250000+00:00",
-   "last_played": "2026-12-22T21:59:21.880000+00:00",
-   "progress": 16,
+   "last_played": "2026-12-23T21:10:20.410000+00:00",
+   "progress": 34,
    "earned": {
     "bronze": 3,
     "silver": 1,
-    "gold": 1,
+    "gold": 3,
     "platinum": 0
    },
    "defined": {
@@ -43,13 +43,13 @@
     "gold": 10,
     "platinum": 1
    },
-   "last_trophy": "2026-12-22T21:55:30+00:00",
+   "last_trophy": "2026-12-23T23:27:36+00:00",
    "has_trophies": true,
    "months": {
     "2026-12": [
      3,
      1,
-     1,
+     3,
      0
     ]
    },
@@ -59,53 +59,53 @@
      "platforms": [
       "PS5"
      ],
-     "progress": 16,
+     "progress": 34,
      "groups": {}
     }
    ],
    "rare": [
     {
-     "at": "2026-12-22T21:40:28+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49116_00/45e2b8d4-f6ba-4678-b6eb-5eecfd064325.png",
+     "n": "The Tale Of The Craftsman’s Heart",
+     "t": "gold",
+     "r": 13.0,
+     "at": "2026-12-23T23:24:08+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49116_00/11155743-fb58-4643-88ab-ed0a2eb6a571.png"
+    },
+    {
+     "n": "The Tale Of Coalhaven",
+     "t": "gold",
+     "r": 14.9,
+     "at": "2026-12-23T22:06:04+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49116_00/2e2244dc-a3c1-41c5-b993-979441fa3f22.png"
+    },
+    {
      "n": "The Tale Of The Loathsome Molgrim",
+     "t": "gold",
      "r": 18.8,
-     "t": "gold"
+     "at": "2026-12-22T21:40:28+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49116_00/45e2b8d4-f6ba-4678-b6eb-5eecfd064325.png"
     },
     {
-     "at": "2026-12-22T20:32:53+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49116_00/d8d126c8-4b69-4f6f-af90-c75fcc0e197b.png",
      "n": "Mind Over Body",
-     "r": 21.7,
-     "t": "bronze"
+     "t": "bronze",
+     "r": 21.6,
+     "at": "2026-12-22T20:32:53+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49116_00/d8d126c8-4b69-4f6f-af90-c75fcc0e197b.png"
     },
     {
-     "at": "2026-12-21T10:42:48+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49116_00/33f495bb-4710-46e7-82a6-94d53476e83b.png",
      "n": "The Tale Of The Burnt One",
-     "r": 41.7,
-     "t": "silver"
-    },
-    {
-     "at": "2026-12-21T10:36:34+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49116_00/1011ff24-cb36-4d16-a611-86fd357d46d6.png",
-     "n": "Shadow Work",
-     "r": 48.6,
-     "t": "bronze"
-    },
-    {
-     "at": "2026-12-21T10:01:48+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49116_00/84b92713-4611-421f-9d94-072fb52ab8f8.png",
-     "n": "Fire Walk",
-     "r": 55.9,
-     "t": "bronze"
+     "t": "silver",
+     "r": 41.6,
+     "at": "2026-12-21T10:42:48+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49116_00/33f495bb-4710-46e7-82a6-94d53476e83b.png"
     }
    ],
    "aliases": [],
-   "trophies_earned": 5,
+   "trophies_earned": 7,
    "trophies_total": 16,
    "platinum": false,
    "status": "started",
-   "last_activity": "2026-12-22T21:59:21.880000+00:00",
+   "last_activity": "2026-12-23T23:27:36+00:00",
    "hours_by_year": {
     "2026": 2.9
    },
@@ -182,27 +182,27 @@
    "first_trophy_at": "2026-12-21T10:01:48+00:00",
    "platinum_at": null,
    "dlc": [],
-   "missing_n": 10,
+   "missing_n": 8,
    "base": null,
    "easy": [
-    {
-     "n": "The Tale Of Coalhaven",
-     "t": "gold",
-     "r": 14.9,
-     "h": true,
-     "p": null
-    },
-    {
-     "n": "The Tale Of The Craftsman’s Heart",
-     "t": "gold",
-     "r": 13.0,
-     "h": true,
-     "p": null
-    },
     {
      "n": "Burn Out",
      "t": "gold",
      "r": 11.6,
+     "h": true,
+     "p": null
+    },
+    {
+     "n": "Fade Away",
+     "t": "gold",
+     "r": 7.7,
+     "h": true,
+     "p": null
+    },
+    {
+     "n": "Home Is Where The Heart Is",
+     "t": "bronze",
+     "r": 6.3,
      "h": true,
      "p": null
     }
@@ -213,27 +213,27 @@
      "t": "gold",
      "r": 3.3,
      "h": null,
-     "p": "14/25",
+     "p": "22/25",
      "d": "Collect all Shellphones.",
-     "pct": 56
+     "pct": 88
     },
     {
      "n": "Who Took The Sun Away?",
      "t": "gold",
      "r": 3.1,
      "h": null,
-     "p": "7/15",
+     "p": "12/15",
      "d": "Collect the complete story of the Murkle.",
-     "pct": 47
+     "pct": 80
     },
     {
      "n": "Mad God",
      "t": "gold",
      "r": 3.2,
      "h": null,
-     "p": "8/21",
+     "p": "13/21",
      "d": "Collect all clay figurines.",
-     "pct": 38
+     "pct": 62
     }
    ]
   },
@@ -62338,7 +62338,9 @@
    "2026-12-13": 5,
    "2026-12-18": 8,
    "2026-12-21": 3,
-   "2026-12-22": 2
+   "2026-12-22": 2,
+   "2026-12-23": 1,
+   "2026-12-24": 1
   },
   "weekday_hour": {
    "2011": [
@@ -62583,8 +62585,8 @@
     14,
     47,
     51,
-    24,
-    14,
+    25,
+    15,
     8,
     7,
     3,
@@ -65133,8 +65135,8 @@
     0,
     11,
     13,
-    3,
-    0,
+    4,
+    1,
     0,
     0,
     0,
@@ -65572,7 +65574,7 @@
    "all": {
     "buckets": [
      66,
-     504,
+     506,
      2180,
      1013
     ],
@@ -65707,7 +65709,7 @@
    "2026": {
     "buckets": [
      9,
-     68,
+     70,
      231,
      81
     ],
