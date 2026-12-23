@@ -168,18 +168,6 @@ def most_similar(x: dict, profile: dict) -> str | None:
     return best if best_s > 0.12 else None
 
 
-def hltb_extra(name: str) -> float | None:
-    try:
-        from howlongtobeatpy import HowLongToBeat
-        res = HowLongToBeat().search(search_name(name), similarity_case_sensitive=False) or []
-        best = max(res, key=lambda r: r.similarity, default=None)
-        if best and best.similarity >= 0.6:
-            return best.main_extra or best.main_story or None
-    except Exception as e:
-        print(f"  HLTB skipped for {name!r}: {e}")
-    return None
-
-
 # ---------------------------------------------------------------- weekly snapshot (for the Monday digest)
 
 SNAPSHOTS = DOCS / "snapshots.json"
@@ -244,9 +232,10 @@ def main() -> None:
     # Length fit for the finalists, then pick 3 with different main genres
     finalists = scored[:10]
     for c in finalists:
-        c["length"] = hltb_extra(c["x"]["name"])
-        if c["length"]:
-            ratio = c["length"] / profile["pref_len"]
+        c["length"] = None                                 # HowLongToBeat no longer allows lookups (see fetch.py)
+        played = c["x"].get("playtime")                    # RAWG: average hours of its players, 0 when unknown
+        if played:
+            ratio = played / profile["pref_len"]
             c["score"] -= 0.12 * abs(math.log(max(ratio, 0.05)))   # far from your usual length -> lower
     finalists.sort(key=lambda c: -c["score"])
     picks, used = [], set()

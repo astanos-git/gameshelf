@@ -71,6 +71,8 @@ When PlayStation's servers refuse a request (it happens now and then), the refre
 
 The Metacritic score in a game's sheet links to its Metacritic page (`mclinks.py`, page ids from Wikidata, matched on the title). When there's no sure match, it opens Metacritic's search for the name.
 
+In January and February, Review opens on the year that just ended until the new one has something to show (3 games, and 15 hours or 25 trophies). Finished years are frozen: `docs/year_hours.json` keeps each game's total at the last refresh of the year, so games you go on playing only add to the new year. From 15 December you can set next year's goals under this year's result.
+
 The year poster on Review shows the most played games of the year; **Share as image** draws the same poster. It uses small cover copies in `docs/covers/` (made by `covers.py` at each refresh), because PlayStation's image server doesn't allow exporting its pictures from a web page.
 
 Wikidata (Metacritic gaps, series and studios) is asked once a week, or when your library changes, instead of on every refresh.
@@ -161,7 +163,7 @@ To run one part by hand: **Actions → Weekly recommendations → Run workflow**
 ### Fixing wrong info
 Open the game's sheet and tap **Wrong info?**. You can correct:
 - the **trophy guide** (paste the PowerPyx address): read straight away;
-- the **HowLongToBeat match**;
+- a wrong **HowLongToBeat time** (hide it);
 - the **game match** (a rawg.io address: genres, Metacritic, release date);
 - the **Metacritic score**;
 - the **name shown**.
@@ -199,7 +201,7 @@ The token itself is never written to the dashboard or the repo. Only a short one
 - **Trophies:** every game with a trophy list, including PS3 and Vita.
 - **Merging versions:** PS4 and PS5 versions of the same game are shown as one row, with their playtime added together. Occasionally a remaster or a game with a regional title shows up as a separate row.
 - **Metacritic:** scores come from RAWG first. RAWG stopped updating its Metacritic data, so newer games are filled from Wikidata (exact match on the RAWG ID), then from the Metacritic line in the game's Wikipedia review box. Editors keep those current. The PS5 score is preferred, then PS4. Games without a score on Wikipedia are checked again every 30 days. Hover or long-press a score to see its source. Some indie games still have none; you can type in a score yourself under `"metacritic"` in `overrides.json`.
-- **HowLongToBeat:** there is no official API. The script uses an unofficial library that reads the website, so it can break when HowLongToBeat changes its site. If it fails, the refresh still completes and times just stay empty. Updating `howlongtobeatpy` in `requirements.txt` usually fixes it.
+- **HowLongToBeat:** the site forbids automated use and has refused lookups since December 2026, so the times already collected are kept but no new ones are fetched. Games without a time show "~N h for all trophies" from the trophy guides, which is longer than just finishing the game.
 - **Yearly trophies:** exact, from the date each trophy was earned. The first refresh that loads trophy dates takes up to about 40 minutes (two requests per game, deliberately slowed). If it runs out of time, the next refresh picks up where it stopped. After that, only games with new trophies are re-read.
 - **Yearly hours are estimates.** PSN only reports each game's total playtime. The script spreads it across the years between first and last played, weighted by when you earned trophies.
 - **Public page:** `data.json` is public, like your PSN trophy profile. It contains no login details.

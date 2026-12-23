@@ -94,6 +94,8 @@ h3 { font-family: var(--display); }
 @media (max-width: 520px) { .gf { grid-template-columns: 1fr 1fr; } }
 .gf label { display: grid; gap: 3px; font-size: 12px; color: var(--muted); }
 .gf input { font: 600 18px var(--display); padding: 6px 8px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg); color: var(--fg); width: 100%; min-width: 0; }
+.gf small { font-size: 12px; } .goal-sum { margin: -6px 0 0; font-size: 15px; } .goals .btn { justify-self: start; } .goalform .btn + .note { margin: 6px 0 12px; }
+.wrapped-link[hidden] { display: none; }
 .gf-actions { display: flex; gap: 12px; align-items: center; margin-bottom: 6px; }
 .gf-actions a { color: var(--accent); font-size: 14px; }
 .gf-actions a.save { background: var(--accent); color: var(--on-accent); border-radius: 12px; padding: 6px 14px; text-decoration: none; font-weight: 600; }
@@ -145,33 +147,59 @@ function goalUrl(y, values, clear) {
   return `${repo}/issues/new?title=${encodeURIComponent(`Goal ${y}${clear ? ": clear" : ""}`)}&body=${encodeURIComponent(body)}`;
 }
 
-function goalsBlock(s) {
-  const g = GOALS[year] || {}, has = GOAL_KEYS.some(([k]) => g[k]);
-  const now = { platinums: s.plats, finished: s.finished.length, trophies: s.trophies, hours: Math.round(s.hours) };
-  const today = new Date(), start = new Date(+year, 0, 1), end = new Date(+year + 1, 0, 1);
-  const elapsed = year === THIS_YEAR ? (today - start) / (end - start) : 1;
-  const bars = GOAL_KEYS.filter(([k]) => g[k]).map(([k, label]) => {
-    const pct = Math.min(100, Math.round(100 * now[k] / g[k])), expected = Math.round(g[k] * elapsed);
-    const state = now[k] >= g[k] ? "Reached" : year !== THIS_YEAR ? "Missed" : now[k] >= expected ? "On track" : `Behind: about ${expected} by now`;
+/* Goals: progress this year, the result for past years, and the form. From 15 December, and until you set goals for the
+   new year, the finished year shows its result with the form for the next one right under it. */
+const yearResult = s => ({ platinums: s.plats, finished: s.finished.length, trophies: s.trophies, hours: Math.round(s.hours) });
+function suggestGoals(y) {      // your average of the three years before, plus 10%; a year still running is scaled to a full one
+  const now = new Date(), rows = [1, 2, 3].map(n => String(+y - n)).map(v => { const s = statsFor(v); if (!s.played.length) return null;
+    const part = v === THIS_YEAR ? (now - new Date(+v, 0, 1)) / (new Date(+v + 1, 0, 1) - new Date(+v, 0, 1)) : 1, r = yearResult(s);
+    return Object.fromEntries(Object.entries(r).map(([k, n]) => [k, n / part])); }).filter(Boolean);
+  if (!rows.length) return null;
+  const step = { platinums: 1, finished: 1, trophies: 10, hours: 10 };
+  return { n: rows.length, ...Object.fromEntries(Object.keys(step).map(k => [k, Math.round(1.1 * sum(rows.map(r => r[k])) / rows.length / step[k]) * step[k]])) };
+}
+function goalBars(s, y) {
+  const g = GOALS[y] || {}, now = yearResult(s), live = y === THIS_YEAR;
+  const today = new Date(), start = new Date(+y, 0, 1), end = new Date(+y + 1, 0, 1), elapsed = live ? (today - start) / (end - start) : 1;
+  return GOAL_KEYS.filter(([k]) => g[k]).map(([k, label]) => {
+    const pct = Math.min(100, Math.round(100 * now[k] / g[k])), expected = Math.round(g[k] * elapsed), over = now[k] - g[k];
+    const state = over > 0 ? `Reached, ${fmt(over)} more than planned` : over === 0 ? "Reached" : !live ? `${fmt(-over)} short` : now[k] >= expected ? "On track" : `Behind: about ${expected} by now`;
     return `<div class="goal"><div class="goal-head"><span>${label}</span><span class="num"><b>${fmt(now[k])}</b> / ${fmt(g[k])}</span></div>
-      <div class="gbar"><i style="width:${pct}%"></i>${year === THIS_YEAR ? `<span class="pace" style="left:${Math.round(elapsed * 100)}%" title="Where you'd be at an even pace"></span>` : ""}</div>
-      <span class="note ${now[k] >= g[k] ? "ok" : ""}">${state}</span></div>`;
+      <div class="gbar"><i style="width:${pct}%"></i>${live && over < 0 ? `<span class="pace" style="left:${Math.round(elapsed * 100)}%" title="Where you'd be at an even pace"></span>` : ""}</div>
+      <span class="note ${over >= 0 ? "ok" : ""}">${state}</span></div>`;
   }).join("");
-  const repo = repoUrl();
-  const form = `<details class="goalform"${has ? "" : " open"}><summary>${has ? "Change goals" : `Set goals for ${year}`}</summary>
-    <div class="gf">${GOAL_KEYS.map(([k, label]) => `<label><span>${label}</span><input type="number" min="0" max="999999" inputmode="numeric" data-goal="${k}" value="${g[k] || ""}" placeholder="—"></label>`).join("")}</div>
-    ${repo ? `<div class="gf-actions"><a class="save" id="goalSave" target="_blank" rel="noopener" href="#">Save goals</a>${has ? `<a href="${goalUrl(year, {}, true)}" target="_blank" rel="noopener">Clear goals</a>` : ""}</div>`
+}
+function goalForm(y) {
+  const g = GOALS[y] || {}, has = GOAL_KEYS.some(([k]) => g[k]), repo = repoUrl(), sug = has ? null : suggestGoals(y), last = String(+y - 1), before = yearResult(statsFor(last));
+  const fields = `<div class="gf">${GOAL_KEYS.map(([k, label]) => `<label><span>${label}</span><input type="number" min="0" max="999999" inputmode="numeric" data-goal="${k}" value="${g[k] || ""}" placeholder="—">${has ? "" : `<small>${last}: ${fmt(before[k])}</small>`}</label>`).join("")}</div>
+    ${sug ? `<button type="button" class="btn" id="goalSuggest" data-v="${esc(JSON.stringify(sug))}">Suggest goals</button><p class="note">Your average of the last ${sug.n > 1 ? `${sug.n} years` : "year"}, plus 10%. You can change every number.</p>` : ""}
+    ${repo ? `<div class="gf-actions"><a class="save" data-y="${y}" target="_blank" rel="noopener" href="#">Save goals</a>${has ? `<a href="${goalUrl(y, {}, true)}" target="_blank" rel="noopener">Clear goals</a>` : ""}</div>`
       : `<p class="note">Saving works on your GitHub Pages dashboard.</p>`}
-    <p class="note">Leave a box empty to skip that goal.</p></details>`;
-  return `<section class="goals"><h2>Goals for ${year}</h2>${bars || `<p class="note">No goals set for ${year} yet.</p>`}${form}</section>`;
+    <p class="note">Leave a box empty to skip that goal.</p>`;
+  return has ? `<details class="goalform"><summary>Change goals</summary>${fields}</details>` : `<div class="goalform">${fields}</div>`;
+}
+const hasGoals = y => GOAL_KEYS.some(([k]) => GOALS[y]?.[k]);
+function goalsBlock(s) {
+  const now = new Date(), next = String(+THIS_YEAR + 1), late = now.getMonth() === 11 && now.getDate() >= 15;
+  const bars = goalBars(s, year), ks = GOAL_KEYS.filter(([k]) => GOALS[year]?.[k]), r = yearResult(s), hit = ks.filter(([k]) => r[k] >= GOALS[year][k]).length;
+  const plan = year === THIS_YEAR ? (late ? next : null) : +year === +THIS_YEAR - 1 && !hasGoals(THIS_YEAR) ? THIS_YEAR : null;   // the year to set goals for, besides this one
+  const past = year !== THIS_YEAR, out = [];
+  if (bars) out.push(`<section class="goals"><h2>${past ? `Your ${year} goals` : `Goals for ${year}`}</h2>${past || hit === ks.length ? `<p class="goal-sum">${hit === ks.length ? `You reached ${ks.length > 1 ? `all ${ks.length}` : "it"}.` : `You reached ${hit} of ${ks.length}.`}</p>` : ""}${bars}${past ? "" : goalForm(year)}</section>`);
+  else if (!past && !(late && plan)) out.push(`<section class="goals"><h2>Set goals for ${year}</h2>${goalForm(year)}</section>`);
+  if (plan) out.push(hasGoals(plan) ? `<section class="goals"><h2>Goals for ${plan}</h2><p class="note">${GOAL_KEYS.filter(([k]) => GOALS[plan][k]).map(([k, l]) => `${fmt(GOALS[plan][k])} ${l.toLowerCase()}`).join(" · ")}</p></section>`
+    : `<section class="goals"><h2>Set goals for ${plan}</h2>${goalForm(plan)}</section>`);
+  return out.join("");
 }
 
 function syncGoalLink() {
-  const a = document.getElementById("goalSave"); if (!a) return;
-  const values = {}; document.querySelectorAll("[data-goal]").forEach(i => values[i.dataset.goal] = Math.max(0, parseInt(i.value, 10) || 0));
-  const any = Object.values(values).some(v => v > 0);
-  a.href = any ? goalUrl(year, values) : "#"; a.classList.toggle("off", !any);
+  for (const a of document.querySelectorAll("a.save[data-y]")) {      // this year's goals and next year's can both be on the page
+    const values = {}; a.closest(".goals").querySelectorAll("[data-goal]").forEach(i => values[i.dataset.goal] = Math.max(0, parseInt(i.value, 10) || 0));
+    const any = Object.values(values).some(v => v > 0);
+    a.href = any ? goalUrl(a.dataset.y, values) : "#"; a.classList.toggle("off", !any);
+  }
 }
+document.addEventListener("click", e => { const b = e.target.closest("#goalSuggest"); if (!b) return;
+  const v = JSON.parse(b.dataset.v); b.closest(".goals").querySelectorAll("[data-goal]").forEach(i => i.value = v[i.dataset.goal] || ""); syncGoalLink(); });
 document.addEventListener("input", e => { if (e.target.matches("[data-goal]")) syncGoalLink(); });
 
 const THIS_YEAR = String(new Date().getFullYear());
@@ -181,6 +209,10 @@ function delta(now, before) {
   if (p > 999) return "";
   return p === 0 ? `<em>same as last year</em>` : `<em class="${p > 0 ? "up" : "down"}">${p > 0 ? "+" : ""}${p}% vs ${+year - 1}</em>`;
 }
+
+/* A new year takes over once there is something to show (or in March); until then Review opens on the year that just ended. */
+function yearReady(y) { const s = statsFor(y); return s.played.length >= 3 && (s.hours >= 15 || s.trophies >= 25); }
+const defaultYear = ys => { const last = String(+THIS_YEAR - 1); return ys.includes(last) && new Date().getMonth() < 2 && !yearReady(THIS_YEAR) ? last : ys.includes(THIS_YEAR) ? THIS_YEAR : ys[0]; };
 
 /* The year's poster. Covers: most played first (by hours, then trophies when PSN gives no hours) */
 const posterGames = s => [...new Set([...s.byHours.filter(g => s.hoursOf(g) > 0), ...s.byTrophies])].filter(g => g.image);
@@ -208,7 +240,7 @@ function poster(s, prev, goty) {
 function render() {
   document.querySelectorAll("#years .chip").forEach(b => b.setAttribute("aria-pressed", b.dataset.y === year));
   const s = statsFor(year), prev = statsFor(String(+year - 1));
-  if (!s.played.length) { $("page").innerHTML = goalsBlock(s) + `<p class="empty">No playtime or trophies recorded in ${year} yet.</p>`; syncGoalLink(); return; }
+  if (!s.played.length) { $("page").innerHTML = `<p class="empty">Your ${year} starts here: this page fills up with your first games and trophies of the year.</p>` + goalsBlock(s); syncGoalLink(); return; }
   const goty = s.byHours.find(g => s.hoursOf(g) > 0) || s.byTrophies[0];
   const runner = s.byHours.filter(g => g !== goty && s.hoursOf(g) > 0).slice(0, 2);
   const topMonth = s.months.indexOf(Math.max(...s.months));
@@ -342,8 +374,8 @@ document.addEventListener("click", async e => {
 });
 
 const _render = render;
-render = function () { _render(); syncGoalLink(); $("wrappedLink").href = `wrapped.html?year=${year}`; $("wrappedTitle").textContent = `Your ${year} Wrapped`; };
-document.addEventListener("click", e => { const b = e.target.closest("#years .chip"); if (b) { year = b.dataset.y; try { localStorage.setItem("shelf-review", year); } catch {} render(); } });
+render = function () { _render(); syncGoalLink(); $("wrappedLink").href = `wrapped.html?year=${year}`; $("wrappedTitle").textContent = `Your ${year} Wrapped`; $("wrappedLink").hidden = !statsFor(year).played.length; };
+document.addEventListener("click", e => { const b = e.target.closest("#years .chip"); if (b) { year = b.dataset.y; try { sessionStorage.setItem("shelf-review", year); } catch {} render(); } });
 
 async function start() {
   try { DATA = await (await fetch("data.json", { cache: "no-store" })).json(); Me.set(DATA.profile); } catch { $("page").innerHTML = `<p class="empty">No game data yet.</p>`; return; }
@@ -351,8 +383,8 @@ async function start() {
     try { const r = await fetch(file, { cache: "no-store" }); if (r.ok) set(await r.json()); } catch {}
   const ys = [...new Set(DATA.games.flatMap(g => [...Object.keys(g.months || {}).map(m => m.slice(0, 4)), ...Object.keys(g.hours_by_year || {})]))].sort().reverse();
   if (!ys.includes(THIS_YEAR)) ys.unshift(THIS_YEAR);
-  let saved = null; try { saved = localStorage.getItem("shelf-review"); } catch {}
-  year = ys.includes(saved) ? saved : ys[0];
+  let saved = null; try { saved = sessionStorage.getItem("shelf-review"); localStorage.removeItem("shelf-review"); } catch {}    // your choice lasts for this visit
+  year = ys.includes(saved) ? saved : defaultYear(ys);
   $("years").innerHTML = ys.map(v => `<button class="chip" data-y="${v}" aria-pressed="false">${v}</button>`).join("");
   if (year) render(); else $("page").innerHTML = `<p class="empty">Appears after your first refresh.</p>`;
 }

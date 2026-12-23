@@ -348,13 +348,13 @@ function applyFlags(games, flags) {
 function pool() {
   const fit = LENGTHS[state.length][1];
   return DATA.games.filter(x => (x.eff === "unplayed" && x.owned) || (state.pool === "both" && x.eff === "started"))
-    .filter(x => fit(beatTime(x)))
+    .filter(x => fit(beatTime(x)) || (LENGTHS[state.length][1](1) && GP.trophyTime(x) < 10 && GP.trophyTime(x) > 0))   // all trophies in under 10 h: surely a short game
     .filter(x => !state.genre || (x.genres || []).includes(state.genre));
 }
 
 function card(x, eyebrow) {
   const why = [x.metacritic != null ? `Metacritic <b>${x.metacritic}</b>` : "No Metacritic score",
-    beatTime(x) ? `~<b>${fmtH(beatTime(x))}</b> to beat` : null,
+    beatTime(x) ? `~<b>${fmtH(beatTime(x))}</b> to beat` : GP.trophyTimeText(x) || null,
     (x.genres || []).slice(0, 3).join(", ") || null,
     x.eff === "started" ? `In progress · ${x.progress ?? 0}% trophies` : (x.acquired ? `Owned since ${new Date(x.acquired).getFullYear()}` : null)].filter(Boolean);
   return `<div class="pick tap" data-g="${esc(x.name)}"><span class="cover">${pic(x.image, x.name)}</span>
@@ -373,7 +373,7 @@ function render() {
   const picks = [...p].sort((a, b) => (b.metacritic ?? 0) - (a.metacritic ?? 0) || (beatTime(a) ?? 999) - (beatTime(b) ?? 999)).slice(0, 5);
   $("picks").innerHTML = picks.length ? picks.map(x => `<li class="item tap" data-g="${esc(x.name)}"><span class="cover">${pic(x.image, x.name)}</span>
       <span class="main"><span class="name">${esc(x.name)}</span>
-      <span class="meta">${beatTime(x) ? `<span>~${fmtH(beatTime(x))}</span>` : ""}<span>${esc((x.genres || []).slice(0, 2).join(", "))}</span>${x.eff === "started" ? "<span>In progress</span>" : ""}</span></span>
+      <span class="meta">${beatTime(x) ? `<span>~${fmtH(beatTime(x))}</span>` : GP.trophyTime(x) ? `<span>${GP.trophyTimeText(x)}</span>` : ""}<span>${esc((x.genres || []).slice(0, 2).join(", "))}</span>${x.eff === "started" ? "<span>In progress</span>" : ""}</span></span>
       <span class="mc ${mcClass(x.metacritic)}">${x.metacritic ?? "–"}</span></li>`).join("")
     : `<p class="empty">Nothing matches. Try another length or genre.</p>`;
   $("surprise").disabled = !p.length;
@@ -623,7 +623,7 @@ function upNext() {
   const list = (qDraft || QUEUE).map(n => ({ n, g: byName(n) })).filter(o => o.g);
   const changed = qDraft && qDraft.join("|") !== QUEUE.join("|"), shown = qAll ? list : list.slice(0, 6);
   $("upnext").innerHTML = list.length ? `<ol class="list">${shown.map(({ n, g }, i) => `<li class="item uq tap" data-g="${esc(g.name)}"><span class="rank">${i + 1}</span><span class="cover">${pic(g.image, g.name)}</span>
-      <span class="main"><span class="name">${esc(g.name)}</span>${left(g) ? `<span class="meta"><span>~${left(g)} h ${g.eff === "started" ? "left" : "to beat"}</span>${GP.forecast(g)?.short ? `<span class="out">${esc(GP.forecast(g).short)}</span>` : ""}</span>` : ""}</span>
+      <span class="main"><span class="name">${esc(g.name)}</span>${left(g) ? `<span class="meta"><span>~${left(g)} h ${g.eff === "started" ? "left" : "to beat"}</span>${GP.forecast(g)?.short ? `<span class="out">${esc(GP.forecast(g).short)}</span>` : ""}</span>` : GP.trophyTime(g) ? `<span class="meta"><span>${GP.trophyTimeText(g)}</span></span>` : ""}</span>
       <span class="qbtns"><button data-q="up" data-i="${i}" ${i ? "" : "disabled"} aria-label="Move up">↑</button><button data-q="down" data-i="${i}" ${i < list.length - 1 ? "" : "disabled"} aria-label="Move down">↓</button><button data-q="del" data-i="${i}" aria-label="Remove">✕</button></span></li>`).join("")}</ol>
       ${list.length > 6 ? `<button class="more" data-q="all">${qAll ? "Show fewer" : `Show all ${list.length}`}</button>` : ""}
       ${changed ? `<div class="row">${act(issueUrl("Up next: new order", ["queue: set", ...(qDraft.length ? qDraft.map(n => `game: ${n}`) : [])]), "Save order", "primary")}<button class="chip" data-q="reset">Undo</button></div>` : ""}`
@@ -1005,7 +1005,7 @@ async function extrasStart() {
   $("calLink").hidden = !location.hostname.endsWith("github.io");
   GP.difficulty = (await getJSON("difficulty.json", {})).games || {};
   GP.queue = QUEUE; GP.snaps = SNAPS;
-  upNext(); wishlist(); comingSoon(); platDifficulty(); plusCard(); tidy();
+  render(); upNext(); wishlist(); comingSoon(); platDifficulty(); plusCard(); tidy();      // render again: trophy times come from difficulty.json
 }
 document.addEventListener("click", e => {
   const b = e.target.closest("[data-q]"); if (!b) return;

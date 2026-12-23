@@ -56,7 +56,7 @@ def trophy_set(ts) -> dict:
 # Your own data: cleared when the project signs in to a different PSN account (someone set up their own copy).
 # Game information shared by everyone (RAWG, HowLongToBeat, Wikipedia, title → trophy list, guides) is kept.
 PERSONAL_RESET = {"flags.json": {}, "ratings.json": {}, "goals.json": {}, "queue.json": [], "wishlist.json": {},
-                  "pick_feedback.json": {}, "snapshots.json": []}
+                  "pick_feedback.json": {}, "snapshots.json": [], "year_hours.json": {}}
 PERSONAL_DELETE = ["recommendations.json", "upcoming.json"]
 
 
@@ -334,6 +334,40 @@ def estimate_hours_by_year(g: dict) -> dict[str, float]:
     return {y: round(hours * s, 1) for y, s in sorted(share.items()) if round(hours * s, 1) > 0}
 
 
+YEAR_HOURS = ROOT / "docs" / "year_hours.json"    # {year: {game: total hours at the last refresh of that year}}
+
+
+def split_hours(g: dict, closed: dict[str, dict]) -> dict[str, float]:
+    """Hours per year, with finished years frozen: a game you go on playing in January adds to the new year only,
+    instead of having its total spread again over both. `closed` holds the totals of years that are over."""
+    for y in sorted(closed, reverse=True):
+        then = next((closed[y][n] for n in (g["name"], *g.get("aliases", [])) if n in closed[y]), None)
+        if then is None:
+            continue                                      # not known at the time: estimate as before
+        end, start = f"{y}-12-31", f"{int(y) + 1}-01-01"
+        first, last = g.get("first_played"), g.get("last_played")
+        if not last or last[:10] < start:
+            return split_hours(g, {k: v for k, v in closed.items() if k < y})
+        months = g.get("months") or {}
+        old = {**g, "hours": then, "first_played": min(first, end) if first else None, "last_played": end if then else None,
+               "months": {m: t for m, t in months.items() if m[:4] <= y}}
+        new = {**g, "hours": max(0, g["hours"] - then), "first_played": max(first or start, start),
+               "months": {m: t for m, t in months.items() if m[:4] > y}}
+        return {**split_hours(old, {k: v for k, v in closed.items() if k < y}), **estimate_hours_by_year(new)}
+    return estimate_hours_by_year(g)
+
+
+def year_split(games: list[dict], today: str | None = None) -> None:
+    """Set hours_by_year on every game, and note this year's totals so far (the last note of the year becomes final)."""
+    year = (today or datetime.now(timezone.utc).date().isoformat())[:4]
+    totals = json.loads(YEAR_HOURS.read_text()) if YEAR_HOURS.exists() else {}
+    closed = {y: t for y, t in totals.items() if y < year}
+    for g in games:
+        g["hours_by_year"] = split_hours(g, closed)
+    totals[year] = {g["name"]: g["hours"] for g in games}
+    YEAR_HOURS.write_text(json.dumps(totals, ensure_ascii=False, indent=0, sort_keys=True) + "\n")
+
+
 def loose(name: str) -> str:
     """Compare names ignoring odd spaces (PSN uses non-breaking spaces in some titles)."""
     return re.sub(r"\s+", " ", (name or "").replace("\xa0", " ")).strip()
@@ -454,8 +488,8 @@ def build_games(raw: dict) -> list[dict]:
         else:
             g["status"] = "unplayed"
         g["last_activity"] = max(filter(None, [g["last_played"], g["last_trophy"]]), default=None)
-        g["hours_by_year"] = estimate_hours_by_year(g)
         out.append(g)
+    year_split(out)
     return out
 
 
@@ -557,61 +591,18 @@ def search_name(name: str) -> str:
     return re.sub(r"\s+", " ", s).strip(" -–:")
 
 
-HLTB_VERSION = 3  # bump to retry earlier misses after improving matching
-
-
 def enrich_hltb(games: list[dict]) -> None:
-    """Add HowLongToBeat times (hours). Unofficial and best-effort: any failure leaves the fields empty."""
+    """Add the HowLongToBeat times (hours) we already have. No new lookups: since December 2026 the site refuses them, and its
+    robots.txt forbids automated use. Games without a time show the trophy guides' time instead (difficulty.json)."""
     cache = json.loads(HLTB_CACHE.read_text()) if HLTB_CACHE.exists() else {}
     overrides = {loose(k): v for k, v in ((json.loads(OVERRIDES.read_text()) if OVERRIDES.exists() else {}).get("hltb", {})).items()}
-    try:
-        from howlongtobeatpy import HowLongToBeat
-        hltb = HowLongToBeat()
-    except Exception as e:
-        print(f"HowLongToBeat unavailable: {e}")
-        hltb = None
-
-    looked_up, failures = 0, 0
+    n = 0
     for g in games:
-        name = g["name"]
-        if loose(name) in overrides and not overrides[loose(name)]:
-            cache.pop(name, None)       # you said "none" on the dashboard: no HowLongToBeat match for this game
-            continue
-        query = overrides.get(loose(name)) or search_name(name)
-        info = cache.get(name)
-        if info is not None:
-            if info.get("url"):
-                if loose(name) in overrides and info.get("query") != query:
-                    info = None  # you changed the override -> look up again
-            elif info.get("query") != query or info.get("v", 1) < HLTB_VERSION:
-                info = None  # a miss from an older matching method -> try again
-        if info is None and hltb and failures < 5:
-            try:
-                best = None
-                for q in dict.fromkeys([query, query.replace(":", " "), query.split(" - ")[0]]):  # simpler variants on a miss
-                    results = hltb.search(re.sub(r"\s+", " ", q).strip(), similarity_case_sensitive=False) or []
-                    best = max(results, key=lambda r: r.similarity, default=None)
-                    if best and best.similarity >= 0.6:
-                        break
-                if best and best.similarity >= 0.6:
-                    info = {"query": query, "name": best.game_name, "url": best.game_web_link,
-                            "main": best.main_story or None, "extra": best.main_extra or None,
-                            "complete": best.completionist or None}
-                else:
-                    info = {"query": query, "v": HLTB_VERSION}  # no confident match; remembered so we don't retry
-                cache[name] = info
-                looked_up += 1
-                failures = 0
-                time.sleep(1)
-            except Exception as e:
-                failures += 1  # several failures in a row = HLTB is blocking us; stop for this run
-                print(f"  HLTB failed for {name!r}: {e}")
-        info = info or {}
+        hidden = loose(g["name"]) in overrides and not overrides[loose(g["name"])]      # you said "none": the time was wrong
+        info = {} if hidden else next((cache[k] for k in (g["name"], *g.get("aliases", [])) if (cache.get(k) or {}).get("url")), {})
         g["hltb"] = {k: info[k] for k in ("main", "extra", "complete", "url") if info.get(k)} or None
-
-    HLTB_CACHE.write_text(json.dumps(cache, indent=1, sort_keys=True, ensure_ascii=False))
-    print(f"HLTB: {looked_up} new lookups, {sum(1 for v in cache.values() if v.get('url'))} matched in cache"
-          + (" (stopped early after repeated errors)" if failures >= 5 else ""))
+        n += bool(g["hltb"])
+    print(f"HowLongToBeat: {n} of {len(games)} games have a saved time")
 
 
 IGNORED_TAGS = {  # technical or too generic to describe taste

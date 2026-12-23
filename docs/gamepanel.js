@@ -36,6 +36,9 @@ const GP = (() => {
     return { text: `At your recent pace (~${fmtH(rate)}/week) you'd finish around ${when}`, short: `done ~${when}`, date: d };
   };
   api.diffOf = x => [x.name, ...(x.aliases || [])].map(n => api.difficulty[n]).find(e => e?.combined && Object.keys(e.combined).length) || null;
+  /* No HowLongToBeat time: hours for all the trophies, from the trophy guides. Longer than just finishing the game, so always labelled. */
+  api.trophyTime = x => x.hltb?.extra || x.hltb?.main ? null : api.diffOf(x)?.combined?.hours || null;
+  api.trophyTimeText = x => api.trophyTime(x) ? `~${api.trophyTime(x)} h for all trophies` : "";
   function diffLine(x) {
     const e = api.diffOf(x);
     if (!e?.combined?.difficulty && !e?.combined?.hours) {
@@ -126,10 +129,10 @@ const GP = (() => {
   function playtime(x) {
     const H = x.hltb || {}, beat = H.extra || H.main, fc = api.forecast(x);
     const na = !x.hours && (x.platforms || []).some(p => p === "PS3" || p === "PSVITA");
-    if (!x.hours && !beat && !na) return "";
+    if (!x.hours && !beat && !na && !api.trophyTime(x)) return "";
     const times = [["Main story", H.main], ["With extras", H.extra], ["Everything", H.complete]].filter(([, v]) => v);
     const done = ["completed", "beaten"].includes(x.eff || x.status);
-    return `<div class="sh-sec"><div class="sh-h"><h3>Playtime</h3><span class="note">${beat ? `about ${fmtH(beat)} to beat` : ""}</span></div>
+    return `<div class="sh-sec"><div class="sh-h"><h3>Playtime</h3><span class="note">${beat ? `about ${fmtH(beat)} to beat` : api.trophyTimeText(x)}</span></div>
       <div class="sh-big">${na ? "Not tracked" : x.hours ? `${x.hours.toLocaleString()} h` : "0 h"}</div>
       ${beat && x.hours && !done ? bar(100 * x.hours / beat) : ""}
       ${fc ? `<p class="note">${esc(fc.text)}</p>` : ""}
@@ -272,7 +275,7 @@ const GP = (() => {
      written to overrides.json; the trophy guide is re-read straight away, the rest at the next data refresh. */
   const FIX = {
     guide: ["Trophy guide (difficulty)", "Paste the PowerPyx guide address, or type none if there is no guide.", "https://www.powerpyx.com/…-trophy-guide-roadmap/", "url"],
-    hltb: ["HowLongToBeat match", "The game's title as written on howlongtobeat.com, or none.", "Title on HowLongToBeat", "text"],
+    hltb: ["Time to beat (HowLongToBeat)", "Type none to hide a wrong time. New times can't be looked up any more.", "none", "text"],
     rawg: ["Game match (genres, Metacritic, release)", "Paste the game's rawg.io address, or type none.", "https://rawg.io/games/…", "url"],
     metacritic: ["Metacritic score", "The score from metacritic.com (0–100).", "e.g. 87", "number"],
     name: ["Name shown", "The name to show on the dashboard.", "Name", "text"],

@@ -329,7 +329,7 @@ function platLine(x) {
 const fmtH = h => h >= 10 ? Math.round(h) + " h" : (Math.round(h * 2) / 2) + " h";
 function beat(x) {
   const m = beatTime(x);
-  return m ? `<span class="num" title="HowLongToBeat, main story + extras">~${fmtH(m)} to beat</span>` : "";
+  return m ? `<span class="num" title="HowLongToBeat, main story + extras">~${fmtH(m)} to beat</span>` : GP.trophyTime(x) ? `<span class="num" title="From trophy guides: longer than just finishing the game">${GP.trophyTimeText(x)}</span>` : "";
 }
 
 function issueUrl(flag, names) {
