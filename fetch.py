@@ -664,7 +664,7 @@ def enrich_hltb(games: list[dict]) -> None:
     n = 0
     for g in games:
         hidden = loose(g["name"]) in overrides and not overrides[loose(g["name"])]      # you said "none": the time was wrong
-        info = {} if hidden else next((cache[k] for k in (g["name"], *g.get("aliases", [])) if (cache.get(k) or {}).get("url")), {})
+        info = {} if hidden else next((cache[k] for k in (g["name"], *g.get("aliases", [])) if any((cache.get(k) or {}).get(t) for t in ("main", "extra", "complete"))), {})   # a page without any time says nothing (and was often another game)
         g["hltb"] = {k: info[k] for k in ("main", "extra", "complete", "url") if info.get(k)} or None
         est = None if hidden or g["hltb"] else estimates.get(g["name"])
         if est:         # looked up by hand on several sites (play_estimates.json): main story, always shown as an estimate
