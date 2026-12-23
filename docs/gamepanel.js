@@ -38,6 +38,9 @@ const GP = (() => {
   api.diffOf = x => [x.name, ...(x.aliases || [])].map(n => api.difficulty[n]).find(e => e?.combined && Object.keys(e.combined).length) || null;
   /* No HowLongToBeat time: hours for all the trophies, from the trophy guides. Longer than just finishing the game, so always labelled. */
   api.trophyTime = x => x.hltb?.extra || x.hltb?.main ? null : api.diffOf(x)?.combined?.hours || null;
+  /* Time to complete: HowLongToBeat's "everything", otherwise all the trophies. Left out when it isn't longer than beating the game. */
+  api.completeTime = x => { const beat = x.hltb?.extra || x.hltb?.main; if (!beat) return null;
+    const c = x.hltb.complete || api.diffOf(x)?.combined?.hours; return c && Math.round(c) > Math.round(beat) ? c : null; };
   api.trophyTimeText = x => api.trophyTime(x) ? `~${api.trophyTime(x)} h for all trophies` : "";
   function diffLine(x) {
     const e = api.diffOf(x);
@@ -130,14 +133,16 @@ const GP = (() => {
     const H = x.hltb || {}, beat = H.extra || H.main, fc = api.forecast(x);
     const na = !x.hours && (x.platforms || []).some(p => p === "PS3" || p === "PSVITA");
     if (!x.hours && !beat && !na && !api.trophyTime(x)) return "";
-    const times = [["Main story", H.main], ["With extras", H.extra], ["Everything", H.complete]].filter(([, v]) => v);
+    const all = api.diffOf(x)?.combined?.hours;
+    const times = [["Main story", H.main], ["With extras", H.extra], ["Everything", H.complete], ["All trophies", all]].filter(([, v]) => v);
     const done = ["completed", "beaten"].includes(x.eff || x.status);
-    return `<div class="sh-sec"><div class="sh-h"><h3>Playtime</h3><span class="note">${beat ? `about ${fmtH(beat)} to beat` : api.trophyTimeText(x)}</span></div>
-      <div class="sh-big">${na ? "Not tracked" : x.hours ? `${x.hours.toLocaleString()} h` : "0 h"}</div>
+    return `<div class="sh-sec"><div class="sh-h"><h3>Playtime</h3></div>
+      <div class="sh-big">${na ? "Not tracked" : `${(x.hours || 0).toLocaleString()} h <small>played</small>`}</div>
       ${beat && x.hours && !done ? bar(100 * x.hours / beat) : ""}
       ${fc ? `<p class="note">${esc(fc.text)}</p>` : ""}
-      ${H.est ? `<p class="note">Main story, estimate: ${esc(H.est)} h${H.note ? ` (${esc(H.note)})` : ""} · from ${H.src.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(new URL(u).hostname.replace(/^www\./, ""))}</a>`).join(", ")}</p>` : ""}
-      ${times.length && !H.est ? `<p class="note">${times.map(([k, v]) => `${k} ${fmtH(v)}`).join(" · ")}${H.url ? ` · <a href="${esc(H.url)}" target="_blank" rel="noopener">HowLongToBeat</a>` : ""}</p>` : ""}</div>`;
+      ${times.length ? `<dl class="sh-times">${times.map(([k, v]) => `<div><dt>${k}</dt><dd>${H.est && k === "Main story" ? "~" : ""}${fmtH(v)}</dd></div>`).join("")}</dl>` : ""}
+      ${H.est ? `<p class="note">Main story is an estimate (${esc(H.est)} h${H.note ? `, ${esc(H.note)}` : ""}) from ${H.src.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(new URL(u).hostname.replace(/^www\./, ""))}</a>`).join(", ")}</p>`
+        : H.url ? `<p class="note">From <a href="${esc(H.url)}" target="_blank" rel="noopener">HowLongToBeat</a>${all ? ", all trophies from trophy guides" : ""}</p>` : ""}</div>`;
   }
   function trophies(x) {
     if (!x.defined) return x.hours ? `<div class="sh-sec"><h3>Trophies</h3><p class="note">None earned yet.</p></div>` : "";
