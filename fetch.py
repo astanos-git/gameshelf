@@ -588,14 +588,14 @@ def pick_match(name: str, results: list[dict], platforms: list[str], played: str
         longer = n >= 2 and a[:n] == b[:n]                # "Dying Light 2" / "Dying Light 2 Stay Human", "Hunt: Showdown" / "... 1896"
         # a word more or less, wherever it is ("Resident Evil 9: Requiem")
         inside = n >= 3 and (set(a) <= set(b) or set(b) <= set(a))
-        return max(title_match(name, x["name"]), .9 if longer and not EDITION.search(x["name"]) else 0, .89 if inside else 0,
+        return max(title_match(name, x["name"]), .9 if longer and not EDITION.search(x["name"]) else 0, .87 if inside else 0,
                    difflib.SequenceMatcher(None, " ".join(a), " ".join(b)).ratio())
-    near = sorted(((round(close(x), 2), here(x), added(x), x["slug"], x) for x in cands), key=lambda t: t[:4], reverse=True)
+    near = sorted(((round(close(x), 2), (x.get("released") or "9999") <= datetime.now(timezone.utc).date().isoformat(), here(x), added(x), x["slug"], x) for x in cands), key=lambda t: t[:5], reverse=True)
     near = [t for t in near if t[0] >= .8][:4]
     # a different number is another game until you say so (Dying Light / Dying Light 2); a year like 1896 isn't one
     digits = lambda ws: sorted(d for d in re.findall(r"\d+", " ".join(ws)) if len(d) < 4)
-    sure = [t for t in near if t[0] >= .88 and digits(title_words(t[4]["name"])) == digits(a)]
-    return (sure[0][4] if sure else None), [t[4] for t in near]
+    sure = [t for t in near if t[0] >= .88 and digits(title_words(t[5]["name"])) == digits(a)]
+    return (sure[0][5] if sure else None), [t[5] for t in near]
 
 
 def rawg_info(hit: dict) -> dict:
