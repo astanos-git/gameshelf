@@ -706,6 +706,8 @@ def igdb_times(t: dict) -> dict | None:
         return None
     if full and full > 10 * (extra or main):          # Visage: 679 h
         full = None
+    if main and extra and main < .35 * extra:         # Astro Bot: 2 h, a real speedrun and not the main story
+        main = None
     return {k: v for k, v in (("main", main), ("extra", extra), ("complete", full)) if v} | {"players": t["count"]}
 
 
