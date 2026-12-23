@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T17:50:01+00:00",
+ "generated_at": "2026-12-23T17:51:25+00:00",
  "login": {
   "fingerprint": "948aa65a52cc",
   "since": "2026-12-01T06:54:16+00:00",
@@ -567,9 +567,9 @@
     ]
    ],
    "hltb": {
-    "main": 10.5,
-    "extra": 15.2,
     "complete": 20.3,
+    "extra": 15.2,
+    "main": 10.5,
     "players": 5,
     "url": "https://www.igdb.com/games/cairn--3"
    },
@@ -781,9 +781,9 @@
    ],
    "tags": [],
    "hltb": {
-    "main": 14.0,
-    "extra": 16.9,
     "complete": 25.0,
+    "extra": 16.9,
+    "main": 14.0,
     "players": 13,
     "url": "https://www.igdb.com/games/007-first-light"
    },
@@ -896,9 +896,9 @@
    "publishers": [],
    "tags": [],
    "hltb": {
-    "main": 3.0,
-    "extra": 3.7,
     "complete": 4.3,
+    "extra": 3.7,
+    "main": 3.0,
     "players": 8,
     "url": "https://www.igdb.com/games/mixtape--1"
    },
@@ -955,9 +955,9 @@
    ],
    "tags": [],
    "hltb": {
-    "main": 7.6,
-    "extra": 13.1,
     "complete": 29.8,
+    "extra": 13.1,
+    "main": 7.6,
     "players": 39,
     "url": "https://www.igdb.com/games/resident-evil-requiem"
    },
@@ -1079,9 +1079,9 @@
     ]
    ],
    "hltb": {
-    "main": 13.5,
-    "extra": 17.3,
     "complete": 43.5,
+    "extra": 17.3,
+    "main": 13.5,
     "players": 3,
     "url": "https://www.igdb.com/games/grime"
    },
@@ -1297,9 +1297,9 @@
     ]
    ],
    "hltb": {
-    "main": 10.0,
-    "extra": 15.8,
     "complete": 20.0,
+    "extra": 15.8,
+    "main": 10.0,
     "players": 6,
     "url": "https://www.igdb.com/games/inscryption"
    },
@@ -1439,8 +1439,8 @@
     ]
    ],
    "hltb": {
-    "main": 5.0,
     "extra": 6.0,
+    "main": 5.0,
     "players": 3,
     "url": "https://www.igdb.com/games/shady-part-of-me"
    },
@@ -1603,9 +1603,9 @@
     ]
    ],
    "hltb": {
-    "main": 6.2,
-    "extra": 7.0,
     "complete": 10.8,
+    "extra": 7.0,
+    "main": 6.2,
     "players": 7,
     "url": "https://www.igdb.com/games/the-case-of-the-golden-idol"
    },
@@ -1703,9 +1703,9 @@
     ]
    ],
    "hltb": {
-    "main": 8.0,
-    "extra": 9.0,
     "complete": 10.3,
+    "extra": 9.0,
+    "main": 8.0,
     "players": 3,
     "url": "https://www.igdb.com/games/well-dweller"
    },
@@ -2131,9 +2131,9 @@
     ]
    ],
    "hltb": {
-    "main": 11.7,
-    "extra": 17.1,
     "complete": 30.8,
+    "extra": 17.1,
+    "main": 11.7,
     "players": 11,
     "url": "https://www.igdb.com/games/cronos-the-new-dawn"
    },
@@ -2188,9 +2188,9 @@
    ],
    "tags": [],
    "hltb": {
-    "main": 9.8,
-    "extra": 14.0,
     "complete": 24.0,
+    "extra": 14.0,
+    "main": 9.8,
     "players": 13,
     "url": "https://www.igdb.com/games/pragmata"
    },
@@ -2292,9 +2292,9 @@
     ]
    ],
    "hltb": {
-    "main": 5.0,
-    "extra": 5.8,
     "complete": 8.5,
+    "extra": 5.8,
+    "main": 5.0,
     "players": 6,
     "url": "https://www.igdb.com/games/nobody-wants-to-die"
    },
@@ -9377,7 +9377,6 @@
    ],
    "tags": [],
    "hltb": {
-    "main": 2.0,
     "extra": 15.8,
     "complete": 19.6,
     "players": 13,
