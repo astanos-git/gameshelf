@@ -29,7 +29,7 @@ const GP = (() => {
     const beat = x.hltb?.extra || x.hltb?.main; if (!beat) return null;
     const left = beat - x.hours, rate = api.pace(x);
     if (rate == null) return null;
-    if (left <= 0) return { text: "Past the usual length (HowLongToBeat Main + Extras)", short: "past usual length" };
+    if (left <= 0) return { text: x.hltb.est ? "Past the estimated length" : "Past the usual length (HowLongToBeat Main + Extras)", short: "past usual length" };
     if (rate < 0.5) return { text: "Not played in the last few weeks, so no finish date", short: "" };
     const d = new Date(Date.now() + (left / rate) * 7 * 864e5);
     const when = d.toLocaleDateString(undefined, { day: "numeric", month: "short", ...(d.getFullYear() !== new Date().getFullYear() ? { year: "numeric" } : {}) });
@@ -136,7 +136,8 @@ const GP = (() => {
       <div class="sh-big">${na ? "Not tracked" : x.hours ? `${x.hours.toLocaleString()} h` : "0 h"}</div>
       ${beat && x.hours && !done ? bar(100 * x.hours / beat) : ""}
       ${fc ? `<p class="note">${esc(fc.text)}</p>` : ""}
-      ${times.length ? `<p class="note">${times.map(([k, v]) => `${k} ${fmtH(v)}`).join(" · ")}${H.url ? ` · <a href="${esc(H.url)}" target="_blank" rel="noopener">HowLongToBeat</a>` : ""}</p>` : ""}</div>`;
+      ${H.est ? `<p class="note">Main story, estimate: ${esc(H.est)} h${H.note ? ` (${esc(H.note)})` : ""} · from ${H.src.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(new URL(u).hostname.replace(/^www\./, ""))}</a>`).join(", ")}</p>` : ""}
+      ${times.length && !H.est ? `<p class="note">${times.map(([k, v]) => `${k} ${fmtH(v)}`).join(" · ")}${H.url ? ` · <a href="${esc(H.url)}" target="_blank" rel="noopener">HowLongToBeat</a>` : ""}</p>` : ""}</div>`;
   }
   function trophies(x) {
     if (!x.defined) return x.hours ? `<div class="sh-sec"><h3>Trophies</h3><p class="note">None earned yet.</p></div>` : "";

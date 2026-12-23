@@ -596,13 +596,18 @@ def enrich_hltb(games: list[dict]) -> None:
     robots.txt forbids automated use. Games without a time show the trophy guides' time instead (difficulty.json)."""
     cache = json.loads(HLTB_CACHE.read_text()) if HLTB_CACHE.exists() else {}
     overrides = {loose(k): v for k, v in ((json.loads(OVERRIDES.read_text()) if OVERRIDES.exists() else {}).get("hltb", {})).items()}
+    f = ROOT / "play_estimates.json"
+    estimates = json.loads(f.read_text()) if f.exists() else {}
     n = 0
     for g in games:
         hidden = loose(g["name"]) in overrides and not overrides[loose(g["name"])]      # you said "none": the time was wrong
         info = {} if hidden else next((cache[k] for k in (g["name"], *g.get("aliases", [])) if (cache.get(k) or {}).get("url")), {})
         g["hltb"] = {k: info[k] for k in ("main", "extra", "complete", "url") if info.get(k)} or None
+        est = None if hidden or g["hltb"] else estimates.get(g["name"])
+        if est:         # looked up by hand on several sites (play_estimates.json): main story, always shown as an estimate
+            g["hltb"] = {"main": est["hours"], "est": est["range"], "src": est["sources"], **({"note": est["note"]} if est.get("note") else {})}
         n += bool(g["hltb"])
-    print(f"HowLongToBeat: {n} of {len(games)} games have a saved time")
+    print(f"HowLongToBeat: {n} of {len(games)} games have a time ({sum(1 for g in games if (g["hltb"] or {}).get("est"))} estimates)")
 
 
 IGNORED_TAGS = {  # technical or too generic to describe taste

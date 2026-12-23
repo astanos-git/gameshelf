@@ -569,7 +569,7 @@ function ratingsVsCritics(y) {
 /* ---------- 6. Your pace vs HowLongToBeat ---------- */
 function pace(y) {
   const rows = DATA.games.map(x => {
-    const fin = finishedAt(x); if (!fin || !(x.hours > 0) || !x.hltb) return null;
+    const fin = finishedAt(x); if (!fin || !(x.hours > 0) || !x.hltb || x.hltb.est) return null;     // estimates cover the main story only
     if (y !== "all" && yearOf(fin) !== y) return null;
     const full = !!x.platinum_at || x.status === "completed";
     const ref = full ? (x.hltb.complete || x.hltb.extra) : beatTime(x);
