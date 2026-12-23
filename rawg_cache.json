@@ -2313,7 +2313,16 @@
   "released": "2022-04-05",
   "slug": "lego-star-wars-the-sywalker-saga"
  },
- "LISA: Definitive Edition": {},
+ "LISA: Definitive Edition": {
+  "genres": [
+   "Adventure",
+   "RPG",
+   "Indie"
+  ],
+  "metacritic": 78,
+  "released": "2014-12-14",
+  "slug": "lisa"
+ },
  "La Terre du Milieu™: L'Ombre de la Guerre™": {
   "genres": [
    "Indie",
