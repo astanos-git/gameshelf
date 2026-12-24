@@ -315,6 +315,7 @@ html.sheet-open { overflow: hidden; }
 .sh-big { font: 600 36px/1 var(--display); font-variant-numeric: tabular-nums; }
 .sh-times { display: flex; gap: 0; margin: 12px 0 8px; } .sh-times div { flex: 1; min-width: 0; padding-left: 10px; border-left: 1px solid var(--line); } .sh-times div:first-child { padding-left: 0; border-left: 0; }
 .sh-times dt { font-size: 12px; color: var(--muted); white-space: nowrap; } .sh-times dd { margin: 2px 0 0; font: 600 20px/1.1 var(--display); }
+.sh-times .sh-bar { margin: 8px 10px 5px 0; } .sh-times div:last-child .sh-bar { margin-right: 0; } .sh-left { display: block; font: 400 12px/1.3 var(--body); color: var(--muted); }
 .sh-big small { font: 400 15px var(--body); color: var(--muted); }
 .sh-over a.mc-link { display: inline-block; padding: 6px 0; margin: -6px 0; color: inherit; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 .mc-big { color: inherit; text-decoration: none; } .mc-big .note { text-decoration: underline; text-underline-offset: 3px; }

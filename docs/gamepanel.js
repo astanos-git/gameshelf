@@ -14,7 +14,7 @@ const GP = (() => {
   const psthcUrl = name => `https://duckduckgo.com/?q=${encodeURIComponent("\\ site:psthc.fr " + name + " guide trophées")}`;
   // Platinum difficulty from trophy guides (difficulty.json, weekly): "Platinum 3/10 · ~120 h · 10 missable · 2 playthroughs"
   /* Your pace on a game: hours per week over the last ~4 weeks, from the Monday snapshots (plus hours since the
-     last one). Finish forecast = time left (HowLongToBeat Main + Extras minus your hours) at that pace. */
+     last one). Finish forecast = time left at that pace, for both goals: beating the game (with extras) and completing it. */
   api.snaps = [];
   api.pace = x => {
     const S = api.snaps; if (!S.length) return null;
@@ -27,13 +27,15 @@ const GP = (() => {
   api.forecast = x => {
     if (x.base_status === "completed" || ["beaten", "dropped"].includes(x.flag?.flag) || !(x.hours > 0)) return null;
     const beat = x.hltb?.extra || x.hltb?.main; if (!beat) return null;
-    const left = beat - x.hours, rate = api.pace(x);
+    const all = api.completeTime(x), rate = api.pace(x);
     if (rate == null) return null;
-    if (left <= 0) return { text: x.hltb.est || x.hltb.players ? "Past the estimated length" : "Past the usual length (HowLongToBeat Main + Extras)", short: "past usual length" };
-    if (rate < 0.5) return { text: "Not played in the last few weeks, so no finish date", short: "" };
-    const d = new Date(Date.now() + (left / rate) * 7 * 864e5);
-    const when = d.toLocaleDateString(undefined, { day: "numeric", month: "short", ...(d.getFullYear() !== new Date().getFullYear() ? { year: "numeric" } : {}) });
-    return { text: `At your recent pace (~${fmtH(rate)}/week) you'd finish around ${when}`, short: `done ~${when}`, date: d };
+    const past = beat <= x.hours;
+    if (past && !(all > x.hours)) return { text: "", short: "past usual length" };
+    if (rate < 0.5) return { text: "Not played in the last few weeks, so no finish date", short: past ? "past usual length" : "" };
+    const on = goal => new Date(Date.now() + ((goal - x.hours) / rate) * 7 * 864e5);
+    const say = d => d.toLocaleDateString(undefined, { day: "numeric", month: "short", ...(d.getFullYear() !== new Date().getFullYear() ? { year: "numeric" } : {}) });
+    const parts = [past ? "" : `beaten around ${say(on(beat))}`, all > x.hours ? `complete around ${say(on(all))}` : ""].filter(Boolean);
+    return { text: `At your recent pace (~${fmtH(rate)}/week): ${parts.join(", ")}`, short: past ? "past usual length" : `beaten ~${say(on(beat))}`, ...(past ? {} : { date: on(beat) }) };
   };
   api.diffOf = x => [x.name, ...(x.aliases || [])].map(n => api.difficulty[n]).find(e => e?.combined && Object.keys(e.combined).length) || null;
   /* No HowLongToBeat time: hours for all the trophies, from the trophy guides. Longer than just finishing the game, so always labelled. */
@@ -136,12 +138,13 @@ const GP = (() => {
     if (!x.hours && !beat && !na && !api.trophyTime(x)) return "";
     const all = api.completeTime(x) || H.complete || api.diffOf(x)?.combined?.hours, byGuides = all && all !== H.complete;
     const times = [["Main story", H.main], ["With extras", H.extra], [beat ? "Complete" : "All trophies", all]].filter(([, v]) => v);
-    const done = ["completed", "beaten"].includes(x.eff || x.status);
+    // your hours against each goal: we can't know whether you want to beat the game or complete it. Beaten: only "complete" is left
+    const st = x.eff || x.status, track = k => x.hours > 0 && !["completed", "dropped"].includes(st) && (st !== "beaten" || k === "Complete" || k === "All trophies");
+    const goal = (k, v) => !track(k) ? "" : `${bar(100 * x.hours / v)}<span class="sh-left">${x.hours >= v ? "Time passed" : `${fmtH(v - x.hours)} left`}</span>`;
     return `<div class="sh-sec"><div class="sh-h"><h3>Playtime</h3></div>
       <div class="sh-big">${na ? "Not tracked" : `${(x.hours || 0).toLocaleString()} h <small>played</small>`}</div>
-      ${beat && x.hours && !done ? bar(100 * x.hours / beat) : ""}
-      ${fc ? `<p class="note">${esc(fc.text)}</p>` : ""}
-      ${times.length ? `<dl class="sh-times">${times.map(([k, v]) => `<div><dt>${k}</dt><dd>${(H.est && k === "Main story") || (H.players && v === H[{ "Main story": "main", "With extras": "extra" }[k] || "complete"]) ? "~" : ""}${fmtH(v)}</dd></div>`).join("")}</dl>` : ""}
+      ${times.length ? `<dl class="sh-times">${times.map(([k, v]) => `<div><dt>${k}</dt><dd>${(H.est && k === "Main story") || (H.players && v === H[{ "Main story": "main", "With extras": "extra" }[k] || "complete"]) ? "~" : ""}${fmtH(v)}${goal(k, v)}</dd></div>`).join("")}</dl>` : ""}
+      ${fc?.text ? `<p class="note">${esc(fc.text)}</p>` : ""}
       ${H.est ? `<p class="note">${byGuides ? "Complete is the trophy guides' time. " : ""}Main story is an estimate (${esc(H.est)} h${H.note ? `, ${esc(H.note)}` : ""}) from ${H.src.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(new URL(u).hostname.replace(/^www\./, ""))}</a>`).join(", ")}</p>`
         : H.players ? `<p class="note">Estimates from ${H.players} players on <a href="${esc(H.url)}" target="_blank" rel="noopener">IGDB</a>${byGuides ? ", complete from trophy guides" : ""}</p>`
         : H.url ? `<p class="note">From <a href="${esc(H.url)}" target="_blank" rel="noopener">HowLongToBeat</a>${byGuides ? ", complete from trophy guides" : ""}</p>` : ""}</div>`;
