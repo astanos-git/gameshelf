@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T19:58:24+00:00",
+ "generated_at": "2026-12-25T00:12:30+00:00",
  "login": {
   "fingerprint": "948aa65a52cc",
   "since": "2026-12-01T06:54:16+00:00",
@@ -29,7 +29,7 @@
    "acquired": "2025-12-22T10:54:27Z",
    "hours": 5.2,
    "first_played": "2026-12-21T09:29:35.250000+00:00",
-   "last_played": "2026-12-23T23:27:51.310000+00:00",
+   "last_played": "2026-12-25T00:03:19.280000+00:00",
    "progress": 34,
    "earned": {
     "bronze": 3,
@@ -43,7 +43,7 @@
     "gold": 10,
     "platinum": 1
    },
-   "last_trophy": "2026-12-23T23:27:36+00:00",
+   "last_trophy": "2026-12-25T00:11:58+00:00",
    "has_trophies": true,
    "months": {
     "2026-12": [
@@ -65,39 +65,39 @@
    ],
    "rare": [
     {
-     "at": "2026-12-23T23:24:08+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49116_00/11155743-fb58-4643-88ab-ed0a2eb6a571.png",
      "n": "The Tale Of The Craftsman’s Heart",
+     "t": "gold",
      "r": 13.0,
-     "t": "gold"
+     "at": "2026-12-23T23:24:08+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49116_00/11155743-fb58-4643-88ab-ed0a2eb6a571.png"
     },
     {
-     "at": "2026-12-23T22:06:04+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49116_00/2e2244dc-a3c1-41c5-b993-979441fa3f22.png",
      "n": "The Tale Of Coalhaven",
+     "t": "gold",
      "r": 14.9,
-     "t": "gold"
+     "at": "2026-12-23T22:06:04+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49116_00/2e2244dc-a3c1-41c5-b993-979441fa3f22.png"
     },
     {
-     "at": "2026-12-22T21:40:28+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49116_00/45e2b8d4-f6ba-4678-b6eb-5eecfd064325.png",
      "n": "The Tale Of The Loathsome Molgrim",
+     "t": "gold",
      "r": 18.8,
-     "t": "gold"
+     "at": "2026-12-22T21:40:28+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49116_00/45e2b8d4-f6ba-4678-b6eb-5eecfd064325.png"
     },
     {
-     "at": "2026-12-22T20:32:53+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49116_00/d8d126c8-4b69-4f6f-af90-c75fcc0e197b.png",
      "n": "Mind Over Body",
+     "t": "bronze",
      "r": 21.6,
-     "t": "bronze"
+     "at": "2026-12-22T20:32:53+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49116_00/d8d126c8-4b69-4f6f-af90-c75fcc0e197b.png"
     },
     {
-     "at": "2026-12-21T10:42:48+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49116_00/33f495bb-4710-46e7-82a6-94d53476e83b.png",
      "n": "The Tale Of The Burnt One",
+     "t": "silver",
      "r": 41.6,
-     "t": "silver"
+     "at": "2026-12-21T10:42:48+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR49116_00/33f495bb-4710-46e7-82a6-94d53476e83b.png"
     }
    ],
    "aliases": [],
@@ -105,7 +105,7 @@
    "trophies_total": 16,
    "platinum": false,
    "status": "started",
-   "last_activity": "2026-12-23T23:27:51.310000+00:00",
+   "last_activity": "2026-12-25T00:11:58+00:00",
    "hours_by_year": {
     "2026": 5.2
    },
@@ -222,18 +222,18 @@
      "t": "gold",
      "r": 3.1,
      "h": null,
-     "p": "12/15",
+     "p": "13/15",
      "d": "Collect the complete story of the Murkle.",
-     "pct": 80
+     "pct": 87
     },
     {
-     "n": "Mad God",
+     "n": "There Is Always Music In The Air",
      "t": "gold",
-     "r": 3.2,
+     "r": 3.1,
      "h": null,
-     "p": "13/21",
-     "d": "Collect all clay figurines.",
-     "pct": 62
+     "p": "12/18",
+     "d": "Collect all gramophone discs.",
+     "pct": 67
     }
    ]
   },
