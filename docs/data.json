@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T13:43:20+00:00",
+ "generated_at": "2026-12-25T19:49:12+00:00",
  "login": {
   "fingerprint": "948aa65a52cc",
   "since": "2026-12-01T06:54:16+00:00",
@@ -27,9 +27,9 @@
    ],
    "owned": true,
    "acquired": "2026-12-18T09:25:40Z",
-   "hours": 0.0,
+   "hours": 0.6,
    "first_played": "2026-12-25T13:05:13.250000+00:00",
-   "last_played": "2026-12-25T13:05:13.250000+00:00",
+   "last_played": "2026-12-25T13:42:07.400000+00:00",
    "progress": 2,
    "earned": {
     "bronze": 2,
@@ -65,18 +65,18 @@
    ],
    "rare": [
     {
-     "n": "Small Talk",
-     "t": "bronze",
-     "r": 93.5,
      "at": "2026-12-25T13:38:56+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53259_00/d1c340b0-75c2-4151-93de-ee9da76de488.png"
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53259_00/d1c340b0-75c2-4151-93de-ee9da76de488.png",
+     "n": "Small Talk",
+     "r": 93.5,
+     "t": "bronze"
     },
     {
-     "n": "Rendezvous",
-     "t": "bronze",
-     "r": 94.6,
      "at": "2026-12-25T13:33:08+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53259_00/67c98156-46fa-471d-8037-52ab563e8da1.png"
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53259_00/67c98156-46fa-471d-8037-52ab563e8da1.png",
+     "n": "Rendezvous",
+     "r": 94.6,
+     "t": "bronze"
     }
    ],
    "aliases": [
@@ -86,8 +86,10 @@
    "trophies_total": 36,
    "platinum": false,
    "status": "started",
-   "last_activity": "2026-12-25T13:38:56+00:00",
-   "hours_by_year": {},
+   "last_activity": "2026-12-25T13:42:07.400000+00:00",
+   "hours_by_year": {
+    "2026": 0.6
+   },
    "metacritic": 89,
    "genres": [
     "Action"
