@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T12:10:22+00:00",
+ "generated_at": "2026-12-25T13:43:20+00:00",
  "login": {
   "fingerprint": "948aa65a52cc",
   "since": "2026-12-01T06:54:16+00:00",
@@ -10,15 +10,139 @@
   "account_id": "5030476681465522602",
   "avatar": "http://static-resource.np.community.playstation.net/avatar/WWS_E/E0030.png",
   "trophy_level": 336,
-  "level_progress": 60,
+  "level_progress": 63,
   "earned": {
-   "bronze": 2828,
+   "bronze": 2830,
    "silver": 669,
    "gold": 251,
    "platinum": 26
   }
  },
  "games": [
+  {
+   "name": "PRAGMATA",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202511/2605/3d57b6ae9b22a4982f0272ef1c716ebbfee59b7ea1fe60af.png",
+   "platforms": [
+    "PS5"
+   ],
+   "owned": true,
+   "acquired": "2026-12-18T09:25:40Z",
+   "hours": 0.0,
+   "first_played": "2026-12-25T13:05:13.250000+00:00",
+   "last_played": "2026-12-25T13:05:13.250000+00:00",
+   "progress": 2,
+   "earned": {
+    "bronze": 2,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+   },
+   "defined": {
+    "bronze": 21,
+    "silver": 9,
+    "gold": 5,
+    "platinum": 1
+   },
+   "last_trophy": "2026-12-25T13:38:56+00:00",
+   "has_trophies": true,
+   "months": {
+    "2026-12": [
+     2,
+     0,
+     0,
+     0
+    ]
+   },
+   "trophy_lists": [
+    {
+     "id": "NPWR53259_00",
+     "platforms": [
+      "PS5"
+     ],
+     "progress": 2,
+     "groups": {}
+    }
+   ],
+   "rare": [
+    {
+     "n": "Small Talk",
+     "t": "bronze",
+     "r": 93.5,
+     "at": "2026-12-25T13:38:56+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53259_00/d1c340b0-75c2-4151-93de-ee9da76de488.png"
+    },
+    {
+     "n": "Rendezvous",
+     "t": "bronze",
+     "r": 94.6,
+     "at": "2026-12-25T13:33:08+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53259_00/67c98156-46fa-471d-8037-52ab563e8da1.png"
+    }
+   ],
+   "aliases": [
+    "Pragmata"
+   ],
+   "trophies_earned": 2,
+   "trophies_total": 36,
+   "platinum": false,
+   "status": "started",
+   "last_activity": "2026-12-25T13:38:56+00:00",
+   "hours_by_year": {},
+   "metacritic": 89,
+   "genres": [
+    "Action"
+   ],
+   "released": "2026-04-17",
+   "rawg_slug": "pragmata",
+   "ask": null,
+   "metacritic_source": "wikipedia",
+   "series": [],
+   "developers": [
+    "Capcom"
+   ],
+   "publishers": [
+    "Capcom"
+   ],
+   "tags": [],
+   "hltb": {
+    "complete": 24.0,
+    "extra": 14.0,
+    "main": 9.8,
+    "players": 13,
+    "url": "https://www.igdb.com/games/pragmata"
+   },
+   "plat_rate": 5.0,
+   "rare_missing": 1,
+   "first_trophy_at": "2026-12-25T13:33:08+00:00",
+   "platinum_at": null,
+   "dlc": [],
+   "missing_n": 33,
+   "base": null,
+   "easy": [
+    {
+     "n": "For Me?",
+     "t": "bronze",
+     "r": 88.6,
+     "h": null,
+     "p": null
+    },
+    {
+     "n": "Power Trip",
+     "t": "bronze",
+     "r": 87.7,
+     "h": true,
+     "p": null
+    },
+    {
+     "n": "Thanks for Everything!",
+     "t": "bronze",
+     "r": 83.3,
+     "h": null,
+     "p": null
+    }
+   ],
+   "doing": []
+  },
   {
    "name": "The Midnight Walk",
    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202409/1110/b0815b75af7073ee06d73f71eef4d84f8b1c64b07a34cb53.png",
@@ -2089,63 +2213,6 @@
     "main": 11.7,
     "players": 11,
     "url": "https://www.igdb.com/games/cronos-the-new-dawn"
-   },
-   "first_trophy_at": null,
-   "platinum_at": null,
-   "dlc": [],
-   "missing_n": 0,
-   "base": null,
-   "easy": [],
-   "doing": []
-  },
-  {
-   "name": "PRAGMATA",
-   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202511/2605/3d57b6ae9b22a4982f0272ef1c716ebbfee59b7ea1fe60af.png",
-   "platforms": [
-    "PS5"
-   ],
-   "owned": true,
-   "acquired": "2026-12-18T09:25:40Z",
-   "hours": 0.0,
-   "first_played": null,
-   "last_played": null,
-   "progress": null,
-   "earned": null,
-   "defined": null,
-   "last_trophy": null,
-   "has_trophies": false,
-   "months": {},
-   "trophy_lists": [],
-   "rare": [],
-   "aliases": [],
-   "trophies_earned": 0,
-   "trophies_total": 0,
-   "platinum": false,
-   "status": "unplayed",
-   "last_activity": null,
-   "hours_by_year": {},
-   "metacritic": 89,
-   "genres": [
-    "Action"
-   ],
-   "released": "2026-04-17",
-   "rawg_slug": "pragmata",
-   "ask": null,
-   "metacritic_source": "wikipedia",
-   "series": [],
-   "developers": [
-    "Capcom"
-   ],
-   "publishers": [
-    "Capcom"
-   ],
-   "tags": [],
-   "hltb": {
-    "complete": 24.0,
-    "extra": 14.0,
-    "main": 9.8,
-    "players": 13,
-    "url": "https://www.igdb.com/games/pragmata"
    },
    "first_trophy_at": null,
    "platinum_at": null,
@@ -62291,7 +62358,7 @@
    "2026-12-22": 2,
    "2026-12-23": 1,
    "2026-12-24": 1,
-   "2026-12-25": 9
+   "2026-12-25": 11
   },
   "weekday_hour": {
    "2011": [
@@ -62575,7 +62642,7 @@
     40,
     59,
     38,
-    41,
+    43,
     49,
     49,
     68,
@@ -65125,7 +65192,7 @@
     2,
     13,
     10,
-    15,
+    17,
     3,
     10,
     30,
@@ -65536,7 +65603,7 @@
      71,
      510,
      2180,
-     1013
+     1015
     ],
     "score": 26
    },
@@ -65671,7 +65738,7 @@
      14,
      74,
      231,
-     81
+     83
     ],
     "score": 29
    }
