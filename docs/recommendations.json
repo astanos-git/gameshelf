@@ -1,28 +1,130 @@
 {
- "week": "2026-W52",
- "generated_at": "2026-12-21T11:43:02+00:00",
+ "week": "2026-W53",
+ "generated_at": "2026-12-28T12:58:32+00:00",
  "picks": [
   {
-   "slug": "quake",
-   "name": "Quake",
-   "image": "https://media.rawg.io/media/games/3a8/3a82d7f5c90ab082fe475e28d58bee8b.jpg",
-   "metacritic": 94,
-   "released": "1996-06-22",
+   "slug": "batman-arkham-asylum",
+   "name": "Batman: Arkham Asylum",
+   "image": "https://media.rawg.io/media/games/d56/d564ee964eb3c17892b3b35dd607f836.jpg",
+   "metacritic": 91,
+   "released": "2009-08-25",
    "genres": [
-    "Shooter",
     "Action"
    ],
    "platforms": [
-    "PS5",
     "PS4"
    ],
    "length": null,
-   "why": "Close to DOOM, which you enjoyed; matches your taste for atmospheric, sci-fi, horror.",
-   "url": "https://rawg.io/games/quake",
+   "why": "Close to Shadow of the Tomb Raider, which you enjoyed; matches your taste for exploration, stealth, puzzles.",
+   "url": "https://rawg.io/games/batman-arkham-asylum",
+   "tags": [
+    [
+     "exploration",
+     "Exploration"
+    ],
+    [
+     "stealth",
+     "Stealth"
+    ],
+    [
+     "puzzles",
+     "puzzles"
+    ],
+    [
+     "hero",
+     "hero"
+    ],
+    [
+     "island",
+     "island"
+    ]
+   ]
+  },
+  {
+   "slug": "dead-cells",
+   "name": "Dead Cells",
+   "image": "https://media.rawg.io/media/games/f90/f90ee1a4239247a822771c40488e68c5.jpg",
+   "metacritic": 88,
+   "released": "2018-08-07",
+   "genres": [
+    "Platformer",
+    "Indie",
+    "Action"
+   ],
+   "platforms": [
+    "PS4"
+   ],
+   "length": null,
+   "why": "Close to Hollow Knight, which you enjoyed; matches your taste for atmospheric, rpg, difficult.",
+   "url": "https://rawg.io/games/dead-cells",
    "tags": [
     [
      "atmospheric",
      "Atmospheric"
+    ],
+    [
+     "rpg",
+     "RPG"
+    ],
+    [
+     "difficult",
+     "Difficult"
+    ],
+    [
+     "pixel-graphics",
+     "Pixel Graphics"
+    ],
+    [
+     "hack-and-slash",
+     "Hack and Slash"
+    ],
+    [
+     "replay-value",
+     "Replay Value"
+    ],
+    [
+     "side-scroller",
+     "Side Scroller"
+    ],
+    [
+     "roguelike",
+     "Roguelike"
+    ],
+    [
+     "metroidvania",
+     "Metroidvania"
+    ],
+    [
+     "roguelite",
+     "Roguelite"
+    ]
+   ]
+  },
+  {
+   "slug": "warhammer-40000-darktide",
+   "name": "Warhammer 40,000: Darktide",
+   "image": "https://media.rawg.io/media/games/63e/63ee51f2fc8c78ff3a4fa8f60d5898b4.jpg",
+   "metacritic": 74,
+   "released": "2022-11-30",
+   "genres": [
+    "Racing",
+    "Shooter",
+    "Adventure"
+   ],
+   "platforms": [
+    "PS5"
+   ],
+   "length": null,
+   "why": "Close to Dead Space, which you enjoyed; matches your taste for atmospheric, action-adventure, rpg.",
+   "url": "https://rawg.io/games/warhammer-40000-darktide",
+   "tags": [
+    [
+     "atmospheric",
+     "Atmospheric"
+    ],
+    [
+     "rpg",
+     "RPG"
     ],
     [
      "cooperative",
@@ -41,141 +143,20 @@
      "FPS"
     ],
     [
-     "gore",
-     "Gore"
+     "violent",
+     "Violent"
     ],
     [
-     "retro",
-     "Retro"
+     "action-adventure",
+     "Action-Adventure"
     ],
     [
-     "zombies",
-     "Zombies"
+     "hack-and-slash",
+     "Hack and Slash"
     ],
     [
-     "moddable",
-     "Moddable"
-    ],
-    [
-     "fast-paced",
-     "Fast-Paced"
-    ]
-   ]
-  },
-  {
-   "slug": "pillars-of-eternity",
-   "name": "Pillars of Eternity",
-   "image": "https://media.rawg.io/media/games/789/7896837ec22a83e4007018ddd55e8c9a.jpg",
-   "metacritic": 89,
-   "released": "2015-03-26",
-   "genres": [
-    "RPG"
-   ],
-   "platforms": [
-    "PS4"
-   ],
-   "length": null,
-   "why": "Close to Clair Obscur: Expedition 33, which you enjoyed; matches your taste for atmospheric, story rich, exploration.",
-   "url": "https://rawg.io/games/pillars-of-eternity",
-   "tags": [
-    [
-     "atmospheric",
-     "Atmospheric"
-    ],
-    [
-     "rpg",
-     "RPG"
-    ],
-    [
-     "story-rich",
-     "Story Rich"
-    ],
-    [
-     "open-world",
-     "Open World"
-    ],
-    [
-     "fantasy",
-     "Fantasy"
-    ],
-    [
-     "exploration",
-     "Exploration"
-    ],
-    [
-     "character-customization",
-     "Character Customization"
-    ],
-    [
-     "dark-fantasy",
-     "Dark Fantasy"
-    ],
-    [
-     "isometric",
-     "Isometric"
-    ],
-    [
-     "commentary-available",
-     "Commentary available"
-    ]
-   ]
-  },
-  {
-   "slug": "gone-home",
-   "name": "Gone Home",
-   "image": "https://media.rawg.io/media/games/9e5/9e5b91a6d02e66b8d450a977a59ae123.jpg",
-   "metacritic": 86,
-   "released": "2013-08-14",
-   "genres": [
-    "Indie",
-    "Adventure"
-   ],
-   "platforms": [
-    "PS4"
-   ],
-   "length": null,
-   "why": "Close to Life Is Strange™, which you enjoyed; matches your taste for atmospheric, story rich, exploration.",
-   "url": "https://rawg.io/games/gone-home",
-   "tags": [
-    [
-     "atmospheric",
-     "Atmospheric"
-    ],
-    [
-     "story-rich",
-     "Story Rich"
-    ],
-    [
-     "exploration",
-     "Exploration"
-    ],
-    [
-     "female-protagonist",
-     "Female Protagonist"
-    ],
-    [
-     "point-click",
-     "Point & Click"
-    ],
-    [
-     "captions-available",
-     "Captions available"
-    ],
-    [
-     "mystery",
-     "Mystery"
-    ],
-    [
-     "short",
-     "Short"
-    ],
-    [
-     "realistic",
-     "Realistic"
-    ],
-    [
-     "walking-simulator",
-     "Walking Simulator"
+     "survival-horror",
+     "Survival Horror"
     ]
    ]
   }
@@ -200,6 +181,18 @@
   "usual_length": 16
  },
  "history": [
+  {
+   "slug": "batman-arkham-asylum",
+   "week": "2026-W53"
+  },
+  {
+   "slug": "dead-cells",
+   "week": "2026-W53"
+  },
+  {
+   "slug": "warhammer-40000-darktide",
+   "week": "2026-W53"
+  },
   {
    "slug": "quake",
    "week": "2026-W52"

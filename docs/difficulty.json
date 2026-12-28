@@ -1021,11 +1021,22 @@
 },
 "BioShock Infinite : Legacy Edition": {
 "checked": {
-"powerpyx": "2026-12-12"
+"powerpyx": "2026-12-12",
+"truetrophies": "2026-12-28"
 },
-"combined": {},
+"combined": {
+"hours": 28,
+"missable": 33,
+"missable_src": "truetrophies"
+},
 "sources": {
-"powerpyx": null
+"powerpyx": null,
+"truetrophies": {
+"hours": 28,
+"hours_text": "25–30",
+"missable": 33,
+"url": "https://www.truetrophies.com/game/BioShock-Infinite/trophies"
+}
 }
 },
 "BioShock Infinite: The Complete Edition": {
@@ -9508,5 +9519,5 @@
 }
 }
 },
-"updated_at": "2026-12-23T16:58:56+00:00"
+"updated_at": "2026-12-28T13:02:35+00:00"
 }

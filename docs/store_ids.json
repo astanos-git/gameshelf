@@ -1,8 +1,18 @@
 {
+ "at-fates-end": {
+  "checked": "2026-12-28",
+  "concept": null,
+  "page": null
+ },
  "brothers-a-tale-of-two-sons-2": {
   "checked": "2026-11-09",
   "concept": "200617",
   "page": "brothers-a-tale-of-two-sons"
+ },
+ "c2135-kill-god-17": {
+  "checked": "2026-12-28",
+  "concept": null,
+  "page": null
  },
  "control-resonant": {
   "checked": "2026-11-09",
@@ -14,28 +24,33 @@
   "concept": "10002363",
   "page": "crimson-desert"
  },
- "denshattack": {
-  "checked": "2026-12-21",
-  "concept": "10015063",
-  "page": "denshattack"
- },
- "fez": {
-  "checked": "2026-12-08",
+ "exodus": {
+  "checked": "2026-12-28",
   "concept": null,
   "page": null
  },
- "grand-theft-aito-vi": {
-  "checked": "2026-12-21",
-  "concept": "10000730",
-  "page": "grand-theft-auto-vi"
+ "fez": {
+  "checked": "2026-12-28",
+  "concept": null,
+  "page": null
+ },
+ "final-fantasy-vii-revelations": {
+  "checked": "2026-12-28",
+  "concept": "10018084",
+  "page": "final-fantasy-vii-revelation"
+ },
+ "god-of-war-laufey": {
+  "checked": "2026-12-28",
+  "concept": "10009461",
+  "page": "god-of-war-laufey"
  },
  "holstin": {
-  "checked": "2026-12-08",
+  "checked": "2026-12-28",
   "concept": null,
   "page": null
  },
  "hopetown": {
-  "checked": "2026-12-08",
+  "checked": "2026-12-28",
   "concept": null,
   "page": null
  },
@@ -59,8 +74,8 @@
   "concept": null,
   "page": null
  },
- "mina-the-hollower": {
-  "checked": "2026-12-21",
+ "moonscars": {
+  "checked": "2026-12-28",
   "concept": null,
   "page": null
  },
@@ -74,6 +89,11 @@
   "concept": "10017620",
   "page": "phantom-blade-zero"
  },
+ "project-sanguis": {
+  "checked": "2026-12-28",
+  "concept": null,
+  "page": null
+ },
  "ratchet-clank-rift-apart": {
   "checked": "2026-11-09",
   "concept": "10000669",
@@ -84,13 +104,8 @@
   "concept": "232898",
   "page": "sekiro-shadows-die-twice"
  },
- "sky-dust": {
-  "checked": "2026-12-08",
-  "concept": null,
-  "page": null
- },
  "the-ashen-oz": {
-  "checked": "2026-12-08",
+  "checked": "2026-12-28",
   "concept": null,
   "page": null
  },
@@ -99,8 +114,18 @@
   "concept": "10013855",
   "page": "the-blood-of-dawnwalker"
  },
+ "the-darkside-detective": {
+  "checked": "2026-12-28",
+  "concept": null,
+  "page": null
+ },
  "the-witcher-4": {
   "checked": "2026-12-21",
+  "concept": null,
+  "page": null
+ },
+ "the-witcher-iv": {
+  "checked": "2026-12-28",
   "concept": null,
   "page": null
  },

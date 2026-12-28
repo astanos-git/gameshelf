@@ -1,6 +1,6 @@
 {
  "brothers-a-tale-of-two-sons-2": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "concept": "200617",
   "first_checked": "2026-11-09",
   "low": 21.9,
@@ -9,20 +9,19 @@
  },
  "control-resonant": {
   "base": 59.9,
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "concept": "10017682",
   "first_checked": "2026-11-09",
   "low": 47.92,
   "low_at": "2026-11-16",
   "plus": true,
   "plus_since": "2026-11-23",
-  "prev": 59.9,
   "price": 47.92,
   "until": "2027-01-08"
  },
  "crimson-desert": {
   "base": 69.9,
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "concept": "10002363",
   "first_checked": "2026-12-21",
   "low": 55.92,
@@ -32,24 +31,24 @@
   "price": 55.92,
   "until": "2027-01-08"
  },
- "denshattack": {
-  "checked": "2026-12-21",
-  "concept": "10015063",
-  "first_checked": "2026-12-21",
-  "low": 18.9,
-  "low_at": "2026-12-21",
-  "price": 18.9
+ "final-fantasy-vii-revelations": {
+  "checked": "2026-12-28",
+  "concept": "10018084",
+  "first_checked": "2026-12-28",
+  "low": 79.9,
+  "low_at": "2026-12-28",
+  "price": 79.9
  },
- "grand-theft-aito-vi": {
-  "checked": "2026-12-21",
-  "concept": "10000730",
-  "first_checked": "2026-12-21",
-  "low": 99.9,
-  "low_at": "2026-12-21",
-  "price": 99.9
+ "god-of-war-laufey": {
+  "checked": "2026-12-28",
+  "concept": "10009461",
+  "first_checked": "2026-12-28",
+  "low": 79.9,
+  "low_at": "2026-12-28",
+  "price": 79.9
  },
  "phantom-blade-zero": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "concept": "10017620",
   "first_checked": "2026-11-09",
   "low": 59.9,
@@ -59,30 +58,28 @@
   "price": 59.9
  },
  "ratchet-clank-rift-apart": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "concept": "10000669",
   "first_checked": "2026-11-09",
   "low": 39.95,
   "low_at": "2026-12-14",
   "plus": true,
   "plus_since": "2026-11-09",
-  "prev": 39.95,
   "price": 79.9
  },
  "shadows-die-twice": {
   "base": 64.9,
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "concept": "232898",
   "first_checked": "2026-11-09",
   "low": 32.45,
   "low_at": "2026-11-16",
-  "prev": 64.9,
   "price": 32.45,
   "until": "2027-01-08"
  },
  "the-blood-of-dawnwalker": {
   "base": 69.9,
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "concept": "10013855",
   "first_checked": "2026-12-21",
   "low": 55.92,
@@ -91,7 +88,7 @@
   "until": "2027-01-08"
  },
  "wolverine-2022": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "concept": "10002861",
   "first_checked": "2026-12-21",
   "low": 79.9,

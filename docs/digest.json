@@ -1,51 +1,57 @@
 {
- "week": "2026-W52",
- "date": "2026-12-21",
- "from": "2026-12-14",
+ "week": "2026-W53",
+ "date": "2026-12-28",
+ "from": "2026-12-21",
  "title": "Game Shelf · Your week",
  "lines": [
-  "Last week: 5 h played, MIO: Memories in Orbit (3 h), Tenebris Somnia (2 h) · 8 trophies",
-  "New picks: Quake (94), Pillars of Eternity (89), Gone Home (86)",
-  "Out soon: Prince of Persia: The Sands of Time Remake (31 Dec), ananta (15 Jan), Titan Quest 2 (19 Jan)",
-  "🔎 News on your wishlist: Crimson Desert, Denshattack!, Grand Theft Auto VI, Mina the Hollower, The Blood Of Dawnwalker, Marvel's Wolverine",
-  "📅 11 years ago this Monday: Power of Observation in The Order: 1886 (7.6%)"
+  "Last week: 11 h played, The Midnight Walk (8 h), PRAGMATA (1.5 h), Blue Prince (1 h) · 18 trophies",
+  "🏆 Platinum: The Midnight Walk",
+  "New picks: Batman: Arkham Asylum (91), Dead Cells (88), Warhammer 40,000: Darktide (74)",
+  "Out soon: Prince of Persia: The Sands of Time Remake (31 Dec), Stranger Than Heaven (15 Jan), Titan Quest 2 (19 Jan)",
+  "📅 10 years ago this Monday: Master Fletcher in Rise of the Tomb Raider (9.3%)"
  ],
  "stats": {
-  "trophies": 8,
-  "platinums": [],
-  "hours": 4.8,
+  "trophies": 18,
+  "platinums": [
+   "The Midnight Walk"
+  ],
+  "hours": 11.1,
   "top": [
    {
-    "name": "MIO: Memories in Orbit",
-    "h": 2.9
+    "name": "The Midnight Walk",
+    "h": 8.2
    },
    {
-    "name": "Tenebris Somnia",
-    "h": 1.9
+    "name": "PRAGMATA",
+    "h": 1.7
+   },
+   {
+    "name": "Blue Prince",
+    "h": 1.2
    }
   ]
  },
  "picks": [
   {
-   "slug": "quake",
-   "name": "Quake",
-   "image": "https://media.rawg.io/media/games/3a8/3a82d7f5c90ab082fe475e28d58bee8b.jpg",
-   "metacritic": 94,
-   "why": "Close to DOOM, which you enjoyed; matches your taste for atmospheric, sci-fi, horror."
+   "slug": "batman-arkham-asylum",
+   "name": "Batman: Arkham Asylum",
+   "image": "https://media.rawg.io/media/games/d56/d564ee964eb3c17892b3b35dd607f836.jpg",
+   "metacritic": 91,
+   "why": "Close to Shadow of the Tomb Raider, which you enjoyed; matches your taste for exploration, stealth, puzzles."
   },
   {
-   "slug": "pillars-of-eternity",
-   "name": "Pillars of Eternity",
-   "image": "https://media.rawg.io/media/games/789/7896837ec22a83e4007018ddd55e8c9a.jpg",
-   "metacritic": 89,
-   "why": "Close to Clair Obscur: Expedition 33, which you enjoyed; matches your taste for atmospheric, story rich, exploration."
+   "slug": "dead-cells",
+   "name": "Dead Cells",
+   "image": "https://media.rawg.io/media/games/f90/f90ee1a4239247a822771c40488e68c5.jpg",
+   "metacritic": 88,
+   "why": "Close to Hollow Knight, which you enjoyed; matches your taste for atmospheric, rpg, difficult."
   },
   {
-   "slug": "gone-home",
-   "name": "Gone Home",
-   "image": "https://media.rawg.io/media/games/9e5/9e5b91a6d02e66b8d450a977a59ae123.jpg",
-   "metacritic": 86,
-   "why": "Close to Life Is Strange™, which you enjoyed; matches your taste for atmospheric, story rich, exploration."
+   "slug": "warhammer-40000-darktide",
+   "name": "Warhammer 40,000: Darktide",
+   "image": "https://media.rawg.io/media/games/63e/63ee51f2fc8c78ff3a4fa8f60d5898b4.jpg",
+   "metacritic": 74,
+   "why": "Close to Dead Space, which you enjoyed; matches your taste for atmospheric, action-adventure, rpg."
   }
  ],
  "rows": [
@@ -59,7 +65,7 @@
    "kind": "soon",
    "icon": "📆",
    "label": "Out 15 Jan",
-   "text": "ananta"
+   "text": "Stranger Than Heaven"
   },
   {
    "kind": "soon",
@@ -68,17 +74,10 @@
    "text": "Titan Quest 2"
   },
   {
-   "kind": "wish",
-   "icon": "🔎",
-   "label": "Wishlist news",
-   "text": "Crimson Desert, Denshattack!, Grand Theft Auto VI, Mina the Hollower, The Blood Of Dawnwalker, Marvel's Wolverine: details found",
-   "href": "#discover"
-  },
-  {
    "kind": "memory",
    "icon": "📅",
-   "label": "11 years ago this Monday",
-   "text": "Power of Observation in The Order: 1886 (7.6%)"
+   "label": "10 years ago this Monday",
+   "text": "Master Fletcher in Rise of the Tomb Raider (9.3%)"
   }
  ]
 }

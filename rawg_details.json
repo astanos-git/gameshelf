@@ -135,6 +135,155 @@
   "tba": false,
   "website": "http://anno-m.com"
  },
+ "assassins-creed-origins": {
+  "added": 8046,
+  "art": "https://media.rawg.io/media/screenshots/002/002c17e26ed465e8966d29163b61811d.jpg",
+  "description": "Assassin's Creed Origins is an open-world action game developed by Ubisoft. It further continues the series after Assassin's Creed Syndicate.",
+  "developer_ids": [
+   [
+    405,
+    "Ubisoft"
+   ],
+   [
+    3709,
+    "Ubisoft Montreal"
+   ]
+  ],
+  "developers": [
+   "Ubisoft",
+   "Ubisoft Montreal"
+  ],
+  "esrb": "Mature",
+  "hook": "Assassin's Creed Origins is an open-world action game developed by Ubisoft. It further continues the series after Assassin's Creed Syndicate.",
+  "loved": 78,
+  "metacritic": 81,
+  "movies": [
+   {
+    "hd": "https://steamcdn-a.akamaihd.net/steam/apps/256686972/movie_max.mp4",
+    "mp4": "https://steamcdn-a.akamaihd.net/steam/apps/256686972/movie480.mp4",
+    "name": "Announcement trailer - FR",
+    "preview": "https://media.rawg.io/media/movies/0bb/0bb00336be132c880b62e37799b25e8e.jpg"
+   }
+  ],
+  "name": "Assassin's Creed Origins",
+  "playtime": 28,
+  "publishers": [
+   "Ubisoft Entertainment"
+  ],
+  "rating": 3.96,
+  "ratings_count": 2119,
+  "reception": {
+   "text": "Louise Blain of GamesRadar praised the varied map design writing that each region felt unique. IGN's Alanah Pearce agreed, adding each city had its own unique culture and architecture. She added the game offered a \"delightful sense of discovery\" as it allowed players to come upon locations of interest organically. Chris Carter of Destructoid wrote that \"at no point did Origins feel inauthentic\", and applauded Egypt as a unique setting for a video game.",
+   "url": "https://en.wikipedia.org/wiki/Assassin's_Creed_Origins"
+  },
+  "released": "2017-10-27",
+  "shots": [
+   "https://media.rawg.io/media/resize/1280/-/screenshots/5c8/5c8c5889c81eb226b182e6df4018a29a.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/0cf/0cf5ed35a3906f32967cb476c11c5d49.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/313/3132876284966c4d055d752e7edc5509.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/b3f/b3fe4ade2ed930cbd8253269ff38ba28.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/2d7/2d7a5c1b08e5cc5bc7c371094376637c.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/0a2/0a24d82ed3f2d35726d17e4c73593721.jpeg"
+  ],
+  "tba": false,
+  "v": 2,
+  "website": "https://www.assassinscreed.ubi.com",
+  "yt": {
+   "channel": "IGN",
+   "checked": "2026-12-28",
+   "id": "JRfn3K0ysEk",
+   "title": "Assassin's Creed Origins Official From Sand Cinematic Trailer"
+  }
+ },
+ "at-fates-end": {
+  "added": 4,
+  "art": "https://media.rawg.io/media/screenshots/b29/b29c39c9af6b9242131eee8c54e6e7ca.jpg",
+  "description": "At Fate’s End is an action-adventure game where you fight the ones you love. Wield the legendary God Sword Aesus as Shan, the deft young heiress of the Hemlock clan. Explore a lush, hand-crafted fantasy world. Defeat the foul creatures of the realm in combat.",
+  "developer_ids": [
+   [
+    185681,
+    "Thunder Lotus"
+   ]
+  ],
+  "developers": [
+   "Thunder Lotus"
+  ],
+  "esrb": null,
+  "hook": "At Fate’s End is an action-adventure game where you fight the ones you love.",
+  "loved": null,
+  "metacritic": null,
+  "movies": [],
+  "name": "At Fate's End",
+  "playtime": null,
+  "publishers": [
+   "Thunder Lotus Games"
+  ],
+  "rating": null,
+  "ratings_count": 0,
+  "released": null,
+  "shots": [
+   "https://media.rawg.io/media/resize/1280/-/screenshots/b29/b29c39c9af6b9242131eee8c54e6e7ca.jpg"
+  ],
+  "tba": true,
+  "v": 2,
+  "website": "https://thunderlotusgames.com/games/at-fates-end/",
+  "yt": {
+   "channel": "XBOX",
+   "checked": "2026-12-28",
+   "id": "fsATYsRKlSs",
+   "title": "At Fate's End Announcement Trailer - 4K | Xbox Games Showcase 2025"
+  }
+ },
+ "batman-arkham-asylum": {
+  "added": 6148,
+  "art": "https://media.rawg.io/media/screenshots/339/3392187efaf5b886ed70a1b2af8a2e82.jpg",
+  "description": "Batman: Arkham Asylum as an action-adventure game developed by Rocksteady Studios. It is the first installment in the Batman: Arkham series which is based on Batman comic series.",
+  "developer_ids": [
+   [
+    10002,
+    "Rocksteady Studios"
+   ]
+  ],
+  "developers": [
+   "Rocksteady Studios"
+  ],
+  "esrb": "Teen",
+  "hook": "Batman: Arkham Asylum as an action-adventure game developed by Rocksteady Studios.",
+  "loved": 92,
+  "metacritic": 91,
+  "movies": [],
+  "name": "Batman: Arkham Asylum",
+  "playtime": 13,
+  "publishers": [
+   "Square Enix",
+   "Feral Interactive",
+   "Eidos Interactive"
+  ],
+  "rating": 4.39,
+  "ratings_count": 2362,
+  "reception": {
+   "text": "Batman: Arkham Asylum received critical acclaim. Aggregating review website Metacritic gave the Xbox 360 version 92/100, the PlayStation 3 version 91/100, and the Microsoft Windows version 91/100. The game held the Guinness World Record for \"Most Critically Acclaimed Superhero Game Ever\" based on an average Metacritic score of 91.67, until it was succeeded by Arkham City.",
+   "url": "https://en.wikipedia.org/wiki/Batman:_Arkham_Asylum"
+  },
+  "released": "2009-08-25",
+  "shots": [
+   "https://media.rawg.io/media/resize/1280/-/screenshots/137/137e7d9b1a7eab86156f638647c8ccd3.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/2af/2afcebdbb9a0e91619b99abb5946bcd4.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/a95/a95bb712fa639a36d085eb7ee59a403e.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/ca2/ca2132f057641233c6c707f1420d03b8.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/806/806f156fae7610490c92d642c8db9850.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/3fe/3fe4fbbcbc3ed49533bb3b7c446537b5.jpg"
+  ],
+  "tba": false,
+  "v": 2,
+  "website": "http://www.batmanarkhamasylum.com",
+  "yt": {
+   "channel": "Batman Arkham Videos",
+   "checked": "2026-12-28",
+   "id": "T8bu2Y_cZb8",
+   "title": "Batman: Arkham Asylum Launch Trailer"
+  }
+ },
  "batora-lost-haven": {
   "description": "Batora: Lost Haven combina os recursos de um hack & slash e de tiro com dois manípulos em um RPG interplanetário de ação não linear baseado em narrativa. Quais limites você cruzaria para salvar a sua casa? Avril costumava ser uma garota normal de 16 anos, não exatamente o que se poderia chamar de uma heroína nata. Até que um evento misterioso devastou a Terra, e ela perdeu tudo que mais amava.",
   "developer_ids": [
@@ -492,6 +641,79 @@
   "released": "2014-03-11",
   "tba": false,
   "website": "http://www.darksoulsii.com"
+ },
+ "dead-cells": {
+  "added": 7343,
+  "art": "https://media.rawg.io/media/screenshots/936/936c60f9b17b7c959b416b2b9ed32b8a.jpg",
+  "description": "Dead Cells is a roguelike adventure title developed by Motion Twin.",
+  "developer_ids": [
+   [
+    2590,
+    "Plug In Digital"
+   ],
+   [
+    458,
+    "Playdigious"
+   ],
+   [
+    5631,
+    "Motion Twin"
+   ]
+  ],
+  "developers": [
+   "Plug In Digital",
+   "Playdigious",
+   "Motion Twin"
+  ],
+  "esrb": "Teen",
+  "hook": "Dead Cells is a roguelike adventure title developed by Motion Twin.",
+  "loved": 88,
+  "metacritic": 88,
+  "movies": [
+   {
+    "hd": "https://steamcdn-a.akamaihd.net/steam/apps/256679287/movie_max.mp4",
+    "mp4": "https://steamcdn-a.akamaihd.net/steam/apps/256679287/movie480.mp4",
+    "name": "Gameplay teaser",
+    "preview": "https://media.rawg.io/media/movies/31e/31e58ff7a152c78e43120a478cab5e95.jpg"
+   },
+   {
+    "hd": "https://steamcdn-a.akamaihd.net/steam/apps/256683480/movie_max.mp4",
+    "mp4": "https://steamcdn-a.akamaihd.net/steam/apps/256683480/movie480.mp4",
+    "name": "Early Access Trailer",
+    "preview": "https://media.rawg.io/media/movies/dda/dda976ecf1a97fc5502e533aff156718.jpg"
+   }
+  ],
+  "name": "Dead Cells",
+  "playtime": 10,
+  "publishers": [
+   "Plug In Digital",
+   "Playdigious",
+   "Motion Twin"
+  ],
+  "rating": 4.23,
+  "ratings_count": 1756,
+  "reception": {
+   "text": "Dead Cells received positive reviews from critics. The Xbox One version received \"universal acclaim\", and the PlayStation 4, PC, Nintendo Switch, and iOS versions received \"generally favorable\" reviews according to review aggregator website Metacritic.",
+   "url": "https://en.wikipedia.org/wiki/Dead_Cells"
+  },
+  "released": "2018-08-07",
+  "shots": [
+   "https://media.rawg.io/media/resize/1280/-/screenshots/9da/9da742eb3dd48210ace18f8cf19a7085.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/2c1/2c14a27025356907201370507cc799da.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/58e/58efd4d0b47504204061f2c3a2d026e6.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/e47/e473d6539eda4198c020639ed3395a6e.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/f7c/f7c59ff0d63c47d8a90e1ee5daec703a.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/dce/dce8c90aaae7d95e3be59a54335bfb06.jpg"
+  ],
+  "tba": false,
+  "v": 2,
+  "website": "https://dead-cells.com/",
+  "yt": {
+   "channel": "IGN",
+   "checked": "2026-12-28",
+   "id": "gX4cGcwmdsY",
+   "title": "Dead Cells - Animated Trailer"
+  }
  },
  "death-road-to-canada": {
   "description": "Death Road to Canada is a Randomly Generated Road Trip Simulator. You control and manage a car full of jerks as they explore cities, recruit weird people, argue with each other, and face gigantic swarms of slow zombies.",
@@ -902,23 +1124,37 @@
  },
  "final-fantasy-vii-revelations": {
   "added": 28,
-  "art": "https://media.rawg.io/media/games/75c/75c97cd1d18ab97cf21bf0bd8a4ef205.jpg",
-  "description": "",
-  "developer_ids": [],
-  "developers": [],
+  "art": "https://media.rawg.io/media/screenshots/3f8/3f8cca002af892fe72bceaac0727eda4.jpg",
+  "description": "The final battle to decide the fate of the world has begun. Take to the skies, chart your course, and stand with your companions against Sephiroth one last time. A vast planet awaits. Everything leads here.",
+  "developer_ids": [
+   [
+    4132,
+    "Square Enix"
+   ]
+  ],
+  "developers": [
+   "Square Enix"
+  ],
   "esrb": null,
-  "hook": "",
+  "hook": "The final battle to decide the fate of the world has begun.",
   "loved": 100,
   "metacritic": null,
   "movies": [],
   "name": "Final Fantasy VII: Revelation",
   "playtime": null,
-  "publishers": [],
+  "publishers": [
+   "Square Enix"
+  ],
   "rating": null,
   "ratings_count": 2,
   "released": "2027-04-08",
   "shots": [
-   "https://media.rawg.io/media/resize/1280/-/screenshots/bd6/bd6f13e500300836b12916ff162c87cb.jpg"
+   "https://media.rawg.io/media/resize/1280/-/screenshots/bd6/bd6f13e500300836b12916ff162c87cb.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/400/4005f3502d152b6a3e1fb6c82dcc0cd1.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/777/777a1d7107957d65a65d3a4fbf379f35_zIyL33H.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/603/603a3ecac03ff0353b2f93b0fe501a73.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/3f8/3f8cca002af892fe72bceaac0727eda4.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/b1e/b1e1faf6f5741749b19bd9cb6748db5b.jpg"
   ],
   "tba": false,
   "v": 2,
@@ -1041,7 +1277,7 @@
   }
  },
  "god-of-war-laufey": {
-  "added": 55,
+  "added": 56,
   "art": "https://media.rawg.io/media/games/d9e/d9e30f2182a8535a0ef02949dfb1ffed.jpg",
   "description": "",
   "developer_ids": [
@@ -1319,6 +1555,156 @@
    "title": "Holstin - Official Trailer"
   }
  },
+ "horizon-call-of-the-mountain": {
+  "added": 112,
+  "art": "https://media.rawg.io/media/screenshots/7a2/7a2e66276f38563a7c54f40051f1762d.jpg",
+  "description": "Conquer colossal peaks, overcome fearsome machines and uncover a hidden danger to the world of Horizon – as you answer the call of the mountain in an immersive new adventure for PlayStation®VR2. - Play from a new perspective – experience the sensations of height and wonder as you take in stunning vistas across the Carja and Nora homelands through the eyes of new character Ryas.",
+  "developer_ids": [
+   [
+    17202,
+    "Guerrilla Games"
+   ],
+   [
+    172412,
+    "Firesprite"
+   ]
+  ],
+  "developers": [
+   "Guerrilla Games",
+   "Firesprite"
+  ],
+  "esrb": "Rating Pending",
+  "hook": "Conquer colossal peaks, overcome fearsome machines and uncover a hidden danger to the world of Horizon – as you answer the call of the mountain in an immersive…",
+  "loved": 74,
+  "metacritic": null,
+  "movies": [],
+  "name": "Horizon Call of the Mountain",
+  "playtime": null,
+  "publishers": [
+   "Sony Computer Entertainment"
+  ],
+  "rating": 3.68,
+  "ratings_count": 19,
+  "reception": {
+   "text": "Horizon Call of the Mountain received \"generally favourable\" reception according to the review aggregator website Metacritic, while 78% of critics recommended the game according to OpenCritic. Reviewers generally viewed the game as a strong demonstration of the PlayStation VR2 hardware.",
+   "url": "https://en.wikipedia.org/wiki/Horizon_Call_of_the_Mountain"
+  },
+  "released": "2023-02-22",
+  "shots": [
+   "https://media.rawg.io/media/resize/1280/-/screenshots/1f3/1f39a6097b2e38de74a2853293e2012a.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/951/9515a747629fdff65fb0c00ff8631d51.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/066/066961b6d5ad5883d2856c18538bc3f4.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/98d/98d80a3a4bbdaafa0cb8095fe426da77.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/2a1/2a1c6cfed74ca2764dd7076a19185e51.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/7a2/7a2e66276f38563a7c54f40051f1762d.jpg"
+  ],
+  "tba": false,
+  "v": 2,
+  "website": null,
+  "yt": {
+   "channel": "PlayStation",
+   "checked": "2026-12-28",
+   "id": "cUWB3NBpcbo",
+   "title": "Horizon Call of the Mountain - Launch Trailer | PS VR2 Games"
+  }
+ },
+ "horizon-zero-dawn": {
+  "added": 12874,
+  "art": "https://media.rawg.io/media/screenshots/622/622af78d13d5f1a862fbad82ca0f3260.jpg",
+  "description": "Horizon Zero Dawn is an experiment. A very impressive experiment that actually succeeded.",
+  "developer_ids": [
+   [
+    17202,
+    "Guerrilla Games"
+   ]
+  ],
+  "developers": [
+   "Guerrilla Games"
+  ],
+  "esrb": "Teen",
+  "hook": "Horizon Zero Dawn is an experiment. A very impressive experiment that actually succeeded.",
+  "loved": 85,
+  "metacritic": 89,
+  "movies": [],
+  "name": "Horizon Zero Dawn",
+  "playtime": 11,
+  "publishers": [
+   "Sony Computer Entertainment"
+  ],
+  "rating": 4.27,
+  "ratings_count": 3793,
+  "reception": {
+   "text": "The combat received generally positive reviews. Dan Silver from The Guardian described combat as \"endurably exhilarating\", and liked how each machine required different tactical approaches. Peter Brown from GameSpot found the machine design to be creative and liked how the game gradually introduced more complex variants as the player became more proficient in combat. Their distinct attack patterns were also praised for contributing to combat variety.",
+   "url": "https://en.wikipedia.org/wiki/Horizon_Zero_Dawn"
+  },
+  "released": "2017-02-28",
+  "shots": [
+   "https://media.rawg.io/media/resize/1280/-/screenshots/9cc/9cc79c34d70e437f3931f8476c384f43.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/898/898c2b3a6985f964cd65d55d9d323dbd.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/c44/c44b7da5fcbf57d740a7bafe435d555e.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/c8c/c8cbefacf83746eadc23f19531676304.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/e53/e534a3e2c61f57b41ad1d1389d5b126f.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/120/12094e8cdcdc97a607d711e9c923ab64.jpg"
+  ],
+  "tba": false,
+  "v": 2,
+  "website": "https://www.guerrilla-games.com/play/horizon",
+  "yt": {
+   "channel": "PlayStation",
+   "checked": "2026-12-28",
+   "id": "u4-FCsiF5x4",
+   "title": "Horizon Zero Dawn - E3 2016 Trailer I PS4"
+  }
+ },
+ "horizon-zero-dawn-2": {
+  "added": 2789,
+  "art": "https://media.rawg.io/media/screenshots/7d9/7d99aac3687c0ca8fcaebb15616c1d23.jpg",
+  "description": "Explore distant lands, fight bigger and more awe-inspiring machines, and encounter astonishing new tribes as you return to the far-future, post-apocalyptic world of Horizon. The land is dying. Vicious storms and an unstoppable blight ravage the scattered remnants of humanity, while fearsome new machines prowl their borders. Life on Earth is hurtling towards another extinction, and no one knows why.",
+  "developer_ids": [
+   [
+    17202,
+    "Guerrilla Games"
+   ]
+  ],
+  "developers": [
+   "Guerrilla Games"
+  ],
+  "esrb": "Teen",
+  "hook": "Explore distant lands, fight bigger and more awe-inspiring machines, and encounter astonishing new tribes as you return to the far-future, post-apocalyptic…",
+  "loved": 81,
+  "metacritic": 86,
+  "movies": [],
+  "name": "Horizon Forbidden West",
+  "playtime": null,
+  "publishers": [
+   "Sony Computer Entertainment",
+   "Sony Interactive Entertainment"
+  ],
+  "rating": 4.19,
+  "ratings_count": 487,
+  "reception": {
+   "text": "Simon Cardy from IGN praised the use of cinematics to convey important parts of the story. He remarked that the story was at its best when it was about the cast's personal dramas and the social and political conflicts surrounding the tribes.",
+   "url": "https://en.wikipedia.org/wiki/Horizon_Forbidden_West"
+  },
+  "released": "2022-02-18",
+  "shots": [
+   "https://media.rawg.io/media/resize/1280/-/screenshots/fce/fce949e5f5900b54b245d5e2c1fb7020.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/542/54203d80367d6f925adfae63deb117f3.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/d3e/d3eb9f8a14be7dfa65900b679fe90fb4.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/230/230471fafd4793bc569afe4a11643a31.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/b9a/b9a2016023218c7cbea98caaed1894ab.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/a47/a477c60ff2da42886f543e0833aefe86.jpg"
+  ],
+  "tba": false,
+  "v": 2,
+  "website": null,
+  "yt": {
+   "channel": "PlayStation",
+   "checked": "2026-12-28",
+   "id": "Lq594XmpPBg",
+   "title": "Horizon Forbidden West - Announcement Trailer | PS5"
+  }
+ },
  "humanity": {
   "added": 211,
   "art": "https://media.rawg.io/media/screenshots/a2b/a2b9b6928956f4a34b504b5807daba8d.jpg",
@@ -1412,7 +1798,7 @@
   }
  },
  "judas-2": {
-  "added": 125,
+  "added": 126,
   "art": "https://media.rawg.io/media/screenshots/3ac/3acdf801848b38008fe6635c9ca873a3.jpg",
   "description": "A disintegrating starship. A desperate escape plan. You are the mysterious and troubled Judas. Your only hope for survival is to make or break alliances with your worst enemies. Will you work together to fix what you broke – or will you leave it to burn?",
   "developer_ids": [
@@ -1454,7 +1840,7 @@
   }
  },
  "kena-scars-of-kosmora": {
-  "added": 68,
+  "added": 69,
   "art": "https://media.rawg.io/media/screenshots/fbd/fbd47013add2bd8363dc65e989c208d9.jpg",
   "description": "In Kena: Scars of Kosmora, Kena is older and renowned as a Spirit Guide. In hopes of finding answers to the affliction she has endured all her life, Kena travels to the mysterious island of Kosmora. Home to distinct cultures and regions, Kosmora is full of buried secrets from a tragic past.",
   "developer_ids": [
@@ -1811,7 +2197,7 @@
   "v": 2,
   "website": "https://x.com/insomniacgames?s=09",
   "yt": {
-   "checked": "2026-12-14"
+   "checked": "2026-12-28"
   }
  },
  "marvels-venom": {
@@ -1845,7 +2231,7 @@
   "v": 2,
   "website": null,
   "yt": {
-   "checked": "2026-12-09"
+   "checked": "2026-12-28"
   }
  },
  "metal-hellsinger": {
@@ -2483,7 +2869,7 @@
   }
  },
  "prince-of-persia-the-sands-of-time-remake": {
-  "added": 1058,
+  "added": 1059,
   "art": "https://media.rawg.io/media/screenshots/997/997d1f79363dd5e440bff6a6c8d4b187.jpg",
   "description": "The Prince has returned! Experience the classic tale that redefined action-adventure gaming in this full-scale remake for a new generation. - You are the Prince of Persia. Embark on a journey to save your kingdom from the treacherous Vizier. - Master the Sands of Time and use your dagger to reverse, accelerate, freeze, and slow time itself. - Fight cursed enemies and solve puzzles along the way.",
   "developer_ids": [
@@ -2506,7 +2892,7 @@
    "Ubisoft Entertainment"
   ],
   "rating": 3.84,
-  "ratings_count": 121,
+  "ratings_count": 122,
   "released": null,
   "shots": [
    "https://media.rawg.io/media/resize/1280/-/screenshots/27e/27eda6606d4c7a763ab0352319f6c601.jpg",
@@ -2764,7 +3150,7 @@
   }
  },
  "resident-evil-veronica": {
-  "added": 30,
+  "added": 32,
   "art": "https://media.rawg.io/media/screenshots/c8d/c8d45a387127775fb1d1fdc7685cc4a2.jpg",
   "description": "Resident Evil Veronica is a remake of 2000's Resident Evil Code: Veronica. In 2027, madness and intrigue, love and hate all combine to create a chilling new entry in survival horror.",
   "developer_ids": [
@@ -2989,6 +3375,49 @@
    "title": "Star Wars Knights of the Old Republic Remake - Announcement Trailer | PS5 Games"
   }
  },
+ "stranger-than-heaven": {
+  "added": 19,
+  "art": "https://media.rawg.io/media/screenshots/3ac/3ace5cec448b85584a95658dbd870dd9.jpg",
+  "description": "A fifty-year, action-adventure saga of men with nowhere to go and their desperate struggle to find a home. Use extreme violence to survive, and musical talent to thrive as a showman across five cities and eras of modern Japan.",
+  "developer_ids": [
+   [
+    19027,
+    "Ryu ga Gotoku Studio"
+   ]
+  ],
+  "developers": [
+   "Ryu ga Gotoku Studio"
+  ],
+  "esrb": "Mature",
+  "hook": "A fifty-year, action-adventure saga of men with nowhere to go and their desperate struggle to find a home.",
+  "loved": 100,
+  "metacritic": null,
+  "movies": [],
+  "name": "Stranger Than Heaven",
+  "playtime": null,
+  "publishers": [
+   "SEGA"
+  ],
+  "rating": null,
+  "ratings_count": 1,
+  "released": "2027-01-15",
+  "shots": [
+   "https://media.rawg.io/media/resize/1280/-/screenshots/55e/55ea3acc81e2c46aa2ce6ab12bfaf1b0.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/56f/56ff7ab99fd56381c1ea7e16930ac888.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/44b/44b93905cf0c5ef7478f2f62235fb099.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/3ac/3ace5cec448b85584a95658dbd870dd9.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/f1b/f1b45a6f3a0b4d88432c246f47bfa50f.jpg"
+  ],
+  "tba": false,
+  "v": 2,
+  "website": null,
+  "yt": {
+   "channel": "IGN",
+   "checked": "2026-12-28",
+   "id": "74nF7N6PDF8",
+   "title": "Stranger Than Heaven - Official Act 1: Kokura Story Trailer"
+  }
+ },
  "tchia": {
   "description": "POSSESSING MECHANIC Tchia's special gift lets you take control of any animal or object you can find. Use their unique gameplays and abilities to travel, solve puzzles and uncover secrets. Fly around as a bird, explore the ocean as a fish or dig treasures as a dog. Over 30 playable animals and hundreds of objects. EXPLORATION & TRAVERSAL",
   "developer_ids": [
@@ -3057,6 +3486,62 @@
    "title": "The Blood of Dawnwalker - Official Cinematic and Gameplay Teaser Trailer"
   }
  },
+ "the-darkside-detective": {
+  "added": 1305,
+  "art": "https://media.rawg.io/media/screenshots/fbc/fbc33283d63e0b44e26af8ccecc3d8cf.jpg",
+  "description": "Where cultists crawl, where demons dwell, where the occult… occults? *ahem* That's where you’ll find Detective Francis McQueen, the lead investigator of the criminally underfunded Darkside Division. When evil darkens the doorsteps of Twin Lakes City – hell, even when it just loiters around shop fronts or hangs out in shady alleyways – he’s there, ready to investigate the cases that nobody else will.",
+  "developer_ids": [
+   [
+    10731,
+    "Spooky Doorway"
+   ]
+  ],
+  "developers": [
+   "Spooky Doorway"
+  ],
+  "esrb": null,
+  "hook": "Where cultists crawl, where demons dwell, where the occult… occults? *ahem* That's where you’ll find Detective Francis McQueen, the lead investigator of the…",
+  "loved": 68,
+  "metacritic": 73,
+  "movies": [
+   {
+    "hd": "https://steamcdn-a.akamaihd.net/steam/apps/256685658/movie_max.mp4",
+    "mp4": "https://steamcdn-a.akamaihd.net/steam/apps/256685658/movie480.mp4",
+    "name": "Release Date Trailer",
+    "preview": "https://media.rawg.io/media/movies/13d/13da38a1e2f5ff09d5b0f51bc7cab414.jpg"
+   }
+  ],
+  "name": "The Darkside Detective",
+  "playtime": 3,
+  "publishers": [
+   "Spooky Doorway",
+   "Isometric Dreams"
+  ],
+  "rating": 3.62,
+  "ratings_count": 65,
+  "reception": {
+   "text": "The Darkside Detective received mostly positive reviews according to Metacritic.",
+   "url": "https://en.wikipedia.org/wiki/The_Darkside_Detective"
+  },
+  "released": "2017-07-26",
+  "shots": [
+   "https://media.rawg.io/media/resize/1280/-/screenshots/3e0/3e094e4375e6f49c327d3c124d003cc9.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/734/73422150a417dd25953a0d6c857c4d19.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/c89/c89e3d161bf4c0b60076f265044b3fcb.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/2a1/2a1973a1e6e3c12af1e1da217fc8d894.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/a01/a01024282e8ad6f182034e8ae4c8470d.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/53f/53fa18567605ec53ba903e81b66497c4.jpg"
+  ],
+  "tba": false,
+  "v": 2,
+  "website": "http://darksidedetective.com/",
+  "yt": {
+   "channel": "IGN",
+   "checked": "2026-12-28",
+   "id": "5K9NbU273dg",
+   "title": "The Darkside Detective: Backside of the Moon - Official Game Trailer | Cozy After Dark Showcase 2026"
+  }
+ },
  "the-elder-scrolls-v-skyrim": {
   "description": "The fifth game in the series, Skyrim takes us on a journey through the coldest region of Cyrodiil. Once again player can traverse the open world RPG armed with various medieval weapons and magic, to become a hero of Nordic legends –Dovahkiin, the Dragonborn. After mandatory character creation players will have to escape not only imprisonment but a fire-breathing dragon. Something Skyrim hasn’t seen in centuries.",
   "developer_ids": [
@@ -3079,8 +3564,8 @@
   "website": "http://elderscrolls.com/"
  },
  "the-expanse-osiris-reborn": {
-  "added": 70,
-  "art": "https://media.rawg.io/media/screenshots/676/676565b4628547e14d7b4467b4bf5921.jpg",
+  "added": 73,
+  "art": "https://media.rawg.io/media/screenshots/986/9866098d59b11c195ebd7ee83cb9221d.jpg",
   "description": "The Expanse: Osiris Reborn is a third-person Action RPG set in the world of The Expanse. You are not a hero, but a simple mercenary who found himself in the wrong place at the wrong time. Assemble a team, break through the web of lies and leave your mark on the history of the solar system.",
   "developer_ids": [
    [
@@ -3105,7 +3590,12 @@
   "ratings_count": 3,
   "released": "2027-03-27",
   "shots": [
-   "https://media.rawg.io/media/resize/1280/-/screenshots/676/676565b4628547e14d7b4467b4bf5921.jpg"
+   "https://media.rawg.io/media/resize/1280/-/screenshots/24f/24f9d4901b865728dffe99442d4bc025.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/72a/72ad0f2c4e6907ca7c6fa7dc0d0c2921.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/1db/1dbcf1e6bffb3a2c11316f0628024560.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/4af/4af09b36726b4eac2266691295a3b80f.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/a84/a846a0908771199f8926f5d5348d7472.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/06f/06f914c132e93076fb6b4919b83357a0.jpg"
   ],
   "tba": false,
   "v": 2,
@@ -3271,7 +3761,7 @@
   "v": 2,
   "website": null,
   "yt": {
-   "checked": "2026-12-14"
+   "checked": "2026-12-28"
   }
  },
  "titan-quest-2": {
@@ -3354,9 +3844,9 @@
   }
  },
  "tomb-raider-legacy-of-atlantis": {
-  "added": 130,
-  "art": "https://media.rawg.io/media/games/c2b/c2b8a3ef89b3edd35c1804dc0d68d7bb.jpg",
-  "description": "",
+  "added": 133,
+  "art": "https://media.rawg.io/media/screenshots/9c8/9c8fce6e814a2be1abf263694519b660.jpg",
+  "description": "Experience a stunning reimagining of Lara Croft’s debut adventure to discover the lost secrets of Atlantis with jaw-dropping visuals, modern gameplay, and new surprises that honor the spirit of the original.",
   "developer_ids": [
    [
     4037,
@@ -3366,19 +3856,24 @@
   "developers": [
    "Crystal Dynamics"
   ],
-  "esrb": null,
-  "hook": "",
+  "esrb": "Teen",
+  "hook": "Experience a stunning reimagining of Lara Croft’s debut adventure to discover the lost secrets of Atlantis with jaw-dropping visuals, modern gameplay, and new…",
   "loved": 100,
   "metacritic": null,
   "movies": [],
   "name": "Tomb Raider: Legacy of Atlantis",
   "playtime": null,
-  "publishers": [],
+  "publishers": [
+   "Amazon Game Studios Distribution"
+  ],
   "rating": 4.29,
   "ratings_count": 5,
   "released": "2027-02-12",
   "shots": [
-   "https://media.rawg.io/media/resize/1280/-/screenshots/800/80071c998f39d56db9e18d27fd558b97.jpg"
+   "https://media.rawg.io/media/resize/1280/-/screenshots/170/170814188bccbba7f01e9ceb2a4851ef.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/592/592ec8a5c2a2d631782a0272453a1563.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/9c8/9c8fce6e814a2be1abf263694519b660.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/325/325fad0830b1f6ee130bde43bc44ccbf.jpg"
   ],
   "tba": false,
   "v": 2,
@@ -3412,7 +3907,7 @@
   "website": "https://www.unchartedthegame.com/en-us/games/uncharted-4/"
  },
  "until-dawn-2-2": {
-  "added": 28,
+  "added": 30,
   "art": "https://media.rawg.io/media/games/145/145c294309a243d11c95f176e29e62e0.jpg",
   "description": "\"Ready to die for likes? Join a team of ambitious ghost hunters as they chase their next viral hit on a remote island haunted by a woman's chilling story of something far darker than they bargained for. When the tale begins to manifest in terrifying ways, survival will take more than a strong signal to get off the island alive. Their lives are in your hands. Make every choice count.",
   "developer_ids": [
@@ -3448,6 +3943,54 @@
    "checked": "2026-12-20",
    "id": "FxiJooWolt4",
    "title": "Until Dawn 2 - Official Release Date Trailer | State of Play 2026"
+  }
+ },
+ "warhammer-40000-darktide": {
+  "added": 1041,
+  "art": "https://media.rawg.io/media/screenshots/15c/15c90684744e34fb5507231fc1f783b0.jpg",
+  "description": "Fight together with your friends against hordes of enemies in this new Warhammer 40,000 experience. From the developers of the best-selling and award-winning co-op action franchise Vermintide, Warhammer 40,000: Darktide is a visceral 4-player co-op action game set in the hive city of Tertium.",
+  "developer_ids": [
+   [
+    3522,
+    "Fatshark"
+   ]
+  ],
+  "developers": [
+   "Fatshark"
+  ],
+  "esrb": null,
+  "hook": "Fight together with your friends against hordes of enemies in this new Warhammer 40,000 experience.",
+  "loved": 60,
+  "metacritic": 74,
+  "movies": [],
+  "name": "Warhammer 40,000: Darktide",
+  "playtime": 9,
+  "publishers": [
+   "Fatshark"
+  ],
+  "rating": 3.71,
+  "ratings_count": 81,
+  "reception": {
+   "text": "According to Metacritic, Warhammer 40,000: Darktide has received \"mixed or average reviews\", based on 68 reviews..mw-parser-output cite.citation{font-style:inherit;word-wrap:break-word}.mw-parser-output .citation q{quotes:\"\\\"\"\"\\\"\"\"'\"\"'\"}.mw-parser-output .citation:target{background-color:rgba(0,127,255,0.133)}.mw-parser-output .id-lock-free.id-lock-free a{background:url(\"//upload.wikimedia.org/wikipedia/commons/6/65/Lock-green.svg\")right 0.1em center/9px…",
+   "url": "https://en.wikipedia.org/wiki/Warhammer_40,000:_Darktide"
+  },
+  "released": "2022-11-30",
+  "shots": [
+   "https://media.rawg.io/media/resize/1280/-/screenshots/ddd/ddd6122480f3f000cccd0e8e8ce1f10a.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/aba/abad0d73d2abe4447f9039077621e3eb.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/fbc/fbc165561d05a181ea8982f2400d5919.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/d7f/d7fae769b67a61fcc5d164870c968f98.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/ba4/ba410054488c5e55c850b25500cc8902.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/607/60782de9d748c30220f8cf09d52ee709.jpg"
+  ],
+  "tba": false,
+  "v": 2,
+  "website": "https://www.playdarktide.com/",
+  "yt": {
+   "channel": "GameSpot",
+   "checked": "2026-12-28",
+   "id": "oMUfKLLynWI",
+   "title": "Warhammer 40,000: Darktide Official Launch Trailer"
   }
  },
  "windblown": {

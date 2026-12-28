@@ -56,6 +56,16 @@ URL:https://rawg.io/games/kena-scars-of-kosmora
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:release-stranger-than-heaven@gameshelf
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:🗓 Stranger Than Heaven is out
+DESCRIPTION:Your taste: indie\, adventure
+URL:https://rawg.io/games/stranger-than-heaven
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:release-titan-quest-2@gameshelf
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270119
