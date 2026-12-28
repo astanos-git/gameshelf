@@ -24,6 +24,11 @@
   "concept": "10002363",
   "page": "crimson-desert"
  },
+ "echo-weaver": {
+  "checked": "2026-12-28",
+  "concept": null,
+  "page": null
+ },
  "exodus": {
   "checked": "2026-12-28",
   "concept": null,
@@ -121,11 +126,6 @@
  },
  "the-witcher-4": {
   "checked": "2026-12-21",
-  "concept": null,
-  "page": null
- },
- "the-witcher-iv": {
-  "checked": "2026-12-28",
   "concept": null,
   "page": null
  },
