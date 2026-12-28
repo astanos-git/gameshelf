@@ -229,7 +229,7 @@ def wish_lookups(wishlist: dict, log: list[str], key: str = "", today: str = "")
         if info and (info.get("slug") == s or info.get("slug") not in wishlist):   # a name-only entry usually already sits under the very slug RAWG uses
             new = info.pop("slug")
             out[new] = {**({"image": w["image"]} if w.get("image") else {}), **{k: v for k, v in info.items() if v is not None},
-                        "added": w["added"], "found": date.today().isoformat()}
+                        "added": w["added"], **({} if w.get("igdb") else {"found": date.today().isoformat()})}      # with IGDB's details there's no news to tell
             hits.append(info["name"])
         else:
             out[s] = w

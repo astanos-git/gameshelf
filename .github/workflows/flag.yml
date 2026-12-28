@@ -30,6 +30,8 @@ jobs:
           ISSUE_BODY: ${{ github.event.issue.body }}
           ISSUE_CREATED: ${{ github.event.issue.created_at }}
           RAWG_API_KEY: ${{ secrets.RAWG_API_KEY }}     # to fill in games added from the wishlist search
+          IGDB_CLIENT_ID: ${{ secrets.IGDB_CLIENT_ID }}
+          IGDB_CLIENT_SECRET: ${{ secrets.IGDB_CLIENT_SECRET }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

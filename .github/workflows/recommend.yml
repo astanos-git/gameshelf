@@ -2,7 +2,8 @@ name: Weekly recommendations
 
 # Every Monday early morning (Swiss time), or by hand from the Actions tab.
 # By hand you can also run just one part: "coming-soon" refreshes Play next → Discover → Coming soon,
-# "push-test" sends the Monday push to your phone again (marked as a test), "store" checks PS Plus and wishlist prices.
+# "push-test" sends the Monday push to your phone again (marked as a test), "store" checks PS Plus and wishlist prices,
+# "games" rebuilds the list behind the wishlist search.
 on:
   schedule:
     - cron: "7 4 * * 1"
@@ -15,7 +16,7 @@ on:
       mode:
         description: "What to run"
         type: choice
-        options: [full, coming-soon, push-test, difficulty, store]
+        options: [full, coming-soon, push-test, difficulty, store, games]
         default: full
       minutes:
         description: "Difficulty only: how many minutes to spend (max 60)"
@@ -77,6 +78,8 @@ jobs:
         env:
           PSN_NPSSO: ${{ secrets.PSN_NPSSO }}
           RAWG_API_KEY: ${{ secrets.RAWG_API_KEY }}
+          IGDB_CLIENT_ID: ${{ secrets.IGDB_CLIENT_ID }}
+          IGDB_CLIENT_SECRET: ${{ secrets.IGDB_CLIENT_SECRET }}
         run: python fetch.py
       - name: Pick this week's games and take the weekly snapshot
         timeout-minutes: 20
@@ -104,6 +107,14 @@ jobs:
         continue-on-error: true
         run: python store.py
 
+      - name: Game list for the wishlist search
+        if: env.MODE == 'full' || env.MODE == 'games'
+        continue-on-error: true
+        timeout-minutes: 8
+        env:
+          IGDB_CLIENT_ID: ${{ secrets.IGDB_CLIENT_ID }}
+          IGDB_CLIENT_SECRET: ${{ secrets.IGDB_CLIENT_SECRET }}
+        run: python games_index.py
       - name: Metacritic pages
         if: env.MODE == 'full' || env.MODE == 'coming-soon'
         continue-on-error: true
@@ -124,7 +135,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A docs
-          for f in rawg_cache.json trophy_dates.json hltb_cache.json wikipedia_cache.json trophy_groups.json wikidata_about.json wikidata_about.checked.json wikidata_scores.json wikidata_metacritic.json title_map.json rawg_tags.json rawg_details.json; do
+          for f in rawg_cache.json trophy_dates.json hltb_cache.json igdb_cache.json wikipedia_cache.json trophy_groups.json wikidata_about.json wikidata_about.checked.json wikidata_scores.json wikidata_metacritic.json title_map.json rawg_tags.json rawg_details.json; do
             if [ -f "$f" ]; then git add "$f"; fi
           done
           git diff --cached --quiet || git commit -q -m "Weekly recommendations"

@@ -250,8 +250,17 @@ def apply_wish(body: str, created: str) -> str | None:
         # added from the dashboard search: find the game on RAWG for cover, release date, genres and Metacritic
         year = re.search(r"^year:\s*(\d{4})", body, re.M)
         image = re.search(r"^image:\s*(https://\S+)\s*$", body, re.M)
+        igdb = re.search(r"^igdb:\s*(\d+)\s*$", body, re.M)
         info = rawg_find(name.group(1), year.group(1) if year else None)
+        if igdb and year and info.get("released") and abs(int(info["released"][:4]) - int(year.group(1))) > 1:
+            info = {}            # same name, another game: the one picked in the search is known, so trust its year
         found = bool(info)
+        if not found and igdb:
+            # not on RAWG (yet): IGDB's own details, and RAWG is tried again every Monday ("pending")
+            from games_index import details
+            info = details(int(igdb.group(1)))
+            if info:
+                info["pending"] = True; found = True
         if not found:
             # nothing known yet: keep the name and look again every Monday (discover.py)
             info = {"pending": True, "year": year.group(1) if year else None}

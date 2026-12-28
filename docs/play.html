@@ -652,37 +652,79 @@ const wishedNow = (slug, name) => { const p = pendingWish(slug, name); return p 
 let wishAll = false, soonAll = false;
 const relOf = (slug, w) => (UPC.details?.[slug]?.released) || w?.released || null;
 const notOut = (slug, w) => { const r = relOf(slug, w); return !r || r > new Date().toISOString().slice(0, 10) || !!(UPC.details?.[slug]?.tba ?? w?.tba); };
-/* Search games online (Wikipedia: game articles only, free and no key needed) and add one to the wishlist.
-   The save finds the game on RAWG to fill in cover, release date, genres and Metacritic. */
-const wNorm = t => String(t || "").toLowerCase().replace(/\(.*?\)|[™®©:'’.,!?-]/g, " ").replace(/\s+/g, " ").trim();
+/* Search every PS4/PS5 game IGDB knows (games_index.json, weekly; loaded at the first search) and add one to the wishlist.
+   Forgives typos, missing spaces and 7 / VII. A game too new for the list can be added by name. */
+const NUM = { ii: "2", iii: "3", iv: "4", v: "5", vi: "6", vii: "7", viii: "8", ix: "9", x: "10", xi: "11", xii: "12", xiii: "13", xiv: "14", xv: "15", xvi: "16" };
+const wNorm = t => String(t || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[™®©]|\((tm|r|c)\)/g, "").replace(/['’`]/g, "").replace(/&/g, " and ")
+  .replace(/[^\p{L}\p{N}]+/gu, " ").trim().split(" ").map(w => NUM[w] || w).join(" ");
+function typos(a, b, max) {                             // letters to change to get from a to the start of b (swapped letters count once)
+  let p2 = null, p = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    const c = [i];
+    for (let j = 1; j <= b.length; j++) {
+      c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) c[j] = Math.min(c[j], p2[j - 2] + 1);
+    }
+    if (Math.min(...c) > max) return 99;
+    p2 = p; p = c;
+  }
+  return Math.min(...p.slice(Math.max(0, a.length - max)));
+}
+const matches = (q, n) => {                             // how well a name answers the search: 0 = not at all
+  if (n === q) return 100;
+  if (n.startsWith(q + " ")) return 90;
+  const qw = q.split(" "), nw = n.split(" ");
+  if ((" " + n + " ").includes(" " + q + " ")) return 80;
+  if (n.startsWith(q)) return 75;
+  if (qw.every(w => nw.some(x => x.startsWith(w)))) return 60;
+  const cq = qw.join(""), cn = nw.join("");
+  return cq.length >= 4 && cn.startsWith(cq) ? 70 : cq.length >= 6 && cn.includes(cq) ? 40 : 0;
+};
+const nearly = (q, n) => {                              // same, with a letter or two wrong
+  const nw = n.split(" "); let sum = 0;
+  for (const w of q.split(" ")) {
+    const max = /\d/.test(w) || w.length < 4 ? 0 : w.length < 8 ? 1 : 2;
+    const d = Math.min(...nw.map(x => max ? typos(w, x, max) : x.startsWith(w) ? 0 : 99));
+    if (d > max) return 0;
+    sum += d;
+  }
+  return 30 - sum * 5 + (nw.length === q.split(" ").length ? 3 : 0);
+};
+let gameList = null;
+const loadGames = () => gameList ||= fetch("games_index.json").then(r => { if (!r.ok) throw 0; return r.json(); })
+  .then(j => j.games.map(([id, name, year, ps, cover, alt]) => ({ id, name, year, ps, cover, keys: [name, ...(alt || [])].map(wNorm) }))).catch(e => { gameList = null; throw e; });
+function findGames(list, text) {
+  const q = wNorm(text); if (!q) return [];
+  const rank = f => list.map((g, i) => ({ g, i, s: Math.max(f(q, g.keys[0]), ...g.keys.slice(1).map(k => f(q, k) - 5)) })).filter(x => x.s > 0);
+  let hits = rank(matches);
+  if (!hits.length && q.length >= 4) hits = rank(nearly);
+  return hits.sort((a, b) => b.s - a.s || a.i - b.i).slice(0, 8).map(x => x.g);        // same score: the most followed first
+}
 let wishTimer, wishSeq = 0;
 async function wishSearch(q) {
   const box = $("wishHits"), seq = ++wishSeq;
   if (q.trim().length < 2) { box.hidden = true; box.innerHTML = ""; return; }
-  box.hidden = false; box.innerHTML = `<p class="note hint">Searching…</p>`;
-  const url = "https://en.wikipedia.org/w/api.php?" + new URLSearchParams({ action: "query", format: "json", origin: "*", generator: "search",
-    gsrsearch: `${q} hastemplate:"Infobox video game"`, gsrlimit: "8", prop: "pageimages|description", piprop: "thumbnail", pithumbsize: "160", pilicense: "any" });
-  let hits = [];
-  try { const j = await (await fetch(url)).json(); hits = Object.values(j.query?.pages || {}).sort((a, b) => a.index - b.index); }
-  catch { if (seq === wishSeq) box.innerHTML = `<p class="note hint">Search isn't reachable right now. Try again in a moment.</p>`; return; }
+  box.hidden = false; if (!box.children.length) box.innerHTML = `<p class="note hint">Searching…</p>`;
+  let hits = [], failed = false;
+  try { hits = findGames(await loadGames(), q); } catch { failed = true; }
   if (seq !== wishSeq) return;   // a newer search is under way
   const lib = new Set(DATA.games.flatMap(g => [g.name, ...(g.aliases || [])]).map(wNorm)), wished = new Set(Object.values(WISH).map(w => wNorm(w.name)));
   box.innerHTML = hits.length ? hits.map(h => {
-    const name = h.title.replace(/\s*\((\d{4} )?video game\)$/i, ""), year = (h.description || "").match(/\b(19|20)\d{2}\b/)?.[0] || "";
-    const n = wNorm(name), img = h.thumbnail?.source || "";
-    const act = lib.has(n) ? `<span class="note">In library</span>` : wished.has(n) ? `<span class="wished" title="On your wishlist">★</span>`
-      : repoUrl() ? `<a class="x add" data-wadd href="${issueUrl(`Wishlist: add ${name}`, ["wish: add", `name: ${name}`, ...(year ? [`year: ${year}`] : []), ...(img ? [`image: ${img}`] : [])])}" target="_blank" rel="noopener" aria-label="Add ${esc(name)} to your wishlist" title="Add to wishlist">+</a>` : "";
-    return `<li class="item"><span class="cover">${pic(img, name)}</span><span class="main"><span class="name">${esc(name)}</span>
-      <span class="meta"><span>${esc(h.description || "")}</span></span></span><span></span>${act}</li>`;
-  }).join("") : `<p class="note hint">No game found for "${esc(q)}".</p>`;
+    const n = h.keys[0], img = h.cover ? `https://images.igdb.com/igdb/image/upload/t_cover_big/${h.cover}.jpg` : "";
+    const act = lib.has(n) ? `<span class="note">In library</span>` : wished.has(n) || pendingWish("", h.name) === "add" ? `<span class="wished" title="On your wishlist">★</span>`
+      : repoUrl() ? `<a class="x add" data-wadd href="${issueUrl(`Wishlist: add ${h.name}`, ["wish: add", `name: ${h.name}`, `igdb: ${h.id}`, ...(h.year ? [`year: ${h.year}`] : []), ...(img ? [`image: ${img}`] : [])])}" target="_blank" rel="noopener" aria-label="Add ${esc(h.name)} to your wishlist" title="Add to wishlist">+</a>` : "";
+    return `<li class="item"><span class="cover">${pic(img, h.name)}</span><span class="main"><span class="name">${esc(h.name)}</span>
+      <span class="meta"><span>${h.year || "No date yet"}</span><span>${["", "PS4", "PS5", "PS5, PS4"][h.ps]}</span></span></span><span></span>${act}</li>`;
+  }).join("") : `<p class="note hint">${failed ? "The game list isn't reachable right now. Try again in a moment, or add the game by name." : `No PlayStation game found for "${esc(q.trim())}".`}</p>`;
   // not there (or not the right one)? keep it by name: it's looked up again every Monday until something turns up
-  const typed = q.trim().replace(/\s+/g, " ");
-  if (repoUrl() && !lib.has(wNorm(typed)) && !wished.has(wNorm(typed)) && !hits.some(h => wNorm(h.title) === wNorm(typed)))
+  const typed = q.trim().replace(/\s+/g, " "), t = wNorm(typed);
+  if (repoUrl() && t && !lib.has(t) && !wished.has(t) && !hits.some(h => h.keys.includes(t)))
     box.insertAdjacentHTML("beforeend", `<li class="item"><span class="cover">＋</span><span class="main"><span class="name">Add "${esc(typed)}" by name</span>
-      <span class="meta"><span>No details yet: looked up every Monday</span></span></span><span></span>
+      <span class="meta"><span>Not in the list above? Looked up every Monday</span></span></span><span></span>
       <a class="x add" data-wadd href="${issueUrl(`Wishlist: add ${typed}`, ["wish: add", `name: ${typed}`])}" target="_blank" rel="noopener" aria-label="Add ${esc(typed)} by name" title="Add by name">+</a></li>`);
 }
-document.addEventListener("input", e => { if (e.target.id === "wishQ") { clearTimeout(wishTimer); wishTimer = setTimeout(() => wishSearch(e.target.value), 350); } });
+document.addEventListener("input", e => { if (e.target.id === "wishQ") { clearTimeout(wishTimer); wishTimer = setTimeout(() => wishSearch(e.target.value), 200); } });
+$("wishQ").addEventListener("focus", () => loadGames().catch(() => {}), { once: true });
 document.addEventListener("click", e => { const a = e.target.closest("[data-wadd]"); if (a) setTimeout(() => a.outerHTML = `<span class="wished" title="Added to pending changes">✓</span>`, 0); });
 
 function wishlist() {
@@ -704,7 +746,7 @@ function wishlist() {
   $("wishCount").textContent = all.length || "";
   const shown = wishAll ? items : items.slice(0, 6);
   $("wishList").innerHTML = shown.length ? shown.map(([s, w]) => {
-    const meta = priceTag(s, w) + (w.pending ? `<span>No info yet · checked every Monday</span>` : [outLabel(s, w) ? `<span class="out">${outLabel(s, w)}</span>` : (relOf(s, w) ? `<span>${relOf(s, w).slice(0, 4)}</span>` : ""), w.length ? `<span>~${w.length} h</span>` : "", w.genres?.length ? `<span>${esc(w.genres.slice(0, 2).join(", "))}</span>` : ""].join(""));
+    const meta = priceTag(s, w) + (w.pending && !w.igdb ? `<span>No info yet · checked every Monday</span>` : [outLabel(s, w) ? `<span class="out">${outLabel(s, w)}</span>` : (relOf(s, w) ? `<span>${relOf(s, w).slice(0, 4)}</span>` : ""), w.length ? `<span>~${w.length} h</span>` : "", w.genres?.length ? `<span>${esc(w.genres.slice(0, 2).join(", "))}</span>` : ""].join(""));
     return `<li class="item tap" data-d="${esc(s)}"><span class="cover">${pic(w.image, w.name)}</span>
       <span class="main"><span class="name">${esc(w.name)}</span><span class="meta">${meta}</span></span>
       ${w.metacritic == null && notOut(s, w) ? "<span></span>" : `<span class="mc ${mcClass(w.metacritic)}">${w.metacritic ?? "–"}</span>`}</li>`; }).join("")
@@ -783,6 +825,7 @@ function discoverPanel(slug) {
     : concept ? `<a class="sh-btn" href="https://store.playstation.com/fr-ch/concept/${encodeURIComponent(concept)}" target="_blank" rel="noopener">See on PS Store</a>` : `<span class="sh-btn still">On your wishlist</span>`;
   const pb = WISH[slug] && !(n > 0 && PRICES[slug]?.price == null) ? priceBox(slug, WISH[slug]) : "";      // no price box for a game that isn't on sale yet
   const acts = `<div class="sh-acts">${trailer}${second}</div>`;
+  if (x.pending && x.igdb) return `<div class="detail sh">${hero}<div class="sh-body">${acts}<p class="sh-text">${[x.released ? (x.released > new Date().toISOString().slice(0, 10) ? "Out " : "Released ") + fmtDay(x.released) : "No release date yet", (x.genres || []).join(", "), (x.platforms || []).join(", ")].filter(Boolean).map(esc).join(" · ")}</p><p class="note">From <a href="${esc(x.url)}" target="_blank" rel="noopener">IGDB</a>. Trailer, description and scores fill in here once RAWG, our main source, has the game (checked every Monday).</p>${pb}${rm}</div></div>`;
   if (x.pending) return `<div class="detail sh">${hero}<div class="sh-body">${acts}<p class="sh-text">Added by name only: no details found yet. It's looked up again every Monday, and fills in here once something turns up.</p>${pb}${rm}</div></div>`;
   const strip = shots.length ? `<div class="sc-shots" data-shots='${esc(JSON.stringify(shots))}'>${shots.map((u, i) => `<button type="button" data-shot="${i}" aria-label="Screenshot ${i + 1}"><img src="${esc(u)}" alt="" loading="lazy"></button>`).join("")}</div>` : "";
   const loved = d.loved && d.ratings_count >= 20 ? d.loved : null;
