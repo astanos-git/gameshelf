@@ -255,12 +255,13 @@ def apply_wish(body: str, created: str) -> str | None:
         if igdb and year and info.get("released") and abs(int(info["released"][:4]) - int(year.group(1))) > 1:
             info = {}            # same name, another game: the one picked in the search is known, so trust its year
         found = bool(info)
-        if not found and igdb:
-            # not on RAWG (yet): IGDB's own details, and RAWG is tried again every Monday ("pending")
+        if igdb and not all(info.get(k) for k in ("genres", "platforms", "image", "released")):
             from games_index import details
-            info = details(int(igdb.group(1)))
-            if info:
-                info["pending"] = True; found = True
+            more = details(int(igdb.group(1)))
+            if found:            # RAWG often knows little about new games: fill the gaps
+                info.update({k: more[k] for k in ("genres", "platforms", "image", "released") if more.get(k) and not info.get(k)})
+            elif more:           # not on RAWG (yet): IGDB's own details, and RAWG is tried again every Monday ("pending")
+                info, found = {**more, "pending": True}, True
         if not found:
             # nothing known yet: keep the name and look again every Monday (discover.py)
             info = {"pending": True, "year": year.group(1) if year else None}
