@@ -66,6 +66,21 @@
   "released": "2026-03-19",
   "url": "https://rawg.io/games/crimson-desert"
  },
+ "echo-weaver": {
+  "added": "2026-12-28T21:04:54Z",
+  "genres": [
+   "Platform",
+   "Puzzle",
+   "Adventure"
+  ],
+  "image": "https://media.rawg.io/media/screenshots/7a9/7a985b642022cee59468053ec5404ddb.jpg",
+  "name": "Echo Weaver",
+  "platforms": [
+   "PS5"
+  ],
+  "released": "2026-10-07",
+  "url": "https://rawg.io/games/echo-weaver"
+ },
  "exodus": {
   "added": "2026-12-21T16:31:02Z",
   "name": "Exodus",
