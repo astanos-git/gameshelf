@@ -681,14 +681,14 @@ const matches = (q, n) => {                             // how well a name answe
   return cq.length >= 4 && cn.startsWith(cq) ? 70 : cq.length >= 6 && cn.includes(cq) ? 40 : 0;
 };
 const nearly = (q, n) => {                              // same, with a letter or two wrong
-  const nw = n.split(" "); let sum = 0;
-  for (const w of q.split(" ")) {
-    const max = /\d/.test(w) || w.length < 4 ? 0 : w.length < 8 ? 1 : 2;
+  const nw = n.split(" "), qw = q.split(" "); let sum = 0;
+  for (const w of qw) {
+    const max = /\d/.test(w) || w.length < 4 ? 0 : w.length < (qw.length > 1 ? 5 : 8) ? 1 : 2;
     const d = Math.min(...nw.map(x => max ? typos(w, x, max) : x.startsWith(w) ? 0 : 99));
     if (d > max) return 0;
     sum += d;
   }
-  return 30 - sum * 5 + (nw.length === q.split(" ").length ? 3 : 0);
+  return 30 - sum * 5 + (nw.length === qw.length ? 3 : 0);
 };
 let gameList = null;
 const loadGames = () => gameList ||= fetch("games_index.json").then(r => { if (!r.ok) throw 0; return r.json(); })
@@ -708,10 +708,11 @@ async function wishSearch(q) {
   let hits = [], failed = false;
   try { hits = findGames(await loadGames(), q); } catch { failed = true; }
   if (seq !== wishSeq) return;   // a newer search is under way
-  const lib = new Set(DATA.games.flatMap(g => [g.name, ...(g.aliases || [])]).map(wNorm)), wished = new Set(Object.values(WISH).map(w => wNorm(w.name)));
+  const lib = new Map(DATA.games.flatMap(g => [g.name, ...(g.aliases || [])].map(n => [wNorm(n), +(g.released || "").slice(0, 4)]))), wished = new Map(Object.values(WISH).map(w => [wNorm(w.name), +(w.released || "").slice(0, 4)]));
+  const has = (m, h) => m.has(h.keys[0]) && !(m.get(h.keys[0]) && h.year && Math.abs(m.get(h.keys[0]) - h.year) > 1);      // a remake with the same name is another game
   box.innerHTML = hits.length ? hits.map(h => {
-    const n = h.keys[0], img = h.cover ? `https://images.igdb.com/igdb/image/upload/t_cover_big/${h.cover}.jpg` : "";
-    const act = lib.has(n) ? `<span class="note">In library</span>` : wished.has(n) || pendingWish("", h.name) === "add" ? `<span class="wished" title="On your wishlist">★</span>`
+    const img = h.cover ? `https://images.igdb.com/igdb/image/upload/t_cover_big/${h.cover}.jpg` : "";
+    const act = has(lib, h) ? `<span class="note">In library</span>` : has(wished, h) || pendingWish("", h.name) === "add" ? `<span class="wished" title="On your wishlist">★</span>`
       : repoUrl() ? `<a class="x add" data-wadd href="${issueUrl(`Wishlist: add ${h.name}`, ["wish: add", `name: ${h.name}`, `igdb: ${h.id}`, ...(h.year ? [`year: ${h.year}`] : []), ...(img ? [`image: ${img}`] : [])])}" target="_blank" rel="noopener" aria-label="Add ${esc(h.name)} to your wishlist" title="Add to wishlist">+</a>` : "";
     return `<li class="item"><span class="cover">${pic(img, h.name)}</span><span class="main"><span class="name">${esc(h.name)}</span>
       <span class="meta"><span>${h.year || "No date yet"}</span><span>${["", "PS4", "PS5", "PS5, PS4"][h.ps]}</span></span></span><span></span>${act}</li>`;

@@ -85,7 +85,7 @@ def build() -> None:
     for x in rows:
         r = [x["id"], x["name"], year(x), consoles(x), (x.get("cover") or {}).get("image_id") or ""]
         # short names people type ("GTA VI", "FF7"), for games with a following only: keeps the list light
-        alt = [a["name"] for a in x.get("alternative_names") or [] if re.fullmatch(r"[\x20-\x7e]{2,40}", a.get("name") or "") and a["name"].lower() != x["name"].lower()]
+        alt = [a["name"] for a in x.get("alternative_names") or [] if re.fullmatch(r"[\x20-\x7e]{2,40}", a.get("name") or "") and not a["name"].endswith(".exe") and a["name"].lower() != x["name"].lower()]
         out.append(r + [alt[:6]] if alt and follow(x) >= 5 else r)
     text = "[\n" + ",\n".join(json.dumps(r, ensure_ascii=False, separators=(",", ":")) for r in out) + "\n]"
     OUT.write_text(f'{{"generated":"{datetime.now(timezone.utc).date()}","games":{text}}}\n')

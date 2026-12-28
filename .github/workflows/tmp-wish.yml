@@ -1,0 +1,27 @@
+name: tmp wish test
+on: workflow_dispatch
+permissions: { contents: read }
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - env:
+          RAWG_API_KEY: ${{ secrets.RAWG_API_KEY }}
+          IGDB_CLIENT_ID: ${{ secrets.IGDB_CLIENT_ID }}
+          IGDB_CLIENT_SECRET: ${{ secrets.IGDB_CLIENT_SECRET }}
+        run: |
+          python3 - <<'PY'
+          import flag, json
+          saved = {}
+          flag._save = lambda p, d: saved.update(d)
+          for name, i, y in (("Echo Weaver", 290107, 2026), ("Ratchet & Clank", 0, 2026)):
+              for mode in ("normal", "not on RAWG"):
+                  saved.clear()
+                  if mode != "normal": flag.rawg_find, keep = (lambda *a: {}), flag.rawg_find
+                  if not i: i = 290107
+                  print("T>", mode, flag.apply_wish(f"wish: add\nname: {name}\nigdb: {i}\nyear: {y}", "2026-12-28T00:00:00Z"))
+                  print("T>", [ (k, v) for k, v in saved.items() if v.get("added", "").startswith("2026-12-28T00:00")])
+                  if mode != "normal": flag.rawg_find = keep
+              break
+          PY
