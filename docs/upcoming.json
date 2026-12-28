@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T20:59:21+00:00",
+ "generated_at": "2026-12-28T21:11:41+00:00",
  "upcoming": [
   {
    "slug": "stranger-than-heaven",
@@ -111,19 +111,25 @@
   {
    "slug": "exodus",
    "name": "Exodus",
-   "image": null,
+   "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaott.jpg",
    "released": "2027-04-07",
    "tba": false,
    "metacritic": null,
-   "genres": [],
-   "platforms": [],
-   "url": null,
+   "genres": [
+    "RPG",
+    "Adventure"
+   ],
+   "platforms": [
+    "PS5"
+   ],
+   "url": "https://www.igdb.com/games/exodus--5",
    "cats": [
     "event"
    ],
    "added": 0,
    "nameonly": true,
-   "reason": "The Game Awards 2026: sci-fi RPG from ex-BioWare developers, new trailer and a free demo"
+   "reason": "The Game Awards 2026: sci-fi RPG from ex-BioWare developers, new trailer and a free demo",
+   "igdb": 279621
   },
   {
    "slug": "final-fantasy-vii-revelations",
@@ -370,13 +376,15 @@
    "slug": "kingdom-hearts-4",
    "name": "Kingdom Hearts IV",
    "image": "https://media.rawg.io/media/screenshots/559/55921ffbe8beba576464a2c5aa4fdf1f.jpg",
-   "released": null,
-   "tba": true,
+   "released": "2027-12-31",
+   "tba": false,
    "metacritic": null,
    "genres": [
     "Action"
    ],
-   "platforms": [],
+   "platforms": [
+    "PS5"
+   ],
    "url": "https://rawg.io/games/kingdom-hearts-4",
    "cats": [
     "event"
@@ -408,9 +416,9 @@
   {
    "slug": "spyro-a-realm-beyond",
    "name": "Spyro: A Realm Beyond",
-   "image": null,
-   "released": null,
-   "tba": true,
+   "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxdc.jpg",
+   "released": "2027-04-02",
+   "tba": false,
    "metacritic": null,
    "genres": [
     "Adventure",
@@ -449,36 +457,50 @@
   {
    "slug": "persona-6",
    "name": "Persona 6",
-   "image": null,
+   "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc7cm.jpg",
    "released": null,
    "tba": true,
    "metacritic": null,
-   "genres": [],
-   "platforms": [],
-   "url": null,
+   "genres": [
+    "RPG",
+    "Turn-based strategy (TBS)",
+    "Adventure"
+   ],
+   "platforms": [
+    "PS5"
+   ],
+   "url": "https://www.igdb.com/games/persona-6--2",
    "cats": [
     "event"
    ],
    "added": 0,
    "nameonly": true,
-   "reason": "The Game Awards 2026: announced, from the publisher of Metaphor"
+   "reason": "The Game Awards 2026: announced, from the publisher of Metaphor",
+   "igdb": 405088
   },
   {
    "slug": "bioshock-remake",
    "name": "BioShock Remake",
-   "image": null,
-   "released": null,
-   "tba": true,
+   "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxbg.jpg",
+   "released": "2028-12-31",
+   "tba": false,
    "metacritic": null,
-   "genres": [],
-   "platforms": [],
-   "url": null,
+   "genres": [
+    "Shooter",
+    "Puzzle",
+    "RPG"
+   ],
+   "platforms": [
+    "PS5"
+   ],
+   "url": "https://www.igdb.com/games/bioshock--4",
    "cats": [
     "event"
    ],
    "added": 0,
    "nameonly": true,
-   "reason": "The Game Awards 2026: remake of the 2007 original"
+   "reason": "The Game Awards 2026: remake of the 2007 original",
+   "igdb": 434458
   },
   {
    "slug": "bioshock-memento-mori",
@@ -517,19 +539,26 @@
   {
    "slug": "the-fall-of-sil-myrrha",
    "name": "The Fall of Sil Myrrha",
-   "image": null,
+   "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxae.jpg",
    "released": null,
    "tba": true,
    "metacritic": null,
-   "genres": [],
-   "platforms": [],
-   "url": null,
+   "genres": [
+    "Puzzle",
+    "Adventure",
+    "Indie"
+   ],
+   "platforms": [
+    "PS5"
+   ],
+   "url": "https://www.igdb.com/games/the-fall-of-sil-myrrha",
    "cats": [
     "event"
    ],
    "added": 0,
    "nameonly": true,
-   "reason": "The Game Awards 2026: indie, from the makers of Chants of Sennaar"
+   "reason": "The Game Awards 2026: indie, from the makers of Chants of Sennaar",
+   "igdb": 434436
   },
   {
    "slug": "ovates-of-the-wheel",
@@ -567,601 +596,78 @@
   }
  ],
  "details": {
-  "ratchet-clank-rift-apart": {
-   "added": 2098,
-   "art": "https://media.rawg.io/media/screenshots/aaa/aaa65f94d7ad540c73f9455c12e58ccb.jpg",
-   "description": "BLAST YOUR WAY THROUGH AN INTERDIMENSIONAL ADVENTURE The intergalactic adventurers are back with a bang. Help them stop a robotic emperor intent on conquering cross-dimensional worlds, with their own universe next in the firing line. - Blast your way home with an arsenal of outrageous weaponry. - Experience the shuffle of dimensional rifts and dynamic gameplay.",
-   "developers": [
-    "Insomniac Games",
-    "Nixxes software"
-   ],
-   "esrb": "Everyone 10+",
-   "hook": "BLAST YOUR WAY THROUGH AN INTERDIMENSIONAL ADVENTURE",
-   "loved": 89,
-   "metacritic": 88,
-   "movies": [],
-   "name": "Ratchet & Clank: Rift Apart",
-   "playtime": 13,
-   "publishers": [
-    "Sony Interactive Entertainment",
-    "PlayStation PC"
-   ],
-   "rating": 4.38,
-   "ratings_count": 422,
-   "reception": {
-    "text": "IGN's Jonathon Dornbush praised the visuals of the game, saying that the animations and detailed models allowed \"the entire cast to be more expressive than ever\". Dornbush additionally felt the game's narrative reached the standards set by animated movies, comparing it favorably to Pixar \"in its ability to tell an emotional story while also maintaining its excellent comedy.\"",
-    "url": "https://en.wikipedia.org/wiki/Ratchet_&_Clank:_Rift_Apart"
-   },
-   "released": "2021-06-11",
-   "shots": [
-    "https://media.rawg.io/media/resize/1280/-/screenshots/6bf/6bf00977809c0b2ae9fd9bb86bd0a0bb.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/8c3/8c3ea9ea331f0dc85d1f3b9007eb9f06.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/2d0/2d08c4275d6c6d4fc8110b0c454c9a76.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/88c/88ce64c4f1d8677ac62e2a5916eca9ac.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/de5/de52eb1a0a4256293de1db609b52feb6.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/d3e/d3e93a61a5a15cc367672efffacee760.jpg"
-   ],
+  "echo-weaver": {
+   "name": "Echo Weaver",
+   "released": "2026-10-07",
    "tba": false,
-   "v": 2,
-   "website": null,
-   "yt": {
-    "channel": "IGN",
-    "checked": "2026-12-09",
-    "id": "ePMKSVcTdS0",
-    "title": "Ratchet & Clank: Rift Apart - Official Gameplay Trailer"
-   }
-  },
-  "god-of-war-laufey": {
-   "name": "God of War Laufey",
-   "released": "2027-05-20",
-   "tba": false,
-   "description": "",
+   "description": "Time is Your Resource Master an unraveling time loop in this knowledge-based Metroidvania. As the last Weaver, exploit time-altering anomalies and use what you learn to break the cycle. Explore what remains. Uncover the mystery. Perfect the loop. Wield the Enigmatic Power of the Glaive",
    "developers": [
-    "Santa Monica Studio"
+    "Moonlight Kids"
    ],
    "publishers": [
-    "Sony Interactive Entertainment"
+    "Akupara Games"
    ],
    "website": null,
    "metacritic": null,
    "esrb": null,
-   "hook": "",
-   "art": "https://media.rawg.io/media/games/d9e/d9e30f2182a8535a0ef02949dfb1ffed.jpg",
-   "added": 56,
-   "playtime": null,
-   "loved": 25,
-   "rating": null,
-   "ratings_count": 4,
-   "shots": [
-    "https://media.rawg.io/media/resize/1280/-/screenshots/6dc/6dc941f6e619f59ec849d7f681e72c46.jpg"
-   ],
-   "movies": [],
-   "v": 2,
-   "yt": {
-    "channel": "IGN",
-    "checked": "2026-12-09",
-    "id": "Dd9tLg9Z5Rw",
-    "title": "God of War Laufey - Official Pre-Orders Open Trailer"
-   }
-  },
-  "brothers-a-tale-of-two-sons-2": {
-   "added": 8468,
-   "art": "https://media.rawg.io/media/screenshots/e4d/e4d69ecb8ec87972dd227f2987a4693d.jpg",
-   "description": "Brothers - A Tale of Two Sons is a story about teamwork. Having a very curious setup, the story follows two brothers on a quest. With their mother dead and father being heavily ill, the only way to save is to bring water from the Tree of Life. But on their way, they will have to challenge the world and themselves. Villages, mountains and forests, bullies, trolls and wolves will await Naiee and Naia on their journey.",
-   "developers": [
-    "Starbreeze Studios",
-    "Parables Games"
-   ],
-   "esrb": "Teen",
-   "hook": "Brothers - A Tale of Two Sons is a story about teamwork. Having a very curious setup, the story follows two brothers on a quest.",
-   "loved": 84,
-   "metacritic": 90,
-   "movies": [],
-   "name": "Brothers: A Tale of Two Sons",
-   "playtime": 3,
-   "publishers": [
-    "505 Games",
-    "Parables Games"
-   ],
-   "rating": 4.18,
-   "ratings_count": 1647,
-   "reception": {
-    "text": "Brothers: A Tale of Two Sons received \"generally favorable\" reviews from critics, while the PC version received \"universal acclaim\", according to review aggregator website Metacritic..mw-parser-output cite.citation{font-style:inherit;word-wrap:break-word}.mw-parser-output .citation q{quotes:\"\\\"\"\"\\\"\"\"'\"\"'\"}.mw-parser-output .citation:target{background-color:rgba(0,127,255,0.133)}.mw-parser-output .id-lock-free.id-lock-free…",
-    "url": "https://en.wikipedia.org/wiki/Brothers:_A_Tale_of_Two_Sons"
-   },
-   "released": "2013-08-07",
-   "shots": [
-    "https://media.rawg.io/media/resize/1280/-/screenshots/14d/14dcdb86ae346a69022ab5837016fdc1.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/5e7/5e71a4ccee940eb51a6110535f79d4ed.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/709/70954b4dac5e2a4966293ce0c7dbc6c4.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/08f/08fd4301c46d14aed67c9d7f98b12ec0.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/5bd/5bd04279767fc7febc37e460da236b28.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/900/900738abfbca21ada3170e5f9dc7a333.jpg"
-   ],
-   "tba": false,
-   "v": 2,
-   "website": "https://505games.com/games/brothers/",
-   "yt": {
-    "channel": "PlayStation",
-    "checked": "2026-12-09",
-    "id": "AvHklBn_wPU",
-    "title": "Brothers: A Tale of Two Sons Remake - Gameplay Trailer | PS5 Games"
-   }
-  },
-  "resident-evil-veronica": {
-   "name": "Resident Evil Veronica",
-   "released": "2027-12-31",
-   "tba": false,
-   "description": "Resident Evil Veronica is a remake of 2000's Resident Evil Code: Veronica. In 2027, madness and intrigue, love and hate all combine to create a chilling new entry in survival horror.",
-   "developers": [
-    "Capcom"
-   ],
-   "publishers": [
-    "Capcom"
-   ],
-   "website": null,
-   "metacritic": null,
-   "esrb": null,
-   "hook": "Resident Evil Veronica is a remake of 2000's Resident Evil Code: Veronica.",
-   "art": "https://media.rawg.io/media/screenshots/c8d/c8d45a387127775fb1d1fdc7685cc4a2.jpg",
-   "added": 32,
+   "hook": "Time is Your Resource",
+   "art": "https://media.rawg.io/media/screenshots/8b0/8b0da5d39d8556b8a8275bdac717e487.jpg",
+   "added": 2,
    "playtime": null,
    "loved": null,
    "rating": null,
    "ratings_count": 1,
    "shots": [
-    "https://media.rawg.io/media/resize/1280/-/screenshots/44c/44c5e87fc22acecb05cb8d062166437d.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/7d4/7d40857d6f6849d74737451ac42fcafa.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/7d1/7d1507a0d07a0dd6d4ba6328de32f0de.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/c8d/c8d45a387127775fb1d1fdc7685cc4a2.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/a4d/a4dbcf8ae366d3284ff632227d6e86e2.jpg"
+    "https://media.rawg.io/media/resize/1280/-/screenshots/b88/b88eb8cc267d6e677af6b1cb9e9fa923.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/88b/88ba3955037cf239332dfa33592ba72d.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/166/1667eb4558bae81df860bec25dc6bc94.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/fa8/fa8d6019602d781c69f88195c5639648.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/815/815b1651182e159d52a43b3de3eb6910.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/eef/eef18e85606639831ab17352c5d0c864.jpg"
    ],
    "movies": [],
    "v": 2,
    "yt": {
-    "channel": "PlayStation",
-    "checked": "2026-12-09",
-    "id": "S4msqGQxSAg",
-    "title": "Resident Evil Veronica - Announcement Trailer | PS5 Games"
-   }
-  },
-  "bioshock-memento-mori": {
-   "developers": [],
-   "hook": "New BioShock, revealed.",
-   "name": "BioShock: Memento Mori",
-   "released": null,
-   "tba": true,
-   "yt": {
+    "id": "rSIO3y56Dh4",
+    "title": "Echo Weaver - Official Trailer | ID@Xbox",
     "channel": "IGN",
-    "checked": "2026-12-20",
-    "id": "VkqRvtt_RzA",
-    "title": "BioShock Memento Mori - Official Reveal Trailer | The Game Awards 2026"
-   }
-  },
-  "exodus": {
-   "developers": [
-    "Archetype Entertainment"
-   ],
-   "hook": "Sci-fi RPG from ex-BioWare developers, new trailer and a free demo.",
-   "name": "Exodus",
-   "released": "2027-04-07",
-   "tba": false,
-   "yt": {
-    "channel": "IGN",
-    "checked": "2026-12-20",
-    "id": "jgs0-gmWDL4",
-    "title": "Exodus - Official Gameplay Trailer | The Game Awards 2026"
-   }
-  },
-  "kena-scars-of-kosmora": {
-   "name": "Kena: Scars of Kosmora",
-   "released": "2027-12-31",
-   "tba": false,
-   "description": "In Kena: Scars of Kosmora, Kena is older and renowned as a Spirit Guide. In hopes of finding answers to the affliction she has endured all her life, Kena travels to the mysterious island of Kosmora. Home to distinct cultures and regions, Kosmora is full of buried secrets from a tragic past.",
-   "developers": [
-    "Ember Lab"
-   ],
-   "publishers": [],
-   "website": null,
-   "metacritic": null,
-   "esrb": null,
-   "hook": "In Kena: Scars of Kosmora, Kena is older and renowned as a Spirit Guide.",
-   "art": "https://media.rawg.io/media/screenshots/fbd/fbd47013add2bd8363dc65e989c208d9.jpg",
-   "added": 69,
-   "playtime": null,
-   "loved": null,
-   "rating": null,
-   "ratings_count": 0,
-   "shots": [
-    "https://media.rawg.io/media/resize/1280/-/screenshots/fbd/fbd47013add2bd8363dc65e989c208d9.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/3a3/3a3855e1b5218c02ab038dcb873eacde.jpg"
-   ],
-   "movies": [],
-   "v": 2,
-   "yt": {
-    "channel": "PlayStation",
-    "checked": "2026-12-09",
-    "id": "12EQpTwn4lY",
-    "title": "Kena: Scars of Kosmora - Announce Trailer | PS5 Games"
-   }
-  },
-  "owlboy": {
-   "added": 2463,
-   "art": "https://media.rawg.io/media/screenshots/dde/dde3613cbb56f6b0d505291531281384.jpg",
-   "description": "Owlboy is a pixel-art platformer game about an owl-humanoid boy called Otus. When his homeland was attacked by pirates, Otus starts an adventure to protect his home and reveal the secrets of his race. He makes new friends on the way. Each of them has special powers, useful during fights.",
-   "developers": [
-    "D-Pad Studio",
-    "D-Pad Studios"
-   ],
-   "esrb": null,
-   "hook": "Owlboy is a pixel-art platformer game about an owl-humanoid boy called Otus.",
-   "loved": 74,
-   "metacritic": 88,
-   "movies": [
-    {
-     "hd": "https://steamcdn-a.akamaihd.net/steam/apps/256669139/movie_max.mp4",
-     "mp4": "https://steamcdn-a.akamaihd.net/steam/apps/256669139/movie480.mp4",
-     "name": "Owlboy Steam Trailer",
-     "preview": "https://media.rawg.io/media/movies/494/494e846d22b01267b7b2e477a940d694.jpg"
-    }
-   ],
-   "name": "Owlboy",
-   "playtime": 4,
-   "publishers": [
-    "D-Pad Studio"
-   ],
-   "rating": 3.83,
-   "ratings_count": 306,
-   "reception": {
-    "text": "Owlboy received positive commentary from gaming publications. Kotaku's Luke Plunkett stated in 2013 that it would be \"worth the wait\" of its extensive development time. Regarding the art style, he mentioned, \"..and the game's charming art style, which for want of something more descriptive reminds me of a Genesis version of Wind Waker.\" Dave Cook of VG247 described the game as \"a rather neat-looking 2D pixel art platformer\".",
-    "url": "https://en.wikipedia.org/wiki/Owlboy"
-   },
-   "released": "2016-10-31",
-   "shots": [
-    "https://media.rawg.io/media/resize/1280/-/screenshots/03d/03dba5dfdb250f46db34fd742221e2a2.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/079/0793986c1e38129bbf6b3a3909fe3c8c.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/920/920e4f75fe81cd77baf6703240d0c25b.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/447/447c048b1a52acc3b2d057d7f6c3e43f.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/1c9/1c9fce6757b13666b3a52b9dd36f0521.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/2a8/2a8e9770fe1e4f167bd7b90e650d5d6b.jpg"
-   ],
-   "tba": false,
-   "v": 2,
-   "website": "http://www.owlboygame.com",
-   "yt": {
-    "channel": "Nintendo of America",
-    "checked": "2026-12-09",
-    "id": "dutS-F6amrE",
-    "title": "Owlboy Trailer - Nintendo Switch"
-   }
-  },
-  "moonscars": {
-   "added": 625,
-   "art": "https://media.rawg.io/media/screenshots/4b8/4b8ab720f5f3d7d1e729767c75f616fd.jpg",
-   "description": "Push the limits of your combat skills, and master new abilities to progress through an unforgiving nonlinear 2D world. Face off against the relentless darkness that seeks to destroy you. In Moonscars, every death is a lesson learnt—and as you overcome each challenge, new truths will be revealed.",
-   "developers": [
-    "Black Mermaid"
-   ],
-   "esrb": null,
-   "hook": "Push the limits of your combat skills, and master new abilities to progress through an unforgiving nonlinear 2D world.",
-   "loved": 69,
-   "metacritic": null,
-   "movies": [],
-   "name": "Moonscars",
-   "playtime": 2,
-   "publishers": [
-    "Humble Games"
-   ],
-   "rating": 3.66,
-   "ratings_count": 31,
-   "reception": {
-    "text": "According to review aggregator website Metacritic, the PC version of Moonscars has received \"generally favorable reviews\", while the PlayStation 5 and Switch versions have received \"Mixed or average reviews\". Nintendo World Report rated the game a 5/10, praising the game's art style and options in combat, but criticizing the high level of difficulty and the rarity of the Gland items.",
-    "url": "https://en.wikipedia.org/wiki/Moonscars"
-   },
-   "released": "2022-09-27",
-   "shots": [
-    "https://media.rawg.io/media/resize/1280/-/screenshots/2fc/2fc64ddebce69daa24bf0e27ab54de98.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/d50/d50cd64b2f0206f7a4bb8c8d06b1f3de.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/d0b/d0ba3e3a462459eacae042dd01f4c0d2.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/537/537f87f83030c56f27e576f676e844e9.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/1e8/1e8b1909a00939fc89cfaa33afd98b4d.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/af1/af1b7c306a1bbea09b300e8ce019066f.jpg"
-   ],
-   "tba": false,
-   "v": 2,
-   "website": "https://store.steampowered.com/app/1374970/Moonscars/",
-   "yt": {
-    "channel": "IGN",
-    "checked": "2026-12-22",
-    "id": "eSYal5lmPyA",
-    "title": "Moonscars - Official Launch Trailer"
-   }
-  },
-  "persona-6": {
-   "developers": [
-    "Atlus"
-   ],
-   "hook": "Announced, from the publisher of Metaphor.",
-   "name": "Persona 6",
-   "released": null,
-   "tba": true,
-   "yt": {
-    "channel": "Official ATLUS West",
-    "checked": "2026-12-20",
-    "id": "CL-q0HgfMOY",
-    "title": "Persona 6 — Teaser Trailer"
-   }
-  },
-  "kingdom-hearts-4": {
-   "name": "Kingdom Hearts IV",
-   "released": null,
-   "tba": true,
-   "description": "",
-   "developers": [
-    "Square Enix"
-   ],
-   "publishers": [
-    "Square Enix"
-   ],
-   "website": null,
-   "metacritic": null,
-   "esrb": null,
-   "hook": "",
-   "art": "https://media.rawg.io/media/screenshots/291/291720c6fdf83c4f93f90effcaaa38bf.jpg",
-   "added": 21,
-   "playtime": null,
-   "loved": null,
-   "rating": null,
-   "ratings_count": 0,
-   "shots": [
-    "https://media.rawg.io/media/resize/1280/-/screenshots/62b/62b04b9312814459d825faa004ab3820.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/f62/f629e38cc8f2a37d56265e983eae230c.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/e5a/e5a1307b13483968c2d13b740abc1793.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/494/49476fd1eeb594c7eb0dc441da0b26c6_0aRXtCM.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/7c0/7c05524d81cac77d048f8cc445e21677.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/8ce/8ce4e7bb82a54f2580d85c8be56a653c.jpg"
-   ],
-   "movies": [],
-   "v": 2,
-   "yt": {
-    "channel": "PlayStation",
-    "checked": "2026-12-20",
-    "id": "8GQrxFL3PQ8",
-    "title": "Kingdom Hearts IV - TGA 2026 Trailer | PS5 Games"
-   }
-  },
-  "phantom-blade-zero": {
-   "added": 275,
-   "art": "https://media.rawg.io/media/screenshots/da1/da157a26d5f53ee10cbdb78cdf9803a8.jpg",
-   "description": "Be the Dark Raider exiled by \"The Order\", embark on the path of vengeance, and uncover the darkest secrets of Wulin!",
-   "developers": [
-    "S-Game"
-   ],
-   "esrb": null,
-   "hook": "Be the Dark Raider exiled by \"The Order\", embark on the path of vengeance, and uncover the darkest secrets of Wulin!",
-   "loved": 75,
-   "metacritic": null,
-   "movies": [],
-   "name": "Phantom Blade Zero",
-   "playtime": null,
-   "publishers": [
-    "S-Game"
-   ],
-   "rating": 3.95,
-   "ratings_count": 16,
-   "reception": {
-    "text": "On the release day, Phantom Blade Zero reached over 720 thousand concurrent players on Steam. During the first weekend after release, it reached over 830 thousand concurrent players on Steam.",
-    "url": "https://en.wikipedia.org/wiki/Phantom_Blade_Zero"
-   },
-   "released": "2026-10-29",
-   "shots": [
-    "https://media.rawg.io/media/resize/1280/-/screenshots/908/9082f658383685fc50abb03a260c424c.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/2f6/2f6a17ad1a8133fd19f3eb99dd634ca9.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/186/186b4516cf7a774988604628294845ed.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/2c4/2c4dcc8fe3fcfc9438a7bd99f5f39c7b.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/cde/cde13fc895b2c74917bf3a551cdb2fee.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/aec/aec12da6a34d07a413ce91ed7e32976b.jpg"
-   ],
-   "tba": false,
-   "v": 2,
-   "website": null,
-   "yt": {
-    "channel": "IGN",
-    "checked": "2026-12-09",
-    "id": "qrh3KVLxdV4",
-    "title": "Phantom Blade Zero - Official Launch Trailer"
-   }
-  },
-  "marvels-venom": {
-   "name": "Marvel's Venom",
-   "released": null,
-   "tba": true,
-   "description": "Marvel’s Venom is currently in development by Insomniac Games for PlayStation 5. Created in collaboration with Marvel Games and PlayStation.",
-   "developers": [
-    "Insomniac Games"
-   ],
-   "publishers": [
-    "Sony Interactive Entertainment"
-   ],
-   "website": null,
-   "metacritic": null,
-   "esrb": "Rating Pending",
-   "hook": "Marvel’s Venom is currently in development by Insomniac Games for PlayStation 5. Created in collaboration with Marvel Games and PlayStation.",
-   "art": "https://media.rawg.io/media/screenshots/68b/68bcbca0399f90d86877de1fc439919e.jpg",
-   "added": 4,
-   "playtime": null,
-   "loved": null,
-   "rating": null,
-   "ratings_count": 0,
-   "shots": [],
-   "movies": [],
-   "v": 2,
-   "yt": {
     "checked": "2026-12-28"
    }
   },
-  "the-lord-of-the-rings-legolas": {
+  "the-witcher-4": {
+   "name": "The Witcher IV",
+   "released": null,
+   "tba": true,
+   "description": "The Witcher IV is a single-player, open-world RPG from CD PROJEKT RED. At the start of a new saga, players take on the role of Ciri, a professional monster slayer, and embark on a journey through a brutal dark-fantasy world. Powered by Unreal Engine 5, it aims to be the most immersive and ambitious open-world Witcher game to date.",
    "developers": [
-    "Crystal Dynamics"
-   ],
-   "hook": "Revealed.",
-   "name": "The Lord of the Rings: Legolas",
-   "released": null,
-   "tba": true,
-   "yt": {
-    "channel": "IGN",
-    "checked": "2026-12-20",
-    "id": "YyH8ehquUZM",
-    "title": "The Lord of the Rings: Legolas - Official Reveal Trailer | The Game Awards 2026"
-   }
-  },
-  "bioshock-remake": {
-   "developers": [],
-   "hook": "Remake of the 2007 original.",
-   "name": "BioShock Remake",
-   "released": null,
-   "tba": true,
-   "yt": {
-    "channel": "IGN",
-    "checked": "2026-12-20",
-    "id": "z8f_vb_C72I",
-    "title": "BioShock Remake - Official Reveal Trailer | The Game Awards 2026"
-   }
-  },
-  "ovates-of-the-wheel": {
-   "developers": [
-    "Sabotage Studio"
-   ],
-   "hook": "Indie, set in the Sea of Stars universe.",
-   "name": "Ovates of the Wheel",
-   "released": null,
-   "tba": true,
-   "yt": {
-    "channel": "IGN",
-    "checked": "2026-12-20",
-    "id": "pA_lpKJlVVg",
-    "title": "Ovates of the Wheel - Official Reveal Trailer | The Game Awards 2026"
-   }
-  },
-  "prince-of-persia-the-sands-of-time-remake": {
-   "name": "Prince of Persia: The Sands of Time Remake",
-   "released": null,
-   "tba": true,
-   "description": "The Prince has returned! Experience the classic tale that redefined action-adventure gaming in this full-scale remake for a new generation. - You are the Prince of Persia. Embark on a journey to save your kingdom from the treacherous Vizier. - Master the Sands of Time and use your dagger to reverse, accelerate, freeze, and slow time itself. - Fight cursed enemies and solve puzzles along the way.",
-   "developers": [
-    "Ubisoft"
+    "CD PROJEKT RED",
+    "CD PROJEKT"
    ],
    "publishers": [
-    "Ubisoft Entertainment"
+    "CD PROJEKT RED"
    ],
-   "website": null,
-   "metacritic": null,
-   "esrb": "Teen",
-   "hook": "The Prince has returned! Experience the classic tale that redefined action-adventure gaming in this full-scale remake for a new generation.",
-   "art": "https://media.rawg.io/media/screenshots/997/997d1f79363dd5e440bff6a6c8d4b187.jpg",
-   "added": 1060,
-   "playtime": null,
-   "loved": 78,
-   "rating": 3.84,
-   "ratings_count": 122,
-   "shots": [
-    "https://media.rawg.io/media/resize/1280/-/screenshots/27e/27eda6606d4c7a763ab0352319f6c601.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/a73/a731e879c475428c35d5a13b9512c742.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/797/7976cd46c437ec13f7f8e70c1f1dbee8.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/2f2/2f27106ce265ab8bec91f44329a8f826.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/997/997d1f79363dd5e440bff6a6c8d4b187.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/0be/0be2d0046b8e5a09a21a8691be54f5ae.jpg"
-   ],
-   "movies": [],
-   "v": 2,
-   "yt": {
-    "channel": "PlayStation",
-    "checked": "2026-12-09",
-    "id": "htzq7EEXQs8",
-    "title": "Prince of Persia: The Sands of Time Remake - Official Trailer | PS4"
-   }
-  },
-  "until-dawn-2-2": {
-   "name": "Until Dawn 2",
-   "released": "2027-01-28",
-   "tba": false,
-   "description": "\"Ready to die for likes? Join a team of ambitious ghost hunters as they chase their next viral hit on a remote island haunted by a woman's chilling story of something far darker than they bargained for. When the tale begins to manifest in terrifying ways, survival will take more than a strong signal to get off the island alive. Their lives are in your hands. Make every choice count.",
-   "developers": [
-    "Firesprite"
-   ],
-   "publishers": [
-    "PlayStation"
-   ],
-   "website": null,
+   "website": "https://www.thewitcher.com/witcher4",
    "metacritic": null,
    "esrb": null,
-   "hook": "\"Ready to die for likes? Join a team of ambitious ghost hunters as they chase their next viral hit on a remote island haunted by a woman's chilling story of…",
-   "art": "https://media.rawg.io/media/games/145/145c294309a243d11c95f176e29e62e0.jpg",
-   "added": 30,
+   "hook": "The Witcher IV is a single-player, open-world RPG from CD PROJEKT RED.",
+   "art": "https://media.rawg.io/media/screenshots/675/6753148c53df3f8356b760d9f6860dc5.jpeg",
+   "added": 76,
    "playtime": null,
-   "loved": null,
+   "loved": 100,
    "rating": null,
-   "ratings_count": 0,
+   "ratings_count": 1,
    "shots": [
-    "https://media.rawg.io/media/resize/1280/-/screenshots/984/9844663f1c966cecc686b9cd2b4df10d.jpg"
-   ],
-   "movies": [],
-   "v": 2,
-   "yt": {
-    "channel": "IGN",
-    "checked": "2026-12-20",
-    "id": "FxiJooWolt4",
-    "title": "Until Dawn 2 - Official Release Date Trailer | State of Play 2026"
-   }
-  },
-  "titan-quest-2": {
-   "name": "Titan Quest 2",
-   "released": "2027-01-19",
-   "tba": false,
-   "description": "Nemesis, Goddess of Retribution, is out of control. She is corrupting the Threads of Fate and punishing all those who oppose her. Take up your weapon, fight alongside gods, and change fate itself in Titan Quest 2, an action RPG inspired by Greek mythology.",
-   "developers": [
-    "Grimlore Games"
-   ],
-   "publishers": [
-    "THQ Nordic"
-   ],
-   "website": null,
-   "metacritic": null,
-   "esrb": null,
-   "hook": "Nemesis, Goddess of Retribution, is out of control. She is corrupting the Threads of Fate and punishing all those who oppose her.",
-   "art": "https://media.rawg.io/media/screenshots/d07/d07f6c9fcc50635dfa184f74acc3722e.jpg",
-   "added": 109,
-   "playtime": null,
-   "loved": 38,
-   "rating": 2.38,
-   "ratings_count": 8,
-   "shots": [
-    "https://media.rawg.io/media/resize/1280/-/screenshots/0e6/0e62ae82b8bb9524154c9ef967b20262.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/d07/d07f6c9fcc50635dfa184f74acc3722e.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/4f2/4f2f8d17f18f6ab9227bf055d222b7fc.jpg"
+    "https://media.rawg.io/media/resize/1280/-/screenshots/019/019ea30872ca2d0bfb90952f405f648d.jpeg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/675/6753148c53df3f8356b760d9f6860dc5.jpeg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/1f4/1f475f1671ad353617ef297024fafa11.jpeg"
    ],
    "movies": [],
    "v": 2,
    "yt": {
     "channel": "IGN",
     "checked": "2026-12-09",
-    "id": "-Vt81WJkGLs",
-    "title": "Titan Quest 2 - Official Trailer | THQ Nordic Digital Showcase 2024"
-   }
-  },
-  "the-fall-of-sil-myrrha": {
-   "developers": [
-    "Rundisc"
-   ],
-   "hook": "Indie, from the makers of Chants of Sennaar.",
-   "name": "The Fall of Sil Myrrha",
-   "released": null,
-   "tba": true,
-   "yt": {
-    "channel": "IGN",
-    "checked": "2026-12-20",
-    "id": "NiEYtsU1BQo",
-    "title": "The Fall of Sil Myrrha - Official Reveal Trailer| The Game Awards 2026"
+    "id": "yWMu6JeT2g8",
+    "title": "The Witcher 4 - Official Reveal Trailer | The Game Awards 2024"
    }
   },
   "shadows-die-twice": {
@@ -1208,128 +714,81 @@
     "title": "Sekiro: Shadows Die Twice - Official Launch Trailer | PS4"
    }
   },
-  "warhammer-40000-darktide": {
-   "added": 1041,
-   "art": "https://media.rawg.io/media/screenshots/15c/15c90684744e34fb5507231fc1f783b0.jpg",
-   "description": "Fight together with your friends against hordes of enemies in this new Warhammer 40,000 experience. From the developers of the best-selling and award-winning co-op action franchise Vermintide, Warhammer 40,000: Darktide is a visceral 4-player co-op action game set in the hive city of Tertium.",
+  "crimson-desert": {
+   "added": 437,
+   "art": "https://media.rawg.io/media/screenshots/a6f/a6f876b7fe5f558f942920a33d75d432.jpg",
+   "description": "Crimson Desert is an open-world action-adventure set in the beautiful yet brutal continent of Pywel. Discover adventure, uncover wonders, and experience thrilling action as you witness the saga surrounding Kliff, leader of the Greymanes, whose mission takes him on an incredible journey.",
    "developers": [
-    "Fatshark"
+    "Pearl Abyss"
    ],
    "esrb": null,
-   "hook": "Fight together with your friends against hordes of enemies in this new Warhammer 40,000 experience.",
-   "loved": 60,
-   "metacritic": 74,
+   "hook": "Crimson Desert is an open-world action-adventure set in the beautiful yet brutal continent of Pywel.",
+   "loved": 72,
+   "metacritic": null,
    "movies": [],
-   "name": "Warhammer 40,000: Darktide",
-   "playtime": 9,
+   "name": "Crimson Desert",
+   "playtime": null,
    "publishers": [
-    "Fatshark"
+    "Pearl Abyss"
    ],
-   "rating": 3.71,
-   "ratings_count": 81,
+   "rating": 3.88,
+   "ratings_count": 48,
    "reception": {
-    "text": "According to Metacritic, Warhammer 40,000: Darktide has received \"mixed or average reviews\", based on 68 reviews..mw-parser-output cite.citation{font-style:inherit;word-wrap:break-word}.mw-parser-output .citation q{quotes:\"\\\"\"\"\\\"\"\"'\"\"'\"}.mw-parser-output .citation:target{background-color:rgba(0,127,255,0.133)}.mw-parser-output .id-lock-free.id-lock-free a{background:url(\"//upload.wikimedia.org/wikipedia/commons/6/65/Lock-green.svg\")right 0.1em center/9px…",
-    "url": "https://en.wikipedia.org/wiki/Warhammer_40,000:_Darktide"
+    "text": "According to the review aggregator website Metacritic, Crimson Desert received \"generally favorable reviews\". Destructoid found the game addictive, albeit with some rough edges, calling it \"impossible to put down once you get going\".",
+    "url": "https://en.wikipedia.org/wiki/Crimson_Desert"
    },
-   "released": "2022-11-30",
+   "released": "2026-03-19",
    "shots": [
-    "https://media.rawg.io/media/resize/1280/-/screenshots/ddd/ddd6122480f3f000cccd0e8e8ce1f10a.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/aba/abad0d73d2abe4447f9039077621e3eb.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/fbc/fbc165561d05a181ea8982f2400d5919.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/d7f/d7fae769b67a61fcc5d164870c968f98.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/ba4/ba410054488c5e55c850b25500cc8902.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/607/60782de9d748c30220f8cf09d52ee709.jpg"
+    "https://media.rawg.io/media/resize/1280/-/screenshots/db1/db13b535ce6539774459f4a5890d1da5.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/a6f/a6f876b7fe5f558f942920a33d75d432.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/bd5/bd52be2b0f166bd43501e3088144d771.jpg"
    ],
    "tba": false,
    "v": 2,
-   "website": "https://www.playdarktide.com/",
+   "website": null,
    "yt": {
-    "channel": "GameSpot",
-    "checked": "2026-12-28",
-    "id": "oMUfKLLynWI",
-    "title": "Warhammer 40,000: Darktide Official Launch Trailer"
+    "channel": "IGN",
+    "checked": "2026-12-20",
+    "id": "oveOw84tUVU",
+    "title": "Crimson Desert - Official Reveal Trailer"
    }
   },
-  "final-fantasy-vii-revelations": {
-   "name": "Final Fantasy VII: Revelation",
-   "released": "2027-04-08",
-   "tba": false,
-   "description": "The final battle to decide the fate of the world has begun. Take to the skies, chart your course, and stand with your companions against Sephiroth one last time. A vast planet awaits. Everything leads here.",
+  "prince-of-persia-the-sands-of-time-remake": {
+   "name": "Prince of Persia: The Sands of Time Remake",
+   "released": null,
+   "tba": true,
+   "description": "The Prince has returned! Experience the classic tale that redefined action-adventure gaming in this full-scale remake for a new generation. - You are the Prince of Persia. Embark on a journey to save your kingdom from the treacherous Vizier. - Master the Sands of Time and use your dagger to reverse, accelerate, freeze, and slow time itself. - Fight cursed enemies and solve puzzles along the way.",
    "developers": [
-    "Square Enix"
+    "Ubisoft"
    ],
    "publishers": [
-    "Square Enix"
+    "Ubisoft Entertainment"
    ],
    "website": null,
    "metacritic": null,
-   "esrb": null,
-   "hook": "The final battle to decide the fate of the world has begun.",
-   "art": "https://media.rawg.io/media/screenshots/3f8/3f8cca002af892fe72bceaac0727eda4.jpg",
-   "added": 28,
+   "esrb": "Teen",
+   "hook": "The Prince has returned! Experience the classic tale that redefined action-adventure gaming in this full-scale remake for a new generation.",
+   "art": "https://media.rawg.io/media/screenshots/997/997d1f79363dd5e440bff6a6c8d4b187.jpg",
+   "added": 1060,
    "playtime": null,
-   "loved": 100,
-   "rating": null,
-   "ratings_count": 2,
+   "loved": 78,
+   "rating": 3.84,
+   "ratings_count": 122,
    "shots": [
-    "https://media.rawg.io/media/resize/1280/-/screenshots/bd6/bd6f13e500300836b12916ff162c87cb.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/400/4005f3502d152b6a3e1fb6c82dcc0cd1.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/777/777a1d7107957d65a65d3a4fbf379f35_zIyL33H.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/603/603a3ecac03ff0353b2f93b0fe501a73.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/3f8/3f8cca002af892fe72bceaac0727eda4.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/b1e/b1e1faf6f5741749b19bd9cb6748db5b.jpg"
+    "https://media.rawg.io/media/resize/1280/-/screenshots/27e/27eda6606d4c7a763ab0352319f6c601.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/a73/a731e879c475428c35d5a13b9512c742.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/797/7976cd46c437ec13f7f8e70c1f1dbee8.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/2f2/2f27106ce265ab8bec91f44329a8f826.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/997/997d1f79363dd5e440bff6a6c8d4b187.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/0be/0be2d0046b8e5a09a21a8691be54f5ae.jpg"
    ],
    "movies": [],
    "v": 2,
    "yt": {
     "channel": "PlayStation",
-    "checked": "2026-12-20",
-    "id": "SaY4eLXfUPc",
-    "title": "Final Fantasy VII Revelation - Battle for the Planet Trailer | PS5 Games"
-   }
-  },
-  "batman-arkham-asylum": {
-   "added": 6148,
-   "art": "https://media.rawg.io/media/screenshots/339/3392187efaf5b886ed70a1b2af8a2e82.jpg",
-   "description": "Batman: Arkham Asylum as an action-adventure game developed by Rocksteady Studios. It is the first installment in the Batman: Arkham series which is based on Batman comic series.",
-   "developers": [
-    "Rocksteady Studios"
-   ],
-   "esrb": "Teen",
-   "hook": "Batman: Arkham Asylum as an action-adventure game developed by Rocksteady Studios.",
-   "loved": 92,
-   "metacritic": 91,
-   "movies": [],
-   "name": "Batman: Arkham Asylum",
-   "playtime": 13,
-   "publishers": [
-    "Square Enix",
-    "Feral Interactive",
-    "Eidos Interactive"
-   ],
-   "rating": 4.39,
-   "ratings_count": 2362,
-   "reception": {
-    "text": "Batman: Arkham Asylum received critical acclaim. Aggregating review website Metacritic gave the Xbox 360 version 92/100, the PlayStation 3 version 91/100, and the Microsoft Windows version 91/100. The game held the Guinness World Record for \"Most Critically Acclaimed Superhero Game Ever\" based on an average Metacritic score of 91.67, until it was succeeded by Arkham City.",
-    "url": "https://en.wikipedia.org/wiki/Batman:_Arkham_Asylum"
-   },
-   "released": "2009-08-25",
-   "shots": [
-    "https://media.rawg.io/media/resize/1280/-/screenshots/137/137e7d9b1a7eab86156f638647c8ccd3.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/2af/2afcebdbb9a0e91619b99abb5946bcd4.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/a95/a95bb712fa639a36d085eb7ee59a403e.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/ca2/ca2132f057641233c6c707f1420d03b8.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/806/806f156fae7610490c92d642c8db9850.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/3fe/3fe4fbbcbc3ed49533bb3b7c446537b5.jpg"
-   ],
-   "tba": false,
-   "v": 2,
-   "website": "http://www.batmanarkhamasylum.com",
-   "yt": {
-    "channel": "Batman Arkham Videos",
-    "checked": "2026-12-28",
-    "id": "T8bu2Y_cZb8",
-    "title": "Batman: Arkham Asylum Launch Trailer"
+    "checked": "2026-12-09",
+    "id": "htzq7EEXQs8",
+    "title": "Prince of Persia: The Sands of Time Remake - Official Trailer | PS4"
    }
   },
   "wolverine-2022": {
@@ -1371,189 +830,365 @@
     "checked": "2026-12-20"
    }
   },
-  "the-witcher-remake": {
-   "name": "The Witcher: Remake",
+  "project-sanguis": {
+   "name": "Project Sanguis",
    "released": null,
    "tba": true,
-   "description": "The Witcher Remake is what you might know by the codename “Canis Majoris”. It’s still early and we want to ensure that the game is created with the utmost care and attention to detail, therefore, while we’re excited to share the news with you, we want to ask you for patience as it will be a while until we start talking about this project in detail.",
-   "developers": [
-    "Fool's Theory"
-   ],
-   "publishers": [
-    "CD PROJEKT RED"
-   ],
+   "description": "",
+   "developers": [],
+   "publishers": [],
    "website": null,
    "metacritic": null,
    "esrb": null,
-   "hook": "The Witcher Remake is what you might know by the codename “Canis Majoris”.",
-   "art": "https://media.rawg.io/media/screenshots/22c/22c8a63ff464b87fac32c10b3f30ca0a.jpg",
-   "added": 24,
-   "playtime": null,
-   "loved": 100,
-   "rating": null,
-   "ratings_count": 1,
-   "shots": [
-    "https://media.rawg.io/media/resize/1280/-/screenshots/22c/22c8a63ff464b87fac32c10b3f30ca0a.jpg"
-   ],
-   "movies": [],
-   "v": 2,
-   "yt": {
-    "checked": "2026-12-28"
-   }
-  },
-  "at-fates-end": {
-   "name": "At Fate's End",
-   "released": null,
-   "tba": true,
-   "description": "At Fate’s End is an action-adventure game where you fight the ones you love. Wield the legendary God Sword Aesus as Shan, the deft young heiress of the Hemlock clan. Explore a lush, hand-crafted fantasy world. Defeat the foul creatures of the realm in combat.",
-   "developers": [
-    "Thunder Lotus"
-   ],
-   "publishers": [
-    "Thunder Lotus Games"
-   ],
-   "website": "https://thunderlotusgames.com/games/at-fates-end/",
-   "metacritic": null,
-   "esrb": null,
-   "hook": "At Fate’s End is an action-adventure game where you fight the ones you love.",
-   "art": "https://media.rawg.io/media/screenshots/b29/b29c39c9af6b9242131eee8c54e6e7ca.jpg",
-   "added": 4,
+   "hook": "",
+   "art": "https://media.rawg.io/media/screenshots/b30/b30f9433922b2f718791d499e8ab5bf8.jpg",
+   "added": 1,
    "playtime": null,
    "loved": null,
    "rating": null,
    "ratings_count": 0,
    "shots": [
-    "https://media.rawg.io/media/resize/1280/-/screenshots/b29/b29c39c9af6b9242131eee8c54e6e7ca.jpg"
+    "https://media.rawg.io/media/resize/1280/-/screenshots/b30/b30f9433922b2f718791d499e8ab5bf8.jpg"
    ],
    "movies": [],
    "v": 2,
    "yt": {
-    "channel": "XBOX",
-    "checked": "2026-12-28",
-    "id": "fsATYsRKlSs",
-    "title": "At Fate's End Announcement Trailer - 4K | Xbox Games Showcase 2025"
+    "channel": "IGN",
+    "checked": "2026-12-20",
+    "id": "nrIYwjo7lvs",
+    "title": "Project Sanguis - Official Announcement Teaser Trailer | The Game Awards 2026"
    }
   },
-  "the-darkside-detective": {
-   "added": 1305,
-   "art": "https://media.rawg.io/media/screenshots/fbc/fbc33283d63e0b44e26af8ccecc3d8cf.jpg",
-   "description": "Where cultists crawl, where demons dwell, where the occult… occults? *ahem* That's where you’ll find Detective Francis McQueen, the lead investigator of the criminally underfunded Darkside Division. When evil darkens the doorsteps of Twin Lakes City – hell, even when it just loiters around shop fronts or hangs out in shady alleyways – he’s there, ready to investigate the cases that nobody else will.",
+  "the-fall-of-sil-myrrha": {
    "developers": [
-    "Spooky Doorway"
+    "Rundisc"
    ],
-   "esrb": null,
-   "hook": "Where cultists crawl, where demons dwell, where the occult… occults? *ahem* That's where you’ll find Detective Francis McQueen, the lead investigator of the…",
-   "loved": 68,
-   "metacritic": 73,
-   "movies": [
-    {
-     "hd": "https://steamcdn-a.akamaihd.net/steam/apps/256685658/movie_max.mp4",
-     "mp4": "https://steamcdn-a.akamaihd.net/steam/apps/256685658/movie480.mp4",
-     "name": "Release Date Trailer",
-     "preview": "https://media.rawg.io/media/movies/13d/13da38a1e2f5ff09d5b0f51bc7cab414.jpg"
-    }
-   ],
-   "name": "The Darkside Detective",
-   "playtime": 3,
-   "publishers": [
-    "Spooky Doorway",
-    "Isometric Dreams"
-   ],
-   "rating": 3.62,
-   "ratings_count": 65,
-   "reception": {
-    "text": "The Darkside Detective received mostly positive reviews according to Metacritic.",
-    "url": "https://en.wikipedia.org/wiki/The_Darkside_Detective"
+   "hook": "Indie, from the makers of Chants of Sennaar.",
+   "name": "The Fall of Sil Myrrha",
+   "released": null,
+   "tba": true,
+   "yt": {
+    "channel": "IGN",
+    "checked": "2026-12-20",
+    "id": "NiEYtsU1BQo",
+    "title": "The Fall of Sil Myrrha - Official Reveal Trailer| The Game Awards 2026"
    },
-   "released": "2017-07-26",
+   "description": "In this captivating puzzle-adventure game, step into the shoes of four memorable characters, solve intricate puzzles and master the butterfly effect to rewrite the fate of the city. Will you find the key to Sil Myrrha’s survival, or seal its downfall?",
+   "publishers": [
+    "Focus Entertainment"
+   ],
+   "art": "https://images.igdb.com/igdb/image/upload/t_720p/sc1780c.jpg",
    "shots": [
-    "https://media.rawg.io/media/resize/1280/-/screenshots/3e0/3e094e4375e6f49c327d3c124d003cc9.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/734/73422150a417dd25953a0d6c857c4d19.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/c89/c89e3d161bf4c0b60076f265044b3fcb.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/2a1/2a1973a1e6e3c12af1e1da217fc8d894.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/a01/a01024282e8ad6f182034e8ae4c8470d.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/53f/53fa18567605ec53ba903e81b66497c4.jpg"
-   ],
-   "tba": false,
-   "v": 2,
-   "website": "http://darksidedetective.com/",
-   "yt": {
-    "channel": "IGN",
-    "checked": "2026-12-28",
-    "id": "5K9NbU273dg",
-    "title": "The Darkside Detective: Backside of the Moon - Official Game Trailer | Cozy After Dark Showcase 2026"
-   }
+    "https://images.igdb.com/igdb/image/upload/t_720p/sc1780c.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_720p/sc17807.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_720p/sc17805.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_720p/sc1780a.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_720p/sc17806.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_720p/sc17808.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_720p/sc17809.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_720p/sc1780b.jpg"
+   ]
   },
-  "judas-2": {
-   "name": "Judas",
-   "released": "2027-12-31",
-   "tba": false,
-   "description": "A disintegrating starship. A desperate escape plan. You are the mysterious and troubled Judas. Your only hope for survival is to make or break alliances with your worst enemies. Will you work together to fix what you broke – or will you leave it to burn?",
+  "the-blood-of-dawnwalker": {
+   "added": 263,
+   "art": "https://media.rawg.io/media/screenshots/7c4/7c41e6c93db5b3688af65ab65330ce2f.jpg",
+   "description": "From Rebel Wolves, comes the first chapter of a brand new role-playing saga: The Blood of Dawnwalker. Bloody conflicts sweep the lands, and the Black Death comes for the survivors. In the wake of the disasters claiming thousands of lives, the decimated human population struggles for survival. It's a moment of weakness - and that's all they needed.Face your foes - be they human, monster, or the ticking clock itself.",
    "developers": [
-    "Ghost Story Games"
+    "Rebel Wolves"
    ],
-   "publishers": [],
-   "website": "https://www.ghoststorygames.com/games/judas/",
-   "metacritic": null,
    "esrb": null,
-   "hook": "A disintegrating starship. A desperate escape plan. You are the mysterious and troubled Judas.",
-   "art": "https://media.rawg.io/media/screenshots/3ac/3acdf801848b38008fe6635c9ca873a3.jpg",
-   "added": 126,
-   "playtime": null,
-   "loved": 100,
-   "rating": null,
-   "ratings_count": 0,
-   "shots": [
-    "https://media.rawg.io/media/resize/1280/-/screenshots/0ab/0abd011136b4bf70f3c0c9aaca2948a5.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/e7f/e7fb50c9ec08720254baad22cd7bdec1.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/1ad/1ad63dfd5380c0578d8902553c049ad2.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/d3a/d3ab8d30822e820c2a9c9ba97f1f953c.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/38c/38c81e632c3c62e8aea0483114be0a9e.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/5c9/5c98db882a3a3975281a5c544e12bf07.jpg"
-   ],
+   "hook": "From Rebel Wolves, comes the first chapter of a brand new role-playing saga: The Blood of Dawnwalker.",
+   "loved": 83,
+   "metacritic": null,
    "movies": [],
+   "name": "The Blood Of Dawnwalker",
+   "playtime": null,
+   "publishers": [
+    "Bandai Namco Entertainment"
+   ],
+   "rating": 4.11,
+   "ratings_count": 39,
+   "reception": {
+    "text": "The Blood of Dawnwalker received \"generally favorable\" reviews, according to review aggregator website Metacritic. OpenCritic determined that 94% of critics recommended the game. Several reviewers framed the game against The Witcher 3: Wild Hunt because of its shared director and style.",
+    "url": "https://en.wikipedia.org/wiki/The_Blood_of_Dawnwalker"
+   },
+   "released": "2026-09-03",
+   "shots": [
+    "https://media.rawg.io/media/resize/1280/-/screenshots/435/435796b71ac071e9691ef98ce990df5d.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/dce/dcec01b896f28a5e2e11d66cf8f0ba3a.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/7c4/7c41e6c93db5b3688af65ab65330ce2f.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/3b4/3b4e3c777bb8d0f431742bb6528968b6.jpg"
+   ],
+   "tba": false,
    "v": 2,
+   "website": "https://dawnwalkergame.com/ua/en/home",
    "yt": {
     "channel": "IGN",
-    "checked": "2026-12-14",
-    "id": "R0MorBzHcgg",
-    "title": "Judas - Official 'Friend or Foe' Gameplay Trailer | The Game Awards 2026"
+    "checked": "2026-12-20",
+    "id": "DauErLT3OH0",
+    "title": "The Blood of Dawnwalker - Official Cinematic and Gameplay Teaser Trailer"
    }
   },
-  "tomb-raider-legacy-of-atlantis": {
-   "name": "Tomb Raider: Legacy of Atlantis",
-   "released": "2027-02-12",
-   "tba": false,
-   "description": "Experience a stunning reimagining of Lara Croft’s debut adventure to discover the lost secrets of Atlantis with jaw-dropping visuals, modern gameplay, and new surprises that honor the spirit of the original.",
+  "persona-6": {
    "developers": [
-    "Crystal Dynamics"
+    "Atlus"
+   ],
+   "hook": "Announced, from the publisher of Metaphor.",
+   "name": "Persona 6",
+   "released": null,
+   "tba": true,
+   "yt": {
+    "channel": "Official ATLUS West",
+    "checked": "2026-12-20",
+    "id": "CL-q0HgfMOY",
+    "title": "Persona 6 — Teaser Trailer"
+   },
+   "description": "With over 30 million copies sold worldwide, the Persona series has defined a generation of RPG storytelling. Now, after years of anticipation, the next installment is finally revealed.",
+   "publishers": [
+    "Atlus",
+    "Sega"
+   ],
+   "art": "https://images.igdb.com/igdb/image/upload/t_720p/sc13yew.jpg",
+   "shots": [
+    "https://images.igdb.com/igdb/image/upload/t_720p/sc13yew.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_720p/sc13yex.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_720p/sc13yey.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_720p/sc13yez.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_720p/sc13yf0.jpg"
+   ]
+  },
+  "titan-quest-2": {
+   "name": "Titan Quest 2",
+   "released": "2027-01-19",
+   "tba": false,
+   "description": "Nemesis, Goddess of Retribution, is out of control. She is corrupting the Threads of Fate and punishing all those who oppose her. Take up your weapon, fight alongside gods, and change fate itself in Titan Quest 2, an action RPG inspired by Greek mythology.",
+   "developers": [
+    "Grimlore Games"
    ],
    "publishers": [
-    "Amazon Game Studios Distribution"
+    "THQ Nordic"
    ],
    "website": null,
    "metacritic": null,
-   "esrb": "Teen",
-   "hook": "Experience a stunning reimagining of Lara Croft’s debut adventure to discover the lost secrets of Atlantis with jaw-dropping visuals, modern gameplay, and new…",
-   "art": "https://media.rawg.io/media/screenshots/9c8/9c8fce6e814a2be1abf263694519b660.jpg",
-   "added": 133,
+   "esrb": null,
+   "hook": "Nemesis, Goddess of Retribution, is out of control. She is corrupting the Threads of Fate and punishing all those who oppose her.",
+   "art": "https://media.rawg.io/media/screenshots/d07/d07f6c9fcc50635dfa184f74acc3722e.jpg",
+   "added": 109,
    "playtime": null,
-   "loved": 100,
-   "rating": 4.29,
-   "ratings_count": 5,
+   "loved": 38,
+   "rating": 2.38,
+   "ratings_count": 8,
    "shots": [
-    "https://media.rawg.io/media/resize/1280/-/screenshots/170/170814188bccbba7f01e9ceb2a4851ef.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/592/592ec8a5c2a2d631782a0272453a1563.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/9c8/9c8fce6e814a2be1abf263694519b660.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/325/325fad0830b1f6ee130bde43bc44ccbf.jpg"
+    "https://media.rawg.io/media/resize/1280/-/screenshots/0e6/0e62ae82b8bb9524154c9ef967b20262.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/d07/d07f6c9fcc50635dfa184f74acc3722e.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/4f2/4f2f8d17f18f6ab9227bf055d222b7fc.jpg"
    ],
    "movies": [],
    "v": 2,
    "yt": {
     "channel": "IGN",
     "checked": "2026-12-09",
-    "id": "XjHdv_8qLLA",
-    "title": "Tomb Raider: Legacy of Atlantis - Official 30th Anniversary Teaser Trailer"
+    "id": "-Vt81WJkGLs",
+    "title": "Titan Quest 2 - Official Trailer | THQ Nordic Digital Showcase 2024"
+   }
+  },
+  "ratchet-clank-rift-apart": {
+   "added": 2098,
+   "art": "https://media.rawg.io/media/screenshots/aaa/aaa65f94d7ad540c73f9455c12e58ccb.jpg",
+   "description": "BLAST YOUR WAY THROUGH AN INTERDIMENSIONAL ADVENTURE The intergalactic adventurers are back with a bang. Help them stop a robotic emperor intent on conquering cross-dimensional worlds, with their own universe next in the firing line. - Blast your way home with an arsenal of outrageous weaponry. - Experience the shuffle of dimensional rifts and dynamic gameplay.",
+   "developers": [
+    "Insomniac Games",
+    "Nixxes software"
+   ],
+   "esrb": "Everyone 10+",
+   "hook": "BLAST YOUR WAY THROUGH AN INTERDIMENSIONAL ADVENTURE",
+   "loved": 89,
+   "metacritic": 88,
+   "movies": [],
+   "name": "Ratchet & Clank: Rift Apart",
+   "playtime": 13,
+   "publishers": [
+    "Sony Interactive Entertainment",
+    "PlayStation PC"
+   ],
+   "rating": 4.38,
+   "ratings_count": 422,
+   "reception": {
+    "text": "IGN's Jonathon Dornbush praised the visuals of the game, saying that the animations and detailed models allowed \"the entire cast to be more expressive than ever\". Dornbush additionally felt the game's narrative reached the standards set by animated movies, comparing it favorably to Pixar \"in its ability to tell an emotional story while also maintaining its excellent comedy.\"",
+    "url": "https://en.wikipedia.org/wiki/Ratchet_&_Clank:_Rift_Apart"
+   },
+   "released": "2021-06-11",
+   "shots": [
+    "https://media.rawg.io/media/resize/1280/-/screenshots/6bf/6bf00977809c0b2ae9fd9bb86bd0a0bb.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/8c3/8c3ea9ea331f0dc85d1f3b9007eb9f06.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/2d0/2d08c4275d6c6d4fc8110b0c454c9a76.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/88c/88ce64c4f1d8677ac62e2a5916eca9ac.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/de5/de52eb1a0a4256293de1db609b52feb6.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/d3e/d3e93a61a5a15cc367672efffacee760.jpg"
+   ],
+   "tba": false,
+   "v": 2,
+   "website": null,
+   "yt": {
+    "channel": "IGN",
+    "checked": "2026-12-09",
+    "id": "ePMKSVcTdS0",
+    "title": "Ratchet & Clank: Rift Apart - Official Gameplay Trailer"
+   }
+  },
+  "the-lord-of-the-rings-legolas": {
+   "developers": [
+    "Crystal Dynamics"
+   ],
+   "hook": "Revealed.",
+   "name": "The Lord of the Rings: Legolas",
+   "released": null,
+   "tba": true,
+   "yt": {
+    "channel": "IGN",
+    "checked": "2026-12-20",
+    "id": "YyH8ehquUZM",
+    "title": "The Lord of the Rings: Legolas - Official Reveal Trailer | The Game Awards 2026"
+   }
+  },
+  "god-of-war-laufey": {
+   "name": "God of War Laufey",
+   "released": "2027-05-20",
+   "tba": false,
+   "description": "God of War: Laufey is an upcoming action-adventure game developed by Santa Monica Studio for PlayStation 5. The game follows Laufey, also known as Faye, after she awakens in a strange afterlife realm following her death. To protect Kratos and Atreus, she travels through the Everywhen, an afterlife of the gods where deities from different mythologies compete for power.",
+   "developers": [
+    "Santa Monica Studio"
+   ],
+   "publishers": [
+    "Sony Interactive Entertainment"
+   ],
+   "website": null,
+   "metacritic": null,
+   "esrb": null,
+   "hook": "God of War: Laufey is an upcoming action-adventure game developed by Santa Monica Studio for PlayStation 5.",
+   "art": "https://media.rawg.io/media/games/d9e/d9e30f2182a8535a0ef02949dfb1ffed.jpg",
+   "added": 56,
+   "playtime": null,
+   "loved": 25,
+   "rating": null,
+   "ratings_count": 4,
+   "shots": [
+    "https://media.rawg.io/media/resize/1280/-/screenshots/6dc/6dc941f6e619f59ec849d7f681e72c46.jpg"
+   ],
+   "movies": [],
+   "v": 2,
+   "yt": {
+    "channel": "IGN",
+    "checked": "2026-12-09",
+    "id": "Dd9tLg9Z5Rw",
+    "title": "God of War Laufey - Official Pre-Orders Open Trailer"
+   }
+  },
+  "holstin": {
+   "added": 5,
+   "art": "https://media.rawg.io/media/screenshots/1e1/1e18c0b4539e4035113b35f527d7229c.jpg",
+   "description": "Late November 1992. A small, isolated town in eastern Poland is struck by a foul calamity that slowly begins to consume everyone and everything it touches. This is the last known whereabouts of your friend Bartek before he stopped answering your calls. Now, you need to follow in his footsteps to uncover what brought him to this town in the first place and why he possibly couldn’t ever get out.",
+   "developers": [
+    "SONKA"
+   ],
+   "esrb": null,
+   "hook": "Late November 1992. A small, isolated town in eastern Poland is struck by a foul calamity that slowly begins to consume everyone and everything it touches.",
+   "loved": null,
+   "metacritic": null,
+   "movies": [],
+   "name": "Holstin",
+   "playtime": null,
+   "publishers": [
+    "SONKA"
+   ],
+   "rating": null,
+   "ratings_count": 0,
+   "released": "2027-12-31",
+   "shots": [
+    "https://media.rawg.io/media/resize/1280/-/screenshots/8a9/8a9d6d6cc775303442ce31aded4286e9.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/936/936f176eb3572d83e98d402ccd9abb3b.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/6e0/6e023ab721ac6c45de625f1dbcf96775.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/2ce/2ce86e984162f51a21074f9523fa9974.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/e2a/e2a0d232520ed6bf2a318dfec0bccf00.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/54f/54f238120045b41257d221b4e7b89c17.jpg"
+   ],
+   "tba": false,
+   "v": 2,
+   "website": null,
+   "yt": {
+    "channel": "IGN",
+    "checked": "2026-12-09",
+    "id": "AbwFc288e8g",
+    "title": "Holstin - Official Trailer"
+   }
+  },
+  "kena-scars-of-kosmora": {
+   "name": "Kena: Scars of Kosmora",
+   "released": "2027-12-31",
+   "tba": false,
+   "description": "In Kena: Scars of Kosmora, Kena is older and renowned as a Spirit Guide. In hopes of finding answers to the affliction she has endured all her life, Kena travels to the mysterious island of Kosmora. Home to distinct cultures and regions, Kosmora is full of buried secrets from a tragic past.",
+   "developers": [
+    "Ember Lab"
+   ],
+   "publishers": [],
+   "website": null,
+   "metacritic": null,
+   "esrb": null,
+   "hook": "In Kena: Scars of Kosmora, Kena is older and renowned as a Spirit Guide.",
+   "art": "https://media.rawg.io/media/screenshots/fbd/fbd47013add2bd8363dc65e989c208d9.jpg",
+   "added": 69,
+   "playtime": null,
+   "loved": null,
+   "rating": null,
+   "ratings_count": 0,
+   "shots": [
+    "https://media.rawg.io/media/resize/1280/-/screenshots/fbd/fbd47013add2bd8363dc65e989c208d9.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/3a3/3a3855e1b5218c02ab038dcb873eacde.jpg"
+   ],
+   "movies": [],
+   "v": 2,
+   "yt": {
+    "channel": "PlayStation",
+    "checked": "2026-12-09",
+    "id": "12EQpTwn4lY",
+    "title": "Kena: Scars of Kosmora - Announce Trailer | PS5 Games"
+   }
+  },
+  "stranger-than-heaven": {
+   "name": "Stranger Than Heaven",
+   "released": "2027-01-15",
+   "tba": false,
+   "description": "A fifty-year, action-adventure saga of men with nowhere to go and their desperate struggle to find a home. Use extreme violence to survive, and musical talent to thrive as a showman across five cities and eras of modern Japan.",
+   "developers": [
+    "Ryu ga Gotoku Studio"
+   ],
+   "publishers": [
+    "SEGA"
+   ],
+   "website": null,
+   "metacritic": null,
+   "esrb": "Mature",
+   "hook": "A fifty-year, action-adventure saga of men with nowhere to go and their desperate struggle to find a home.",
+   "art": "https://media.rawg.io/media/screenshots/3ac/3ace5cec448b85584a95658dbd870dd9.jpg",
+   "added": 20,
+   "playtime": null,
+   "loved": 100,
+   "rating": null,
+   "ratings_count": 1,
+   "shots": [
+    "https://media.rawg.io/media/resize/1280/-/screenshots/55e/55ea3acc81e2c46aa2ce6ab12bfaf1b0.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/56f/56ff7ab99fd56381c1ea7e16930ac888.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/44b/44b93905cf0c5ef7478f2f62235fb099.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/3ac/3ace5cec448b85584a95658dbd870dd9.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/f1b/f1b45a6f3a0b4d88432c246f47bfa50f.jpg"
+   ],
+   "movies": [],
+   "v": 2,
+   "yt": {
+    "channel": "IGN",
+    "checked": "2026-12-28",
+    "id": "74nF7N6PDF8",
+    "title": "Stranger Than Heaven - Official Act 1: Kokura Story Trailer"
    }
   },
   "fez": {
@@ -1600,222 +1235,155 @@
     "title": "FEZ Official Trailer"
    }
   },
-  "stranger-than-heaven": {
-   "name": "Stranger Than Heaven",
-   "released": "2027-01-15",
+  "until-dawn-2-2": {
+   "name": "Until Dawn 2",
+   "released": "2027-01-28",
    "tba": false,
-   "description": "A fifty-year, action-adventure saga of men with nowhere to go and their desperate struggle to find a home. Use extreme violence to survive, and musical talent to thrive as a showman across five cities and eras of modern Japan.",
+   "description": "\"Ready to die for likes? Join a team of ambitious ghost hunters as they chase their next viral hit on a remote island haunted by a woman's chilling story of something far darker than they bargained for. When the tale begins to manifest in terrifying ways, survival will take more than a strong signal to get off the island alive. Their lives are in your hands. Make every choice count.",
    "developers": [
-    "Ryu ga Gotoku Studio"
+    "Firesprite"
    ],
    "publishers": [
-    "SEGA"
+    "PlayStation"
    ],
    "website": null,
    "metacritic": null,
-   "esrb": "Mature",
-   "hook": "A fifty-year, action-adventure saga of men with nowhere to go and their desperate struggle to find a home.",
-   "art": "https://media.rawg.io/media/screenshots/3ac/3ace5cec448b85584a95658dbd870dd9.jpg",
-   "added": 20,
+   "esrb": null,
+   "hook": "\"Ready to die for likes? Join a team of ambitious ghost hunters as they chase their next viral hit on a remote island haunted by a woman's chilling story of…",
+   "art": "https://media.rawg.io/media/games/145/145c294309a243d11c95f176e29e62e0.jpg",
+   "added": 30,
    "playtime": null,
-   "loved": 100,
+   "loved": null,
    "rating": null,
-   "ratings_count": 1,
+   "ratings_count": 0,
    "shots": [
-    "https://media.rawg.io/media/resize/1280/-/screenshots/55e/55ea3acc81e2c46aa2ce6ab12bfaf1b0.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/56f/56ff7ab99fd56381c1ea7e16930ac888.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/44b/44b93905cf0c5ef7478f2f62235fb099.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/3ac/3ace5cec448b85584a95658dbd870dd9.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/f1b/f1b45a6f3a0b4d88432c246f47bfa50f.jpg"
+    "https://media.rawg.io/media/resize/1280/-/screenshots/984/9844663f1c966cecc686b9cd2b4df10d.jpg"
    ],
    "movies": [],
    "v": 2,
    "yt": {
     "channel": "IGN",
+    "checked": "2026-12-20",
+    "id": "FxiJooWolt4",
+    "title": "Until Dawn 2 - Official Release Date Trailer | State of Play 2026"
+   }
+  },
+  "at-fates-end": {
+   "name": "At Fate's End",
+   "released": null,
+   "tba": true,
+   "description": "At Fate’s End is an action-adventure game where you fight the ones you love. Wield the legendary God Sword Aesus as Shan, the deft young heiress of the Hemlock clan. Explore a lush, hand-crafted fantasy world. Defeat the foul creatures of the realm in combat.",
+   "developers": [
+    "Thunder Lotus"
+   ],
+   "publishers": [
+    "Thunder Lotus Games"
+   ],
+   "website": "https://thunderlotusgames.com/games/at-fates-end/",
+   "metacritic": null,
+   "esrb": null,
+   "hook": "At Fate’s End is an action-adventure game where you fight the ones you love.",
+   "art": "https://media.rawg.io/media/screenshots/b29/b29c39c9af6b9242131eee8c54e6e7ca.jpg",
+   "added": 4,
+   "playtime": null,
+   "loved": null,
+   "rating": null,
+   "ratings_count": 0,
+   "shots": [
+    "https://media.rawg.io/media/resize/1280/-/screenshots/b29/b29c39c9af6b9242131eee8c54e6e7ca.jpg"
+   ],
+   "movies": [],
+   "v": 2,
+   "yt": {
+    "channel": "XBOX",
     "checked": "2026-12-28",
-    "id": "74nF7N6PDF8",
-    "title": "Stranger Than Heaven - Official Act 1: Kokura Story Trailer"
+    "id": "fsATYsRKlSs",
+    "title": "At Fate's End Announcement Trailer - 4K | Xbox Games Showcase 2025"
    }
   },
-  "the-witcher-4": {
-   "name": "The Witcher IV",
+  "marvels-venom": {
+   "name": "Marvel's Venom",
    "released": null,
    "tba": true,
-   "description": "The Witcher IV is a single-player, open-world RPG from CD PROJEKT RED. At the start of a new saga, players take on the role of Ciri, a professional monster slayer, and embark on a journey through a brutal dark-fantasy world. Powered by Unreal Engine 5, it aims to be the most immersive and ambitious open-world Witcher game to date.",
+   "description": "Marvel’s Venom is currently in development by Insomniac Games for PlayStation 5. Created in collaboration with Marvel Games and PlayStation.",
    "developers": [
-    "CD PROJEKT RED",
-    "CD PROJEKT"
+    "Insomniac Games"
    ],
    "publishers": [
-    "CD PROJEKT RED"
+    "Sony Interactive Entertainment"
    ],
-   "website": "https://www.thewitcher.com/witcher4",
+   "website": null,
    "metacritic": null,
-   "esrb": null,
-   "hook": "The Witcher IV is a single-player, open-world RPG from CD PROJEKT RED.",
-   "art": "https://media.rawg.io/media/screenshots/675/6753148c53df3f8356b760d9f6860dc5.jpeg",
-   "added": 76,
+   "esrb": "Rating Pending",
+   "hook": "Marvel’s Venom is currently in development by Insomniac Games for PlayStation 5. Created in collaboration with Marvel Games and PlayStation.",
+   "art": "https://media.rawg.io/media/screenshots/68b/68bcbca0399f90d86877de1fc439919e.jpg",
+   "added": 4,
    "playtime": null,
-   "loved": 100,
+   "loved": null,
    "rating": null,
-   "ratings_count": 1,
-   "shots": [
-    "https://media.rawg.io/media/resize/1280/-/screenshots/019/019ea30872ca2d0bfb90952f405f648d.jpeg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/675/6753148c53df3f8356b760d9f6860dc5.jpeg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/1f4/1f475f1671ad353617ef297024fafa11.jpeg"
-   ],
+   "ratings_count": 0,
+   "shots": [],
    "movies": [],
    "v": 2,
    "yt": {
-    "channel": "IGN",
-    "checked": "2026-12-09",
-    "id": "yWMu6JeT2g8",
-    "title": "The Witcher 4 - Official Reveal Trailer | The Game Awards 2024"
+    "checked": "2026-12-28"
    }
   },
-  "the-blood-of-dawnwalker": {
-   "added": 263,
-   "art": "https://media.rawg.io/media/screenshots/7c4/7c41e6c93db5b3688af65ab65330ce2f.jpg",
-   "description": "From Rebel Wolves, comes the first chapter of a brand new role-playing saga: The Blood of Dawnwalker. Bloody conflicts sweep the lands, and the Black Death comes for the survivors. In the wake of the disasters claiming thousands of lives, the decimated human population struggles for survival. It's a moment of weakness - and that's all they needed.Face your foes - be they human, monster, or the ticking clock itself.",
+  "moonscars": {
+   "added": 625,
+   "art": "https://media.rawg.io/media/screenshots/4b8/4b8ab720f5f3d7d1e729767c75f616fd.jpg",
+   "description": "Push the limits of your combat skills, and master new abilities to progress through an unforgiving nonlinear 2D world. Face off against the relentless darkness that seeks to destroy you. In Moonscars, every death is a lesson learnt—and as you overcome each challenge, new truths will be revealed.",
    "developers": [
-    "Rebel Wolves"
+    "Black Mermaid"
    ],
    "esrb": null,
-   "hook": "From Rebel Wolves, comes the first chapter of a brand new role-playing saga: The Blood of Dawnwalker.",
-   "loved": 83,
+   "hook": "Push the limits of your combat skills, and master new abilities to progress through an unforgiving nonlinear 2D world.",
+   "loved": 69,
    "metacritic": null,
    "movies": [],
-   "name": "The Blood Of Dawnwalker",
-   "playtime": null,
+   "name": "Moonscars",
+   "playtime": 2,
    "publishers": [
-    "Bandai Namco Entertainment"
+    "Humble Games"
    ],
-   "rating": 4.11,
-   "ratings_count": 39,
+   "rating": 3.66,
+   "ratings_count": 31,
    "reception": {
-    "text": "The Blood of Dawnwalker received \"generally favorable\" reviews, according to review aggregator website Metacritic. OpenCritic determined that 94% of critics recommended the game. Several reviewers framed the game against The Witcher 3: Wild Hunt because of its shared director and style.",
-    "url": "https://en.wikipedia.org/wiki/The_Blood_of_Dawnwalker"
+    "text": "According to review aggregator website Metacritic, the PC version of Moonscars has received \"generally favorable reviews\", while the PlayStation 5 and Switch versions have received \"Mixed or average reviews\". Nintendo World Report rated the game a 5/10, praising the game's art style and options in combat, but criticizing the high level of difficulty and the rarity of the Gland items.",
+    "url": "https://en.wikipedia.org/wiki/Moonscars"
    },
-   "released": "2026-09-03",
+   "released": "2022-09-27",
    "shots": [
-    "https://media.rawg.io/media/resize/1280/-/screenshots/435/435796b71ac071e9691ef98ce990df5d.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/dce/dcec01b896f28a5e2e11d66cf8f0ba3a.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/7c4/7c41e6c93db5b3688af65ab65330ce2f.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/3b4/3b4e3c777bb8d0f431742bb6528968b6.jpg"
+    "https://media.rawg.io/media/resize/1280/-/screenshots/2fc/2fc64ddebce69daa24bf0e27ab54de98.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/d50/d50cd64b2f0206f7a4bb8c8d06b1f3de.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/d0b/d0ba3e3a462459eacae042dd01f4c0d2.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/537/537f87f83030c56f27e576f676e844e9.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/1e8/1e8b1909a00939fc89cfaa33afd98b4d.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/af1/af1b7c306a1bbea09b300e8ce019066f.jpg"
    ],
    "tba": false,
    "v": 2,
-   "website": "https://dawnwalkergame.com/ua/en/home",
+   "website": "https://store.steampowered.com/app/1374970/Moonscars/",
    "yt": {
     "channel": "IGN",
-    "checked": "2026-12-20",
-    "id": "DauErLT3OH0",
-    "title": "The Blood of Dawnwalker - Official Cinematic and Gameplay Teaser Trailer"
+    "checked": "2026-12-22",
+    "id": "eSYal5lmPyA",
+    "title": "Moonscars - Official Launch Trailer"
    }
   },
-  "star-wars-knights-of-the-old-republic-remake": {
-   "name": "Star Wars: Knights of the Old Republic Remake",
+  "c2135-kill-god-17": {
+   "developers": [
+    "ArkRep"
+   ],
+   "hook": "Indie, opened the show.",
+   "name": "C2135: Kill God 17",
    "released": null,
    "tba": true,
-   "description": "A pinnacle of Star Wars Legends storytelling, Star Wars: Knights of the Old Republic is set over 4,000 years before the events of the original trilogy and introduced a new story of new heroes and villains in an epic struggle for the fate of the galaxy. The team here at Aspyr and Sony Interactive Entertainment have joined forces with Lucasfilm Games to bring you a remake of this classic Star Wars adventure.",
-   "developers": [
-    "Saber Interactive"
-   ],
-   "publishers": [
-    "Sony Interactive Entertainment",
-    "Lucasfilm Games"
-   ],
-   "website": "https://blog.playstation.com/2021/09/09/star-wars-knights-of-the-old-republic-remake-is-the-legendary-tale-remade-on-playstation-5/",
-   "metacritic": null,
-   "esrb": null,
-   "hook": "A pinnacle of Star Wars Legends storytelling, Star Wars: Knights of the Old Republic is set over 4,000 years before the events of the original trilogy and…",
-   "art": "https://media.rawg.io/media/screenshots/a2e/a2eff242783b8f6445972b2a56e2925b.jpg",
-   "added": 78,
-   "playtime": null,
-   "loved": 100,
-   "rating": null,
-   "ratings_count": 2,
-   "shots": [
-    "https://media.rawg.io/media/resize/1280/-/screenshots/a2e/a2eff242783b8f6445972b2a56e2925b.jpg"
-   ],
-   "movies": [],
-   "v": 2,
    "yt": {
-    "channel": "PlayStation",
+    "channel": "Indie Games Hub",
     "checked": "2026-12-20",
-    "id": "J2981jRKk0c",
-    "title": "Star Wars Knights of the Old Republic Remake - Announcement Trailer | PS5 Games"
-   }
-  },
-  "crimson-desert": {
-   "added": 437,
-   "art": "https://media.rawg.io/media/screenshots/a6f/a6f876b7fe5f558f942920a33d75d432.jpg",
-   "description": "Crimson Desert is an open-world action-adventure set in the beautiful yet brutal continent of Pywel. Discover adventure, uncover wonders, and experience thrilling action as you witness the saga surrounding Kliff, leader of the Greymanes, whose mission takes him on an incredible journey.",
-   "developers": [
-    "Pearl Abyss"
-   ],
-   "esrb": null,
-   "hook": "Crimson Desert is an open-world action-adventure set in the beautiful yet brutal continent of Pywel.",
-   "loved": 72,
-   "metacritic": null,
-   "movies": [],
-   "name": "Crimson Desert",
-   "playtime": null,
-   "publishers": [
-    "Pearl Abyss"
-   ],
-   "rating": 3.88,
-   "ratings_count": 48,
-   "reception": {
-    "text": "According to the review aggregator website Metacritic, Crimson Desert received \"generally favorable reviews\". Destructoid found the game addictive, albeit with some rough edges, calling it \"impossible to put down once you get going\".",
-    "url": "https://en.wikipedia.org/wiki/Crimson_Desert"
-   },
-   "released": "2026-03-19",
-   "shots": [
-    "https://media.rawg.io/media/resize/1280/-/screenshots/db1/db13b535ce6539774459f4a5890d1da5.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/a6f/a6f876b7fe5f558f942920a33d75d432.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/bd5/bd52be2b0f166bd43501e3088144d771.jpg"
-   ],
-   "tba": false,
-   "v": 2,
-   "website": null,
-   "yt": {
-    "channel": "IGN",
-    "checked": "2026-12-20",
-    "id": "oveOw84tUVU",
-    "title": "Crimson Desert - Official Reveal Trailer"
-   }
-  },
-  "tomb-raider-catalyst": {
-   "name": "Tomb Raider: Catalyst",
-   "released": "2027-12-31",
-   "tba": false,
-   "description": "Tomb Raider: Catalyst marks a bold direction for the series as Lara Croft embarks on a new adventure across Northern India. Tomb Raider: Catalyst is set in the wake of a mythical cataclysm that has unleashed ancient secrets and awakened the mysterious forces that guard them.",
-   "developers": [
-    "Crystal Dynamics"
-   ],
-   "publishers": [],
-   "website": null,
-   "metacritic": null,
-   "esrb": "Mature",
-   "hook": "Tomb Raider: Catalyst marks a bold direction for the series as Lara Croft embarks on a new adventure across Northern India.",
-   "art": "https://media.rawg.io/media/screenshots/384/384cf40349a6a05dcdad3291582b46ef.jpg",
-   "added": 90,
-   "playtime": null,
-   "loved": 100,
-   "rating": null,
-   "ratings_count": 4,
-   "shots": [
-    "https://media.rawg.io/media/resize/1280/-/screenshots/384/384cf40349a6a05dcdad3291582b46ef.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/4c2/4c23a1f571e1569c518da6c1da1be6d2.jpg"
-   ],
-   "movies": [],
-   "v": 2,
-   "yt": {
-    "channel": "PlayStation",
-    "checked": "2026-12-09",
-    "id": "olOTdoW6XsQ",
-    "title": "Tomb Raider: Catalyst - Teaser Trailer | PS5 Games"
+    "id": "a-E31yadp24",
+    "title": "C2135: Kill God 17 - Official Announcement Trailer"
    }
   },
   "marvels-spider-man-3": {
@@ -1846,39 +1414,33 @@
     "checked": "2026-12-28"
    }
   },
-  "c2135-kill-god-17": {
-   "developers": [
-    "ArkRep"
-   ],
-   "hook": "Indie, opened the show.",
-   "name": "C2135: Kill God 17",
-   "released": null,
-   "tba": true,
-   "yt": {
-    "channel": "Indie Games Hub",
-    "checked": "2026-12-20",
-    "id": "a-E31yadp24",
-    "title": "C2135: Kill God 17 - Official Announcement Trailer"
-   }
-  },
   "spyro-a-realm-beyond": {
    "name": "Spyro: A Realm Beyond",
-   "released": null,
-   "tba": true,
-   "description": "",
-   "developers": [],
-   "publishers": [],
+   "released": "2027-04-02",
+   "tba": false,
+   "description": "Take flight in a brand-new journey through a strange and wondrous realm. When Spyro finds himself stranded, his journey to discover a way home is interrupted by the arrival of a vicious invading force known as the Scavs.",
+   "developers": [
+    "Toys for Bob"
+   ],
+   "publishers": [
+    "Activision"
+   ],
    "website": null,
    "metacritic": null,
    "esrb": null,
-   "hook": "",
-   "art": null,
+   "hook": "Take flight in a brand-new journey through a strange and wondrous realm.",
+   "art": "https://images.igdb.com/igdb/image/upload/t_720p/sc13pdl.jpg",
    "added": 1,
    "playtime": null,
    "loved": null,
    "rating": null,
    "ratings_count": 0,
-   "shots": [],
+   "shots": [
+    "https://images.igdb.com/igdb/image/upload/t_720p/sc13pdl.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_720p/sc13pdi.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_720p/sc13pdj.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_720p/sc13pdk.jpg"
+   ],
    "movies": [],
    "v": 2,
    "yt": {
@@ -1888,84 +1450,10 @@
     "title": "Spyro: A Realm Beyond - Gameplay Reveal Trailer | PS5 Games"
    }
   },
-  "intergalactic-the-heretic-prophet": {
-   "name": "Intergalactic: The Heretic Prophet",
-   "released": null,
-   "tba": true,
-   "description": "",
-   "developers": [
-    "Naughty Dog"
-   ],
-   "publishers": [],
-   "website": null,
-   "metacritic": null,
-   "esrb": null,
-   "hook": "",
-   "art": "https://media.rawg.io/media/screenshots/80f/80f4c44c311672307a897e14b8ff5b6a.jpg",
-   "added": 34,
-   "playtime": null,
-   "loved": null,
-   "rating": null,
-   "ratings_count": 0,
-   "shots": [
-    "https://media.rawg.io/media/resize/1280/-/screenshots/167/1675d4ec179ee43d5648e49c26d5c731.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/c4e/c4e1161cf62eb36d390aa388f54afde8.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/80f/80f4c44c311672307a897e14b8ff5b6a.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/d69/d69eb749a78f58e238bb7973c108382c.jpg"
-   ],
-   "movies": [],
-   "v": 2,
-   "yt": {
-    "channel": "PlayStation",
-    "checked": "2026-12-09",
-    "id": "VLGy63pt9vA",
-    "title": "Intergalactic: The Heretic Prophet - Announcement Trailer | PS5 Games"
-   }
-  },
-  "control-resonant": {
-   "added": 203,
-   "art": "https://media.rawg.io/media/screenshots/e8b/e8bad477f0fa4d7bd28be50dd61b5c79.jpg",
-   "description": "After years in confinement at the hands of the Federal Bureau of Control (FBC), Dylan Faden’s former captors are deploying him at the peak of a supernatural crisis. Charged with combating a mysterious cosmic entity as it alters fundamental aspects of our reality, Dylan must harness his new-found powers to take the fight to the myriad threats overwhelming Manhattan.",
-   "developers": [
-    "Remedy Entertainment"
-   ],
-   "esrb": "Mature",
-   "hook": "After years in confinement at the hands of the Federal Bureau of Control (FBC), Dylan Faden’s former captors are deploying him at the peak of a supernatural…",
-   "loved": 82,
-   "metacritic": null,
-   "movies": [],
-   "name": "Control Resonant",
-   "playtime": null,
-   "publishers": [
-    "Remedy Entertainment"
-   ],
-   "rating": 4.3,
-   "ratings_count": 33,
-   "reception": {
-    "text": "Control Resonant received \"generally favorable\" reviews, according to review aggregator website Metacritic, with OpenCritic reporting that 86% of critics recommended the game. IGN gave the game an 8 out of 10, complimenting its combat system and design while noting that the late game can be tedious. IGN also wrote that the role-playing game mechanics offer some flexibility but are lacking in depth.",
-    "url": "https://en.wikipedia.org/wiki/Control_Resonant"
-   },
-   "released": "2026-09-23",
-   "shots": [
-    "https://media.rawg.io/media/resize/1280/-/screenshots/616/616d40205c7195eb56478ff6d746d3bb.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/169/169ace563987496b5510382259a76eab.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/e8b/e8bad477f0fa4d7bd28be50dd61b5c79.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/5b8/5b812f73e4c5df28630747c52f57170b.jpg"
-   ],
-   "tba": false,
-   "v": 2,
-   "website": "https://controlgame.com/en",
-   "yt": {
-    "channel": "IGN",
-    "checked": "2026-12-09",
-    "id": "sWjavVy0D1Y",
-    "title": "Control Resonant - Official 'Previously on Control' Trailer"
-   }
-  },
   "mariachi-legends": {
    "name": "Mariachi Legends",
-   "released": null,
-   "tba": true,
+   "released": "2027-04-27",
+   "tba": false,
    "description": "You are Pablo Cruz, a Mexican detective chosen by Lady Death herself to take on the greatest case of her career: Find the powerful amulet that could undermine her power over the Kingdom of the Dead and disrupt the celebration of Muertos Day.",
    "developers": [
     "Halberd Studios"
@@ -1995,42 +1483,6 @@
     "checked": "2026-12-09",
     "id": "5K139b5y_so",
     "title": "Mariachi Legends - Official Release Window Trailer | Latin American Games Showcase TGA Edition 2025"
-   }
-  },
-  "lords-of-the-fallen-2-2": {
-   "name": "Lords of the Fallen 2",
-   "released": "2027-04-29",
-   "tba": false,
-   "description": "Lords of the Fallen 2 is a dark fantasy action-RPG where brutal, soulslike combat meets a world splitting at its core. Battle against the darkness in an epic adventure across a shattered kingdom.",
-   "developers": [
-    "CI Games"
-   ],
-   "publishers": [
-    "CI Games"
-   ],
-   "website": null,
-   "metacritic": null,
-   "esrb": null,
-   "hook": "Lords of the Fallen 2 is a dark fantasy action-RPG where brutal, soulslike combat meets a world splitting at its core.",
-   "art": "https://media.rawg.io/media/screenshots/ae6/ae624bcbe0e9a4c8037f7a5efdffb067.jpg",
-   "added": 50,
-   "playtime": null,
-   "loved": null,
-   "rating": null,
-   "ratings_count": 0,
-   "shots": [
-    "https://media.rawg.io/media/resize/1280/-/screenshots/ffd/ffdf105489b4c772b162dee21dd1c790.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/986/9866f8c541ca73fbf6ccbefdc6687992.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/ae6/ae624bcbe0e9a4c8037f7a5efdffb067.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/887/887f377d7e4fc503bb345aac6e62eb2a.jpg"
-   ],
-   "movies": [],
-   "v": 2,
-   "yt": {
-    "channel": "IGN",
-    "checked": "2026-12-20",
-    "id": "UsPh4P2mYI0",
-    "title": "Lords of the Fallen 2 - Official Gameplay Teaser Trailer"
    }
   },
   "the-expanse-osiris-reborn": {
@@ -2070,6 +1522,298 @@
     "id": "GLGD9kAESb0",
     "title": "The Expanse: Osiris Reborn - Official Becoming the Captain Gameplay Trailer"
    }
+  },
+  "kingdom-hearts-4": {
+   "name": "Kingdom Hearts IV",
+   "released": "2027-12-31",
+   "tba": false,
+   "description": "Kingdom Hearts IV follows protagonist Sora and some familiar characters as they journey through the mysterious city of Quadratum. Sora will once again journey to various worlds, where new figures cross his path and new powers awaken in this next chapter.",
+   "developers": [
+    "Square Enix"
+   ],
+   "publishers": [
+    "Square Enix"
+   ],
+   "website": null,
+   "metacritic": null,
+   "esrb": null,
+   "hook": "Kingdom Hearts IV follows protagonist Sora and some familiar characters as they journey through the mysterious city of Quadratum.",
+   "art": "https://media.rawg.io/media/screenshots/291/291720c6fdf83c4f93f90effcaaa38bf.jpg",
+   "added": 21,
+   "playtime": null,
+   "loved": null,
+   "rating": null,
+   "ratings_count": 0,
+   "shots": [
+    "https://media.rawg.io/media/resize/1280/-/screenshots/62b/62b04b9312814459d825faa004ab3820.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/f62/f629e38cc8f2a37d56265e983eae230c.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/e5a/e5a1307b13483968c2d13b740abc1793.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/494/49476fd1eeb594c7eb0dc441da0b26c6_0aRXtCM.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/7c0/7c05524d81cac77d048f8cc445e21677.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/8ce/8ce4e7bb82a54f2580d85c8be56a653c.jpg"
+   ],
+   "movies": [],
+   "v": 2,
+   "yt": {
+    "channel": "PlayStation",
+    "checked": "2026-12-20",
+    "id": "8GQrxFL3PQ8",
+    "title": "Kingdom Hearts IV - TGA 2026 Trailer | PS5 Games"
+   }
+  },
+  "resident-evil-veronica": {
+   "name": "Resident Evil Veronica",
+   "released": "2027-12-31",
+   "tba": false,
+   "description": "Resident Evil Veronica is a remake of 2000's Resident Evil Code: Veronica. In 2027, madness and intrigue, love and hate all combine to create a chilling new entry in survival horror.",
+   "developers": [
+    "Capcom"
+   ],
+   "publishers": [
+    "Capcom"
+   ],
+   "website": null,
+   "metacritic": null,
+   "esrb": null,
+   "hook": "Resident Evil Veronica is a remake of 2000's Resident Evil Code: Veronica.",
+   "art": "https://media.rawg.io/media/screenshots/c8d/c8d45a387127775fb1d1fdc7685cc4a2.jpg",
+   "added": 32,
+   "playtime": null,
+   "loved": null,
+   "rating": null,
+   "ratings_count": 1,
+   "shots": [
+    "https://media.rawg.io/media/resize/1280/-/screenshots/44c/44c5e87fc22acecb05cb8d062166437d.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/7d4/7d40857d6f6849d74737451ac42fcafa.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/7d1/7d1507a0d07a0dd6d4ba6328de32f0de.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/c8d/c8d45a387127775fb1d1fdc7685cc4a2.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/a4d/a4dbcf8ae366d3284ff632227d6e86e2.jpg"
+   ],
+   "movies": [],
+   "v": 2,
+   "yt": {
+    "channel": "PlayStation",
+    "checked": "2026-12-09",
+    "id": "S4msqGQxSAg",
+    "title": "Resident Evil Veronica - Announcement Trailer | PS5 Games"
+   }
+  },
+  "tomb-raider-catalyst": {
+   "name": "Tomb Raider: Catalyst",
+   "released": "2027-12-31",
+   "tba": false,
+   "description": "Tomb Raider: Catalyst marks a bold direction for the series as Lara Croft embarks on a new adventure across Northern India. Tomb Raider: Catalyst is set in the wake of a mythical cataclysm that has unleashed ancient secrets and awakened the mysterious forces that guard them.",
+   "developers": [
+    "Crystal Dynamics"
+   ],
+   "publishers": [],
+   "website": null,
+   "metacritic": null,
+   "esrb": "Mature",
+   "hook": "Tomb Raider: Catalyst marks a bold direction for the series as Lara Croft embarks on a new adventure across Northern India.",
+   "art": "https://media.rawg.io/media/screenshots/384/384cf40349a6a05dcdad3291582b46ef.jpg",
+   "added": 90,
+   "playtime": null,
+   "loved": 100,
+   "rating": null,
+   "ratings_count": 4,
+   "shots": [
+    "https://media.rawg.io/media/resize/1280/-/screenshots/384/384cf40349a6a05dcdad3291582b46ef.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/4c2/4c23a1f571e1569c518da6c1da1be6d2.jpg"
+   ],
+   "movies": [],
+   "v": 2,
+   "yt": {
+    "channel": "PlayStation",
+    "checked": "2026-12-09",
+    "id": "olOTdoW6XsQ",
+    "title": "Tomb Raider: Catalyst - Teaser Trailer | PS5 Games"
+   }
+  },
+  "phantom-blade-zero": {
+   "added": 275,
+   "art": "https://media.rawg.io/media/screenshots/da1/da157a26d5f53ee10cbdb78cdf9803a8.jpg",
+   "description": "Be the Dark Raider exiled by \"The Order\", embark on the path of vengeance, and uncover the darkest secrets of Wulin!",
+   "developers": [
+    "S-Game"
+   ],
+   "esrb": null,
+   "hook": "Be the Dark Raider exiled by \"The Order\", embark on the path of vengeance, and uncover the darkest secrets of Wulin!",
+   "loved": 75,
+   "metacritic": null,
+   "movies": [],
+   "name": "Phantom Blade Zero",
+   "playtime": null,
+   "publishers": [
+    "S-Game"
+   ],
+   "rating": 3.95,
+   "ratings_count": 16,
+   "reception": {
+    "text": "On the release day, Phantom Blade Zero reached over 720 thousand concurrent players on Steam. During the first weekend after release, it reached over 830 thousand concurrent players on Steam.",
+    "url": "https://en.wikipedia.org/wiki/Phantom_Blade_Zero"
+   },
+   "released": "2026-10-29",
+   "shots": [
+    "https://media.rawg.io/media/resize/1280/-/screenshots/908/9082f658383685fc50abb03a260c424c.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/2f6/2f6a17ad1a8133fd19f3eb99dd634ca9.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/186/186b4516cf7a774988604628294845ed.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/2c4/2c4dcc8fe3fcfc9438a7bd99f5f39c7b.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/cde/cde13fc895b2c74917bf3a551cdb2fee.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/aec/aec12da6a34d07a413ce91ed7e32976b.jpg"
+   ],
+   "tba": false,
+   "v": 2,
+   "website": null,
+   "yt": {
+    "channel": "IGN",
+    "checked": "2026-12-09",
+    "id": "qrh3KVLxdV4",
+    "title": "Phantom Blade Zero - Official Launch Trailer"
+   }
+  },
+  "judas-2": {
+   "name": "Judas",
+   "released": "2027-12-31",
+   "tba": false,
+   "description": "A disintegrating starship. A desperate escape plan. You are the mysterious and troubled Judas. Your only hope for survival is to make or break alliances with your worst enemies. Will you work together to fix what you broke – or will you leave it to burn?",
+   "developers": [
+    "Ghost Story Games"
+   ],
+   "publishers": [],
+   "website": "https://www.ghoststorygames.com/games/judas/",
+   "metacritic": null,
+   "esrb": null,
+   "hook": "A disintegrating starship. A desperate escape plan. You are the mysterious and troubled Judas.",
+   "art": "https://media.rawg.io/media/screenshots/3ac/3acdf801848b38008fe6635c9ca873a3.jpg",
+   "added": 126,
+   "playtime": null,
+   "loved": 100,
+   "rating": null,
+   "ratings_count": 0,
+   "shots": [
+    "https://media.rawg.io/media/resize/1280/-/screenshots/0ab/0abd011136b4bf70f3c0c9aaca2948a5.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/e7f/e7fb50c9ec08720254baad22cd7bdec1.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/1ad/1ad63dfd5380c0578d8902553c049ad2.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/d3a/d3ab8d30822e820c2a9c9ba97f1f953c.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/38c/38c81e632c3c62e8aea0483114be0a9e.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/5c9/5c98db882a3a3975281a5c544e12bf07.jpg"
+   ],
+   "movies": [],
+   "v": 2,
+   "yt": {
+    "channel": "IGN",
+    "checked": "2026-12-14",
+    "id": "R0MorBzHcgg",
+    "title": "Judas - Official 'Friend or Foe' Gameplay Trailer | The Game Awards 2026"
+   }
+  },
+  "brothers-a-tale-of-two-sons-2": {
+   "added": 8468,
+   "art": "https://media.rawg.io/media/screenshots/e4d/e4d69ecb8ec87972dd227f2987a4693d.jpg",
+   "description": "Brothers - A Tale of Two Sons is a story about teamwork. Having a very curious setup, the story follows two brothers on a quest. With their mother dead and father being heavily ill, the only way to save is to bring water from the Tree of Life. But on their way, they will have to challenge the world and themselves. Villages, mountains and forests, bullies, trolls and wolves will await Naiee and Naia on their journey.",
+   "developers": [
+    "Starbreeze Studios",
+    "Parables Games"
+   ],
+   "esrb": "Teen",
+   "hook": "Brothers - A Tale of Two Sons is a story about teamwork. Having a very curious setup, the story follows two brothers on a quest.",
+   "loved": 84,
+   "metacritic": 90,
+   "movies": [],
+   "name": "Brothers: A Tale of Two Sons",
+   "playtime": 3,
+   "publishers": [
+    "505 Games",
+    "Parables Games"
+   ],
+   "rating": 4.18,
+   "ratings_count": 1647,
+   "reception": {
+    "text": "Brothers: A Tale of Two Sons received \"generally favorable\" reviews from critics, while the PC version received \"universal acclaim\", according to review aggregator website Metacritic..mw-parser-output cite.citation{font-style:inherit;word-wrap:break-word}.mw-parser-output .citation q{quotes:\"\\\"\"\"\\\"\"\"'\"\"'\"}.mw-parser-output .citation:target{background-color:rgba(0,127,255,0.133)}.mw-parser-output .id-lock-free.id-lock-free…",
+    "url": "https://en.wikipedia.org/wiki/Brothers:_A_Tale_of_Two_Sons"
+   },
+   "released": "2013-08-07",
+   "shots": [
+    "https://media.rawg.io/media/resize/1280/-/screenshots/14d/14dcdb86ae346a69022ab5837016fdc1.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/5e7/5e71a4ccee940eb51a6110535f79d4ed.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/709/70954b4dac5e2a4966293ce0c7dbc6c4.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/08f/08fd4301c46d14aed67c9d7f98b12ec0.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/5bd/5bd04279767fc7febc37e460da236b28.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/900/900738abfbca21ada3170e5f9dc7a333.jpg"
+   ],
+   "tba": false,
+   "v": 2,
+   "website": "https://505games.com/games/brothers/",
+   "yt": {
+    "channel": "PlayStation",
+    "checked": "2026-12-09",
+    "id": "AvHklBn_wPU",
+    "title": "Brothers: A Tale of Two Sons Remake - Gameplay Trailer | PS5 Games"
+   }
+  },
+  "star-wars-knights-of-the-old-republic-remake": {
+   "name": "Star Wars: Knights of the Old Republic Remake",
+   "released": null,
+   "tba": true,
+   "description": "A pinnacle of Star Wars Legends storytelling, Star Wars: Knights of the Old Republic is set over 4,000 years before the events of the original trilogy and introduced a new story of new heroes and villains in an epic struggle for the fate of the galaxy. The team here at Aspyr and Sony Interactive Entertainment have joined forces with Lucasfilm Games to bring you a remake of this classic Star Wars adventure.",
+   "developers": [
+    "Saber Interactive"
+   ],
+   "publishers": [
+    "Sony Interactive Entertainment",
+    "Lucasfilm Games"
+   ],
+   "website": "https://blog.playstation.com/2021/09/09/star-wars-knights-of-the-old-republic-remake-is-the-legendary-tale-remade-on-playstation-5/",
+   "metacritic": null,
+   "esrb": null,
+   "hook": "A pinnacle of Star Wars Legends storytelling, Star Wars: Knights of the Old Republic is set over 4,000 years before the events of the original trilogy and…",
+   "art": "https://media.rawg.io/media/screenshots/a2e/a2eff242783b8f6445972b2a56e2925b.jpg",
+   "added": 78,
+   "playtime": null,
+   "loved": 100,
+   "rating": null,
+   "ratings_count": 2,
+   "shots": [
+    "https://media.rawg.io/media/resize/1280/-/screenshots/a2e/a2eff242783b8f6445972b2a56e2925b.jpg"
+   ],
+   "movies": [],
+   "v": 2,
+   "yt": {
+    "channel": "PlayStation",
+    "checked": "2026-12-20",
+    "id": "J2981jRKk0c",
+    "title": "Star Wars Knights of the Old Republic Remake - Announcement Trailer | PS5 Games"
+   }
+  },
+  "bioshock-remake": {
+   "developers": [
+    "Certain Affinity"
+   ],
+   "hook": "Remake of the 2007 original.",
+   "name": "BioShock Remake",
+   "released": "2028-12-31",
+   "tba": false,
+   "yt": {
+    "channel": "IGN",
+    "checked": "2026-12-20",
+    "id": "z8f_vb_C72I",
+    "title": "BioShock Remake - Official Reveal Trailer | The Game Awards 2026"
+   },
+   "description": "Descend into a drowned utopia, surface the truth behind its fall, and confront a nightmare born from an impossible dream. BioShock returns, rebuilt from the ground up with new horrors to face, depths to explore, and secrets the city never gave up.",
+   "publishers": [
+    "2K"
+   ],
+   "art": "https://images.igdb.com/igdb/image/upload/t_720p/sc1785m.jpg",
+   "shots": [
+    "https://images.igdb.com/igdb/image/upload/t_720p/sc1785m.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_720p/sc1785p.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_720p/sc1785l.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_720p/sc1785k.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_720p/sc1785j.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_720p/sc1785n.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_720p/sc1785o.jpg"
+   ]
   },
   "dead-cells": {
    "added": 7343,
@@ -2130,72 +1874,510 @@
     "title": "Dead Cells - Animated Trailer"
    }
   },
-  "holstin": {
-   "added": 5,
-   "art": "https://media.rawg.io/media/screenshots/1e1/1e18c0b4539e4035113b35f527d7229c.jpg",
-   "description": "Late November 1992. A small, isolated town in eastern Poland is struck by a foul calamity that slowly begins to consume everyone and everything it touches. This is the last known whereabouts of your friend Bartek before he stopped answering your calls. Now, you need to follow in his footsteps to uncover what brought him to this town in the first place and why he possibly couldn’t ever get out.",
+  "control-resonant": {
+   "added": 203,
+   "art": "https://media.rawg.io/media/screenshots/e8b/e8bad477f0fa4d7bd28be50dd61b5c79.jpg",
+   "description": "After years in confinement at the hands of the Federal Bureau of Control (FBC), Dylan Faden’s former captors are deploying him at the peak of a supernatural crisis. Charged with combating a mysterious cosmic entity as it alters fundamental aspects of our reality, Dylan must harness his new-found powers to take the fight to the myriad threats overwhelming Manhattan.",
    "developers": [
-    "SONKA"
+    "Remedy Entertainment"
    ],
-   "esrb": null,
-   "hook": "Late November 1992. A small, isolated town in eastern Poland is struck by a foul calamity that slowly begins to consume everyone and everything it touches.",
-   "loved": null,
+   "esrb": "Mature",
+   "hook": "After years in confinement at the hands of the Federal Bureau of Control (FBC), Dylan Faden’s former captors are deploying him at the peak of a supernatural…",
+   "loved": 82,
    "metacritic": null,
    "movies": [],
-   "name": "Holstin",
+   "name": "Control Resonant",
    "playtime": null,
    "publishers": [
-    "SONKA"
+    "Remedy Entertainment"
    ],
-   "rating": null,
-   "ratings_count": 0,
-   "released": null,
+   "rating": 4.3,
+   "ratings_count": 33,
+   "reception": {
+    "text": "Control Resonant received \"generally favorable\" reviews, according to review aggregator website Metacritic, with OpenCritic reporting that 86% of critics recommended the game. IGN gave the game an 8 out of 10, complimenting its combat system and design while noting that the late game can be tedious. IGN also wrote that the role-playing game mechanics offer some flexibility but are lacking in depth.",
+    "url": "https://en.wikipedia.org/wiki/Control_Resonant"
+   },
+   "released": "2026-09-23",
    "shots": [
-    "https://media.rawg.io/media/resize/1280/-/screenshots/8a9/8a9d6d6cc775303442ce31aded4286e9.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/936/936f176eb3572d83e98d402ccd9abb3b.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/6e0/6e023ab721ac6c45de625f1dbcf96775.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/2ce/2ce86e984162f51a21074f9523fa9974.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/e2a/e2a0d232520ed6bf2a318dfec0bccf00.jpg",
-    "https://media.rawg.io/media/resize/1280/-/screenshots/54f/54f238120045b41257d221b4e7b89c17.jpg"
+    "https://media.rawg.io/media/resize/1280/-/screenshots/616/616d40205c7195eb56478ff6d746d3bb.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/169/169ace563987496b5510382259a76eab.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/e8b/e8bad477f0fa4d7bd28be50dd61b5c79.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/5b8/5b812f73e4c5df28630747c52f57170b.jpg"
    ],
    "tba": false,
    "v": 2,
-   "website": null,
+   "website": "https://controlgame.com/en",
    "yt": {
     "channel": "IGN",
     "checked": "2026-12-09",
-    "id": "AbwFc288e8g",
-    "title": "Holstin - Official Trailer"
+    "id": "sWjavVy0D1Y",
+    "title": "Control Resonant - Official 'Previously on Control' Trailer"
    }
   },
-  "project-sanguis": {
-   "name": "Project Sanguis",
+  "the-witcher-remake": {
+   "name": "The Witcher: Remake",
    "released": null,
    "tba": true,
-   "description": "",
-   "developers": [],
-   "publishers": [],
+   "description": "The Witcher Remake is what you might know by the codename “Canis Majoris”. It’s still early and we want to ensure that the game is created with the utmost care and attention to detail, therefore, while we’re excited to share the news with you, we want to ask you for patience as it will be a while until we start talking about this project in detail.",
+   "developers": [
+    "Fool's Theory"
+   ],
+   "publishers": [
+    "CD PROJEKT RED"
+   ],
    "website": null,
    "metacritic": null,
    "esrb": null,
-   "hook": "",
-   "art": "https://media.rawg.io/media/screenshots/b30/b30f9433922b2f718791d499e8ab5bf8.jpg",
-   "added": 1,
+   "hook": "The Witcher Remake is what you might know by the codename “Canis Majoris”.",
+   "art": "https://media.rawg.io/media/screenshots/22c/22c8a63ff464b87fac32c10b3f30ca0a.jpg",
+   "added": 24,
+   "playtime": null,
+   "loved": 100,
+   "rating": null,
+   "ratings_count": 1,
+   "shots": [
+    "https://media.rawg.io/media/resize/1280/-/screenshots/22c/22c8a63ff464b87fac32c10b3f30ca0a.jpg"
+   ],
+   "movies": [],
+   "v": 2,
+   "yt": {
+    "checked": "2026-12-28"
+   }
+  },
+  "lords-of-the-fallen-2-2": {
+   "name": "Lords of the Fallen 2",
+   "released": "2027-04-29",
+   "tba": false,
+   "description": "Lords of the Fallen 2 is a dark fantasy action-RPG where brutal, soulslike combat meets a world splitting at its core. Battle against the darkness in an epic adventure across a shattered kingdom.",
+   "developers": [
+    "CI Games"
+   ],
+   "publishers": [
+    "CI Games"
+   ],
+   "website": null,
+   "metacritic": null,
+   "esrb": null,
+   "hook": "Lords of the Fallen 2 is a dark fantasy action-RPG where brutal, soulslike combat meets a world splitting at its core.",
+   "art": "https://media.rawg.io/media/screenshots/ae6/ae624bcbe0e9a4c8037f7a5efdffb067.jpg",
+   "added": 50,
    "playtime": null,
    "loved": null,
    "rating": null,
    "ratings_count": 0,
    "shots": [
-    "https://media.rawg.io/media/resize/1280/-/screenshots/b30/b30f9433922b2f718791d499e8ab5bf8.jpg"
+    "https://media.rawg.io/media/resize/1280/-/screenshots/ffd/ffdf105489b4c772b162dee21dd1c790.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/986/9866f8c541ca73fbf6ccbefdc6687992.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/ae6/ae624bcbe0e9a4c8037f7a5efdffb067.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/887/887f377d7e4fc503bb345aac6e62eb2a.jpg"
    ],
    "movies": [],
    "v": 2,
    "yt": {
     "channel": "IGN",
     "checked": "2026-12-20",
-    "id": "nrIYwjo7lvs",
-    "title": "Project Sanguis - Official Announcement Teaser Trailer | The Game Awards 2026"
+    "id": "UsPh4P2mYI0",
+    "title": "Lords of the Fallen 2 - Official Gameplay Teaser Trailer"
    }
+  },
+  "final-fantasy-vii-revelations": {
+   "name": "Final Fantasy VII: Revelation",
+   "released": "2027-04-08",
+   "tba": false,
+   "description": "The final battle to decide the fate of the world has begun. Take to the skies, chart your course, and stand with your companions against Sephiroth one last time. A vast planet awaits. Everything leads here.",
+   "developers": [
+    "Square Enix"
+   ],
+   "publishers": [
+    "Square Enix"
+   ],
+   "website": null,
+   "metacritic": null,
+   "esrb": null,
+   "hook": "The final battle to decide the fate of the world has begun.",
+   "art": "https://media.rawg.io/media/screenshots/3f8/3f8cca002af892fe72bceaac0727eda4.jpg",
+   "added": 28,
+   "playtime": null,
+   "loved": 100,
+   "rating": null,
+   "ratings_count": 2,
+   "shots": [
+    "https://media.rawg.io/media/resize/1280/-/screenshots/bd6/bd6f13e500300836b12916ff162c87cb.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/400/4005f3502d152b6a3e1fb6c82dcc0cd1.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/777/777a1d7107957d65a65d3a4fbf379f35_zIyL33H.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/603/603a3ecac03ff0353b2f93b0fe501a73.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/3f8/3f8cca002af892fe72bceaac0727eda4.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/b1e/b1e1faf6f5741749b19bd9cb6748db5b.jpg"
+   ],
+   "movies": [],
+   "v": 2,
+   "yt": {
+    "channel": "PlayStation",
+    "checked": "2026-12-20",
+    "id": "SaY4eLXfUPc",
+    "title": "Final Fantasy VII Revelation - Battle for the Planet Trailer | PS5 Games"
+   }
+  },
+  "tomb-raider-legacy-of-atlantis": {
+   "name": "Tomb Raider: Legacy of Atlantis",
+   "released": "2027-02-12",
+   "tba": false,
+   "description": "Experience a stunning reimagining of Lara Croft’s debut adventure to discover the lost secrets of Atlantis with jaw-dropping visuals, modern gameplay, and new surprises that honor the spirit of the original.",
+   "developers": [
+    "Crystal Dynamics"
+   ],
+   "publishers": [
+    "Amazon Game Studios Distribution"
+   ],
+   "website": null,
+   "metacritic": null,
+   "esrb": "Teen",
+   "hook": "Experience a stunning reimagining of Lara Croft’s debut adventure to discover the lost secrets of Atlantis with jaw-dropping visuals, modern gameplay, and new…",
+   "art": "https://media.rawg.io/media/screenshots/9c8/9c8fce6e814a2be1abf263694519b660.jpg",
+   "added": 133,
+   "playtime": null,
+   "loved": 100,
+   "rating": 4.29,
+   "ratings_count": 5,
+   "shots": [
+    "https://media.rawg.io/media/resize/1280/-/screenshots/170/170814188bccbba7f01e9ceb2a4851ef.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/592/592ec8a5c2a2d631782a0272453a1563.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/9c8/9c8fce6e814a2be1abf263694519b660.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/325/325fad0830b1f6ee130bde43bc44ccbf.jpg"
+   ],
+   "movies": [],
+   "v": 2,
+   "yt": {
+    "channel": "IGN",
+    "checked": "2026-12-09",
+    "id": "XjHdv_8qLLA",
+    "title": "Tomb Raider: Legacy of Atlantis - Official 30th Anniversary Teaser Trailer"
+   }
+  },
+  "intergalactic-the-heretic-prophet": {
+   "name": "Intergalactic: The Heretic Prophet",
+   "released": "2027-12-31",
+   "tba": false,
+   "description": "Set thousands of years in the future, Intergalactic: The Heretic Prophet puts players into the role of Jordan A. Mun, a dangerous bounty hunter who ends up stranded on Sempiria – a distant planet whose communication with the outside universe went dark hundreds of years ago. Jordan will have to use all her skills and wits if she hopes to be the first person in over 600 years to leave its orbit.",
+   "developers": [
+    "Naughty Dog"
+   ],
+   "publishers": [
+    "Sony Interactive Entertainment"
+   ],
+   "website": null,
+   "metacritic": null,
+   "esrb": null,
+   "hook": "Set thousands of years in the future, Intergalactic: The Heretic Prophet puts players into the role of Jordan A.",
+   "art": "https://media.rawg.io/media/screenshots/80f/80f4c44c311672307a897e14b8ff5b6a.jpg",
+   "added": 34,
+   "playtime": null,
+   "loved": null,
+   "rating": null,
+   "ratings_count": 0,
+   "shots": [
+    "https://media.rawg.io/media/resize/1280/-/screenshots/167/1675d4ec179ee43d5648e49c26d5c731.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/c4e/c4e1161cf62eb36d390aa388f54afde8.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/80f/80f4c44c311672307a897e14b8ff5b6a.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/d69/d69eb749a78f58e238bb7973c108382c.jpg"
+   ],
+   "movies": [],
+   "v": 2,
+   "yt": {
+    "channel": "PlayStation",
+    "checked": "2026-12-09",
+    "id": "VLGy63pt9vA",
+    "title": "Intergalactic: The Heretic Prophet - Announcement Trailer | PS5 Games"
+   }
+  },
+  "exodus": {
+   "developers": [
+    "Archetype Entertainment"
+   ],
+   "hook": "Sci-fi RPG from ex-BioWare developers, new trailer and a free demo.",
+   "name": "Exodus",
+   "released": "2027-04-07",
+   "tba": false,
+   "yt": {
+    "channel": "IGN",
+    "checked": "2026-12-20",
+    "id": "jgs0-gmWDL4",
+    "title": "Exodus - Official Gameplay Trailer | The Game Awards 2026"
+   },
+   "description": "Step forward into Exodus — a cinematic, single-player action RPG set in a new, far-future sci-fi universe. Rise from salvager to Traveler, discover new worlds ravaged by the effects of time, and search for the key to humanity’s survival across the most dangerous reaches of space.",
+   "publishers": [
+    "Wizards of the Coast"
+   ],
+   "art": "https://images.igdb.com/igdb/image/upload/t_720p/scpv18.jpg",
+   "shots": [
+    "https://images.igdb.com/igdb/image/upload/t_720p/scpv18.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_720p/scpv19.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_720p/scpv1a.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_720p/scpv17.jpg"
+   ]
+  },
+  "owlboy": {
+   "added": 2463,
+   "art": "https://media.rawg.io/media/screenshots/dde/dde3613cbb56f6b0d505291531281384.jpg",
+   "description": "Owlboy is a pixel-art platformer game about an owl-humanoid boy called Otus. When his homeland was attacked by pirates, Otus starts an adventure to protect his home and reveal the secrets of his race. He makes new friends on the way. Each of them has special powers, useful during fights.",
+   "developers": [
+    "D-Pad Studio",
+    "D-Pad Studios"
+   ],
+   "esrb": null,
+   "hook": "Owlboy is a pixel-art platformer game about an owl-humanoid boy called Otus.",
+   "loved": 74,
+   "metacritic": 88,
+   "movies": [
+    {
+     "hd": "https://steamcdn-a.akamaihd.net/steam/apps/256669139/movie_max.mp4",
+     "mp4": "https://steamcdn-a.akamaihd.net/steam/apps/256669139/movie480.mp4",
+     "name": "Owlboy Steam Trailer",
+     "preview": "https://media.rawg.io/media/movies/494/494e846d22b01267b7b2e477a940d694.jpg"
+    }
+   ],
+   "name": "Owlboy",
+   "playtime": 4,
+   "publishers": [
+    "D-Pad Studio"
+   ],
+   "rating": 3.83,
+   "ratings_count": 306,
+   "reception": {
+    "text": "Owlboy received positive commentary from gaming publications. Kotaku's Luke Plunkett stated in 2013 that it would be \"worth the wait\" of its extensive development time. Regarding the art style, he mentioned, \"..and the game's charming art style, which for want of something more descriptive reminds me of a Genesis version of Wind Waker.\" Dave Cook of VG247 described the game as \"a rather neat-looking 2D pixel art platformer\".",
+    "url": "https://en.wikipedia.org/wiki/Owlboy"
+   },
+   "released": "2016-10-31",
+   "shots": [
+    "https://media.rawg.io/media/resize/1280/-/screenshots/03d/03dba5dfdb250f46db34fd742221e2a2.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/079/0793986c1e38129bbf6b3a3909fe3c8c.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/920/920e4f75fe81cd77baf6703240d0c25b.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/447/447c048b1a52acc3b2d057d7f6c3e43f.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/1c9/1c9fce6757b13666b3a52b9dd36f0521.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/2a8/2a8e9770fe1e4f167bd7b90e650d5d6b.jpg"
+   ],
+   "tba": false,
+   "v": 2,
+   "website": "http://www.owlboygame.com",
+   "yt": {
+    "channel": "Nintendo of America",
+    "checked": "2026-12-09",
+    "id": "dutS-F6amrE",
+    "title": "Owlboy Trailer - Nintendo Switch"
+   }
+  },
+  "warhammer-40000-darktide": {
+   "added": 1041,
+   "art": "https://media.rawg.io/media/screenshots/15c/15c90684744e34fb5507231fc1f783b0.jpg",
+   "description": "Fight together with your friends against hordes of enemies in this new Warhammer 40,000 experience. From the developers of the best-selling and award-winning co-op action franchise Vermintide, Warhammer 40,000: Darktide is a visceral 4-player co-op action game set in the hive city of Tertium.",
+   "developers": [
+    "Fatshark"
+   ],
+   "esrb": null,
+   "hook": "Fight together with your friends against hordes of enemies in this new Warhammer 40,000 experience.",
+   "loved": 60,
+   "metacritic": 74,
+   "movies": [],
+   "name": "Warhammer 40,000: Darktide",
+   "playtime": 9,
+   "publishers": [
+    "Fatshark"
+   ],
+   "rating": 3.71,
+   "ratings_count": 81,
+   "reception": {
+    "text": "According to Metacritic, Warhammer 40,000: Darktide has received \"mixed or average reviews\", based on 68 reviews..mw-parser-output cite.citation{font-style:inherit;word-wrap:break-word}.mw-parser-output .citation q{quotes:\"\\\"\"\"\\\"\"\"'\"\"'\"}.mw-parser-output .citation:target{background-color:rgba(0,127,255,0.133)}.mw-parser-output .id-lock-free.id-lock-free a{background:url(\"//upload.wikimedia.org/wikipedia/commons/6/65/Lock-green.svg\")right 0.1em center/9px…",
+    "url": "https://en.wikipedia.org/wiki/Warhammer_40,000:_Darktide"
+   },
+   "released": "2022-11-30",
+   "shots": [
+    "https://media.rawg.io/media/resize/1280/-/screenshots/ddd/ddd6122480f3f000cccd0e8e8ce1f10a.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/aba/abad0d73d2abe4447f9039077621e3eb.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/fbc/fbc165561d05a181ea8982f2400d5919.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/d7f/d7fae769b67a61fcc5d164870c968f98.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/ba4/ba410054488c5e55c850b25500cc8902.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/607/60782de9d748c30220f8cf09d52ee709.jpg"
+   ],
+   "tba": false,
+   "v": 2,
+   "website": "https://www.playdarktide.com/",
+   "yt": {
+    "channel": "GameSpot",
+    "checked": "2026-12-28",
+    "id": "oMUfKLLynWI",
+    "title": "Warhammer 40,000: Darktide Official Launch Trailer"
+   }
+  },
+  "the-darkside-detective": {
+   "added": 1305,
+   "art": "https://media.rawg.io/media/screenshots/fbc/fbc33283d63e0b44e26af8ccecc3d8cf.jpg",
+   "description": "Where cultists crawl, where demons dwell, where the occult… occults? *ahem* That's where you’ll find Detective Francis McQueen, the lead investigator of the criminally underfunded Darkside Division. When evil darkens the doorsteps of Twin Lakes City – hell, even when it just loiters around shop fronts or hangs out in shady alleyways – he’s there, ready to investigate the cases that nobody else will.",
+   "developers": [
+    "Spooky Doorway"
+   ],
+   "esrb": null,
+   "hook": "Where cultists crawl, where demons dwell, where the occult… occults? *ahem* That's where you’ll find Detective Francis McQueen, the lead investigator of the…",
+   "loved": 68,
+   "metacritic": 73,
+   "movies": [
+    {
+     "hd": "https://steamcdn-a.akamaihd.net/steam/apps/256685658/movie_max.mp4",
+     "mp4": "https://steamcdn-a.akamaihd.net/steam/apps/256685658/movie480.mp4",
+     "name": "Release Date Trailer",
+     "preview": "https://media.rawg.io/media/movies/13d/13da38a1e2f5ff09d5b0f51bc7cab414.jpg"
+    }
+   ],
+   "name": "The Darkside Detective",
+   "playtime": 3,
+   "publishers": [
+    "Spooky Doorway",
+    "Isometric Dreams"
+   ],
+   "rating": 3.62,
+   "ratings_count": 65,
+   "reception": {
+    "text": "The Darkside Detective received mostly positive reviews according to Metacritic.",
+    "url": "https://en.wikipedia.org/wiki/The_Darkside_Detective"
+   },
+   "released": "2017-07-26",
+   "shots": [
+    "https://media.rawg.io/media/resize/1280/-/screenshots/3e0/3e094e4375e6f49c327d3c124d003cc9.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/734/73422150a417dd25953a0d6c857c4d19.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/c89/c89e3d161bf4c0b60076f265044b3fcb.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/2a1/2a1973a1e6e3c12af1e1da217fc8d894.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/a01/a01024282e8ad6f182034e8ae4c8470d.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/53f/53fa18567605ec53ba903e81b66497c4.jpg"
+   ],
+   "tba": false,
+   "v": 2,
+   "website": "http://darksidedetective.com/",
+   "yt": {
+    "channel": "IGN",
+    "checked": "2026-12-28",
+    "id": "5K9NbU273dg",
+    "title": "The Darkside Detective: Backside of the Moon - Official Game Trailer | Cozy After Dark Showcase 2026"
+   }
+  },
+  "bioshock-memento-mori": {
+   "developers": [],
+   "hook": "New BioShock, revealed.",
+   "name": "BioShock: Memento Mori",
+   "released": null,
+   "tba": true,
+   "yt": {
+    "channel": "IGN",
+    "checked": "2026-12-20",
+    "id": "VkqRvtt_RzA",
+    "title": "BioShock Memento Mori - Official Reveal Trailer | The Game Awards 2026"
+   }
+  },
+  "ovates-of-the-wheel": {
+   "developers": [
+    "Sabotage Studio"
+   ],
+   "hook": "Indie, set in the Sea of Stars universe.",
+   "name": "Ovates of the Wheel",
+   "released": null,
+   "tba": true,
+   "yt": {
+    "channel": "IGN",
+    "checked": "2026-12-20",
+    "id": "pA_lpKJlVVg",
+    "title": "Ovates of the Wheel - Official Reveal Trailer | The Game Awards 2026"
+   }
+  },
+  "batman-arkham-asylum": {
+   "added": 6148,
+   "art": "https://media.rawg.io/media/screenshots/339/3392187efaf5b886ed70a1b2af8a2e82.jpg",
+   "description": "Batman: Arkham Asylum as an action-adventure game developed by Rocksteady Studios. It is the first installment in the Batman: Arkham series which is based on Batman comic series.",
+   "developers": [
+    "Rocksteady Studios"
+   ],
+   "esrb": "Teen",
+   "hook": "Batman: Arkham Asylum as an action-adventure game developed by Rocksteady Studios.",
+   "loved": 92,
+   "metacritic": 91,
+   "movies": [],
+   "name": "Batman: Arkham Asylum",
+   "playtime": 13,
+   "publishers": [
+    "Square Enix",
+    "Feral Interactive",
+    "Eidos Interactive"
+   ],
+   "rating": 4.39,
+   "ratings_count": 2362,
+   "reception": {
+    "text": "Batman: Arkham Asylum received critical acclaim. Aggregating review website Metacritic gave the Xbox 360 version 92/100, the PlayStation 3 version 91/100, and the Microsoft Windows version 91/100. The game held the Guinness World Record for \"Most Critically Acclaimed Superhero Game Ever\" based on an average Metacritic score of 91.67, until it was succeeded by Arkham City.",
+    "url": "https://en.wikipedia.org/wiki/Batman:_Arkham_Asylum"
+   },
+   "released": "2009-08-25",
+   "shots": [
+    "https://media.rawg.io/media/resize/1280/-/screenshots/137/137e7d9b1a7eab86156f638647c8ccd3.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/2af/2afcebdbb9a0e91619b99abb5946bcd4.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/a95/a95bb712fa639a36d085eb7ee59a403e.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/ca2/ca2132f057641233c6c707f1420d03b8.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/806/806f156fae7610490c92d642c8db9850.jpg",
+    "https://media.rawg.io/media/resize/1280/-/screenshots/3fe/3fe4fbbcbc3ed49533bb3b7c446537b5.jpg"
+   ],
+   "tba": false,
+   "v": 2,
+   "website": "http://www.batmanarkhamasylum.com",
+   "yt": {
+    "channel": "Batman Arkham Videos",
+    "checked": "2026-12-28",
+    "id": "T8bu2Y_cZb8",
+    "title": "Batman: Arkham Asylum Launch Trailer"
+   }
+  },
+  "hopetown": {
+   "name": "Hopetown",
+   "description": "Hopetown is a narrative-first isometric RPG with psychological complexity, resonant storytelling, and seismic conversations. Things will change under your nose and under your heel. Words will be your weapons, and you'll make your own truth.",
+   "hook": "Hopetown is a narrative-first isometric RPG with psychological complexity, resonant storytelling, and seismic conversations.",
+   "developers": [
+    "Longdue Games"
+   ],
+   "publishers": [
+    "Longdue Games"
+   ],
+   "art": "https://images.igdb.com/igdb/image/upload/t_720p/sc15ij4.jpg",
+   "shots": [
+    "https://images.igdb.com/igdb/image/upload/t_720p/sc15ij4.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_720p/scw1cp.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_720p/scw1cq.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_720p/sc15ij5.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_720p/sc15ij6.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_720p/sc15ij3.jpg"
+   ],
+   "yt": {
+    "id": "P4YJSxUEwlc",
+    "title": "Trailer",
+    "checked": "2026-12-28"
+   },
+   "tba": true
+  },
+  "the-ashen-oz": {
+   "name": "The Ashen Oz",
+   "description": "A fast-paced dark fantasy action roguelite where you chain attacks and parries into fluid, combo-driven combat through a twisted fairytale world.",
+   "hook": "A fast-paced dark fantasy action roguelite where you chain attacks and parries into fluid, combo-driven combat through a twisted fairytale world.",
+   "developers": [
+    "Ashbone Games"
+   ],
+   "art": "https://images.igdb.com/igdb/image/upload/t_720p/sc11xgf.jpg",
+   "shots": [
+    "https://images.igdb.com/igdb/image/upload/t_720p/sc11xgf.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_720p/sc11xgg.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_720p/sc11xgh.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_720p/sc11xgi.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_720p/sc11xgj.jpg",
+    "https://images.igdb.com/igdb/image/upload/t_720p/sc11xgk.jpg"
+   ],
+   "yt": {
+    "id": "X2aU90BR_9s",
+    "title": "Gameplay Trailer",
+    "checked": "2026-12-28"
+   },
+   "tba": true
   }
  },
  "event": {

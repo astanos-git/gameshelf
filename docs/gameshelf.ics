@@ -23,6 +23,7 @@ DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:⭐ Exodus is out
 DESCRIPTION:On your wishlist.
+URL:https://www.igdb.com/games/exodus--5
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -46,6 +47,26 @@ URL:https://rawg.io/games/god-of-war-laufey
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:release-holstin@gameshelf
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:⭐ Holstin is out
+DESCRIPTION:On your wishlist.
+URL:https://rawg.io/games/holstin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:release-intergalactic-the-heretic-prophet@gameshelf
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:⭐ Intergalactic: The Heretic Prophet is out
+DESCRIPTION:On your wishlist.
+URL:https://rawg.io/games/intergalactic-the-heretic-prophet
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:release-kena-scars-of-kosmora@gameshelf
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20271231
@@ -53,6 +74,16 @@ DTEND;VALUE=DATE:20280101
 SUMMARY:⭐ Kena: Scars of Kosmora is out
 DESCRIPTION:On your wishlist.
 URL:https://rawg.io/games/kena-scars-of-kosmora
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:release-mariachi-legends@gameshelf
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:⭐ Mariachi Legends is out
+DESCRIPTION:On your wishlist.
+URL:https://rawg.io/games/mariachi-legends
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -143,6 +174,36 @@ DTEND;VALUE=DATE:20280101
 SUMMARY:🗓 Resident Evil Veronica is out
 DESCRIPTION:The Game Awards 2026: Code: Veronica remake
 URL:https://rawg.io/games/resident-evil-veronica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:release-kingdom-hearts-4@gameshelf
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:🗓 Kingdom Hearts IV is out
+DESCRIPTION:The Game Awards 2026: new trailer
+URL:https://rawg.io/games/kingdom-hearts-4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:release-spyro-a-realm-beyond@gameshelf
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:🗓 Spyro: A Realm Beyond is out
+DESCRIPTION:The Game Awards 2026: open-world gameplay\, April 2027
+URL:https://rawg.io/games/spyro-a-realm-beyond
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:release-bioshock-remake@gameshelf
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281231
+DTEND;VALUE=DATE:20290101
+SUMMARY:🗓 BioShock Remake is out
+DESCRIPTION:The Game Awards 2026: remake of the 2007 original
+URL:https://www.igdb.com/games/bioshock--4
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

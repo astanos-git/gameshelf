@@ -865,6 +865,50 @@
   "tba": false,
   "website": "http://dreams.mediamolecule.com/"
  },
+ "echo-weaver": {
+  "added": 2,
+  "art": "https://media.rawg.io/media/screenshots/8b0/8b0da5d39d8556b8a8275bdac717e487.jpg",
+  "description": "Time is Your Resource Master an unraveling time loop in this knowledge-based Metroidvania. As the last Weaver, exploit time-altering anomalies and use what you learn to break the cycle. Explore what remains. Uncover the mystery. Perfect the loop. Wield the Enigmatic Power of the Glaive",
+  "developer_ids": [
+   [
+    109715,
+    "Moonlight Kids"
+   ]
+  ],
+  "developers": [
+   "Moonlight Kids"
+  ],
+  "esrb": null,
+  "hook": "Time is Your Resource",
+  "loved": null,
+  "metacritic": null,
+  "movies": [],
+  "name": "Echo Weaver",
+  "playtime": null,
+  "publishers": [
+   "Akupara Games"
+  ],
+  "rating": null,
+  "ratings_count": 1,
+  "released": "2026-10-07",
+  "shots": [
+   "https://media.rawg.io/media/resize/1280/-/screenshots/b88/b88eb8cc267d6e677af6b1cb9e9fa923.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/88b/88ba3955037cf239332dfa33592ba72d.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/166/1667eb4558bae81df860bec25dc6bc94.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/fa8/fa8d6019602d781c69f88195c5639648.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/815/815b1651182e159d52a43b3de3eb6910.jpg",
+   "https://media.rawg.io/media/resize/1280/-/screenshots/eef/eef18e85606639831ab17352c5d0c864.jpg"
+  ],
+  "tba": false,
+  "v": 2,
+  "website": null,
+  "yt": {
+   "channel": "IGN",
+   "checked": "2026-12-28",
+   "id": "rSIO3y56Dh4",
+   "title": "Echo Weaver - Official Trailer | ID@Xbox"
+  }
+ },
  "esoteric-ebb": {
   "added": 77,
   "art": "https://media.rawg.io/media/games/412/41289ad8950a417a0aa9a6860152ac22.jpg",
