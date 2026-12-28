@@ -112,6 +112,36 @@
    ]
   ]
  },
+ "batman-arkham-asylum": {
+  "at": "2026-12-28T15:06:40Z",
+  "feedback": "up",
+  "genres": [
+   "Action"
+  ],
+  "name": "Batman: Arkham Asylum",
+  "tags": [
+   [
+    "exploration",
+    "Exploration"
+   ],
+   [
+    "stealth",
+    "Stealth"
+   ],
+   [
+    "puzzles",
+    "puzzles"
+   ],
+   [
+    "hero",
+    "hero"
+   ],
+   [
+    "island",
+    "island"
+   ]
+  ]
+ },
  "batora-lost-haven": {
   "at": "2026-12-01T07:08:49Z",
   "feedback": "down",
@@ -393,6 +423,58 @@
    [
     "character-customization",
     "Character Customization"
+   ]
+  ]
+ },
+ "dead-cells": {
+  "at": "2026-12-28T15:06:40Z",
+  "feedback": "up",
+  "genres": [
+   "Platformer",
+   "Indie",
+   "Action"
+  ],
+  "name": "Dead Cells",
+  "tags": [
+   [
+    "atmospheric",
+    "Atmospheric"
+   ],
+   [
+    "rpg",
+    "RPG"
+   ],
+   [
+    "difficult",
+    "Difficult"
+   ],
+   [
+    "pixel-graphics",
+    "Pixel Graphics"
+   ],
+   [
+    "hack-and-slash",
+    "Hack and Slash"
+   ],
+   [
+    "replay-value",
+    "Replay Value"
+   ],
+   [
+    "side-scroller",
+    "Side Scroller"
+   ],
+   [
+    "roguelike",
+    "Roguelike"
+   ],
+   [
+    "metroidvania",
+    "Metroidvania"
+   ],
+   [
+    "roguelite",
+    "Roguelite"
    ]
   ]
  },
@@ -1577,6 +1659,58 @@
    [
     "3rd-person-perspective",
     "3rd-Person Perspective"
+   ]
+  ]
+ },
+ "warhammer-40000-darktide": {
+  "at": "2026-12-28T15:06:40Z",
+  "feedback": "down",
+  "genres": [
+   "Racing",
+   "Shooter",
+   "Adventure"
+  ],
+  "name": "Warhammer 40,000: Darktide",
+  "tags": [
+   [
+    "atmospheric",
+    "Atmospheric"
+   ],
+   [
+    "rpg",
+    "RPG"
+   ],
+   [
+    "cooperative",
+    "cooperative"
+   ],
+   [
+    "sci-fi",
+    "Sci-fi"
+   ],
+   [
+    "horror",
+    "Horror"
+   ],
+   [
+    "fps",
+    "FPS"
+   ],
+   [
+    "violent",
+    "Violent"
+   ],
+   [
+    "action-adventure",
+    "Action-Adventure"
+   ],
+   [
+    "hack-and-slash",
+    "Hack and Slash"
+   ],
+   [
+    "survival-horror",
+    "Survival Horror"
    ]
   ]
  },
