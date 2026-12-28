@@ -399,6 +399,8 @@ def main() -> None:
                     log.append(f"left out {g['name']}: {why_not} (RAWG {x['slug']})")
                     continue
                 e = found.setdefault(x["slug"], {**summary(x), "cats": [], "reasons": {}, "added": x.get("added") or 0})
+                if g.get("rawg"):
+                    e["name"] = g["name"]          # RAWG can still use a working title ("The Witcher (A New Saga Begins)")
                 if "event" not in e["cats"]:
                     e["cats"].append("event"); e["reasons"]["event"] = reason
                 hits += 1
@@ -432,6 +434,9 @@ def main() -> None:
         d = event_only.get(slug) or details(slug, key, cache, today)
         if d:
             det_out[slug] = {k: v for k, v in d.items() if k != "developer_ids"}
+    for g in ev.get("games", []):
+        if g.get("rawg") in det_out:
+            det_out[g["rawg"]]["name"] = g["name"]
 
     CACHE.write_text(json.dumps(cache, indent=1, sort_keys=True, ensure_ascii=False))
     OUT.write_text(json.dumps({"generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
