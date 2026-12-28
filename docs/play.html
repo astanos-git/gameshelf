@@ -760,7 +760,7 @@ const fmtDay = d => new Date(d).toLocaleDateString(undefined, { day: "numeric", 
 function outLabel(slug, w) {   // "Out 12 Mar 2027" / "Release date TBA" for games not out yet
   const d = UPC.details?.[slug] || {}, rel = d.released || w?.released, tba = d.tba ?? w?.tba;
   if (tba && !rel) return "Release date TBA";
-  return rel && rel > new Date().toISOString().slice(0, 10) ? `Out ${fmtDay(rel)}` : "";
+  return rel && rel > new Date().toISOString().slice(0, 10) ? (vague(rel) ? `Expected in ${rel.slice(0, 4)}` : `Out ${fmtDay(rel)}`) : "";
 }
 const SOON_CUT = 8;
 // RAWG puts 31 December for "some time that year"
@@ -811,7 +811,7 @@ function discoverPanel(slug) {
   const rmLink = (t, lines, label) => `<a class="sh-rm" href="${issueUrl(t, lines)}" target="_blank" rel="noopener">${label}</a>`;
   const rm = !repoUrl() ? "" : [WISH[slug] && wished && rmLink(`Wishlist: remove ${name}`, ["wish: remove", `slug: ${slug}`], "Remove from wishlist"),
     inSoon && rmLink(`Pick ✕ ${name}`, ["feedback: hide", `slug: ${slug}`], "Remove from Coming soon")].filter(Boolean).join("");
-  const yt = d.yt?.id, art = rz(d.art || (x.nameonly && yt ? `https://i.ytimg.com/vi/${yt}/maxresdefault.jpg` : x.image)), mv = yt ? null : (d.movies || [])[0], shots = (d.shots || []).filter(u => u !== art);
+  const yt = d.yt?.id, art = rz(d.art || (x.nameonly && yt && !x.image ? `https://i.ytimg.com/vi/${yt}/maxresdefault.jpg` : x.image)), mv = yt ? null : (d.movies || [])[0], shots = (d.shots || []).filter(u => u !== art);
   const n = rel && !vague(rel) ? daysTo(rel) : null, out = rel && !vague(rel) && n <= 0;
   const when = !rel ? (tba ? "No release date yet" : "") : vague(rel) && daysTo(rel) > 0 ? `Expected in ${rel.slice(0, 4)}` : n > 1 ? `Out ${fmtDay(rel)}, in ${n} days` : n === 1 ? "Out tomorrow" : n === 0 ? "Out today" : `Out since ${fmtDay(rel)}`;
   const sub = [when, wished && !inSoon ? "on your wishlist" : ""].filter(Boolean).join(", ");
@@ -826,8 +826,7 @@ function discoverPanel(slug) {
     : concept ? `<a class="sh-btn" href="https://store.playstation.com/fr-ch/concept/${encodeURIComponent(concept)}" target="_blank" rel="noopener">See on PS Store</a>` : `<span class="sh-btn still">On your wishlist</span>`;
   const pb = WISH[slug] && !(n > 0 && PRICES[slug]?.price == null) ? priceBox(slug, WISH[slug]) : "";      // no price box for a game that isn't on sale yet
   const acts = `<div class="sh-acts">${trailer}${second}</div>`;
-  if (x.pending && x.igdb) return `<div class="detail sh">${hero}<div class="sh-body">${acts}<p class="sh-text">${[x.released ? (x.released > new Date().toISOString().slice(0, 10) ? "Out " : "Released ") + fmtDay(x.released) : "No release date yet", (x.genres || []).join(", "), (x.platforms || []).join(", ")].filter(Boolean).map(esc).join(" · ")}</p><p class="note">From <a href="${esc(x.url)}" target="_blank" rel="noopener">IGDB</a>. Trailer, description and scores fill in here once RAWG, our main source, has the game (checked every Monday).</p>${pb}${rm}</div></div>`;
-  if (x.pending) return `<div class="detail sh">${hero}<div class="sh-body">${acts}<p class="sh-text">Added by name only: no details found yet. It's looked up again every Monday, and fills in here once something turns up.</p>${pb}${rm}</div></div>`;
+  if (x.pending && !x.igdb) return `<div class="detail sh">${hero}<div class="sh-body">${acts}<p class="sh-text">Added by name only: no details found yet. It's looked up again every Monday, and fills in here once something turns up.</p>${pb}${rm}</div></div>`;
   const strip = shots.length ? `<div class="sc-shots" data-shots='${esc(JSON.stringify(shots))}'>${shots.map((u, i) => `<button type="button" data-shot="${i}" aria-label="Screenshot ${i + 1}"><img src="${esc(u)}" alt="" loading="lazy"></button>`).join("")}</div>` : "";
   const loved = d.loved && d.ratings_count >= 20 ? d.loved : null;
   const nums = [mc ? `<a class="mc-big" href="${esc(GP.mcUrl(name, slug))}" target="_blank" rel="noopener"><span class="sh-big ${mcClass(mc)}">${mc}</span><span class="note">Metacritic</span></a>` : "",
@@ -850,7 +849,7 @@ function discoverPanel(slug) {
     ${d.reception ? `<div class="sh-sec"><h3>What critics said</h3><p class="sh-text">${esc(d.reception.text)}</p><p class="note"><a href="${esc(d.reception.url)}" target="_blank" rel="noopener">From Wikipedia</a></p></div>` : ""}
     ${hook ? `<div class="sh-sec"><h3>About</h3><p class="sh-text" data-full="${esc(full)}">${esc(hook)}${hook !== full ? ` <button type="button" class="sc-more">More</button>` : ""}</p></div>` : ""}
     ${facts.length ? `<dl class="sh-rows">${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>` : ""}
-    <span class="links">${yt ? `<a href="https://www.youtube.com/watch?v=${encodeURIComponent(yt)}" target="_blank" rel="noopener">Trailer on YouTube</a>` : ""}${x.nameonly ? "" : `<a href="${esc(x.url || `https://rawg.io/games/${slug}`)}" target="_blank" rel="noopener">RAWG</a>`}${d.website ? `<a href="${esc(d.website)}" target="_blank" rel="noopener">Official site</a>` : ""}</span>
+    <span class="links">${yt ? `<a href="https://www.youtube.com/watch?v=${encodeURIComponent(yt)}" target="_blank" rel="noopener">Trailer on YouTube</a>` : ""}${x.nameonly && !x.url ? "" : `<a href="${esc(x.url || `https://rawg.io/games/${slug}`)}" target="_blank" rel="noopener">${/igdb\.com/.test(x.url || "") ? "IGDB" : "RAWG"}</a>`}${d.website ? `<a href="${esc(d.website)}" target="_blank" rel="noopener">Official site</a>` : ""}</span>
     ${rm ? `<div>${rm}</div>` : ""}
   </div></div>`;
 }

@@ -239,6 +239,42 @@ def wish_lookups(wishlist: dict, log: list[str], key: str = "", today: str = "")
     return out
 
 
+def fill_from_igdb(wishlist: dict, upcoming: list[dict], det_out: dict, log: list[str]) -> None:
+    """RAWG is slow with new and small games. Whatever it doesn't have (cover, genres, consoles, date, text, screenshots, trailer)
+    is taken from IGDB, for the wishlist and Coming soon. RAWG's own details always win."""
+    import games_index
+    today, before, done, none = date.today().isoformat(), json.dumps(wishlist, sort_keys=True), {}, []
+    rows = [(s, w) for s, w in wishlist.items()] + [(x["slug"], x) for x in upcoming]
+    for slug, w in rows:
+        d = det_out.get(slug) or {}
+        if all(w.get(k) for k in ("image", "genres", "platforms")) and d.get("description") and d.get("art"):
+            continue
+        if slug not in done:
+            rel = d.get("released") or w.get("released")
+            gid = w.get("igdb") or games_index.find(w["name"], (rel or w.get("year") or "")[:4] or None, coming=bool(w.get("nameonly") or w.get("tba")))
+            done[slug] = games_index.details(gid) if gid else ({}, {})
+            if not done[slug][0]:
+                none.append(w["name"])
+        info, sheet = done[slug]
+        if not info:
+            continue
+        if "wikimedia.org" in (w.get("image") or ""):
+            w["image"] = None
+        w.update({k: info[k] for k in ("image", "genres", "platforms", "released") if info.get(k) and not w.get(k)})
+        if w.get("released"):
+            w["tba"] = False
+        if w.get("pending") or w.get("nameonly"):
+            w.update(igdb=info["igdb"], url=info["url"])
+        full = {**d, **{k: v for k, v in sheet.items() if not d.get(k) and k not in ("yt", "tba")}, "name": d.get("name") or w["name"]}
+        if not (d.get("yt") or {}).get("id") and sheet.get("yt"):
+            full["yt"] = sheet["yt"]
+        full["tba"] = not full.get("released")
+        det_out[slug] = full
+    if json.dumps(wishlist, sort_keys=True) != before:
+        (DOCS / "wishlist.json").write_text(json.dumps(wishlist, indent=1, sort_keys=True, ensure_ascii=False) + "\n")
+    log.append(f"IGDB filled gaps for {sum(1 for i, _ in done.values() if i)} games" + (f"; nothing found for {', '.join(none)}" if none else ""))
+
+
 def event_match(g: dict, key: str, today: str) -> dict | None:
     """RAWG's entry for a showcase game: its slug when events.json gives one, else a search where the result must
     carry every word of the name (Roman numerals read as numbers: "The Witcher IV" finds "The Witcher 4")."""
@@ -437,6 +473,8 @@ def main() -> None:
     for g in ev.get("games", []):
         if g.get("rawg") in det_out:
             det_out[g["rawg"]]["name"] = g["name"]
+
+    fill_from_igdb(wishlist, upcoming, det_out, log)
 
     CACHE.write_text(json.dumps(cache, indent=1, sort_keys=True, ensure_ascii=False))
     OUT.write_text(json.dumps({"generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),

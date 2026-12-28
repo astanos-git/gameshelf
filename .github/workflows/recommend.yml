@@ -88,6 +88,14 @@ jobs:
         env:
           RAWG_API_KEY: ${{ secrets.RAWG_API_KEY }}
         run: python recommend.py
+      - name: Game list for the wishlist search
+        if: env.MODE == 'full' || env.MODE == 'games'
+        continue-on-error: true
+        timeout-minutes: 8
+        env:
+          IGDB_CLIENT_ID: ${{ secrets.IGDB_CLIENT_ID }}
+          IGDB_CLIENT_SECRET: ${{ secrets.IGDB_CLIENT_SECRET }}
+        run: python games_index.py
       - name: Coming soon and game details
         timeout-minutes: 15
         if: env.MODE == 'full' || env.MODE == 'coming-soon'
@@ -95,6 +103,8 @@ jobs:
         env:
           RAWG_API_KEY: ${{ secrets.RAWG_API_KEY }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          IGDB_CLIENT_ID: ${{ secrets.IGDB_CLIENT_ID }}
+          IGDB_CLIENT_SECRET: ${{ secrets.IGDB_CLIENT_SECRET }}
         run: python discover.py
       - name: Platinum difficulty from guide sites
         timeout-minutes: ${{ env.MODE == 'difficulty' && 65 || 17 }}
@@ -107,14 +117,6 @@ jobs:
         continue-on-error: true
         run: python store.py
 
-      - name: Game list for the wishlist search
-        if: env.MODE == 'full' || env.MODE == 'games'
-        continue-on-error: true
-        timeout-minutes: 8
-        env:
-          IGDB_CLIENT_ID: ${{ secrets.IGDB_CLIENT_ID }}
-          IGDB_CLIENT_SECRET: ${{ secrets.IGDB_CLIENT_SECRET }}
-        run: python games_index.py
       - name: Metacritic pages
         if: env.MODE == 'full' || env.MODE == 'coming-soon'
         continue-on-error: true

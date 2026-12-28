@@ -255,9 +255,10 @@ def apply_wish(body: str, created: str) -> str | None:
         if igdb and year and info.get("released") and abs(int(info["released"][:4]) - int(year.group(1))) > 1:
             info = {}            # same name, another game: the one picked in the search is known, so trust its year
         found = bool(info)
-        if igdb and not all(info.get(k) for k in ("genres", "platforms", "image", "released")):
+        sheet = {}
+        if igdb:
             from games_index import details
-            more = details(int(igdb.group(1)))
+            more, sheet = details(int(igdb.group(1)))
             if found:            # RAWG often knows little about new games: fill the gaps
                 info.update({k: more[k] for k in ("genres", "platforms", "image", "released") if more.get(k) and not info.get(k)})
             elif more:           # not on RAWG (yet): IGDB's own details, and RAWG is tried again every Monday ("pending")
@@ -273,6 +274,11 @@ def apply_wish(body: str, created: str) -> str | None:
         info.setdefault("name", name.group(1))
         wl[s] = {**{k: v for k, v in info.items() if v is not None}, "added": created}
         _save(WISHLIST, wl)
+        up = RECS.parent / "upcoming.json"       # what the game's sheet shows, until Monday's run writes the full version
+        seen = _load(up, {})
+        if sheet and seen.get("details") is not None and s not in seen["details"]:
+            seen["details"][s] = sheet
+            up.write_text(json.dumps(seen, indent=1, ensure_ascii=False))
         return f"Added {wl[s]['name']} to your wishlist" + ("" if found else ". No details found yet: it will be looked up again every Monday") + ". The dashboard updates in about a minute."
     if not slug:
         return "Couldn't read this request. Use the wishlist buttons on the dashboard."
