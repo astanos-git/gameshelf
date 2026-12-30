@@ -510,6 +510,15 @@
   ],
   "series": []
  },
+ "cairn": {
+  "developers": [
+   "The Game Bakers"
+  ],
+  "publishers": [
+   "The Game Bakers"
+  ],
+  "series": []
+ },
  "captain-tsubasa-rise-of-new-champions": {
   "developers": [
    "Tamsoft"
@@ -720,6 +729,15 @@
   "series": [
    "Darksiders"
   ]
+ },
+ "darwins-paradox-2": {
+  "developers": [
+   "ZeDrimeTim"
+  ],
+  "publishers": [
+   "Konami"
+  ],
+  "series": []
  },
  "day-of-the-tentacle-remastered": {
   "developers": [
@@ -2643,6 +2661,13 @@
    "Silent Hill"
   ]
  },
+ "silver-pines": {
+  "developers": [],
+  "publishers": [
+   "Team17"
+  ],
+  "series": []
+ },
  "skul-the-hero-slayer": {
   "developers": [
    "SouthPAW Games"
@@ -2779,6 +2804,15 @@
   ],
   "series": []
  },
+ "still-wakes-the-deep": {
+  "developers": [
+   "The Chinese Room"
+  ],
+  "publishers": [
+   "Secret Mode"
+  ],
+  "series": []
+ },
  "stranded-deep": {
   "developers": [
    "Beam Team Games"
@@ -2886,6 +2920,13 @@
    "Konami",
    "Nickelodeon",
    "Konami Digital Entertainment, Inc."
+  ],
+  "series": []
+ },
+ "tenebris-somnia-demo": {
+  "developers": [],
+  "publishers": [
+   "New Blood Interactive"
   ],
   "series": []
  },
@@ -2999,6 +3040,13 @@
   "series": [
    "The Last of Us"
   ]
+ },
+ "the-midnight-walk": {
+  "developers": [],
+  "publishers": [
+   "Fast Travel Games"
+  ],
+  "series": []
  },
  "the-pathless": {
   "developers": [
@@ -3367,6 +3415,11 @@
   "publishers": [
    "Annapurna Interactive"
   ],
+  "series": []
+ },
+ "will-follow-the-light": {
+  "developers": [],
+  "publishers": [],
   "series": []
  },
  "wobbly-life": {

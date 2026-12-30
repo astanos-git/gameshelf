@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T12:48:26+00:00",
+ "generated_at": "2026-12-30T23:44:35+00:00",
  "login": {
   "fingerprint": "948aa65a52cc",
   "since": "2026-12-01T06:54:16+00:00",
@@ -416,7 +416,9 @@
    "metacritic_source": "wikipedia",
    "series": [],
    "developers": [],
-   "publishers": [],
+   "publishers": [
+    "Fast Travel Games"
+   ],
    "tags": [
     [
      "atmospheric",
@@ -791,8 +793,12 @@
    "ask": null,
    "metacritic_source": "wikipedia",
    "series": [],
-   "developers": [],
-   "publishers": [],
+   "developers": [
+    "The Game Bakers"
+   ],
+   "publishers": [
+    "The Game Bakers"
+   ],
    "tags": [
     [
      "aventure",
@@ -1596,7 +1602,9 @@
    "metacritic_source": "wikipedia",
    "series": [],
    "developers": [],
-   "publishers": [],
+   "publishers": [
+    "Team17"
+   ],
    "tags": [],
    "hltb": {
     "main": 13,
@@ -1739,8 +1747,12 @@
    "ask": null,
    "metacritic_source": "wikipedia",
    "series": [],
-   "developers": [],
-   "publishers": [],
+   "developers": [
+    "ZeDrimeTim"
+   ],
+   "publishers": [
+    "Konami"
+   ],
    "tags": [],
    "hltb": {
     "main": 6,
@@ -2066,7 +2078,9 @@
    "metacritic_source": "wikipedia",
    "series": [],
    "developers": [],
-   "publishers": [],
+   "publishers": [
+    "New Blood Interactive"
+   ],
    "tags": [
     [
      "horror",
@@ -2603,8 +2617,12 @@
    "ask": null,
    "metacritic_source": "wikipedia",
    "series": [],
-   "developers": [],
-   "publishers": [],
+   "developers": [
+    "The Chinese Room"
+   ],
+   "publishers": [
+    "Secret Mode"
+   ],
    "tags": [
     [
      "atmospheric",
