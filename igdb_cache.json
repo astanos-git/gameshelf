@@ -1,6 +1,6 @@
 {
  "007 First Light": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "complete": 25.0,
   "extra": 16.9,
   "main": 14.0,
@@ -8,18 +8,18 @@
   "slug": "007-first-light"
  },
  "ASTRO BOT": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "complete": 19.6,
-  "extra": 15.8,
-  "players": 13,
+  "extra": 15.6,
+  "players": 14,
   "slug": "astro-bot"
  },
  "Bright Lights of Svetlov": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "slug": "bright-lights-of-svetlov"
  },
  "Cairn": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "complete": 20.3,
   "extra": 15.2,
   "main": 10.5,
@@ -27,7 +27,7 @@
   "slug": "cairn--3"
  },
  "Cronos: The New Dawn": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "complete": 30.8,
   "extra": 17.1,
   "main": 11.7,
@@ -35,15 +35,15 @@
   "slug": "cronos-the-new-dawn"
  },
  "Darwin's Paradox!": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "slug": "darwins-paradox"
  },
  "Furi": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "slug": "furi"
  },
  "GRIME": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "complete": 43.5,
   "extra": 17.3,
   "main": 13.5,
@@ -51,7 +51,7 @@
   "slug": "grime"
  },
  "Inscryption": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "complete": 20.0,
   "extra": 15.8,
   "main": 10.0,
@@ -59,14 +59,14 @@
   "slug": "inscryption"
  },
  "LISA: Definitive Edition": {
-  "checked": "2026-12-23"
+  "checked": "2026-12-30"
  },
  "MOUSE: P.I. For Hire": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "slug": "mouse-pi-for-hire--1"
  },
  "Mixtape": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "complete": 4.3,
   "extra": 3.7,
   "main": 3.0,
@@ -74,11 +74,11 @@
   "slug": "mixtape--1"
  },
  "Mutazione": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "slug": "mutazione"
  },
  "Nobody Wants to Die": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "complete": 8.5,
   "extra": 5.8,
   "main": 5.0,
@@ -86,15 +86,15 @@
   "slug": "nobody-wants-to-die"
  },
  "PRAGMATA": {
-  "checked": "2026-12-23",
-  "complete": 24.0,
-  "extra": 14.0,
-  "main": 9.8,
-  "players": 13,
+  "checked": "2026-12-30",
+  "complete": 24.6,
+  "extra": 14.2,
+  "main": 10.4,
+  "players": 15,
   "slug": "pragmata"
  },
  "Resident Evil Requiem": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "complete": 29.8,
   "extra": 13.1,
   "main": 7.6,
@@ -102,22 +102,22 @@
   "slug": "resident-evil-requiem"
  },
  "Rivage": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "slug": "rivage"
  },
  "Shady Part of Me": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "extra": 6.0,
   "main": 5.0,
   "players": 3,
   "slug": "shady-part-of-me"
  },
  "Silver Pines": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "slug": "silver-pines"
  },
  "The Case of the Golden Idol": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "complete": 10.8,
   "extra": 7.0,
   "main": 6.2,
@@ -125,15 +125,15 @@
   "slug": "the-case-of-the-golden-idol"
  },
  "The Rise of the Golden Idol": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "slug": "the-rise-of-the-golden-idol"
  },
  "WILL: Follow The Light": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "slug": "will-follow-the-light"
  },
  "Well Dweller": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "complete": 10.3,
   "extra": 9.0,
   "main": 8.0,
