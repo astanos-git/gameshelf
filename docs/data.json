@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T03:41:32+00:00",
+ "generated_at": "2026-12-31T13:03:01+00:00",
  "login": {
   "fingerprint": "948aa65a52cc",
   "since": "2026-12-01T06:54:16+00:00",
@@ -10,9 +10,9 @@
   "account_id": "5030476681465522602",
   "avatar": "http://static-resource.np.community.playstation.net/avatar/WWS_E/E0030.png",
   "trophy_level": 336,
-  "level_progress": 80,
+  "level_progress": 85,
   "earned": {
-   "bronze": 2836,
+   "bronze": 2839,
    "silver": 671,
    "gold": 251,
    "platinum": 26
@@ -27,12 +27,12 @@
    ],
    "owned": true,
    "acquired": "2026-12-18T09:25:40Z",
-   "hours": 5.5,
+   "hours": 7.9,
    "first_played": "2026-12-25T13:05:13.250000+00:00",
-   "last_played": "2026-12-30T00:52:24.950000+00:00",
-   "progress": 17,
+   "last_played": "2026-12-31T12:00:20.980000+00:00",
+   "progress": 21,
    "earned": {
-    "bronze": 8,
+    "bronze": 11,
     "silver": 2,
     "gold": 0,
     "platinum": 0
@@ -43,11 +43,11 @@
     "gold": 5,
     "platinum": 1
    },
-   "last_trophy": "2026-12-30T00:45:07+00:00",
+   "last_trophy": "2026-12-31T11:38:43+00:00",
    "has_trophies": true,
    "months": {
     "2026-12": [
-     8,
+     11,
      2,
      0,
      0
@@ -59,57 +59,57 @@
      "platforms": [
       "PS5"
      ],
-     "progress": 17,
+     "progress": 21,
      "groups": {}
     }
    ],
    "rare": [
     {
-     "at": "2026-12-29T23:56:49+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53259_00/2a59d95c-8978-4af8-9516-bd1d030c04f6.png",
+     "n": "Peekaboo",
+     "t": "bronze",
+     "r": 64.6,
+     "at": "2026-12-31T09:29:28+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53259_00/af04b0ca-b07c-4a00-88b0-9b7d168e608d.png"
+    },
+    {
+     "n": "Replicating Extraordinaire!",
+     "t": "bronze",
+     "r": 65.9,
+     "at": "2026-12-31T11:03:12+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53259_00/8277fce9-03d3-4696-b596-02aa44763a3e.png"
+    },
+    {
      "n": "Blackout!",
-     "r": 68.7,
-     "t": "silver"
+     "t": "silver",
+     "r": 68.6,
+     "at": "2026-12-29T23:56:49+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53259_00/2a59d95c-8978-4af8-9516-bd1d030c04f6.png"
     },
     {
-     "at": "2026-12-27T23:44:58+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53259_00/85f7f858-0a2a-48eb-83ed-a9a9dc1d83ab.png",
+     "n": "Another Pragmata",
+     "t": "bronze",
+     "r": 69.9,
+     "at": "2026-12-31T11:38:43+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53259_00/d185bd60-f9f5-49cb-8a15-6bc33f13a76f.png"
+    },
+    {
      "n": "Well Spotted!",
+     "t": "bronze",
      "r": 72.1,
-     "t": "bronze"
-    },
-    {
-     "at": "2026-12-30T00:45:07+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53259_00/75a958b7-84d4-4f96-8ad4-9afe7a0c0eb3.png",
-     "n": "The Purr-fect Guide",
-     "r": 77.3,
-     "t": "bronze"
-    },
-    {
-     "at": "2026-12-28T09:20:07+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53259_00/bdc9d6a3-6974-49d6-9395-62ff38f5a95b.png",
-     "n": "Red-Zoned and Loving It",
-     "r": 78.8,
-     "t": "silver"
-    },
-    {
-     "at": "2026-12-28T09:30:46+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53259_00/5223daf9-9d63-4285-8022-f7865d165661.png",
-     "n": "Wall? What Wall?",
-     "r": 79.5,
-     "t": "bronze"
+     "at": "2026-12-27T23:44:58+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53259_00/85f7f858-0a2a-48eb-83ed-a9a9dc1d83ab.png"
     }
    ],
    "aliases": [
     "Pragmata"
    ],
-   "trophies_earned": 10,
+   "trophies_earned": 13,
    "trophies_total": 36,
    "platinum": false,
    "status": "started",
-   "last_activity": "2026-12-30T00:52:24.950000+00:00",
+   "last_activity": "2026-12-31T12:00:20.980000+00:00",
    "hours_by_year": {
-    "2026": 5.5
+    "2026": 7.9
    },
    "metacritic": 89,
    "genres": [
@@ -139,7 +139,7 @@
    "first_trophy_at": "2026-12-25T13:33:08+00:00",
    "platinum_at": null,
    "dlc": [],
-   "missing_n": 25,
+   "missing_n": 22,
    "base": null,
    "easy": [
     {
@@ -150,17 +150,17 @@
      "p": null
     },
     {
-     "n": "Another Pragmata",
-     "t": "bronze",
-     "r": 70.0,
-     "h": true,
-     "p": null
-    },
-    {
      "n": "Round 'Em Up",
      "t": "silver",
      "r": 69.8,
      "h": null,
+     "p": null
+    },
+    {
+     "n": "Entrusted Memory",
+     "t": "bronze",
+     "r": 67.0,
+     "h": true,
      "p": null
     }
    ],
@@ -62401,7 +62401,8 @@
    "2026-12-24": 1,
    "2026-12-25": 11,
    "2026-12-28": 6,
-   "2026-12-30": 2
+   "2026-12-30": 2,
+   "2026-12-31": 3
   },
   "weekday_hour": {
    "2011": [
@@ -62657,9 +62658,9 @@
     0,
     0,
     3,
-    10,
+    11,
     13,
-    19,
+    21,
     27,
     44,
     54,
@@ -65207,9 +65208,9 @@
     0,
     0,
     2,
+    1,
     0,
-    0,
-    2,
+    4,
     0,
     0,
     8,
@@ -65646,7 +65647,7 @@
      71,
      510,
      2180,
-     1023
+     1026
     ],
     "score": 26
    },
@@ -65781,7 +65782,7 @@
      14,
      74,
      231,
-     91
+     94
     ],
     "score": 28
    }
