@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T13:03:01+00:00",
+ "generated_at": "2026-12-31T20:55:11+00:00",
  "login": {
   "fingerprint": "948aa65a52cc",
   "since": "2026-12-01T06:54:16+00:00",
@@ -19,6 +19,208 @@
   }
  },
  "games": [
+  {
+   "name": "Battlefield™ 6",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1411/c8c8def7d4bd44535233fcc0eb1235183853c0bb8150b8a6.png",
+   "platforms": [
+    "PS5"
+   ],
+   "owned": true,
+   "acquired": "2026-07-22T15:50:33Z",
+   "hours": 7.4,
+   "first_played": "2026-07-23T07:50:38.180000+00:00",
+   "last_played": "2026-12-31T16:09:08.070000+00:00",
+   "progress": 2,
+   "earned": {
+    "bronze": 2,
+    "silver": 0,
+    "gold": 0,
+    "platinum": 0
+   },
+   "defined": {
+    "bronze": 38,
+    "silver": 12,
+    "gold": 3,
+    "platinum": 1
+   },
+   "last_trophy": "2026-10-25T12:33:04+00:00",
+   "has_trophies": true,
+   "months": {
+    "2026-07": [
+     1,
+     0,
+     0,
+     0
+    ],
+    "2026-10": [
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "trophy_lists": [
+    {
+     "id": "NPWR50656_00",
+     "platforms": [
+      "PS5"
+     ],
+     "progress": 2,
+     "groups": {
+      "001": "BATTLEFIELD™ REDSEC",
+      "default": "Battlefield™ 6"
+     }
+    }
+   ],
+   "rare": [
+    {
+     "at": "2026-10-25T12:33:05+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR50656_00/d46648e0-eb1c-4ae9-b59d-9c5777495b7b.png",
+     "n": "Stand Alone",
+     "r": 26.6,
+     "t": "bronze"
+    },
+    {
+     "at": "2026-07-25T09:40:23+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR50656_00/bb1db0b7-b1dc-4247-90c1-1ab60ba7a19d.png",
+     "n": "Private First Class Montes",
+     "r": 36.0,
+     "t": "bronze"
+    }
+   ],
+   "aliases": [],
+   "trophies_earned": 2,
+   "trophies_total": 54,
+   "platinum": false,
+   "status": "started",
+   "last_activity": "2026-12-31T16:09:08.070000+00:00",
+   "hours_by_year": {
+    "2026": 7.4
+   },
+   "metacritic": 83,
+   "genres": [
+    "Shooter",
+    "Action"
+   ],
+   "released": "2025-10-10",
+   "rawg_slug": "battlefield-6-2",
+   "ask": null,
+   "metacritic_source": "wikidata",
+   "series": [
+    "Battlefield"
+   ],
+   "developers": [
+    "DICE",
+    "Criterion Games",
+    "Motive Studio",
+    "Ripple Effect Studios"
+   ],
+   "publishers": [
+    "Electronic Arts"
+   ],
+   "tags": [
+    [
+     "atmospheric",
+     "Atmospheric"
+    ],
+    [
+     "story-rich",
+     "Story Rich"
+    ],
+    [
+     "cooperative",
+     "cooperative"
+    ],
+    [
+     "fps",
+     "FPS"
+    ],
+    [
+     "sandbox",
+     "Sandbox"
+    ],
+    [
+     "violent",
+     "Violent"
+    ],
+    [
+     "tactical",
+     "Tactical"
+    ],
+    [
+     "war",
+     "War"
+    ],
+    [
+     "realistic",
+     "Realistic"
+    ],
+    [
+     "combat",
+     "combat"
+    ],
+    [
+     "military",
+     "Military"
+    ],
+    [
+     "destruction",
+     "Destruction"
+    ]
+   ],
+   "hltb": {
+    "main": 6.05,
+    "extra": 11.06,
+    "complete": 26.47,
+    "url": "https://howlongtobeat.com/game/171520"
+   },
+   "plat_rate": 0.3,
+   "rare_missing": 20,
+   "first_trophy_at": "2026-07-25T09:40:23+00:00",
+   "platinum_at": null,
+   "dlc": [
+    {
+     "list": "NPWR50656_00",
+     "id": "001",
+     "name": "BATTLEFIELD™ REDSEC",
+     "platforms": [
+      "PS5"
+     ],
+     "earned": 0,
+     "total": 11
+    }
+   ],
+   "missing_n": 40,
+   "base": {
+    "earned": 2,
+    "total": 42,
+    "pct": 5
+   },
+   "easy": [
+    {
+     "n": "Punished",
+     "t": "bronze",
+     "r": 32.7,
+     "h": null,
+     "p": null
+    },
+    {
+     "n": "Lance Corporal Matkovic",
+     "t": "bronze",
+     "r": 32.3,
+     "h": null,
+     "p": null
+    },
+    {
+     "n": "Sergeant Redford",
+     "t": "silver",
+     "r": 26.2,
+     "h": null,
+     "p": null
+    }
+   ],
+   "doing": []
+  },
   {
    "name": "PRAGMATA",
    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202511/2605/3d57b6ae9b22a4982f0272ef1c716ebbfee59b7ea1fe60af.png",
@@ -65,39 +267,39 @@
    ],
    "rare": [
     {
-     "n": "Peekaboo",
-     "t": "bronze",
-     "r": 64.6,
      "at": "2026-12-31T09:29:28+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53259_00/af04b0ca-b07c-4a00-88b0-9b7d168e608d.png"
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53259_00/af04b0ca-b07c-4a00-88b0-9b7d168e608d.png",
+     "n": "Peekaboo",
+     "r": 64.6,
+     "t": "bronze"
     },
     {
-     "n": "Replicating Extraordinaire!",
-     "t": "bronze",
-     "r": 65.9,
      "at": "2026-12-31T11:03:12+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53259_00/8277fce9-03d3-4696-b596-02aa44763a3e.png"
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53259_00/8277fce9-03d3-4696-b596-02aa44763a3e.png",
+     "n": "Replicating Extraordinaire!",
+     "r": 65.9,
+     "t": "bronze"
     },
     {
-     "n": "Blackout!",
-     "t": "silver",
-     "r": 68.6,
      "at": "2026-12-29T23:56:49+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53259_00/2a59d95c-8978-4af8-9516-bd1d030c04f6.png"
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53259_00/2a59d95c-8978-4af8-9516-bd1d030c04f6.png",
+     "n": "Blackout!",
+     "r": 68.6,
+     "t": "silver"
     },
     {
-     "n": "Another Pragmata",
-     "t": "bronze",
-     "r": 69.9,
      "at": "2026-12-31T11:38:43+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53259_00/d185bd60-f9f5-49cb-8a15-6bc33f13a76f.png"
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53259_00/d185bd60-f9f5-49cb-8a15-6bc33f13a76f.png",
+     "n": "Another Pragmata",
+     "r": 69.9,
+     "t": "bronze"
     },
     {
-     "n": "Well Spotted!",
-     "t": "bronze",
-     "r": 72.1,
      "at": "2026-12-27T23:44:58+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53259_00/85f7f858-0a2a-48eb-83ed-a9a9dc1d83ab.png"
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53259_00/85f7f858-0a2a-48eb-83ed-a9a9dc1d83ab.png",
+     "n": "Well Spotted!",
+     "r": 72.1,
+     "t": "bronze"
     }
    ],
    "aliases": [
@@ -4138,208 +4340,6 @@
      "t": "silver",
      "r": 1.8,
      "h": true,
-     "p": null
-    }
-   ],
-   "doing": []
-  },
-  {
-   "name": "Battlefield™ 6",
-   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1411/c8c8def7d4bd44535233fcc0eb1235183853c0bb8150b8a6.png",
-   "platforms": [
-    "PS5"
-   ],
-   "owned": true,
-   "acquired": "2026-07-22T15:50:33Z",
-   "hours": 6.8,
-   "first_played": "2026-07-23T07:50:38.180000+00:00",
-   "last_played": "2026-10-25T12:56:54.200000+00:00",
-   "progress": 2,
-   "earned": {
-    "bronze": 2,
-    "silver": 0,
-    "gold": 0,
-    "platinum": 0
-   },
-   "defined": {
-    "bronze": 38,
-    "silver": 12,
-    "gold": 3,
-    "platinum": 1
-   },
-   "last_trophy": "2026-10-25T12:33:04+00:00",
-   "has_trophies": true,
-   "months": {
-    "2026-07": [
-     1,
-     0,
-     0,
-     0
-    ],
-    "2026-10": [
-     1,
-     0,
-     0,
-     0
-    ]
-   },
-   "trophy_lists": [
-    {
-     "id": "NPWR50656_00",
-     "platforms": [
-      "PS5"
-     ],
-     "progress": 2,
-     "groups": {
-      "001": "BATTLEFIELD™ REDSEC",
-      "default": "Battlefield™ 6"
-     }
-    }
-   ],
-   "rare": [
-    {
-     "at": "2026-10-25T12:33:05+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR50656_00/d46648e0-eb1c-4ae9-b59d-9c5777495b7b.png",
-     "n": "Stand Alone",
-     "r": 26.6,
-     "t": "bronze"
-    },
-    {
-     "at": "2026-07-25T09:40:23+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR50656_00/bb1db0b7-b1dc-4247-90c1-1ab60ba7a19d.png",
-     "n": "Private First Class Montes",
-     "r": 36.0,
-     "t": "bronze"
-    }
-   ],
-   "aliases": [],
-   "trophies_earned": 2,
-   "trophies_total": 54,
-   "platinum": false,
-   "status": "started",
-   "last_activity": "2026-10-25T12:56:54.200000+00:00",
-   "hours_by_year": {
-    "2026": 6.8
-   },
-   "metacritic": 83,
-   "genres": [
-    "Shooter",
-    "Action"
-   ],
-   "released": "2025-10-10",
-   "rawg_slug": "battlefield-6-2",
-   "ask": null,
-   "metacritic_source": "wikidata",
-   "series": [
-    "Battlefield"
-   ],
-   "developers": [
-    "DICE",
-    "Criterion Games",
-    "Motive Studio",
-    "Ripple Effect Studios"
-   ],
-   "publishers": [
-    "Electronic Arts"
-   ],
-   "tags": [
-    [
-     "atmospheric",
-     "Atmospheric"
-    ],
-    [
-     "story-rich",
-     "Story Rich"
-    ],
-    [
-     "cooperative",
-     "cooperative"
-    ],
-    [
-     "fps",
-     "FPS"
-    ],
-    [
-     "sandbox",
-     "Sandbox"
-    ],
-    [
-     "violent",
-     "Violent"
-    ],
-    [
-     "tactical",
-     "Tactical"
-    ],
-    [
-     "war",
-     "War"
-    ],
-    [
-     "realistic",
-     "Realistic"
-    ],
-    [
-     "combat",
-     "combat"
-    ],
-    [
-     "military",
-     "Military"
-    ],
-    [
-     "destruction",
-     "Destruction"
-    ]
-   ],
-   "hltb": {
-    "main": 6.05,
-    "extra": 11.06,
-    "complete": 26.47,
-    "url": "https://howlongtobeat.com/game/171520"
-   },
-   "plat_rate": 0.3,
-   "rare_missing": 20,
-   "first_trophy_at": "2026-07-25T09:40:23+00:00",
-   "platinum_at": null,
-   "dlc": [
-    {
-     "list": "NPWR50656_00",
-     "id": "001",
-     "name": "BATTLEFIELD™ REDSEC",
-     "platforms": [
-      "PS5"
-     ],
-     "earned": 0,
-     "total": 11
-    }
-   ],
-   "missing_n": 40,
-   "base": {
-    "earned": 2,
-    "total": 42,
-    "pct": 5
-   },
-   "easy": [
-    {
-     "n": "Punished",
-     "t": "bronze",
-     "r": 32.7,
-     "h": null,
-     "p": null
-    },
-    {
-     "n": "Lance Corporal Matkovic",
-     "t": "bronze",
-     "r": 32.3,
-     "h": null,
-     "p": null
-    },
-    {
-     "n": "Sergeant Redford",
-     "t": "silver",
-     "r": 26.2,
-     "h": null,
      "p": null
     }
    ],
