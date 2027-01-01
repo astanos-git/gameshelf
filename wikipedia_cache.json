@@ -29,8 +29,9 @@
   "v": 4
  },
  "Alan Wake Remastered": {
-  "checked": "2026-12-01",
-  "v": 4
+  "checked": "2027-01-01",
+  "v": 4,
+  "year": "2021"
  },
  "Alone in the Dark": {
   "checked": "2026-09-29",
@@ -39,8 +40,9 @@
   "v": 2
  },
  "Amnesia Collection": {
-  "checked": "2026-12-01",
-  "v": 4
+  "checked": "2027-01-01",
+  "v": 4,
+  "year": "2016"
  },
  "Amnesia: The Bunker": {
   "checked": "2026-12-07",
@@ -55,17 +57,19 @@
   "v": 4
  },
  "Another World - 20th Anniversary Edition": {
-  "checked": "2026-12-01",
-  "v": 4
+  "checked": "2027-01-01",
+  "v": 4,
+  "year": "2011"
  },
  "Arise Trophies": {
   "checked": "2026-09-30",
   "v": 4
  },
  "Arise: A simple story": {
-  "checked": "2026-12-01",
+  "checked": "2027-01-01",
   "title": "Arise: A Simple Story",
-  "v": 4
+  "v": 4,
+  "year": "2019"
  },
  "Balatro": {
   "checked": "2026-09-29",
@@ -163,13 +167,15 @@
   "v": 2
  },
  "Claire": {
-  "checked": "2026-12-01",
-  "v": 4
+  "checked": "2027-01-01",
+  "v": 4,
+  "year": "2014"
  },
  "Core Keeper": {
-  "checked": "2026-12-01",
+  "checked": "2027-01-01",
   "title": "Core Keeper",
-  "v": 4
+  "v": 4,
+  "year": "2024"
  },
  "Cronos: The New Dawn": {
   "checked": "2026-12-18",
@@ -190,8 +196,9 @@
   "v": 2
  },
  "DRAGON BALL: THE BREAKERS": {
-  "checked": "2026-12-01",
-  "v": 4
+  "checked": "2027-01-01",
+  "v": 4,
+  "year": "2022"
  },
  "DREDGE": {
   "checked": "2026-09-29",
@@ -218,8 +225,9 @@
   "v": 2
  },
  "Disney Epic Mickey: Rebrushed": {
-  "checked": "2026-12-01",
-  "v": 4
+  "checked": "2027-01-01",
+  "v": 4,
+  "year": "2024"
  },
  "Dispatch": {
   "checked": "2026-09-29",
@@ -327,9 +335,10 @@
   "v": 2
  },
  "Fortnite": {
-  "checked": "2026-12-01",
+  "checked": "2027-01-01",
   "title": "Fortnite",
-  "v": 4
+  "v": 4,
+  "year": "2017"
  },
  "Fortnite: Save the World": {
   "checked": "2026-09-30",
@@ -385,8 +394,9 @@
   "v": 2
  },
  "Hellblade II: Senua’s Saga": {
-  "checked": "2026-12-01",
-  "v": 4
+  "checked": "2027-01-01",
+  "v": 4,
+  "year": "2024"
  },
  "Hello Neighbor 2": {
   "checked": "2026-12-23",
@@ -440,9 +450,10 @@
   "v": 2
  },
  "Immortals of Aveum™": {
-  "checked": "2026-12-01",
+  "checked": "2027-01-01",
   "title": "Immortals of Aveum",
-  "v": 4
+  "v": 4,
+  "year": "2023"
  },
  "Indiana Jones and the Great Circle": {
   "checked": "2026-09-30",
@@ -451,8 +462,9 @@
   "v": 4
  },
  "Journey to Foundation": {
-  "checked": "2026-12-01",
-  "v": 4
+  "checked": "2027-01-01",
+  "v": 4,
+  "year": "2023"
  },
  "Jurassic World Evolution 2": {
   "checked": "2026-09-29",
@@ -467,9 +479,10 @@
   "v": 2
  },
  "King's Quest": {
-  "checked": "2026-12-01",
+  "checked": "2027-01-01",
   "title": "King's Quest (2015 video game)",
-  "v": 4
+  "v": 4,
+  "year": "2015"
  },
  "Knowledge is Power™": {
   "checked": "2026-12-01",
@@ -529,8 +542,9 @@
   "v": 4
  },
  "Mafia: Trilogy": {
-  "checked": "2026-12-01",
-  "v": 4
+  "checked": "2027-01-01",
+  "v": 4,
+  "year": "2020"
  },
  "Marvel's Spider-Man 2": {
   "checked": "2026-09-30",
@@ -567,8 +581,9 @@
   "v": 4
  },
  "Moss II VR": {
-  "checked": "2026-12-01",
-  "v": 4
+  "checked": "2027-01-01",
+  "v": 4,
+  "year": "2022"
  },
  "Moss VR": {
   "checked": "2026-09-29",
@@ -589,9 +604,10 @@
   "v": 2
  },
  "Netflix": {
-  "checked": "2026-12-01",
+  "checked": "2027-01-01",
   "title": "Netflix",
-  "v": 4
+  "v": 4,
+  "year": null
  },
  "Neva": {
   "checked": "2026-09-29",
@@ -629,13 +645,15 @@
   "v": 4
  },
  "P.T.": {
-  "checked": "2026-12-01",
+  "checked": "2027-01-01",
   "title": "P.T. (video game)",
-  "v": 4
+  "v": 4,
+  "year": "2014"
  },
  "PAC-MAN WORLD Re-PAC": {
-  "checked": "2026-12-01",
-  "v": 4
+  "checked": "2027-01-01",
+  "v": 4,
+  "year": "2022"
  },
  "PRAGMATA": {
   "checked": "2026-12-18",
@@ -656,16 +674,18 @@
   "v": 2
  },
  "Powers": {
-  "checked": "2026-12-01",
-  "v": 4
+  "checked": "2027-01-01",
+  "v": 4,
+  "year": null
  },
  "Rad TV": {
   "checked": "2026-12-23",
   "v": 4
  },
  "Resident Evil Re:Verse": {
-  "checked": "2026-12-01",
-  "v": 4
+  "checked": "2027-01-01",
+  "v": 4,
+  "year": "2022"
  },
  "Resident Evil Requiem": {
   "checked": "2026-12-21",
@@ -679,9 +699,10 @@
   "year": null
  },
  "Roblox": {
-  "checked": "2026-12-01",
+  "checked": "2027-01-01",
   "title": "Roblox",
-  "v": 4
+  "v": 4,
+  "year": "2006"
  },
  "RoboCop: Rogue City": {
   "checked": "2026-09-29",
@@ -750,16 +771,18 @@
   "v": 2
  },
  "Song in the Smoke Rekindled": {
-  "checked": "2026-12-01",
-  "v": 4
+  "checked": "2027-01-01",
+  "v": 4,
+  "year": null
  },
  "Song in the Smoke: Rekindled": {
   "checked": "2026-09-30",
   "v": 4
  },
  "Sonic Colours: Ultimate": {
-  "checked": "2026-12-01",
-  "v": 4
+  "checked": "2027-01-01",
+  "v": 4,
+  "year": "2021"
  },
  "Split Fiction": {
   "checked": "2026-09-29",
@@ -774,18 +797,21 @@
   "v": 4
  },
  "Spotify": {
-  "checked": "2026-12-01",
+  "checked": "2027-01-01",
   "title": "Spotify",
-  "v": 4
+  "v": 4,
+  "year": null
  },
  "Star Wars: Tales from the Galaxy's Edge - Enhanced Edition": {
-  "checked": "2026-12-01",
+  "checked": "2027-01-01",
   "title": "Star Wars: Tales from the Galaxy's Edge",
-  "v": 4
+  "v": 4,
+  "year": null
  },
  "StarBlood Arena™": {
-  "checked": "2026-12-01",
-  "v": 4
+  "checked": "2027-01-01",
+  "v": 4,
+  "year": "2017"
  },
  "Still Wakes the Deep": {
   "checked": "2026-09-29",
@@ -812,9 +838,10 @@
   "v": 2
  },
  "THE PLAYROOM": {
-  "checked": "2026-12-01",
+  "checked": "2027-01-01",
   "title": "The Playroom (2013 video game)",
-  "v": 4
+  "v": 4,
+  "year": "2013"
  },
  "Teenage Mutant Ninja Turtles: The Cowabunga Collection": {
   "checked": "2026-09-29",
@@ -847,8 +874,9 @@
   "v": 2
  },
  "The Last Faith": {
-  "checked": "2026-12-01",
-  "v": 4
+  "checked": "2027-01-01",
+  "v": 4,
+  "year": "2023"
  },
  "The Midnight Walk": {
   "checked": "2026-09-29",
@@ -875,8 +903,9 @@
   "v": 4
  },
  "The Room VR: A Dark Matter": {
-  "checked": "2026-12-01",
-  "v": 4
+  "checked": "2027-01-01",
+  "v": 4,
+  "year": "2020"
  },
  "The Texas Chain Saw Massacre": {
   "checked": "2026-09-29",
@@ -885,8 +914,9 @@
   "v": 2
  },
  "Tomb Raider I-III Remastered Starring Lara Croft": {
-  "checked": "2026-12-01",
-  "v": 4
+  "checked": "2027-01-01",
+  "v": 4,
+  "year": "2024"
  },
  "Tomb Raider IV-VI Remastered": {
   "checked": "2026-11-08",
@@ -901,8 +931,9 @@
   "v": 2
  },
  "UNCHARTED: Legacy of Thieves Collection": {
-  "checked": "2026-12-01",
-  "v": 4
+  "checked": "2027-01-01",
+  "v": 4,
+  "year": "2022"
  },
  "Ultros": {
   "checked": "2026-09-29",
@@ -951,17 +982,20 @@
   "v": 4
  },
  "Wobbly Life": {
-  "checked": "2026-12-01",
-  "v": 4
+  "checked": "2027-01-01",
+  "v": 4,
+  "year": "2020"
  },
  "YouTube": {
-  "checked": "2026-12-01",
+  "checked": "2027-01-01",
   "title": "YouTube",
-  "v": 4
+  "v": 4,
+  "year": null
  },
  "despelote": {
-  "checked": "2026-12-01",
+  "checked": "2027-01-01",
   "title": "Despelote",
-  "v": 4
+  "v": 4,
+  "year": "2025"
  }
 }
