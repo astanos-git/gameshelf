@@ -225,4 +225,13 @@ DESCRIPTION:Your year on PlayStation as a story.
 URL:https://astanos-git.github.io/gameshelf/wrapped.html
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:goals-2027@gameshelf
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:🎯 One month left for your 2027 goals
+DESCRIPTION:Goals: 2027-01-01T21:08:43Z at\, 21 finished\, 345 hours\, 9 platinums\, 414 trophies. Check Review for progress.
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
