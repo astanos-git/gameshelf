@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T03:46:49+00:00",
+ "generated_at": "2027-01-01T13:37:26+00:00",
  "login": {
   "fingerprint": "948aa65a52cc",
   "since": "2026-12-01T06:54:16+00:00",
@@ -10,15 +10,169 @@
   "account_id": "5030476681465522602",
   "avatar": "http://static-resource.np.community.playstation.net/avatar/WWS_E/E0030.png",
   "trophy_level": 336,
-  "level_progress": 85,
+  "level_progress": 88,
   "earned": {
-   "bronze": 2839,
+   "bronze": 2841,
    "silver": 671,
    "gold": 251,
    "platinum": 26
   }
  },
  "games": [
+  {
+   "name": "PRAGMATA",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202511/2605/3d57b6ae9b22a4982f0272ef1c716ebbfee59b7ea1fe60af.png",
+   "platforms": [
+    "PS5"
+   ],
+   "owned": true,
+   "acquired": "2026-12-18T09:25:40Z",
+   "hours": 10.7,
+   "first_played": "2026-12-25T13:05:13.250000+00:00",
+   "last_played": "2027-01-01T12:33:38.030000+00:00",
+   "progress": 24,
+   "earned": {
+    "bronze": 13,
+    "silver": 2,
+    "gold": 0,
+    "platinum": 0
+   },
+   "defined": {
+    "bronze": 21,
+    "silver": 9,
+    "gold": 5,
+    "platinum": 1
+   },
+   "last_trophy": "2027-01-01T10:55:12+00:00",
+   "has_trophies": true,
+   "months": {
+    "2026-12": [
+     11,
+     2,
+     0,
+     0
+    ],
+    "2027-01": [
+     2,
+     0,
+     0,
+     0
+    ]
+   },
+   "trophy_lists": [
+    {
+     "id": "NPWR53259_00",
+     "platforms": [
+      "PS5"
+     ],
+     "progress": 24,
+     "groups": {}
+    }
+   ],
+   "rare": [
+    {
+     "n": "Peekaboo",
+     "t": "bronze",
+     "r": 64.5,
+     "at": "2026-12-31T09:29:28+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53259_00/af04b0ca-b07c-4a00-88b0-9b7d168e608d.png"
+    },
+    {
+     "n": "Replicating Extraordinaire!",
+     "t": "bronze",
+     "r": 65.8,
+     "at": "2026-12-31T11:03:12+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53259_00/8277fce9-03d3-4696-b596-02aa44763a3e.png"
+    },
+    {
+     "n": "Top-Shelf Item",
+     "t": "bronze",
+     "r": 66.4,
+     "at": "2027-01-01T10:55:13+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53259_00/b1b3901a-3c70-4833-a4d9-b077c8aa9a2e.png"
+    },
+    {
+     "n": "Entrusted Memory",
+     "t": "bronze",
+     "r": 67.0,
+     "at": "2027-01-01T10:53:39+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53259_00/23e5cf45-0e0e-4b6f-9d92-e305e8c3609c.png"
+    },
+    {
+     "n": "Blackout!",
+     "t": "silver",
+     "r": 68.6,
+     "at": "2026-12-29T23:56:49+00:00",
+     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53259_00/2a59d95c-8978-4af8-9516-bd1d030c04f6.png"
+    }
+   ],
+   "aliases": [
+    "Pragmata"
+   ],
+   "trophies_earned": 15,
+   "trophies_total": 36,
+   "platinum": false,
+   "status": "started",
+   "last_activity": "2027-01-01T12:33:38.030000+00:00",
+   "hours_by_year": {
+    "2026": 7.9,
+    "2027": 2.8
+   },
+   "metacritic": 89,
+   "genres": [
+    "Action"
+   ],
+   "released": "2026-04-17",
+   "rawg_slug": "pragmata",
+   "ask": null,
+   "metacritic_source": "wikipedia",
+   "series": [],
+   "developers": [
+    "Capcom"
+   ],
+   "publishers": [
+    "Capcom"
+   ],
+   "tags": [],
+   "hltb": {
+    "complete": 24.6,
+    "extra": 14.2,
+    "main": 10.4,
+    "players": 15,
+    "url": "https://www.igdb.com/games/pragmata"
+   },
+   "plat_rate": 4.9,
+   "rare_missing": 1,
+   "first_trophy_at": "2026-12-25T13:33:08+00:00",
+   "platinum_at": null,
+   "dlc": [],
+   "missing_n": 20,
+   "base": null,
+   "easy": [
+    {
+     "n": "Mister Simulator",
+     "t": "bronze",
+     "r": 71.2,
+     "h": null,
+     "p": null
+    },
+    {
+     "n": "Round 'Em Up",
+     "t": "silver",
+     "r": 69.7,
+     "h": null,
+     "p": null
+    },
+    {
+     "n": "Mission Unveiled",
+     "t": "bronze",
+     "r": 59.4,
+     "h": true,
+     "p": null
+    }
+   ],
+   "doing": []
+  },
   {
    "name": "Battlefield™ 6",
    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1411/c8c8def7d4bd44535233fcc0eb1235183853c0bb8150b8a6.png",
@@ -216,153 +370,6 @@
      "t": "silver",
      "r": 26.2,
      "h": null,
-     "p": null
-    }
-   ],
-   "doing": []
-  },
-  {
-   "name": "PRAGMATA",
-   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202511/2605/3d57b6ae9b22a4982f0272ef1c716ebbfee59b7ea1fe60af.png",
-   "platforms": [
-    "PS5"
-   ],
-   "owned": true,
-   "acquired": "2026-12-18T09:25:40Z",
-   "hours": 7.9,
-   "first_played": "2026-12-25T13:05:13.250000+00:00",
-   "last_played": "2026-12-31T12:00:20.980000+00:00",
-   "progress": 21,
-   "earned": {
-    "bronze": 11,
-    "silver": 2,
-    "gold": 0,
-    "platinum": 0
-   },
-   "defined": {
-    "bronze": 21,
-    "silver": 9,
-    "gold": 5,
-    "platinum": 1
-   },
-   "last_trophy": "2026-12-31T11:38:43+00:00",
-   "has_trophies": true,
-   "months": {
-    "2026-12": [
-     11,
-     2,
-     0,
-     0
-    ]
-   },
-   "trophy_lists": [
-    {
-     "id": "NPWR53259_00",
-     "platforms": [
-      "PS5"
-     ],
-     "progress": 21,
-     "groups": {}
-    }
-   ],
-   "rare": [
-    {
-     "at": "2026-12-31T09:29:28+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53259_00/af04b0ca-b07c-4a00-88b0-9b7d168e608d.png",
-     "n": "Peekaboo",
-     "r": 64.6,
-     "t": "bronze"
-    },
-    {
-     "at": "2026-12-31T11:03:12+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53259_00/8277fce9-03d3-4696-b596-02aa44763a3e.png",
-     "n": "Replicating Extraordinaire!",
-     "r": 65.9,
-     "t": "bronze"
-    },
-    {
-     "at": "2026-12-29T23:56:49+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53259_00/2a59d95c-8978-4af8-9516-bd1d030c04f6.png",
-     "n": "Blackout!",
-     "r": 68.6,
-     "t": "silver"
-    },
-    {
-     "at": "2026-12-31T11:38:43+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53259_00/d185bd60-f9f5-49cb-8a15-6bc33f13a76f.png",
-     "n": "Another Pragmata",
-     "r": 69.9,
-     "t": "bronze"
-    },
-    {
-     "at": "2026-12-27T23:44:58+00:00",
-     "i": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR53259_00/85f7f858-0a2a-48eb-83ed-a9a9dc1d83ab.png",
-     "n": "Well Spotted!",
-     "r": 72.1,
-     "t": "bronze"
-    }
-   ],
-   "aliases": [
-    "Pragmata"
-   ],
-   "trophies_earned": 13,
-   "trophies_total": 36,
-   "platinum": false,
-   "status": "started",
-   "last_activity": "2026-12-31T12:00:20.980000+00:00",
-   "hours_by_year": {
-    "2026": 7.9
-   },
-   "metacritic": 89,
-   "genres": [
-    "Action"
-   ],
-   "released": "2026-04-17",
-   "rawg_slug": "pragmata",
-   "ask": null,
-   "metacritic_source": "wikipedia",
-   "series": [],
-   "developers": [
-    "Capcom"
-   ],
-   "publishers": [
-    "Capcom"
-   ],
-   "tags": [],
-   "hltb": {
-    "complete": 24.6,
-    "extra": 14.2,
-    "main": 10.4,
-    "players": 15,
-    "url": "https://www.igdb.com/games/pragmata"
-   },
-   "plat_rate": 4.9,
-   "rare_missing": 1,
-   "first_trophy_at": "2026-12-25T13:33:08+00:00",
-   "platinum_at": null,
-   "dlc": [],
-   "missing_n": 22,
-   "base": null,
-   "easy": [
-    {
-     "n": "Mister Simulator",
-     "t": "bronze",
-     "r": 71.2,
-     "h": null,
-     "p": null
-    },
-    {
-     "n": "Round 'Em Up",
-     "t": "silver",
-     "r": 69.8,
-     "h": null,
-     "p": null
-    },
-    {
-     "n": "Entrusted Memory",
-     "t": "bronze",
-     "r": 67.0,
-     "h": true,
      "p": null
     }
    ],
@@ -62402,7 +62409,8 @@
    "2026-12-25": 11,
    "2026-12-28": 6,
    "2026-12-30": 2,
-   "2026-12-31": 3
+   "2026-12-31": 3,
+   "2027-01-01": 2
   },
   "weekday_hour": {
    "2011": [
@@ -62683,7 +62691,7 @@
     7,
     19,
     39,
-    40,
+    42,
     59,
     38,
     43,
@@ -65294,6 +65302,176 @@
     2,
     0,
     0
+   ],
+   "2027": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
    ]
   },
   "milestones": [
@@ -65647,7 +65825,7 @@
      71,
      510,
      2180,
-     1026
+     1028
     ],
     "score": 26
    },
@@ -65785,6 +65963,15 @@
      94
     ],
     "score": 28
+   },
+   "2027": {
+    "buckets": [
+     0,
+     0,
+     0,
+     2
+    ],
+    "score": 9
    }
   }
  }
