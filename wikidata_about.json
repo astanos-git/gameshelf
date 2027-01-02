@@ -741,12 +741,12 @@
  },
  "day-of-the-tentacle-remastered": {
   "developers": [
-   "Lucasfilm Games",
-   "Double Fine"
+   "Double Fine",
+   "Lucasfilm Games"
   ],
   "publishers": [
-   "Lucasfilm Games",
-   "Double Fine"
+   "Double Fine",
+   "Lucasfilm Games"
   ],
   "series": []
  },
@@ -1894,6 +1894,15 @@
   "series": [
    "Little Nightmares"
   ]
+ },
+ "lorelei-and-the-laser-eyes": {
+  "developers": [
+   "Simogo"
+  ],
+  "publishers": [
+   "Annapurna Interactive"
+  ],
+  "series": []
  },
  "mad-max": {
   "developers": [

@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T21:19:30+00:00",
+ "generated_at": "2027-01-02T03:26:39+00:00",
  "login": {
   "fingerprint": "948aa65a52cc",
   "since": "2026-12-01T06:54:16+00:00",
@@ -19,6 +19,108 @@
   }
  },
  "games": [
+  {
+   "name": "Lorelei and the Laser Eyes",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202411/1119/eff9b4df9692ab8e6b7e1588b4665d3ac63dde570d11385b.png",
+   "platforms": [
+    "PS4",
+    "PS5"
+   ],
+   "owned": true,
+   "acquired": "2027-01-01T22:01:50Z",
+   "hours": 0.0,
+   "first_played": null,
+   "last_played": null,
+   "progress": null,
+   "earned": null,
+   "defined": null,
+   "last_trophy": null,
+   "has_trophies": false,
+   "months": {},
+   "trophy_lists": [],
+   "rare": [],
+   "aliases": [],
+   "trophies_earned": 0,
+   "trophies_total": 0,
+   "platinum": false,
+   "status": "unplayed",
+   "last_activity": null,
+   "hours_by_year": {},
+   "metacritic": 88,
+   "genres": [
+    "Indie",
+    "Adventure"
+   ],
+   "released": "2024-05-16",
+   "rawg_slug": "lorelei-and-the-laser-eyes",
+   "ask": null,
+   "metacritic_source": "wikipedia",
+   "series": [],
+   "developers": [
+    "Simogo"
+   ],
+   "publishers": [
+    "Annapurna Interactive"
+   ],
+   "tags": [
+    [
+     "story-rich",
+     "Story Rich"
+    ],
+    [
+     "horror",
+     "Horror"
+    ],
+    [
+     "exploration",
+     "Exploration"
+    ],
+    [
+     "female-protagonist",
+     "Female Protagonist"
+    ],
+    [
+     "action-adventure",
+     "Action-Adventure"
+    ],
+    [
+     "mystery",
+     "Mystery"
+    ],
+    [
+     "dark-fantasy",
+     "Dark Fantasy"
+    ],
+    [
+     "steam-trading-cards-2",
+     "Steam Trading Cards"
+    ],
+    [
+     "stylized",
+     "Stylized"
+    ],
+    [
+     "family-sharing",
+     "Family Sharing"
+    ],
+    [
+     "protagonistka",
+     "Протагонистка"
+    ],
+    [
+     "psychological",
+     "Psychological"
+    ]
+   ],
+   "hltb": null,
+   "first_trophy_at": null,
+   "platinum_at": null,
+   "dlc": [],
+   "missing_n": 0,
+   "base": null,
+   "easy": [],
+   "doing": []
+  },
   {
    "name": "PRAGMATA",
    "image": "https://image.api.playstation.com/vulcan/ap/rnd/202511/2605/3d57b6ae9b22a4982f0272ef1c716ebbfee59b7ea1fe60af.png",
@@ -50056,12 +50158,12 @@
    "metacritic_source": "rawg",
    "series": [],
    "developers": [
-    "Lucasfilm Games",
-    "Double Fine"
+    "Double Fine",
+    "Lucasfilm Games"
    ],
    "publishers": [
-    "Lucasfilm Games",
-    "Double Fine"
+    "Double Fine",
+    "Lucasfilm Games"
    ],
    "tags": [
     [
